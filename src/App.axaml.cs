@@ -1,0 +1,69 @@
+// YA-PING - parte derivata da YA-MS di Costantino Cerrotta IC8TEM.
+// L'autore concede questo file a YA-PING sotto GNU GPL v3 o successiva (vedi LICENSE e NOTICE.md).
+using Avalonia;
+using Avalonia.Controls.ApplicationLifetimes;
+using Avalonia.Markup.Xaml;
+
+namespace YAMS
+{
+    public partial class App : Application
+    {
+        public override void Initialize()
+        {
+            AvaloniaXamlLoader.Load(this);
+        }
+
+        public override void OnFrameworkInitializationCompleted()
+        {
+            if (ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
+            {
+                // lingua dell'interfaccia (chiave "lingua" di config.ini) prima di costruire la finestra
+                Config cfg = null;
+                try { cfg = new Config(System.IO.Path.Combine(AppPaths.DataDir, "config.ini")); } catch { }
+                try { Lang.Init(Program.ScreenshotLang ?? (cfg != null ? cfg.Get("lingua", "") : "")); } catch { }
+                // schema di colori (chiave "tema" di config.ini, oppure --tema per le fotografie) prima di costruire la finestra
+                try { Tema.Imposta(Tema.DaChiave(Program.ScreenshotTheme ?? (cfg != null ? cfg.Get("tema", "chiaro") : "chiaro"))); } catch { }
+                if (Program.ScreenshotDir != null)
+                {
+                    MainWindow w = new MainWindow();
+                    desktop.MainWindow = w;
+                    w.Opened += async (s, e) => await w.RunScreenshots(Program.ScreenshotDir, Program.ScreenshotDx, Program.ScreenshotHours);
+                }
+                else if (Program.PingShot != null || Program.PingWav != null)
+                {
+                    // YA-PING: prova senza schermata di avvio (WAV e/o foto della finestra A)
+                    YAPING.PingWindow w = new YAPING.PingWindow();
+                    desktop.MainWindow = w;
+                    w.Opened += async (s, e) =>
+                    {
+                        if (Program.PingMode != null) w.SetMode(Program.PingMode);
+                        if (Program.PingWav != null) w.DecodeWav(Program.PingWav);
+                        if (Program.PingShot != null)
+                        {
+                            await System.Threading.Tasks.Task.Delay(System.TimeSpan.FromSeconds(Program.PingShotSec));
+                            try { await w.SaveShot(Program.PingShot); } catch (System.Exception ex) { System.Console.Error.WriteLine(ex); }
+                            desktop.Shutdown();
+                        }
+                    };
+                }
+                else
+                {
+                    // schermata di avvio per 5 secondi, poi la finestra principale (aperta prima di chiudere l'avvio,
+                    // cosi' il programma non si chiude per mancanza di finestre)
+                    Istanza.AscoltaRichiami(desktop);
+                    SplashWindow sp = new SplashWindow();
+                    desktop.MainWindow = sp;
+                    sp.Done += () =>
+                    {
+                        // YA-PING: la finestra principale e' la A; YA-MS si apre da «Tratta»
+                        YAPING.PingWindow w = new YAPING.PingWindow();
+                        desktop.MainWindow = w;
+                        w.Show();
+                        sp.Close();
+                    };
+                }
+            }
+            base.OnFrameworkInitializationCompleted();
+        }
+    }
+}

@@ -1,0 +1,23 @@
+# Regole e costanti usate dal programma, con la fonte. Separatore ;
+parametro;valore;unita;fonte
+quota tipica delle scie (strato E);90;km;Cerrotta-Sartori, articolo MS vers.7 (media SKiYMET); verificata sul grafico Collm del 5/11/2026: moda 89.5 km, media 88.6 km, dev. std 6.8 km
+intervallo quote scie;80-120;km;Cerrotta-Sartori, articolo MS vers.7
+ellissoide WGS84: semiasse;6378.137;km;NGA.STND.0036 (WGS 84), dalla versione 1.8.24
+ellissoide WGS84: schiacciamento;1/298.257223563;-;NGA.STND.0036 (WGS 84); distanze e azimut sulla geodetica con il metodo di Karney (2013)
+raggio medio dell'ellissoide;6371.0088;km;R1 = (2a+b)/3, per le formule sferiche (elevazione Cerrotta-Sartori, portata, rifrazione); fino alla 1.8.23: 6372.7955 km (Cerrotta-Sartori)
+numero/intensita' delle riflessioni tra bande;lambda^3;-;SM6FHZ VUSHF 2025 (sperimentale): 432 MHz = 14-15 dB sotto 144 MHz
+durata delle riflessioni tra bande;lambda^2;-;SM6FHZ VUSHF 2025 (sperimentale): 432 MHz = 1/9 della durata a 144 MHz
+durata massima di un ping 50 MHz;1000;ms;IARU Regione 1, VHF Handbook (citato nell'articolo)
+durata massima di un ping 70 MHz;500;ms;IARU Regione 1, VHF Handbook
+durata massima di un ping 144 MHz;100;ms;IARU Regione 1, VHF Handbook
+durata massima di un ping 432 MHz;13;ms;IARU Regione 1, VHF Handbook
+attenuazione media di tratta 144 MHz;200;dB;OH5IY (citato nell'articolo)
+attenuazione minima di tratta 144 MHz;182;dB;GM8JBJ da Kaiser & Closs 1952 (citato nell'articolo)
+segnale minimo ricevibile (8 el. + preampli);-130;dBm;Cerrotta-Sartori, articolo MS vers.7
+EIRP indicativa necessaria;70;dBm;Cerrotta-Sartori: -130 dBm + 200 dB (circa 400 W su 14 dBi)
+picco giornaliero delle sporadiche;06;UTC;Cerrotta-Sartori; confermato dal flusso Collm
+distanze utili 432 MHz;800-2000;km;SM6FHZ VUSHF 2025 (ottimo ~1400 km)
+direzione migliore;azimut radiante +/-90 (+/-40-50);gradi;SM6FHZ VUSHF 2025
+elevazione massima utile del radiante a 432 MHz;60-70;gradi;SM6FHZ VUSHF 2025
+punto di calcolo consigliato;punto medio della tratta;-;SM6FHZ VUSHF 2025
+side-scatter;spostamento 10-30;gradi;Cerrotta-Sartori, articolo MS vers.7

@@ -1,0 +1,57 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- pacchetti per i Mac con macOS 11-13 e per FreeBSD: .NET 8 (dotnet publish -p:Net8=true) -->
+    <TargetFramework Condition="'$(Net8)' == 'true'">net8.0</TargetFramework>
+    <!-- pacchetti per Windows 7 SP1, 8 e 8.1: .NET 6 (dotnet publish -p:Windows7=true) -->
+    <TargetFramework Condition="'$(Windows7)' == 'true'">net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- il repository usa SHA-256: niente SourceLink (non lo legge) -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <RootNamespace>YAPING</RootNamespace>
+    <AssemblyName>YA-PING</AssemblyName>
+    <Version Condition="'$(Version)' == ''">$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/VERSION').Trim())</Version>
+    <Product>YA-PING</Product>
+    <Authors>Costantino Cerrotta IC8TEM</Authors>
+    <Description>YA-PING - meteor scatter: MSK144, FSK441, JTMS, ISCAT, JT6M con le previsioni di YA-MS</Description>
+    <ApplicationIcon>src/Assets/ya-ms.ico</ApplicationIcon>
+    <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <SatelliteResourceLanguages>it;en</SatelliteResourceLanguages>
+    <NoWarn>$(NoWarn);SYSLIB0014;CS0618;CS0168;CS0219;CS0414;CS0649;CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.23" />
+    <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.23" />
+    <PackageReference Include="GeographicLib.NET" Version="2.3.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="src/Assets/*.png" />
+    <AvaloniaResource Include="src/Assets/*.jpg" />
+    <None Include="data/**" CopyToOutputDirectory="PreserveNewest" LinkBase="data" />
+    <None Include="doc/**" CopyToOutputDirectory="PreserveNewest" LinkBase="doc" />
+    <None Include="LEGGIMI.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="LICENSE" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="NOTICE.md" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Remove="tests/**" />
+    <None Remove="tests/**" />
+  </ItemGroup>
+  <!-- elenco dei file del programma (data e doc) scritto nell'eseguibile: all'avvio si controlla che non manchino -->
+  <Target Name="ScriviManifesto" BeforeTargets="PrepareResources">
+    <ItemGroup>
+      <_FileManifesto Include="data/**;doc/**" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(IntermediateOutputPath)manifesto.txt" Lines="@(_FileManifesto)" Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ItemGroup>
+      <EmbeddedResource Include="$(IntermediateOutputPath)manifesto.txt" LogicalName="manifesto.txt" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,546 @@
+# YA-PING - compilazione e installatori per Windows, Linux, Raspberry Pi e Mac (stessi pacchetti di YA-MS e YA-NEC).
+# A ogni push sul ramo main: solo compilazione di controllo su Linux (i minuti Mac costano 10 volte, Windows 2 volte).
+# Con un push sul ramo release (o un tag vX.Y.Z, o avviandolo a mano): installatori per Windows, Linux e Mac;
+# con il ramo release o il tag crea anche la Release vX.Y.Z (versione letta dal file VERSION).
+name: build
+
+on:
+  push:
+    branches: [ main, release ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+    inputs:
+      tutti_i_pacchetti:
+        description: 'Costruisci anche i pacchetti poco usati (come nelle versioni di tappa x.y.0)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: read
+
+# In fila: una compilazione alla volta per ramo (release, main), mai due in parallelo sulla
+# stessa Release. Se ne arrivano altre mentre una lavora, GitHub ne tiene in attesa solo l'ultima: i push
+# ravvicinati si fondono in una sola compilazione del commit piu' recente.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  # Lo stesso commit spinto insieme su main e release si compila una volta sola:
+  # release fa tutto (anche il controllo per Windows 7); main salta se lo stesso commit e' gia' su release.
+  piano:
+    runs-on: ubuntu-latest
+    outputs:
+      salta: ${{ steps.p.outputs.salta }}
+      completa: ${{ steps.c.outputs.completa }}
+      mwin: ${{ steps.c.outputs.mwin }}
+      mrpi: ${{ steps.c.outputs.mrpi }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: VERSION
+      # Pacchetti poco usati (statistiche dei download, scelta dell'autore del 14/12/2026): Windows ARM64 e 32 bit
+      # (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD si costruiscono solo nelle versioni
+      # di tappa (x.y.0), con un tag o se richiesto a mano. Windows 7 (64 e 32 bit) si costruisce sempre.
+      # Chi usa quei pacchetti riceve l'aggiornamento automatico alla versione di tappa successiva.
+      - id: c
+        run: |
+          V=$(tr -d ' \r\n' < VERSION); C=false
+          case "$V" in *.*.0) C=true;; esac
+          [[ "$GITHUB_REF" == refs/tags/v* ]] && C=true
+          [ "${{ github.event.inputs.tutti_i_pacchetti }}" = true ] && C=true
+          echo "completa=$C" >> "$GITHUB_OUTPUT"
+          W='{"rid":"win-x64","arch":"x64","tfm":"net10.0","nome":"windows"},{"rid":"win-x64","arch":"x64","tfm":"net6.0","nome":"windows7"},{"rid":"win-x86","arch":"x86","tfm":"net6.0","nome":"windows7"}'
+          [ $C = true ] && W="$W"',{"rid":"win-x86","arch":"x86","tfm":"net10.0","nome":"windows"},{"rid":"win-arm64","arch":"arm64","tfm":"net10.0","nome":"windows"}'
+          echo "mwin={\"include\":[$W]}" >> "$GITHUB_OUTPUT"
+          R='{"rid":"linux-arm64","name":"raspberry-pi-64bit","generic":"linux-arm64","os":"ubuntu-24.04-arm"}'
+          [ $C = true ] && R="$R"',{"rid":"linux-arm","name":"raspberry-pi-32bit","generic":"linux-armv7l","os":"ubuntu-latest"}'
+          echo "mrpi={\"include\":[$R]}" >> "$GITHUB_OUTPUT"
+          echo "versione $V, pacchetti completi: $C"
+      - id: p
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          S=false
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$GITHUB_REF" = refs/heads/main ]; then
+            sleep 45   # i push su main e release arrivano a pochi secondi l'uno dall'altro
+            ALTRI=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$GITHUB_SHA&event=push&per_page=50" \
+              -q ".workflow_runs[] | select(.name==\"build\" and .id != $GITHUB_RUN_ID and .conclusion != \"cancelled\") | .head_branch" || true)
+            echo "altre compilazioni dello stesso commit: $(echo $ALTRI)"
+            if echo "$ALTRI" | grep -qx release; then S=true; fi
+          fi
+          echo "salta=$S" >> "$GITHUB_OUTPUT"
+          [ $S = true ] && echo "::notice::commit gia' compilato su un altro ramo: questa compilazione si salta" || true
+
+  windows:
+    needs: piano
+    runs-on: windows-latest
+    if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
+    strategy:
+      matrix: ${{ fromJSON(needs.piano.outputs.mwin) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            6.0.x
+            10.0.x
+      - name: Versione
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila
+        run: dotnet publish YA-PING.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Windows7=${{ matrix.tfm == 'net6.0' }} -p:Version=${{ env.VER }} -p:DebugType=none -o publish/${{ matrix.nome }}-${{ matrix.rid }}
+      - name: Installatore (Inno Setup)
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup --no-progress -y; }
+          & $iscc "/DAppVersion=${{ env.VER }}" "/DArch=${{ matrix.arch }}" "/DNome=${{ matrix.nome }}" "/DSourceDir=..\publish\${{ matrix.nome }}-${{ matrix.rid }}" installer\YA-PING.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Zip portatile
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist | Out-Null
+          Compress-Archive -Path publish\${{ matrix.nome }}-${{ matrix.rid }}\* -DestinationPath dist\YA-PING-${{ env.VER }}-${{ matrix.nome }}-${{ matrix.arch }}-portatile.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.nome }}-${{ matrix.arch }}
+          path: dist/*
+
+  linux:
+    needs: piano
+    if: needs.piano.outputs.salta != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Versione
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila
+        run: dotnet publish YA-PING.csproj -c Release -r linux-x64 --self-contained true -p:Version=$VER -p:DebugType=none -o publish/linux-x64
+      - name: Controllo per Windows 7 (.NET 6)
+        # sempre, anche sul ramo release: un errore per Windows 7 ferma la compilazione prima dei pacchetti
+        run: |
+          rm -rf /tmp/w7 && mkdir /tmp/w7 && git archive HEAD | tar -x -C /tmp/w7   # cartella pulita: niente obj della compilazione .NET 8
+          dotnet build /tmp/w7/YA-PING.csproj -c Release -p:Windows7=true -o /tmp/ya-ping-net6
+      - name: Pacchetto
+        run: |
+          mkdir -p dist pkg
+          cp -R publish/linux-x64 pkg/YA-PING
+          cp installer/linux-install.sh pkg/YA-PING/installa.sh
+          cp src/Assets/ya-ping-256.png pkg/YA-PING/ya-ping.png
+          chmod +x pkg/YA-PING/installa.sh pkg/YA-PING/YA-PING
+          tar -C pkg -czf dist/YA-PING-$VER-linux-x64.tar.gz YA-PING
+          bash installer/make-deb.sh linux-x64 "$VER" publish/linux-x64 dist
+          sudo apt-get install -y -qq rpm >/dev/null
+          bash installer/make-rpm.sh linux-x64 "$VER" dist/ya-ping_${VER}_amd64.deb dist
+          if [ "${{ needs.piano.outputs.completa }}" = true ]; then
+            bash installer/make-txz.sh linux-x64 "$VER" dist/ya-ping_${VER}_amd64.deb dist
+            bash installer/make-arch.sh linux-x64 "$VER" dist/ya-ping_${VER}_amd64.deb dist
+          fi
+          bash installer/make-appimage.sh linux-x64 "$VER" publish/linux-x64 dist
+      - name: Prova delle tratte di DJ5HG (Quadrantidi, MS-Geometrie 2004)
+        if: github.ref != 'refs/heads/release'
+        run: |
+          cp -R publish/linux-x64 prova
+          timeout 300 ./prova/YA-PING --prova-dj5hg 2>&1 | tee prova_dj5hg.txt || true
+      - name: Confronto degli stili di previsione (prudente, aggressiva, come la 1.8.31)
+        if: github.ref != 'refs/heads/release'
+        run: timeout 600 ./prova/YA-PING --prova-stili 2>&1 | tee prova_stili.txt || true
+      - uses: actions/upload-artifact@v4
+        if: github.ref != 'refs/heads/release'
+        with:
+          name: prova-dj5hg
+          path: |
+            prova_dj5hg.txt
+            prova_stili.txt
+      - name: Prova della fonte PSKReporter MQTT (60 s)
+        if: github.ref != 'refs/heads/release'
+        run: timeout 120 ./publish/linux-x64/YA-PING --prova-mqtt 60 || true
+      - name: Prova dei decoder (righe uguali a quelle di MSHV, file tests/attesi)
+        run: bash tests/prova_decoder.sh ./publish/linux-x64/YA-PING
+      - name: Fotografie della finestra A (1024x768, 1024x600, 1366x768, tema chiaro) e della finestra di YA-MS
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb fonts-dejavu-core fonts-noto-core >/dev/null
+          cp -R publish/linux-x64 run; mkdir -p shots
+          printf '%s\n' "mio_nominativo=IC8TEM" "mio_locatore=JN70CN" "dx_nominativo=SM7XXX" "dx_locatore=JO65" > run/data/ya-ping.ini
+          for D in 1024x768 1024x600 1366x768; do
+            timeout 120 xvfb-run -a -s "-screen 0 ${D}x24" ./run/YA-PING --wav tests/wav/181211_120800.wav --modo MSK144 --foto-ping "$PWD/shots/ping_$D.png" --secondi 10 || true
+          done
+          echo "tema_chiaro=true" >> run/data/ya-ping.ini
+          timeout 120 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/m2_s3.wav --modo FSK441 --foto-ping "$PWD/shots/ping_chiaro_fsk441.png" --secondi 10 || true
+          timeout 180 xvfb-run -a -s "-screen 0 1600x1000x24" ./run/YA-PING --screenshot "$PWD/shots/ya-ms" --dx IN78UO --ore 0 || true
+          cp run/data/errore_avvio.txt shots/ 2>/dev/null || true
+          ls -la shots
+          ls shots/ping_1024x768.png >/dev/null
+      - name: Pubblica le fotografie sul ramo ci-screenshots
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          [ -d shots ] || exit 0
+          cd shots
+          git init -q -b ci-screenshots
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -q -m "fotografie ${GITHUB_SHA::7}"
+          # due compilazioni in parallelo possono pubblicare insieme: si riprova, e un errore qui non fa fallire la compilazione
+          for i in 1 2 3; do
+            git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" ci-screenshots:ci-screenshots && exit 0
+            sleep $((i * 15))
+          done
+          echo "::warning::fotografie non pubblicate (ramo occupato da un'altra compilazione)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux
+          path: dist/*
+
+  raspberry:
+    # Raspberry Pi 3/4/5 e 400/500: 64 bit (linux-arm64, Raspberry Pi OS 64 bit) e 32 bit (linux-arm, Raspberry Pi OS 32 bit).
+    # Il 64 bit gira su un processore ARM vero, dove si fa anche una prova di avvio con fotografia.
+    # il 32 bit solo con i pacchetti completi (vedi il job piano)
+    strategy:
+      matrix: ${{ fromJSON(needs.piano.outputs.mrpi) }}
+    needs: piano
+    if: needs.piano.outputs.salta != 'true'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Versione
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila
+        run: dotnet publish YA-PING.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Version=$VER -p:DebugType=none -o publish/${{ matrix.rid }}
+      - name: Pacchetto
+        run: |
+          mkdir -p dist pkg
+          cp -R publish/${{ matrix.rid }} pkg/YA-PING
+          cp installer/linux-install.sh pkg/YA-PING/installa.sh
+          cp src/Assets/ya-ping-256.png pkg/YA-PING/ya-ping.png
+          chmod +x pkg/YA-PING/installa.sh pkg/YA-PING/YA-PING
+          tar -C pkg -czf dist/YA-PING-$VER-${{ matrix.name }}.tar.gz YA-PING
+          tar -C pkg -czf dist/YA-PING-$VER-${{ matrix.generic }}.tar.gz YA-PING
+          bash installer/make-deb.sh ${{ matrix.rid }} "$VER" publish/${{ matrix.rid }} dist
+          sudo apt-get install -y -qq rpm >/dev/null
+          if [ "${{ matrix.rid }}" = "linux-arm64" ]; then
+            bash installer/make-rpm.sh linux-arm64 "$VER" dist/ya-ping_${VER}_arm64.deb dist
+            if [ "${{ needs.piano.outputs.completa }}" = true ]; then
+              bash installer/make-txz.sh linux-arm64 "$VER" dist/ya-ping_${VER}_arm64.deb dist
+              bash installer/make-arch.sh linux-arm64 "$VER" dist/ya-ping_${VER}_arm64.deb dist
+            fi
+            bash installer/make-appimage.sh linux-arm64 "$VER" publish/linux-arm64 dist
+          else
+            bash installer/make-rpm.sh linux-arm "$VER" dist/ya-ping_${VER}_armhf.deb dist
+          fi
+      - name: Prova di avvio su ARM (schermo virtuale)
+        if: matrix.rid == 'linux-arm64'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb fonts-dejavu-core >/dev/null
+          cp -R publish/linux-arm64 run
+          timeout 240 xvfb-run -a -s "-screen 0 1600x1000x24" ./run/YA-PING --screenshot "$PWD/shots" --dx IN78UO --ore 0 || true
+          cp run/data/errore_avvio.txt shots/ 2>/dev/null || true
+          ls -la shots
+          ls shots/*.png >/dev/null
+      - uses: actions/upload-artifact@v4
+        if: matrix.rid == 'linux-arm64' && github.ref == 'refs/heads/main'   # non finisce nella Release
+        with:
+          name: prova-arm64
+          path: shots/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: dist/*
+
+  alpine:
+    # Alpine Linux e altre distribuzioni con musl (x86_64 e aarch64), con una prova di avvio in un contenitore Alpine.
+    strategy:
+      matrix:
+        include:
+          - rid: linux-musl-x64
+            name: alpine-x64
+            os: ubuntu-latest
+          - rid: linux-musl-arm64
+            name: alpine-arm64
+            os: ubuntu-24.04-arm
+    needs: piano
+    # Alpine solo con i pacchetti completi quando si pubblica (vedi il job piano); sui push di prova resta come controllo
+    if: needs.piano.outputs.salta != 'true' && (needs.piano.outputs.completa == 'true' || github.ref != 'refs/heads/release')
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Versione
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila
+        run: dotnet publish YA-PING.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Version=$VER -p:DebugType=none -o publish/${{ matrix.rid }}
+      - name: Pacchetto
+        run: |
+          mkdir -p dist pkg
+          cp -R publish/${{ matrix.rid }} pkg/YA-PING
+          cp installer/linux-install.sh pkg/YA-PING/installa.sh
+          cp src/Assets/ya-ping-256.png pkg/YA-PING/ya-ping.png
+          chmod +x pkg/YA-PING/installa.sh pkg/YA-PING/YA-PING
+          tar -C pkg -czf dist/YA-PING-$VER-${{ matrix.name }}.tar.gz YA-PING
+      - name: Prova di avvio in Alpine (calcolo delle tratte di DJ5HG, senza grafica)
+        run: |
+          docker run --rm -v "$PWD/pkg/YA-PING:/p" -v "$PWD/tests:/t" alpine:latest sh -c "apk add -q icu-libs libstdc++ libgcc fontconfig >/dev/null; cd /p && timeout 200 ./YA-PING --decodifica MSK144 /t/wav/181211_120800.wav 2>&1" > prova_alpine.txt || true
+          head -40 prova_alpine.txt
+          grep -q "CQ KD9VV EN71" prova_alpine.txt || { echo "::error::YA-PING non decodifica su Alpine"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.name }}
+          path: dist/*
+
+  macos:
+    needs: piano
+    runs-on: macos-latest
+    if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
+    strategy:
+      matrix:
+        rid: [ osx-arm64, osx-x64 ]
+        legacy: [ false, true ]   # true: .NET 8 per macOS 11-13
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Versione
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila
+        run: dotnet publish YA-PING.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Net8=${{ matrix.legacy }} -p:Version=$VER -p:DebugType=none -o publish/${{ matrix.rid }}
+      - name: Pacchetto YA-PING.app e immagine disco
+        run: |
+          APP=pkg/YA-PING/YA-PING.app
+          mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" dist
+          cp -R publish/${{ matrix.rid }}/. "$APP/Contents/MacOS/"
+          cp -R data "$APP/Contents/Resources/data"
+          cp src/Assets/ya-ping.icns "$APP/Contents/Resources/"
+          sed "s/__VERSION__/$VER/g" installer/Info.plist > "$APP/Contents/Info.plist"
+          chmod +x "$APP/Contents/MacOS/YA-PING"
+          codesign --force --deep -s - "$APP"
+          cp "installer/macos-install.command" "pkg/YA-PING/Installa YA-PING.command"
+          chmod +x "pkg/YA-PING/Installa YA-PING.command"
+          cp LEGGIMI.txt pkg/YA-PING/
+          ARCH=$([ "${{ matrix.rid }}" = "osx-arm64" ] && echo "apple-silicon" || echo "intel")
+          if [ "${{ matrix.legacy }}" = "true" ]; then ARCH="legacy-$ARCH"; fi
+          hdiutil create -volname "YA-PING" -srcfolder pkg/YA-PING -ov -format UDZO "dist/YA-PING-$VER-mac-$ARCH.dmg"
+          # stessa applicazione in uno zip: si estrae dove si vuole, la cartella data nasce accanto a YA-PING.app
+          ditto -c -k --keepParent "$APP" "dist/YA-PING-$VER-mac-$ARCH-app.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-${{ matrix.rid }}${{ matrix.legacy && '-legacy' || '' }}
+          path: dist/*
+
+  extra:
+    # Flatpak (x86_64) e FreeBSD amd64 (sperimentale): solo per le Release
+    needs: piano
+    if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Versione
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila (Linux x64 per il Flatpak, .NET della comunita' per FreeBSD)
+        run: |
+          dotnet publish YA-PING.csproj -c Release -r linux-x64 --self-contained true -p:Version=$VER -p:DebugType=none -o publish/linux-x64
+          dotnet publish YA-PING.csproj -c Release --self-contained false -p:UseAppHost=false -p:Net8=true -p:Version=$VER -p:DebugType=none -o publish/freebsd
+      - name: Pacchetto Flatpak
+        run: |
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          sudo apt-get update -qq && sudo apt-get install -y -qq flatpak flatpak-builder xvfb dbus-x11 >/dev/null
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          F=installer/flatpak; B=$F/build; mkdir -p $B dist
+          cp -R publish/linux-x64 $B/YA-PING; cp $F/ya-ping.sh $F/io.github.ic8tem.YA_PING.desktop src/Assets/ya-ping-256.png $B/
+          sed -e "s/@VER@/$VER/" -e "s/@DATE@/$(date -u +%F)/" $F/io.github.ic8tem.YA_PING.metainfo.xml > $B/io.github.ic8tem.YA_PING.metainfo.xml
+          flatpak-builder --user --install-deps-from=flathub --force-clean --repo=fprepo fpbuild $F/io.github.ic8tem.YA_PING.yml 2>&1 | tail -5
+          flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo fprepo dist/YA-PING-$VER-linux-x86_64.flatpak io.github.ic8tem.YA_PING
+          ls -la dist
+      - name: Prova del Flatpak installato (schermo virtuale)
+        run: |
+          flatpak install --user -y --noninteractive dist/YA-PING-$VER-linux-x86_64.flatpak
+          mkdir -p $HOME/fp
+          dbus-run-session -- xvfb-run -a -s "-screen 0 1600x1000x24" timeout 300 flatpak run io.github.ic8tem.YA_PING --screenshot $HOME/fp --lingua it 2>&1 | grep -v "^\s*$" | tail -5 || true
+          N=$(ls $HOME/fp/*.png 2>/dev/null | wc -l); echo "fotografie: $N"; ls ~/.var/app/io.github.ic8tem.YA_PING/data/YA-PING/data | head -5
+          [ "$N" -ge 10 ] || { echo "::error::il Flatpak non parte"; exit 1; }
+      - name: Pacchetto FreeBSD (sperimentale)
+        if: needs.piano.outputs.completa == 'true'
+        run: |
+          printf '%s\n' '#!/bin/sh' '# YA-PING su FreeBSD (sperimentale, non verificato): serve .NET 8 (pkg install dotnet)' \
+            'cd "$(dirname "$0")" && exec dotnet YA-PING.dll "$@"' > publish/freebsd/YA-PING
+          chmod +x publish/freebsd/YA-PING
+          printf '%s\n' "YA-PING $VER per FreeBSD amd64 - PACCHETTO SPERIMENTALE, NON VERIFICATO" "" \
+            "Microsoft non distribuisce .NET per FreeBSD e la grafica Avalonia non ha le librerie native per FreeBSD." \
+            "Serve il .NET 8 della comunita' FreeBSD: pkg install dotnet (amd64)." \
+            "Servono le librerie native di SkiaSharp e HarfBuzzSharp compilate per FreeBSD (libSkiaSharp.so, libHarfBuzzSharp.so)," \
+            "da mettere in questa cartella: senza, il programma non apre la finestra." \
+            "Avvio: ./YA-PING (script che esegue: dotnet YA-PING.dll)" > publish/freebsd/LEGGIMI-FREEBSD.txt
+          cp LICENSE NOTICE.md publish/freebsd/ 2>/dev/null || true
+          mkdir -p pkgf && cp -R publish/freebsd pkgf/YA-PING && tar -C pkgf -czf dist/YA-PING-$VER-freebsd-amd64-sperimentale.tar.gz YA-PING
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extra
+          path: dist/*
+
+  release:
+    # alpine puo' essere saltato (pacchetti completi solo nelle versioni di tappa): si pubblica se nessun job e' fallito
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release') }}
+    needs: [ piano, windows, linux, raspberry, alpine, macos, extra ]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versione
+        run: echo "VER=$(tr -d ' \r\n' < VERSION)" >> $GITHUB_ENV
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Etichetta vX.Y.Z sul commit compilato
+        # se la Release di questa versione esiste gia' (secondo push senza cambiare VERSION), l'etichetta si sposta
+        # sul commit nuovo: pacchetti e sorgenti della Release restano dello stesso commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          T=$(git ls-remote origin "refs/tags/v$VER" | cut -f1)
+          if [ -n "$T" ] && [ "$T" != "$GITHUB_SHA" ]; then
+            git push -f origin "$GITHUB_SHA:refs/tags/v$VER" && echo "::notice::etichetta v$VER spostata da ${T::7} a ${GITHUB_SHA::7}"
+          fi
+      - name: Copie senza versione per Homebrew (brew install --cask ic8tem/tap/ya-ping)
+        run: |
+          cp dist/YA-PING-$VER-mac-apple-silicon-app.zip dist/YA-PING-mac-apple-silicon-app.zip
+          cp dist/YA-PING-$VER-mac-intel-app.zip dist/YA-PING-mac-intel-app.zip
+      - name: Manifesti winget (per la richiesta a microsoft/winget-pkgs)
+        run: |
+          W=winget/manifests/i/ic8tem/YA-PING/$VER; mkdir -p $W
+          h() { sha256sum "dist/YA-PING-$VER-windows-$1-setup.exe" | cut -d' ' -f1 | tr a-f A-F; }
+          U="https://github.com/ic8tem/YA-PING/releases/download/v$VER"
+          printf '%s\n' "PackageIdentifier: ic8tem.YA-PING" "PackageVersion: $VER" "DefaultLocale: en-US" "ManifestType: version" "ManifestVersion: 1.6.0" > $W/ic8tem.YA-PING.yaml
+          { printf '%s\n' "PackageIdentifier: ic8tem.YA-PING" "PackageVersion: $VER" "InstallerType: inno" "Scope: user" "MinimumOSVersion: 10.0.0.0" \
+              "ProductCode: '{7DDF9CE2-6176-42E5-8C78-EC5243FE848D}_is1'" "Installers:"
+            for a in x64 x86 arm64; do [ -f "dist/YA-PING-$VER-windows-$a-setup.exe" ] || continue; printf '%s\n' "- Architecture: $a" "  InstallerUrl: $U/YA-PING-$VER-windows-$a-setup.exe" "  InstallerSha256: $(h $a)"; done
+            printf '%s\n' "ManifestType: installer" "ManifestVersion: 1.6.0"; } > $W/ic8tem.YA-PING.installer.yaml
+          printf '%s\n' "PackageIdentifier: ic8tem.YA-PING" "PackageVersion: $VER" "PackageLocale: en-US" "Publisher: ic8tem" "Author: Costantino Cerrotta IC8TEM" \
+            "PublisherUrl: https://github.com/ic8tem" "PackageName: YA-PING" "PackageUrl: https://github.com/ic8tem/YA-PING" \
+            "License: GPL-3.0-or-later" "LicenseUrl: https://github.com/ic8tem/YA-PING/blob/main/LICENSE" \
+            "ShortDescription: Meteor scatter MSK144, FSK441, JTMS, ISCAT, JT6M with path forecasts (28-432 MHz)" \
+            "Tags:" "- ham-radio" "- meteor-scatter" "- amateur-radio" "ManifestType: defaultLocale" "ManifestVersion: 1.6.0" > $W/ic8tem.YA-PING.locale.en-US.yaml
+          cat $W/*.yaml; (cd winget && zip -qr ../dist/YA-PING-$VER-winget-manifests.zip manifests)
+      - name: Firma dei pacchetti (SHA256SUMS.txt e SHA256SUMS.txt.sig, ECDSA P-256; il programma la verifica prima di aggiornarsi)
+        env:
+          FIRMA: ${{ secrets.ELA_FIRMA_CHIAVE }}
+        run: |
+          cd dist
+          if [ -z "$FIRMA" ]; then echo "::warning::Manca il segreto ELA_FIRMA_CHIAVE (lo stesso di YA-MS): pacchetti pubblicati senza firma, l'aggiornamento automatico non si fa"; sha256sum -- * > /tmp/S && mv /tmp/S SHA256SUMS.txt; exit 0; fi
+          rm -f SHA256SUMS.txt SHA256SUMS.txt.sig
+          sha256sum -- * > /tmp/SHA256SUMS.txt
+          mv /tmp/SHA256SUMS.txt SHA256SUMS.txt
+          umask 077; printf '%s\n' "$FIRMA" > /tmp/k.pem
+          openssl dgst -sha256 -sign /tmp/k.pem -out SHA256SUMS.txt.sig SHA256SUMS.txt
+          rm -f /tmp/k.pem
+          openssl dgst -sha256 -verify ../installer/firma_pubblica.pem -signature SHA256SUMS.txt.sig SHA256SUMS.txt
+      - name: Note della release (tabella dei pacchetti con la versione)
+        run: |
+          sed "s/@VER@/$VER/g" .github/note-release.md > note-release.md
+          # righe della tabella dei pacchetti non costruiti in questa versione: si tolgono (script in node)
+          node -e '
+          const fs=require("fs"); const righe=fs.readFileSync("note-release.md","utf8").split("\n"); const out=[]; let tolte=0;
+          for (const r of righe) { const nomi=[...r.matchAll(/releases\/download\/v[^/]+\/([^)\s]+)/g)].map(m=>m[1]);
+            if (r.startsWith("|") && nomi.length && !nomi.every(n=>fs.existsSync("dist/"+n))) { tolte++; continue; } out.push(r); }
+          if (tolte) { out.push(""); out.push("I pacchetti per Windows ARM64 e 32 bit (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD escono con le versioni di tappa (x.y.0). / Packages for Windows ARM64 and 32-bit, Raspberry Pi 32-bit, Alpine, Arch, Slackware and FreeBSD come with milestone versions (x.y.0)."); }
+          fs.writeFileSync("note-release.md", out.join("\n")); console.log("righe tolte dalla tabella:", tolte);'
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: YA-PING ${{ env.VER }}
+          tag_name: v${{ env.VER }}
+          target_commitish: ${{ github.sha }}
+          body_path: note-release.md
+          files: dist/*
+      - name: Togli dalla Release i file che non sono pacchetti (restano SHA256SUMS.txt e la sua firma .sig)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view "v$VER" --json assets -q '.assets[].name' | grep -v -e '^YA-PING-' -e '^ya-ping_' -e '^ya-ping-' -e '^SHA256SUMS\.txt' | while read -r n; do
+            gh release delete-asset "v$VER" "$n" -y
+          done

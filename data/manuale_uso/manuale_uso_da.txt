@@ -1,0 +1,273 @@
+TITLE|Brugervejledning til YA-MS
+SUB|Version 1.8.28 - udarbejdet af Costantino IC8TEM - november 2026
+H1|1. Indledning
+H2|1.1 Hvad YA-MS bruges til
+P|YA-MS hjælper dig med at forudsige og følge meteor scatter-forholdene live mellem din station og en modstation, fra 28 til 432 MHz. For hver aktiv meteorsværm fortæller programmet, hvor meget dens radiants position begunstiger din strækning (effektiviteten), på hvilke tidspunkter, fra hvilken side af strækningen refleksionerne kommer, og hvor det er bedst at rette antennen. Ved siden af prognosen viser det live måledata: tællingerne fra meteorradaren i Collm, kameraerne i Global Meteor Network, CMOR-radaren, GRAVES-senderen og den meteor scatter-trafik, der indsamles fra clusterne og fra PSKReporter.
+P|Programmet er gratis, kører på Windows, Linux (også Raspberry Pi) og macOS og er oversat til 36 sprog. Det styrer hverken radioen eller rotoren: til selve forbindelsen bruger du dit sædvanlige program til digitale modes (MSHV, WSJT-X).
+H2|1.2 Sådan læser du denne vejledning
+P|Vejledningen beskriver fanerne én for én, begyndende med prognoseberegningen. Hvert kapitel fortæller, hvad fanen viser, hvad hver betjeningsknap gør, og hvordan resultaterne skal læses. Kapitel 14 samler de mest almindelige fremgangsmåder, kapitel 15 de hyppigste problemer. Hvordan effektiviteten beregnes, med kilder og kontroller, er forklaret i dokumentet »Forklaring af effektivitetsberegningen«; de fuldstændige ligninger findes i Beregningsmanualen (mappen doc).
+TAG|PROCEDURA|trin, der skal følges i rækkefølge.
+TAG|NOTA|nyttig information for at forstå eller bruge en funktion bedre.
+TAG|ATTENZIONE|hyppig fejl, begrænsning i beregningen eller adfærd, du bør kende.
+P|Navnene på betjeningselementerne er skrevet, som de vises i programmet på dansk; på de andre sprog har de samme placering og samme rækkefølge.
+H1|2. Installation, start og opdateringer
+H2|2.1 Hvilken pakke skal du hente
+P|Alle pakker ligger på release-siden på GitHub (github.com/ic8tem/YA-MS/releases). Du behøver ikke installere .NET: det er allerede inkluderet i pakken.
+LI|Windows 64 bit: YA-MS-<version>-windows-x64-setup.exe (installerer i C:\YA-MS uden administratorrettigheder) eller den bærbare zip-fil, som kan pakkes ud i en vilkårlig mappe. Til 32-bit Windows de samme filer med x86.
+LI|Linux (Debian, Ubuntu, Mint): .deb-pakken, som installeres med sudo apt install ./ya-ms_<version>_amd64.deb; ved første start kopierer programmet sig selv til ~/YA-MS. Til andre distributioner .tar.gz-filen, som pakkes ud og køres med ./YA-MS.
+LI|Raspberry Pi 3, 4, 5, 400 og 500: pakken raspberry-pi-64bit (Raspberry Pi OS 64 bit) eller raspberry-pi-32bit, som .tar.gz eller .deb.
+LI|Andre ARM-Linux-systemer (for eksempel Slackware ARM64 eller armv7l-kort): pakken linux-arm64 eller linux-armv7l, som .tar.gz, som for Linux.
+LI|Windows på ARM (pc'er med Snapdragon): pakken windows-arm64. Fedora og openSUSE: .rpm-pakken (x86_64 eller aarch64), med sudo dnf install eller sudo zypper install.
+LI|Windows 7 SP1, 8 og 8.1: pakkerne windows7-x64 og windows7-x86 (installation eller bærbar zip), bygget med .NET 6, den sidste, der kører på disse systemer. Windows 7 skal have opdateringerne KB2533623 og KB2999226. De andre Windows-pakker kræver Windows 10 eller 11: på et ældre Windows siger installationsprogrammet det med det samme.
+LI|Arch, Manjaro og Arch Linux ARM: pakken .pkg.tar.zst, med sudo pacman -U. Slackware64 og Slackware ARM64: pakken .txz, med installpkg som root. Enhver Linux: AppImage-filen (x86_64 eller aarch64), gøres eksekverbar og startes. Alpine Linux: pakken alpine-x64 eller alpine-arm64, som .tar.gz.
+LI|macOS: .dmg-filen til Apple Silicon (M1 og nyere) eller til Intel, eller app.zip. Træk YA-MS.app til en af dine egne mapper (for eksempel ~/YA-MS): mappen data oprettes ved siden af appen.
+TAG|ATTENZIONE|Windows kan vise »Windows beskyttede din pc«: vælg »Flere oplysninger« og derefter »Kør alligevel«. På macOS skal du første gang åbne appen med højre museknap og »Åbn«. Programmet er ikke signeret med et betalt certifikat.
+H2|2.2 Første start
+P|Ved start vises i nogle få sekunder et billede med Perseiderne over ESO's VLT. Ved første start vælger YA-MS systemets sprog, hvis det er et af de 36, ellers italiensk; det henter Europakortet (Natural Earth) til mappen data/mappa og viser en eksempelstrækning. Det tager kun få minutter at indstille programmet til din station (kapitel 4).
+P|YA-MS åbner kun én gang: starter du det igen, mens det allerede er åbent, starter den anden kopi ikke, og det åbne vindue kommer frem, også hvis det var minimeret. Så skriver to kopier aldrig samtidig i de samme filer i mappen data. Efter en opdatering venter den nye kopi, til den gamle er lukket.
+H2|2.3 Mappen data
+P|Alle indstillinger og alle data ligger i én enkelt mappe data ved siden af programmet: ingen AppData, ingen systemmapper. For at flytte YA-MS til en anden computer er det nok at kopiere programmappen med dens mappe data. Mappens indhold er beskrevet i kapitel 13.
+H2|2.4 Automatiske opdateringer
+P|Fra version 1.8.6 er opdateringer automatiske og lydløse: ved start og derefter hvert 30. minut tjekker YA-MS GitHub og, hvis der er en ny version, henter den, installerer den og genstarter af sig selv uden at spørge om noget (kun statuslinjen siger det). Manglende filer hentes også igen uden at spørge. Vinduet beskrevet nedenfor vises kun, når du trykker på "Opdateringer", eller hvis du skriver aggiornamenti_automatici=0 i filen data/config.ini.
+P|Fra version 1.8.0 kontrollerer YA-MS selv på GitHub, ved start og højst én gang om dagen, om der er kommet en ny version. Hvis der er, vises vinduet »Opdatering tilgængelig« med nyhederne og tre knapper:
+LI|Opdater nu: henter den pakke, der passer til dit system, erstatter programfilerne, beholder mappen data og genstarter YA-MS. Programfiler i mappen data, som den nye version ændrer, kopieres først til data/backup/v<gammel version>; dine egne filer (indstillinger, arkiver, spots, ADIF) røres ikke.
+LI|Senere: lukker vinduet; kontrollen gentages næste dag.
+LI|Spring denne version over: tilbyder ikke længere den version ved start.
+P|Knappen »Opdateringer« nederst til højre i statuslinjen udfører den samme kontrol manuelt, også for en version, der er sprunget over.
+TAG|ATTENZIONE|Den automatiske opdatering skal kunne skrive i programmappen. Hvis den ikke kan det (for eksempel når programmet er kopieret til en systemmappe), siger YA-MS det og foreslår at åbne release-siden, så du kan installere manuelt. Versioner til og med 1.7.0 har ikke denne funktion: første gang skal opdateringen foretages manuelt ved at installere oven på den tidligere version.
+TAG|NOTA|Hvis du ikke længere vil kontrollere for nye versioner, skriver du controlla_aggiornamenti=0 i filen data/config.ini.
+H2|2.5 Manglende programfiler
+P|Ved start kontrollerer YA-MS, at alle dets filer er til stede (oversættelser, kataloger, dokumenter). Hvis nogle mangler, for eksempel efter en ufuldstændig kopiering, oplister vinduet »Manglende filer« dem og tilbyder »Hent de manglende filer« fra GitHub i samme version som programmet, eller »Fortsæt uden«. Den samme kontrol gentages, når du trykker på »Opdateringer«.
+H1|3. Hovedvinduet
+H2|3.1 Vinduets dele
+LI|Øverst to rækker betjeningselementer, der gælder for alle faner: E-lag og antenne, beregningstidspunkt (kapitel 4). Din station (locator, højde, bånd og Beregn) står øverst til højre i Trafik i realtid.
+LI|Linjen med hovedfanerne, til højre med knappen Kommandoer og sproget. Farveskemaet (Tema) vælges i fanen Indstillinger.
+LI|Underfanerne, i en lysere række, for de faner, der har dem.
+LI|Nederst statuslinjen: beregningsmeddelelser, advarsler om forbindelsen og knappen »Opdateringer«.
+H2|3.2 Fanerne
+LI|Live og realtidsdata: Live-trafik, Radarflux, GRAVES-radar, Dataindsamling (kapitel 9).
+LI|Prognoseberegning: Prognoseberegning, Geometri og dæmpning, Effektivitetsberegning, Eksperimentelle prognoser (kapitel 5-8).
+LI|Live-sværme, Sværme, Kort over felter (kapitel 10-11).
+LI|Tekniske dokumenter, den sidste: Brugervejledning, Kilder, Kort over europæiske radarer, Forklaring af effektivitetsberegningen, Tak (kapitel 12).
+H2|3.3 Sprog, farver, skrifttype
+LI|Sprog: 36 sprog. Når du skifter sprog, genopbygges vinduet på samme position og på samme fane uden genstart. Tal og datoer følger det valgte sprog (decimalkomma på italiensk, punktum på engelsk).
+LI|Tema: 12 farveskemaer; Lyst er standard, Nat og Sort er beregnet til brug i mørke, Meteorspor er YA-MS' oprindelige stil.
+LI|Skrift (Indstillinger): formindsker eller forstørrer al tekst fra 85 til 140 %, i trin på 5 %. Med stor skrift brydes fanerne over flere linjer.
+LI|Kompakt tilstand: Kompakt tilstand folder kommandorækkerne sammen ved start, afkorter horisontbåndet og skjuler de lange beskrivelser (de bliver i værktøjstippene): nyttigt på bærbare med 13-15 tommer.
+LI|Betjening: folder de to rækker betjeningselementer sammen og ud igen for at give plads til kort og grafer. Valget huskes.
+TAG|NOTA|Næsten alle betjeningselementer har et værktøjstip: hold musen stille over elementet for at læse, hvad det bruges til, og fra hvilken kilde startværdien kommer.
+H1|4. Indstilling af station og strækning
+H2|4.1 Min station (Live-trafik)
+LI|Min lokator og højde m: din Maidenhead-lokator (4, 6 eller 8 tegn; midten af feltet bruges) og stationens højde over havet.
+LI|Bånd MHz: 28, 50, 70, 144, 222 eller 432 MHz. Bruges til antennens forstærkning og lap, til dæmpning og linkbudget og til fluxestimatet.
+LI|Beregn: genberegner strækningen (sampling af E-laget, under et sekund).
+H2|4.2 Række 1: E-lag og antenne
+LI|Sporhøjde km og fra radar: meteorsporenes højde. Med »fra radar« markeret bruges den hyppigste højde målt af Collm-radaren (normalt 88-90 km); fjern markeringen for at indtaste den manuelt.
+LI|Lapelevation °: elevationen af maksimum i din antennes lodrette lap. En retningsantenne, der er fastgjort på 0°, har alligevel hovedlappen nogle grader over horisonten på grund af refleksionen i jorden: normalt 3-8°, afhængigt af antennens højde i bølgelængder.
+LI|antennediagram: slået til (standard) tæller refleksionspunkterne med de to antenners lodrette forstærkning: fuld omkring lappens maksimum og stadig mindre mod horisonten og opad. Slået fra er lapelevationen en skarp grænse: punkter, der ses lavere, tæller ikke.
+LI|Yagi-antenne: bom m: bommens længde. Ved siden af skriver programmet længden i bølgelængder, forstærkningen (middellinje for båndets VE7BQH-tabeller) og −3 dB-loben vandret og lodret. Ligger bommen uden for båndets VE7BQH-stikprøve, er vurderingen grov.
+TAG|ATTENZIONE|Med »antennediagram« slået fra og lappen nogle grader oppe kan de to stationer på en lang strækning risikere ikke at se noget fælles punkt i laget: alle effektiviteter er 0, og advarslen »INGEN FÆLLES ZONE« vises med den lap eller sporhøjde, der ville være nødvendig. Eksempel: JN70CN - JO76QP, 1791 km, lap ved 3°, spor i 88,5 km.
+H2|4.3 Række 2: beregningstidspunkt
+LI|Tid: UTC-ur.
+LI|Beregningsdato (UTC): dagen for beregningen. Gælder for Prognoseberegning, for 24-timerstabellen i Effektivitetsberegning og for tidsforløbet i GRAVES-radar. Standard er i dag, og ved midnat følger den den nye dag.
+LI|Troposfærisk refraktion (GFS): slået fra ved start. Slået til henter programmet fra GFS-modellen temperatur- og fugtighedsprofilen over de to stationer og tager højde for strålens krumning op til sporhøjden: lave punkter ses lidt højere, og den fælles zone bliver bredere. Svarer GFS ikke, bruges en gennemsnitlig atmosfære. Rapporten under Geometri og dæmpning angiver det i linjen "Refraktion".
+LI|Hot spot fra midtpunkt km og auto (AMS): afstanden fra Hot A og Hot B til midtpunktet. Med »auto (AMS)« markeret følges J. Richardsons tabel, citeret af DJ5HG (13° afvigelse ved 1000 km, 10° over 1500 km); fjern markeringen for at indtaste 30-400 km manuelt (MSHV bruger 150 km).
+LI|Timer (−12 til +36 t): flytter beregningstidspunktet i trin på 15 minutter. Ved siden af: »Beregning for: nu« eller den valgte dato og tid.
+LI|Realtid: vender tilbage til det aktuelle tidspunkt.
+LI|Tidslinjen («Timer (−12 til +36 t)» og «Realtid») sidder øverst i fanen Prognoseberegning, fordi den kun gælder den beregning.
+H2|4.4 Indstilling af din egen station
+TAG|PROCEDURA|1) Skriv Min lokator og højden. 2) Skriv modstationens lokator og højde, eller klik på kortet i Prognoseberegning: venstreklik = modstation, højreklik = din station. 3) Vælg båndet. 4) Skriv bomlængden og lapelevationen for din antenne. 5) Tryk på Beregn: statuslinjen bekræfter »Strækning beregnet: ... km, ... refleksionspunkter samplet«.
+TAG|NOTA|Indstillingerne gemmes i data/config.ini, når programmet lukkes, og ved hver beregning: ved næste start finder du den samme strækning.
+H1|5. Prognoseberegning
+P|Den første underfane i gruppen Prognoseberegning samler på én skærm, hvor de nyttige spor falder lige nu, og hvor du skal rette antennen. Alt refererer til det tidspunkt, der er valgt med datoen og timeskyderen.
+H2|5.1 Oversigtsbjælken
+P|Over kortet opsummerer en bjælke beregningen for det tidspunkt: dato og tid, strækningens indeks (summen af ZHR × effektivitet for de aktive sværme), den mest nyttige sværm med dens ZHR og effektivitet (også i dB i forhold til DJ5HG's reference), antallet af sværme over horisonten og det anbefalede Hot med dets azimut.
+H2|5.2 Kortet set ovenfra
+P|Ved siden af kortet, til højre, er der én kolonne. Øverst modstationens felt: først antenneretningen (Antenne-az, altid mod modstationen), så kaldesignalet (skriv det og tryk Enter: lokatoren hentes fra CALL3-databasen, som i YAEC og LIVETROPOVHF), lokatoren og højden. Kaldesignalet kan også skrives i lokatorfeltet. Nederst forklaringen til kortets symboler: et klik på titlen folder den sammen.
+P|Skriver du en anden locator for det kaldesignal end den i arkivet, bliver knappen «Gem» ved siden af locatorfeltet aktiv: et tryk gør den nye locator til en manuel post (data/CALL3-MANUALE.TXT, der går forud for alle andre kilder) og skriver den straks også ind i data/call3.txt.
+P|Til venstre Europakortet set ovenfra (øst til højre) med gradskala hele vejen rundt:
+LI|grøn linje: den sande strækning mellem de to lokatorer;
+LI|Hot A og Hot B: de to hot spots på hver side af midtpunktet. Rød = anbefalet, lyserød = uden for antennelappen, grå = allerede inden for lappen (med en advarsel);
+LI|antennelap: sektoren ved -3 dB omkring antennens azimut;
+LI|Grænse A og Grænse B, svagt tegnet: de fjerneste kanter af den himmel, som begge stationer ser, ikke punkter at rette antennen mod;
+LI|gul linje: den retning, hvori den valgte (eller den mest gunstige) sværm fejer over himlen; orange punkter: de to vinkelrette antenneretninger (radiantens azimut ±90°);
+LI|PREV-zoner, lyse ellipser: hvor de mest sandsynlige spor falder lige nu, én på hver side af strækningen.
+P|Venstreklik på kortet = modstationens lokator, højreklik = din stations lokator; strækningen genberegnes straks. Afkrydsningsfelterne over listen over sværme slår Hot-retningerne, Europakortet og visningen ovenfra til og fra.
+H2|5.3 Listen over sværme
+P|For hver sværm: navn og IMO-kode, ZHR i dette øjeblik, radiantens azimut og elevation set fra din station, effektivitet for strækningen, dominerende side (A eller B), bedste antenneretning, radiantens op- og nedgang. Et klik på en række vælger sværmen: den gule linje og de orange punkter følger den.
+H2|5.4 Den lille himmelhvælving og beregningsteksten
+P|Radianterne set fra din station med IMO-koden og den daglige bane i cyan. Gul = effektivitet mindst 50 % og ZHR mindst 2; orange = mindst 20 %; mørkerød = mindre; grå = næsten inaktiv. Den orange linje gennem zenit giver de rigtige antenneretninger, vinkelret på sværmens bevægelse. Ved siden af står beregningsteksten: strækning, midtpunkt, anbefalet Hot med procentdelen af de forventede refleksioner, grænserne for den fælles zone.
+H2|5.5 Snittet
+P|Nederst til højre de mest sandsynlige spor set fra antennen mod modstationen: vandret azimut i forhold til modstationen (A til venstre, B til højre), lodret elevation. Hvert spor er et liniestykke orienteret mod radianten, tykkere jo mere sandsynligt det er. Antennelappen, modstationen og Hot-punkterne er også tegnet.
+H2|5.6 Advarslerne
+LI|ADVARSEL: Hot A (eller Hot B) ligger inden for antennelappen: med denne antenneretning er det hot spot allerede dækket.
+LI|RADIANT FOR HØJT: en nyttig radiant er over 70°; sporene falder næsten lodret og reflekterer kun lidt mod strækningen.
+LI|LAV RADIANT LANGS STRÆKNINGEN: den beregnede effektivitet forbliver lav, men med flade spor på linje med strækningen forudsiger DJ5HG sjældne og kraftige refleksioner: det er værd at lytte.
+LI|STRÆKNING UD OVER SPORETS HORISONT: i sporhøjden ligger midtpunktet under horisonten; advarslen fortæller, hvilken højde der ville være nødvendig.
+LI|INGEN FÆLLES ZONE: intet punkt i laget er synligt fra begge stationer; advarslen fortæller, hvor meget der mangler, og hvad der ville være nødvendigt.
+H1|6. Geometri og dæmpning
+P|En tekstrapport om strækningen, som kan markeres og kopieres, og til højre grafen over antennens elevation som funktion af afstanden til refleksionspunktet for tre sporhøjder.
+H2|6.1 Data på denne fane
+LI|Effekt W (400), Antenneforstærkning dBi (14; samme antenne i begge ender), Mindste signal dBm (-130), Sportæthed q = 10^14 elektroner/m: bruges til linkbudgettet.
+LI|Sporets startradius: dobbelt ITU-værdi (Stober 2021, forsigtig, standard), ITU-R P.843 eller udeladt. Jo større radius, desto større tab ved de høje frekvenser.
+LI|Pingenes varighed mellem båndene: teoretisk λ² (McKinley, SM6FHZ; forsigtig, standard) eller observeret (HamSCI MSQP-målinger af NN4SA, Perseiderne 2026: fra 50 til 144 MHz bliver pingene 1,5 gange kortere i stedet for 8).
+H2|6.2 Rapporten
+LI|STRÆKNINGENS GEOMETRI: stationer og højder, afstand, azimut, midtpunkt, sporhøjde, antenneelevation mod midtpunktet.
+LI|HOT A / HOT B: lokator, azimut, afvigelse fra den direkte retning, afstand og elevation for hvert hot spot.
+LI|GRÆNSER FOR DEN FÆLLES ZONE: rækkevidde i sporhøjde til horisonten, antennelappen med dens maksimum og dens lodrette bredde, Grænse A og Grænse B; Yagi-antennens forstærkning og lap.
+LI|STRÆKNINGSDÆMPNING: for midtpunkt, Hot A og Hot B ved 28, 50, 70, 144, 222 og 432 MHz (spor, der krydser strækningens plan, det mest ugunstige tilfælde).
+LI|LINKBUDGET: effekt og EIRP, dæmpning, signal ved antennen, mindste signal og margen; det bedste tilfælde (spor i strækningens plan) og margenen med OH5IY's gennemsnitlige dæmpning.
+LI|EKSPERIMENTELLE REGLER MELLEM BÅNDENE: antal, styrke og varighed af refleksionerne i forhold til 144 MHz; IARU's maksimale ping; observeret varighed fra MSQP-målingerne.
+TAG|NOTA|En positiv margen betyder, at et gennemsnitligt underdenst spor er nok til at gennemføre strækningen med din station; en negativ margen betyder, at der kræves tættere spor eller overdense meteorer. Det er et estimat: referencen er stadig erfaringen på båndet.
+H1|7. Effektivitetsberegning
+P|Effektiviteten angiver i procent, i hvor høj grad positionen af en sværms radiant giver refleksioner på din strækning: 100 % er den mest gunstige position for den strækning. Denne underfane viser den time for time for dagen i »Beregningsdato«, med værdierne midt i hver time.
+H2|7.1 Båndet over fanerne
+P|Boksene sidder i et bånd under tidsrækken, over fanerne, altid synligt også med kommandorækkerne foldet sammen: til venstre de to bokse for den valgte dag, derefter de seks prognosehorisonter, der starter nu.
+LI|DAGENS BEDSTE TIDSPUNKT: timen med det højeste strækningsindeks og den dominerende side.
+LI|MEST GUNSTIGE SVÆRM: den sværm, der bidrager mest, med timen, siden og de to bedste antenneretninger.
+LI|NU · OM 1, 3, 6, 12 OG 24 TIMER: for hver horisont gennemsnittet for timen, der starter dér (fire prøver): strækningsindeks, dominerende side, den sværm, der bidrager mest, og, når der er radardata, refleksioner pr. time fra den eksperimentelle prognose. I NU vises uden radardata den anbefalede Hot. Opdateres hvert minut.
+P|Når et felt ikke har værdier, fortæller det hvorfor: ingen fælles zone, ingen aktiv sværm eller ugunstige radianter hele dagen. Værktøjstippet for hvert felt forklarer, hvad det viser. Under felterne vises om nødvendigt advarslen INGEN FÆLLES ZONE og en bjælke, der forklarer bogstaverne A og B.
+H2|7.2 Prognosestilen
+LI|Forsigtig (standard): sporhøjde fra radaren, normale spor, vinkel β til, refraktion fra, radiant afskåret ved midtpunktets horisont, teoretisk varighed λ², k = 3, startradius dobbelt så stor som ITU's.
+LI|Offensiv: højde fra radaren, lange spor med lav radiant, vinkel β til, GFS-refraktion, radiant ned til −20° under midtpunktets horisont, observeret varighed (MSQP) og længere pings ved strejfende punkter (op til φ = 80°), k fra de aktive sværmes r-indeks, ITU-startradius.
+LI|Blandet…: åbner et vindue med fire grupper af fænomener (lav radiant, populationsindeks r, pingenes varighed, startradius). Inden for hver gruppe bør valgene gå samme vej; ellers vises ⚠ ved stilen, og rapporten markerer det. Hjælpeknapperne indstiller en hel gruppe. Vælges også af sig selv, når du ændrer et felt i hånden.
+LI|Dekodningstærskel med masseindekset (forsøg, fra): antallet af spor over tærsklen vokser som effekt^(s−1), med s fra de aktive sværmes r-indeks.
+LI|Længere spor ved lav radiant (DJ5HG): ved lav radiant falder der færre meteorer, men sporene er længere og reflekterer oftere; over ca. 9° udligner de to effekter hinanden.
+LI|Vinkel β mellem spor og strækning (fuld McKinley), i den orange ramme med teksten »det valg, der vejer mest«: slået til er spor, der krydser strækningens plan, 10-15 dB svagere end spor, der ligger i det, og radianter på linje med strækningen dominerer. Slået fra gælder den klassiske regel: den bedste radiant står 15-70° højt og på tværs af strækningen.
+LI|Klassisk dom: tilføjer under hver sværm rækken »klassisk« med dommen efter radioamatørernes regel i strækningens midtpunkt: ✗ radiant under horisonten, ◐ marginal (for lav, for høj eller næsten på linje med strækningen), ● god, ★ fremragende (på tværs af strækningen). Ændrer ikke beregningen.
+TAG|ATTENZIONE|Vinklen β ændrer værdierne meget på lange strækninger: JN70CN - JO76QP (1791 km), Geminiderne den 14/12/2026, 98 % med β slået fra og 13 % med β slået til. De to teser har forskellige kilder, og en første sammenligning med BRAMS-tællingerne kan ikke skelne mellem dem: sammenlign de to tilfælde med erfaringen på båndet. Procenterne er relative til radiantens bedste position for den strækning; for at sammenligne forskellige strækninger bruges effektiviteten i dB.
+TAG|NOTA|Procenterne er i forhold til strækningens bedste retning med den valgte stil: den offensive stil har flere dB, men på sin egen skala lavere procenter. Mellem forskellige stilarter sammenlign dB.
+H2|7.3 Hvor meget du kan stole på tallene
+P|De bedste tidspunkter og siden er de mest robuste oplysninger: de ændrer sig kun lidt med beregningens indstillinger. Procenterne afhænger derimod meget af valgene, især af vinklen β. Sammenligningen med 181 767 reelle MSK144-spots på 50 MHz (HamSCI, Perseiderne 11.-12. august 2025) bekræfter strækningsindeksets forløb time for time, men viser også, at hvilke stationspar der hører hinanden på et givet tidspunkt, primært afhænger af sporadiske meteorer og af aktiviteten i luften, som modellen ikke indeholder.
+TAG|NOTA|Brug programmet til at vælge tidspunktet og den side, du skal dreje antennen mod; læs ikke procenterne som sandsynligheder for, at forbindelsen lykkes.
+H2|7.4 Grafen
+P|For op til fem sværme: effektiviteten som fuldt optrukken linje og DH9GCD's formel som prikket linje i samme farve; strækningsindekset som søjler på skalaen til højre. Lokal tid er skrevet under UTC-tiden.
+P|I diagrammet markerer en lodret rød bjælke beregningstidspunktet (dato og timeskyderen i række 3).
+H2|7.5 24-timerstabellen
+LI|Én række for hver sværm, der er aktiv den dag, 24 kolonner for UTC-timerne.
+LI|63A: effektivitet 63 %, de fleste refleksioner fra side A; 41B: side B; tom celle: under 1 %; ↑: radiant over 70° (for højt); varmere farve = højere effektivitet.
+LI|A = til venstre set fra din station mod modstationen (Hot A-zonen); B = til højre (Hot B-zonen). Det er en god idé at dreje antennen 10-30° mod den side (side-scatter).
+LI|Lyseblå rækker DH9GCD %: DH9GCD's formel for den bedste retning, til sammenligning; den tager hverken hensyn til horisonten eller lappen.
+LI|Række Σ: strækningsindeks, summen af ZHR × effektivitet for alle aktive sværme.
+LI|Orange række: den eksperimentelle prognose for refleksioner pr. time, for de timer hvor den findes.
+TAG|PROCEDURA|Sådan vælger du tidspunktet for et sked: indstil datoen, se på række Σ og feltet DAGENS BEDSTE TIDSPUNKT; aflæs bogstavet A eller B i rækken for den valgte sværm, og drej antennen 10-30° mod den side. Hold musen over en celle for at læse detaljerne om det pågældende Hot for den time.
+H1|8. Eksperimentelle prognoser
+P|Omregner tællingerne fra Collm-radaren (36,2 MHz) til et estimat af refleksioner pr. time på et amatørbånd (standard 144 MHz, fra 28 til 1300 MHz), laver prognosen for de næste 24 timer for din strækning og sammenligner den med en RMOB-observatør. Alt her er eksperimentelt: tallene bruges til at sammenligne timer og dage.
+H2|8.1 Betjeningselementerne
+LI|Målfrekvens MHz: prognosens frekvens.
+LI|λ^k-eksponent (3, SM6FHZ) og Stationsfaktor K (1): regel for frekvensen og korrektion for din station.
+LI|k fra populationsindekserne: foreslår k ud fra populationsindekserne r for de aktive sværme (GMN, ellers IMO; k = 3,75 · log10 r, vægtet med ZHR) og beder om bekræftelse, før det anvendes.
+LI|Kilde til tællingerne: som standard Collm (radar 36,2 MHz). Ligger din station inden for 3500 km fra Japan, vises også punkterne "Japan live" (fyrene JA2SDA i Toyokawa og JE3AKE i Otsu, 53 MHz) med de automatiske HROFFT-tællinger, som Ogaki offentliggør hvert 10. minut; valget gemmes.
+LI|Japan: månedlige HRO-tællinger (IPRMO)...: åbner vinduet med de japanske observatørers timevise håndtællinger fra RMOJ-månedsfilerne. Vælg måned og observatør; Opdater fra IPRMO henter de nye måneder. Første diagram er månedsgennemsnittet pr. UTC-time omregnet til din frekvens, andet døgntotalerne.
+LI|Indlæs RMOB-fil fra disken og Udled eksponenten fra RMOB-filen: læser en månedlig RMOB-fil og udleder k fra de timer, der er fælles med Collm.
+LI|RMOB-observatør, Hent RMOB nu og automatisk hentning hvert 5. minut: den automatiske hentning er slået fra og må kun slås til med tilladelse fra RMOB. Disse kommandoer er under fanen Indstillinger.
+H2|8.2 Resultaterne
+LI|Grafen for i går og i dag: meteorer pr. time i Collm, værdier skaleret til din frekvens og, hvis de er indlæst, RMOB-tællingerne.
+LI|Prognosen for de næste 24 timer: samme time dagen før, korrigeret for ændringen i strækningens sværmindeks.
+LI|Tabellen med vurderingen: god, middel eller dårlig i forhold til gennemsnittet for de 24 timer.
+TAG|NOTA|De automatiske tællinger fra Ogaki er højere end håndtællingerne: det er relative værdier. For at kalibrere dem skal du sammenligne dem i Japan-vinduet med samme fyrs RMOJ-månedsfiler.
+TAG|NOTA|Refleksionernes varighed følger valget »Pingenes varighed mellem båndene« i Geometri og dæmpning; i forward scatter vokser varigheden også med sec²φ i strækningens midtpunkt.
+H1|9. Live og realtidsdata
+H2|9.1 Live-trafik
+P|Et azimutalt ækvidistant kort centreret på din station med al indsamlet meteor scatter-trafik: for hver forbindelse strækningen i båndets farve (28 brun, 50 grøn, 70 cyan, 144 orange, 222 lyserød, 432 violet), de to stationer og sværmzone af de mest sandsynlige spor på det tidspunkt. Kun dekodninger i din WSJT-X (UDP), hvor en modstation svarer dig, blinker.
+LI|Kortradius: 600-3500 km. Spots der vises: seneste 3, 15 eller 30 minutter, seneste time, seneste 3 eller 24 timer.
+LI|Mercatorkortet flyttes ved at trække det med musen; dobbeltklik: centreret på min station igen. Det azimutale kort forbliver centreret på min station.
+LI|Et klik på en strækning eller på en række i tabellen fremhæver forbindelsen og viser sværmzones centrum, dens højde og dens dimensioner.
+LI|Detaljerne for den valgte forbindelse eller lyttende station vises i en hævet boks over kortet, øverst til venstre, både med azimutal- og Mercatorprojektion.
+LI|Vis hvem der lytter: trekanter i båndets farve markerer de stationer, der ifølge PSKReporter modtager MSK144, FSK441, PSK2K eller JTMS på 28, 50, 70, 144 og 432 MHz i det valgte tidsvindue. Et klik på en trekant viser kaldesignal, lokator, modes og sidste spot. MQTT-strømmen i fanen Dataindsamling skal være forbundet.
+LI|Også de aktive monitorer på PSKReporter-kortet: tomme trekanter for stationer, der ses på kortet hos pskreporter.info i MSK144, FSK441, PSK2K eller JTMS, men endnu ikke har modtaget noget spot (MQTT sender kun stationer, der modtager noget). YA-MS spørger PSKReporters opslagstjeneste én mode ad gangen, hvert 3. YA-MS spørger PSKReporters opslagstjeneste én gang hvert 5. minut for alle modes, som tjenestens regler beder om; en monitor bliver på kortet i mindst 11 minutter. minut, som tjenestens regler beder om. Et klik på trekanten viser kaldesignal, lokator, dekoderprogram og tidspunktet, hvor monitoren var aktiv. Tændt fra start.
+LI|FT8 over 1100 km uden parallelle strækninger: et FT8-spot (fra PSKReporter MQTT, klustrene eller WSJT-X via UDP) mellem stationer mere end 1100 km fra hinanden, som ikke har parallelle strækninger i de 3 minutter før og efter (samme bånd, midtpunkt inden for 300 km, retning inden for 15°, et andet stationspar), tegnes lysegrønt, ligesom dets række i tabellen nederst til højre (uden blink). Sporadisk E og tropo giver mange nære, parallelle strækninger; et enligt spot kan være et meteorspor. Derfor modtager YA-MS også FT8-spots fra MQTT på 6 m, 4 m, 2 m, 1,25 m og 70 cm (aldrig 28 MHz, under ingen omstændigheder). Disse spots kommer ikke i MS-arkivet. Tændt fra start. Ekstra kontroller med PSKReporter MQTT: spottet er ikke isoleret, hvis den modtagende station i MQTT hører andre stationer over 1100 km på samme bånd inden for 3 minutter (åbent bånd); spots fra klustre og RBN tæller kun, hvis samme par også kommer via MQTT; RBN-skimmere (kaldesignaler med «-#») tæller aldrig.
+LI|Dekodninger i din WSJT-X via UDP, hvor en modstation svarer dig (meddelelsens første kaldesignal er dit), tegnes med en blinkende stiplet linje, i alle modes og på alle afstande, og deres række i tabellen blinker på gul baggrund. Det er det eneste tilfælde, hvor noget blinker.
+LI|Udveksling mellem YA-MS-brugere: når en anden YA-MS-bruger via UDP dekoder en besked til din station (i MSK144, FSK441, PSK2K eller JTMS, eller i FT8 over 1100 km), sender hans YA-MS den krypteret til dig via tre offentlige MQTT-mæglere (HiveMQ, Mosquitto, EMQX); du ser den som en fast violet stiplet linje og som en linje i UDP-konsollen. Kun du kan læse den (ECDH P-256-nøgler, AES-256 og HMAC-SHA256). FT8-spots vises kun, hvis de ikke har parallelle strækninger inden for 3 minutter. Tændt fra start; yams_scambio=0 i data/config.ini slår det fra.
+LI|Udvekslingen forbinder sig krypteret til brokerne (TLS: HiveMQ og EMQX port 8883, Mosquitto 8886) og falder kun tilbage til port 1883, hvis en broker afviser TLS. Den første nøgle, der ses for hvert kaldesignal, forbliver fastlåst i data/yams_chiavi.txt: hvis en station dukker op med en anden nøgle, bruger programmet fortsat den kendte, og UDP-feltet i Dataindsamling viser knappen «Acceptér de nye nøgler», som kun skal bruges, hvis du ved, at stationen har geninstalleret YA-MS.
+LI|Spots fra alle bånd vises, også fra bånd der ikke er valgt i Dataindsamling (de gemmes ikke). CW-spots og spots mellem stationer, der ligger for tæt, vises ikke, hvis de kasseres i Dataindsamling.
+LI|Kortet viser kaldesignalerne for begge stationer i hvert spot, én gang pr. station. Projektionen kan være azimutal (centreret på din station) eller Mercator. Værktøjstippet på kolonnen sværmzone forklarer betydningen.
+H2|9.2 Radarflux
+P|Timetællingerne af meteorer og sporhøjderne fra SKiYMET-radaren i Collm (36,2 MHz) og det seneste billede fra radaren i Sodankylä (36,9 MHz).
+LI|Hent nu og Automatisk opdatering af alle kilder hvert 5. minut: hver kilde hentes kun igen, hvis den er ændret. Den automatiske opdatering indstilles under fanen Indstillinger.
+LI|λ-eksponent (SM6FHZ): eksponenten for estimatet på dit bånd (orange linje på skalaen til højre).
+LI|Sporhøjder: histogram med typetal, middelværdi, median og standardafvigelse; med »fra radar« bliver typetallet højden i alle beregninger.
+TAG|ATTENZIONE|Hvis skalaen i Collm-grafen ikke kan aflæses, vises en orange advarsel, og værdierne skal kontrolleres. Uden forbindelse bruger programmet de senest gemte data, siger det én gang og prøver selv igen hvert 5. minut; statuslinjen bliver rød, indtil forbindelsen vender tilbage.
+H2|9.3 GRAVES-radar
+P|GRAVES sender CW på 143,050 MHz fra Broye-lès-Pesmes (JN27SI). Underfanen behandler GRAVES → dig som en selvstændig meteor scatter-strækning: den beregner effektivitet, anbefalet Hot og PREV-zoner, kontrollerer, om zonen ligger inden for strålen, og hvornår strålen belyser den.
+LI|Nu: sætter beregningen tilbage til realtid. Sæt GRAVES som DX: modstationen bliver GRAVES. Strålesekvens: 0,8 s pr. trin (PE1ITR 2021) eller 3,2 s (2007).
+LI|Kortene: NYTTIG ZONE I STRÅLEN, EFFEKTIVITET FOR STRÆKNINGEN GRAVES → DIG NU (med de forventede ekkoer, eksperimentelt), STRÆKNING (hvor du skal rette antennen), NÆSTE STRÅLEPASSAGE.
+LI|Den kronologiske rekonstruktion af dagen og detaljerne for de næste sekunder.
+TAG|PROCEDURA|For at lytte til GRAVES: USB på 143,049 MHz (tone ved ca. 1 kHz), langsom eller slået fra AGC, lydbåndbredde på mindst 2,4 kHz; antennen mod det anbefalede hot spot på kortet STRÆKNING, med lav elevation; pc-uret synkroniseret. Pingene er korte streger tæt på bærebølgen i vandfaldet.
+H2|9.4 Dataindsamling
+P|Indsamler meteor scatter-spots fra tre telnet-strømme (DX-cluster, RBN, DM4X med spots fra PSKReporter) og fra PSKReporters MQTT-strøm, hver i sin egen underfane, og filtrerer dem.
+P|Som i LIVETROPOVHF: programmet lytter til UDP-beskederne fra det digitale program (i WSJT-X: Indstillinger, Reporting, UDP Server 127.0.0.1 port 2237) og gentager dem uændret på videresendelsesporten til de andre programmer (GridTracker, JTAlert, log). Hver dekodet station bliver et spot hørt af din station; afslutningsbeskeder (RR73, 73, RRR) mellem to andre stationer bliver strækningen for deres QSO. Spottene går gennem de samme filtre som de andre.
+LI|Skriv dit kaldesignal øverst til login. Hver strøm har vært, port, kommandoer efter login, Genforbind, Forbind ved opstart og en konsol.
+LI|Filteret accepterer spots på de typiske meteor scatter-frekvenser (50190-50300, 70100-70400, 144290-144399 kHz) eller med en MS-mode (MSK144, FSK441, PSK2K, JTMS, JT6M, <MS>) og kasserer dem, der angiver en anden udbredelse. Vinduer og ord kan ændres; hver har sin egen tæller.
+LI|CW-spots kasseres med det samme (CW eller WPM i kommentaren, eller 28000-28070 kHz): de vises ikke i konsollen og gemmes ikke, undtagen dem der er mærket <MS>. Feltet kan slås fra.
+LI|Spots mellem stationer tættere end 500 km (≥ 144 MHz: 650 km) kasseres straks, fordi forbindelsen på den afstand er direkte eller troposfærisk og ikke meteor scatter: de vises ikke i konsollen og gemmes ikke. Mangler en locator, beholdes spottet. Afstanden ændres under feltet.
+LI|Manglende lokatorer hentes fra CALL3-arkivet; accepterede spots gemmes i data/spot_ms, én fil pr. dag, og vises på kortet i Live-trafik.
+LI|CALL3-database med reglerne fra LIVETROPOVHF. »Opdatér nu« henter CALL3.TXT fra MMMonVHF (mindst 100.000 gyldige linjer, den forrige bliver i data/call3.bak); med »Opdatér selv hver 12. time« sker det ved start. Over filen gælder i rækkefølge: håndindtastninger (data/CALL3-MANUALE.TXT), cluster-rettelser (den 6-tegns locator, som spotteren angiver for sig selv), tilføjede filer (data/CALL3-AGGIUNTE), derefter CALL3.TXT og 6-tegns locatorer lært live (data/LOC6.TXT). En modtaget locator på 4 tegn, eller som ender på LL eller MM, erstattes af den 6-tegns fra databasen; portable (med skråstreg) kun med den præcise indtastning.
+LI|Sidste kilde, som i LIVETROPOVHF: for kaldesignaler uden 6-tegns locator i nogen anden kilde spørger programmet automatisk hvert 30. minut G7VRD's offentlige API (api.g7vrd.co.uk), i grupper på 40 kaldesignaler; hvert kaldesignal højst én gang om dagen. Kun en 6-tegns locator accepteres, ikke feltets midte (LL eller MM), i samme felt som den modtagne. Resultaterne ligger i data/CALL3-G7VRD.TXT og skrives, som alle rettelser, også ind i data/call3.txt.
+LI|Efter G7VRD kommer JTDX-laget (data/grid_data.bin, omkring 365.000 kaldesignaler): det gælder kun kaldesignaler uden 6-tegns locator i alle andre kilder, kun i samme felt som den modtagne, og skrives aldrig ind i data/call3.txt.
+H2|9.5 Kontrol mod spots
+P|Spots fra dataindsamlingen på båndet valgt øverst, strækninger mellem 300 og 2300 km. Observeret: strækninger med spots delt med de stationer, der sender i den time (fjerner effekten af aktiviteten). Forudsagt: sværmindeks over de 60 mest brugte strækninger med de aktuelle indstillinger. Kurverne er skaleret til deres eget maksimum: formen er det, der tæller. Sporadiske meteorer er ikke med i forudsigelsen.
+H1|10. Live-sværme og sværmkatalog
+H2|10.1 Live-sværme
+P|Til venstre fluxen og ZHR målt af Global Meteor Network for de aktive sværme, med dagens tællinger fra GMN-kameraerne pr. sværm (en tælling, ikke en flux: den afhænger af, hvor mange stationer der ser en klar himmel); til højre radiantkortene fra CMOR-radaren, også for dagsværmene. Filerne hentes kun igen, hvis de er ændret, højst hvert 30. minut, eller med Hent nu.
+H2|10.2 Sværme
+P|Kataloget, som alle beregninger bruger: sværmene i IMO-kalenderen for 2026 og 2027 plus Antihelion-kilden. Sværme, der er aktive i dag, er fremhævet.
+LI|Kode, navn, aktivitetsperiode, solens længde ved maksimum, næste maksimum (UTC) og dets kilde (IMO eller beregnet), radiant, hastighed, populationsindeks r, ZHR, type (visuel eller radio, dagtid).
+LI|k: eksponenten for frekvensomregningen ud fra populationsindekset (GMN, hvis tilgængeligt, ellers IMO).
+LI|IAU MDC: løsninger, Δ radiant, Δλ, Δv: sammenligning med kataloget fra IAU Meteor Data Center (publicerede løsninger og programkatalogets afvigelser fra deres median).
+LI|IAU MDC-kataloget følger allerede med i pakkerne (data/cataloghi), så sammenligningen virker fra første start også uden direkte kilder; med direkte kilder slået til hentes det stille igen højst én gang om måneden.
+LI|GMN i dag: bekræftede baner i den seneste daglige fil fra Global Meteor Network.
+TAG|NOTA|Kataloget er filen data/sciami.csv, og IMO-maksimaerne ligger i data/massimi_imo.csv: de kan ændres med en teksteditor. En forkert række markeres ved start og ignoreres.
+H1|11. Kort over felter
+P|De Maidenhead-felter, der er kørt (orange) og bekræftet (grøn, QSL eller LoTW), læst fra ADIF-filen fra din log, på et Europakort, med en underfane pr. bånd: 50, 70, 144, 222 og 432 MHz.
+LI|Indlæs ADIF-fil: læser en .adi- eller .adif-fil; en ny fil erstatter den forrige. Ryd hukommelsen: sletter de indlæste felter.
+LI|Musehjul = zoom, træk = flyt, mus over et felt = QSO'erne i det felt.
+TAG|NOTA|YA-MS forbinder ikke til LoTW: eksportér ADIF-filen fra dit logprogram eller fra LoTW og indlæs den her.
+H1|12. Tekniske dokumenter
+LI|Brugervejledning: dette dokument.
+LI|Kilder: alle programmets kilder med referencer.
+LI|Kort over europæiske radarer: hvor Collm, Sodankylä, GRAVES og CMOR ligger i forhold til din station, med himlen set fra hver radar.
+LI|Forklaring af effektivitetsberegningen: hvordan effektiviteten beregnes, trin for trin, med mærkaterne KILDE, KONTROL og VALG.
+LI|Tak: forfatter, kontakt, licens (PolyForm Noncommercial 1.0.0) og kortene med dem, der har gjort YA-MS muligt: artikler, programmer, data, tjenester og biblioteker, med deres licens.
+P|Dokumenterne følger brugerfladens sprog, når der findes en oversættelse, ellers er de på italiensk. »Eksportér til Word (.docx)« gemmer en kopi, hvor du vil; »Åbn i Word« åbner det med standardprogrammet. Beregningsmanualen med alle ligningerne ligger i mappen doc (italiensk) og doc/manuali (de andre sprog).
+H1|13. Mappen data og indstillingerne
+H2|13.1 De vigtigste filer
+LI|config.ini: alle indstillinger (tekst, nøgle=værdi).
+LI|lingue/: oversættelserne af brugerfladen; mappa/: Europakortet.
+LI|sciami.csv, massimi_imo.csv, ant_radiante.csv: sværmkataloget og Antihelion-kildens position; regole_sperimentali.csv: reglerne mellem båndene.
+LI|flusso_collm.csv, quote_collm.csv: arkiver fra Collm-radaren; radar/: seneste billeder, RMOB-filer og data fra live-kilderne; fonti_radar.csv: kildernes adresser, som kan aktiveres én for én.
+LI|cataloghi/: IAU MDC-kataloget; radar/diretta/: GMN- og CMOR-data.
+LI|call3.txt: lokatorarkiv; spot_ms/: indsamlede meteor scatter-spots; adif_quadrati.csv: felter fra ADIF-filen.
+LI|radar/rmoj/: RMOJ-månedsfiler fra Japan; radar/hro_ogaki_*.csv: tællinger fra Ogaki for de sidste 3 dage; radar/gfs_*.json: GFS-profiler til refraktionen (gyldige i 3 timer).
+LI|efficienza_spiegazione.*, spiegazione/, manuale_uso.*, manuale_uso/: de tekniske dokumenter.
+LI|backup/: kopier af filer, der er erstattet af en opdatering; aggiornamento/: hentet pakke (slettes ved genstart).
+H2|13.3 Fanen Indstillinger
+P|Fanen Indstillinger samler programmets generelle funktion: Udseende (skrift, tema og sprog), Programopdateringer (tjek på GitHub ved start og hvert 30. minut, automatiske stille opdateringer, Tjek nu), Kilder i realtid (automatisk opdatering hvert 5. minut), RMOB (observatør, hent nu og automatisk hentning) og Program (kommandolinjer og datamappe). Beregningsparametrene bliver i kommandolinjerne over fanerne.
+H2|13.2 Nogle nøgler i config.ini
+LI|controlla_aggiornamenti=0: kontrollér ikke for nye versioner; aggiornamenti_salta: version, der er sprunget over.
+LI|lobo_diagramma, angolo_beta, lunghezza_scie, giudizio_classico: beregningens afkrydsningsfelter.
+LI|raggio_iniziale (0 = dobbelt ITU-værdi, 1 = ITU, 2 = udeladt), durata_ping (0 = λ², 1 = observeret).
+LI|rmob_osservatore, rmob_automatico, rmob_url: RMOB.
+LI|rifrazione_gfs (0 = fra, 1 = til), prev_fonte (collm, toyokawa, otsu), rmoj_osservatore: refraktion og japanske kilder.
+LI|psk_rimando=0: slår videresendelse til PSKReporter af MS-dekodninger (MSK144, FSK441, PSK2K, JTMS) modtaget via UDP fra. Den er tændt fra start og virker af sig selv: mangler dit kaldesignal i mere end 20 minutter blandt stationerne, der sender rapporter til PSKReporter (det digitale program sender ikke), sender YA-MS hvert 5. minut de MS-stationer, du dekoder, med dig som modtager; så snart det digitale program sender igen, stopper YA-MS. En linje i UDP-konsollen viser, hvornår den starter og stopper. Er afsendelse til PSKReporter slået fra i WSJT-X.ini (eller JTDX.ini), videresender YA-MS straks uden at vente 20 minutter.
+TAG|ATTENZIONE|Redigér kun config.ini, mens programmet er lukket: når YA-MS lukkes, skriver det filen igen.
+H1|14. Typiske fremgangsmåder
+H2|14.1 Forberede et sked på en sværm
+TAG|PROCEDURA|1) Indstil de to stationer, og tryk på Beregn. 2) Kontrollér sværmens næste maksimum i Sværme. 3) Sæt den dato i Beregningsdato. 4) Se i Effektivitetsberegning på sværmens række og på række Σ: vælg timerne med den højeste effektivitet. 5) Notér siden (A eller B), og drej antennen 10-30° mod den side. 6) Kontrollér linkbudgettets margen i Geometri og dæmpning.
+H2|14.2 Følge en session live
+TAG|PROCEDURA|1) Tryk på Realtid. 2) Følg det anbefalede Hot og PREV-zonerne i Prognoseberegning; de opdateres hvert minut. 3) Kontrollér i Radarflux, at Collm-radaren tæller meteorer. 4) Se i Live-trafik, hvem der er i luften, og hvor deres spor falder.
+H2|14.3 Afprøve stationen med GRAVES
+TAG|PROCEDURA|1) Kontrollér kortet NYTTIG ZONE I STRÅLEN i GRAVES-radar. 2) Ret antennen, som kortet STRÆKNING angiver. 3) Lyt i USB på 143,049 MHz i vinduerne for næste strålepassage. 4) Sammenlign pingene med de forventede ekkoer og med RMOB-observatørerne.
+H2|14.4 Kalibrere prognosen med RMOB
+TAG|PROCEDURA|1) Indlæs i Eksperimentelle prognoser en månedlig RMOB-fil fra en observatør på dit bånd. 2) Tryk på Udled eksponenten fra RMOB-filen, og acceptér k, hvis der er nok fælles timer. 3) Indstil stationsfaktoren K til den foreslåede værdi.
+H1|15. Hyppige problemer
+LI|Alle effektiviteter er 0: læs advarslen INGEN FÆLLES ZONE. Med »antennediagram« slået fra skal du sænke lapelevationen; ellers ligger strækningen ud over horisonten i sporhøjden.
+LI|Værdierne er meget lavere end DH9GCD's eller en ældre versions: kontrollér afkrydsningsfeltet for vinkel β (kapitel 7.2).
+LI|»Ugyldig stationslokator«: skriv en lokator på 4, 6 eller 8 tegn (for eksempel JN70CN eller JN70CN83).
+LI|Hot A og Hot B er grå: med antennen rettet mod modstationen ligger de allerede inden for lappen; det er ikke nødvendigt at dreje antennen.
+LI|Europakortet mangler: der kræves netforbindelse ved første start; programmet prøver selv igen.
+LI|Teksten er for lille, eller graferne har ikke plads: brug Skrifttype og knappen Betjening.
+LI|GRAVES-strålens passage ser forskudt ud: synkronisér pc-uret med en NTP-server; strålesekvensen bliver af og til forskudt af kontrolstationen.
+LI|Linux, kinesisk eller japansk tekst vises som firkanter: installér Noto CJK-skrifttyperne.
+H1|16. Kontakt
+P|YA-MS er et gratis program til radioamatører, udviklet af Costantino IC8TEM (Capri). Fejlrapporter, forslag og sammenligningsdata er velkomne: angiv operativsystem, YA-MS-version og hvad du gjorde. Kode og releases: github.com/ic8tem/YA-MS. Kontakt: ccerrotta@gmail.com, ic8tem@gmail.com, www.qrz.com/db/ic8tem. Hvis du vil støtte arbejdet, kan du gøre det på ko-fi.com/ic8tem.

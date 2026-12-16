@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><title>YA-PING: bozzetti</title>
+<meta name="viewport" content="width=device-width">
+<style>
+:root{--back:#161230;--panel:#1C1740;--head:#221C47;--line:#3A3270;--fore:#EEEBFA;--muted:#B3ADD6;--west:#38BDF8;--east:#FB923C;--ok:#86EFAC;--sel:#2B2160;--selfore:#FFFFFF;--ink:#0E0B22}
+.chiaro{--back:#F0F0F0;--panel:#FFFFFF;--head:#E6E8F0;--line:#C9D2E3;--fore:#000000;--muted:#565D69;--west:#1F6FD1;--east:#B85F00;--ok:#0B7A3E;--sel:#1F6FD1;--selfore:#FFFFFF;--ink:#FFFFFF}
+*{box-sizing:border-box}
+body{margin:0;background:#77798a;font:13px/1.35 Inter,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:6px;padding:8px 10px;background:#101018;color:#ddd;align-items:center;flex-wrap:wrap}
+nav button{font:inherit;padding:5px 12px;border:1px solid #555;background:#23232e;color:#eee;border-radius:3px;cursor:pointer}
+nav button[aria-pressed=true]{background:#eee;color:#111}
+nav span{margin-left:10px;color:#aab}
+button:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.win{background:var(--back);color:var(--fore);margin:0 auto;display:none;overflow:hidden;position:relative}
+.win.on{display:grid}
+.a{width:1366px;height:728px;grid-template-rows:40px 38px 236px 1fr 118px}
+.b{width:1366px;height:728px;grid-template-rows:40px 38px 1fr 118px;grid-template-columns:470px 1fr}
+.b>.top,.b>.path,.b>.day{grid-column:1/-1}
+.c{width:1024px;height:560px;grid-template-rows:36px 36px 150px 1fr 74px 64px}
+.top,.path{display:flex;align-items:center;gap:14px;padding:0 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.top{background:var(--head)}
+.freq{font-size:22px;font-weight:600}
+.seg{display:flex}.seg i{font-style:normal;padding:4px 8px;color:var(--muted)}
+.seg i.x{background:var(--sel);color:var(--selfore);font-weight:600}
+.sp{flex:1}.m{color:var(--muted)}.w{color:var(--west)}.e{color:var(--east)}.ok{color:var(--ok)}
+.path b{font-size:16px}
+canvas{display:block;width:100%;height:100%}
+.ping{border-bottom:1px solid var(--line);min-height:0}
+.mid{display:grid;grid-template-columns:1fr 520px;min-height:0}
+.c .mid{grid-template-columns:1fr}
+.dec{background:var(--panel);font:14px/23px Consolas,monospace;padding:4px 0;overflow:hidden;white-space:pre}
+.dec div{padding:0 12px}.dec .me{background:color-mix(in srgb,var(--east) 24%,transparent)}
+.dec .h{color:var(--muted);font:14px/20px Consolas,monospace}
+.qso{border-left:1px solid var(--line);padding:8px 12px;display:flex;flex-direction:column;gap:6px;min-height:0}
+.steps{display:flex}.steps i{flex:1;font-style:normal;text-align:center;padding:4px 0;border-bottom:3px solid var(--line);color:var(--muted)}
+.steps i.d{border-color:var(--ok);color:var(--fore)}.steps i.n{border-color:var(--west);color:var(--fore);font-weight:600}
+.tx{display:grid;grid-template-columns:16px 1fr 44px;gap:0 8px;font:14px/24px Consolas,monospace}
+.tx .n{color:var(--west);font-weight:700}
+.btn{display:flex;gap:8px}.btn i{font-style:normal;padding:7px 14px;border:1px solid var(--line);border-radius:3px;background:var(--panel)}
+.btn .go{background:var(--ok);color:var(--ink);font-weight:600;border-color:var(--ok)}
+.day{border-top:1px solid var(--line);min-height:0}
+.b .side{border-right:1px solid var(--line);display:grid;grid-template-rows:1fr 112px;min-height:0}
+.b .main{display:grid;grid-template-rows:176px 1fr;min-height:0}
+.sh{border-top:1px solid var(--line);padding:6px 12px;display:grid;grid-template-columns:1fr 60px 70px 70px 70px;line-height:24px}
+.row{display:flex;align-items:center;gap:10px;padding:0 12px;border-top:1px solid var(--line);white-space:nowrap}
+.mono{font:14px Consolas,monospace}
+</style></head><body>
+<nav><b style="margin-right:8px">YA-PING</b><button data-v="a" aria-pressed="true">A · Ping</button><button data-v="b" aria-pressed="false">B · Tratta</button><button data-v="c" aria-pressed="false">C · Compatta 1024×600</button>
+<button data-t aria-pressed="false">Tema chiaro</button><span>Bozzetto: dati di esempio, i comandi dentro la finestra non funzionano</span></nav>
+<div id="r"></div>
+<script>
+const seg=(l,x)=>'<span class="seg">'+l.map(t=>`<i class="${t==x?'x':''}">${t}</i>`).join('')+'</span>';
+const bande=['28','40','50','70','144','222','432'],modi=['MSK144','FSK441','JTMS','ISCAT','JT6M'];
+const top_=`<div class="top"><span class="freq">144.360</span>${seg(bande,'144')}${seg(modi,'MSK144')}<span>15 s</span><span>TX 1°</span><span class="sp"></span><span class="m">KST</span><span class="m">Sked</span><span class="m">Log</span><span class="m">Opzioni</span><b style="font-size:18px">22:41:07</b></div>`;
+const path_=`<div class="path"><b>SM7XXX</b><span>JO65</span><span>1660 km</span><span class="m">diretta 357°</span><span class="w" style="font-weight:600">HOT ovest 347° consigliato, 71%</span><span class="e">HOT est 7°</span><span class="m">il DX punti a 186°</span><span class="sp"></span><span>Geminidi: radiante 105°, alto 59°</span><span>Rotore <b>347°</b></span></div>`;
+const D=[['224015','2','3.4','1499','CQ SM7XXX JO65'],['224045','4','6.3','1498','IC8TEM SM7XXX JO65',1],['224045','-2','11.8','1512','CQ DL3YYY JO31'],['224115','5','3.1','1501','IC8TEM SM7XXX R+02',1],['224115','1','8.9','1497','IC8TEM SM7XXX R+02',1]];
+const dec=n=>`<div class="dec"><div class="h">UTC      dB     T    Hz   Messaggio</div>${D.slice(-n).map(d=>`<div class="${d[5]?'me':''}">${d[0]}  ${d[1].padStart(3)}  ${d[2].padStart(4)}  ${d[3]}   ${d[4]}</div>`).join('')}</div>`;
+const steps='<div class="steps"><i class="d">Chiamata</i><i class="d">Rapporto</i><i class="d">R+rapporto</i><i class="n">RR73</i><i>73</i></div>';
+const qso=`<div class="qso">${steps}<div class="tx"><span>1</span><span>SM7XXX IC8TEM JN70</span><span></span><span>2</span><span>SM7XXX IC8TEM +02</span><span></span><span>3</span><span>SM7XXX IC8TEM R+02</span><span></span><span class="n">4</span><span class="n">SM7XXX IC8TEM RR73</span><span class="n">ora</span><span>5</span><span>SM7XXX IC8TEM 73</span><span></span><span>6</span><span>CQ IC8TEM JN70</span><span></span></div><div class="btn"><i class="go">Abilita TX</i><i>Ferma</i><i>Log QSO</i><i>Rientro CQ</i></div><div class="m">Ping del QSO: 7, il più lungo 1,2 s. Sked fino alle 23:00.</div></div>`;
+const cv=(k)=>`<canvas data-k="${k}"></canvas>`;
+r.innerHTML=`<div class="win a on">${top_}${path_}<div class="ping">${cv('ping')}</div><div class="mid">${dec(5)}${qso}</div><div class="day">${cv('day')}</div></div>
+<div class="win b">${top_}${path_}<div class="side">${cv('map')}<div class="sh"><span class="m">Sciame attivo</span><span class="m">ZHR</span><span class="m">Azimut</span><span class="m">Altezza</span><span class="m">Resa</span><b>Geminidi</b><b>115</b><b>105°</b><b>59°</b><b>62%</b><span>sigma-Idridi</span><span>5</span><span>103°</span><span>28°</span><span>31%</span></div></div><div class="main"><div class="ping">${cv('ping')}</div><div class="mid" style="grid-template-columns:1fr 440px">${dec(5)}${qso}</div></div><div class="day">${cv('day')}</div></div>
+<div class="win c"><div class="top"><span class="freq" style="font-size:19px">144.360</span>${seg(['144 MHz ▾'],'')}${seg(modi,'MSK144')}<span>15 s</span><span>TX 1°</span><span class="sp"></span><span class="m">☰</span><b>22:41:07</b></div><div class="path"><b>SM7XXX</b><span>JO65</span><span>1660 km</span><span class="w" style="font-weight:600">HOT ovest 347°, 71%</span><span class="e">est 7°</span><span class="m">DX a 186°</span><span class="sp"></span><span>Rotore 347°</span></div><div class="ping">${cv('ping')}</div><div class="mid">${dec(5)}</div><div style="border-top:1px solid var(--line);padding:4px 12px">${steps}<div class="btn" style="margin-top:4px;align-items:center"><span class="mono w"><b>4&nbsp; SM7XXX IC8TEM RR73</b></span><span class="sp"></span><i class="go" style="padding:4px 12px">Abilita TX</i><i style="padding:4px 12px">Ferma</i><i style="padding:4px 12px">Log QSO</i></div></div><div class="day">${cv('day')}</div></div>`;
+function draw(){const on=document.querySelector('.win.on'),cs=getComputedStyle(on),C=n=>cs.getPropertyValue('--'+n).trim();
+ on.querySelectorAll('canvas').forEach(c=>{const w=c.clientWidth,h=c.clientHeight,q=devicePixelRatio||1;c.width=w*q;c.height=h*q;const g=c.getContext('2d');g.scale(q,q);g.font='12px Inter,Segoe UI,sans-serif';({ping,day,map})[c.dataset.k](g,w,h,C)})}
+let s;const rnd=()=>(s=(s*16807)%2147483647)/2147483647,ga=()=>rnd()+rnd()+rnd()-1.5;
+function ping(g,w,h,C){s=77;const R=18,H=h-R,P=[[3.1,.5,1],[8.9,.22,.6],[12.6,.12,.35],[5.7,.1,.25]];g.fillStyle='#0B0920';g.fillRect(0,0,w,h);
+ const curve=H*.3,top=curve;for(let x=0;x<w;x+=2)for(let y=top;y<H;y+=3){const t=x/w*15,f=(H-y)/(H-top)*3;let v=.1+.12*Math.abs(ga());for(const[p,d,a]of P){const u=(t-p)/d;if(u>-.15){const e=u<0?1+u/.15:Math.exp(-u*1.5);v+=a*e*Math.exp(-Math.pow((f-1.5)/.75,4))*(.75+.5*rnd())}}
+  v=Math.min(1,v);g.fillStyle=`hsl(${v<.5?255-v*60:225-(v-.5)*360},${60+v*35}%,${6+v*66}%)`;g.fillRect(x,y,2,3)}
+ g.strokeStyle='#86EFAC';g.beginPath();for(let x=0;x<w;x+=2){const t=x/w*15;let v=.1+.05*ga();for(const[p,d,a]of P){const u=(t-p)/d;if(u>-.1)v+=.8*a*(u<0?1+u/.1:Math.exp(-u*1.3))}g.lineTo(x,top-4-v*(top-10))}g.stroke();
+ g.fillStyle='#fff';for(const[p,d,a]of P.slice(0,2))g.fillText(a==1?'+5 dB, 0,5 s':'+1 dB, 0,2 s',p/15*w+16,14);
+ g.fillStyle=C('head');g.fillRect(0,H,w,R);g.fillStyle=C('muted');for(let t=0;t<15;t++)g.fillText(t+' s',t/15*w+4,h-5)}
+function day(g,w,h,C){const small=h<90,L=small?12:110,W=w-L-12,m=h/2-7,A=h/2-(small?14:22);g.fillStyle=C('back');g.fillRect(0,0,w,h);
+ const bell=(x,c,d)=>Math.exp(-Math.pow((x-c)/d,2));g.fillStyle=C('muted');if(!small){g.fillStyle=C('west');g.fillText('HOT ovest',12,m-22);g.fillStyle=C('east');g.fillText('HOT est',12,m+32)}
+ for(let i=0;i<96;i++){const x=i/4,o=bell(x,10.5,2.6)+.12,e=bell(x,15.8,2.5)+.1,X=L+i/96*W,ww=W/96-1.5;const hi=o>e;g.globalAlpha=hi?1:.35;g.fillStyle=C('west');g.fillRect(X,m-o*A*.85,ww,o*A*.85);g.globalAlpha=hi?.35:1;g.fillStyle=C('east');g.fillRect(X,m+14,ww,e*A*.8)}
+ g.globalAlpha=1;g.fillStyle=C('fore');for(let i=0;i<24;i+=small?3:1)g.fillText(String((12+i)%24).padStart(2,'0'),L+i/24*W,m+11);
+ const X=L+10.68/24*W;g.fillRect(X,4,2,h-8);if(!small)g.fillText('ora',X+6,14);const K=L+16/24*W;g.fillStyle=C('ok');g.fillRect(K,4,2,h-8);g.fillText('prossimo sked DL3YYY 04:00',K+6,14);
+ if(!small){g.fillStyle=C('muted');g.fillText('Gira l’antenna verso est dopo le 01:10',w-236,14)}}
+function map(g,w,h,C){g.fillStyle='#0E0B22';g.fillRect(0,0,w,h);const cx=w/2,cy=h/2,R=Math.min(w,h)/2-24;g.strokeStyle='#3A3270';for(const k of[1,.66,.33]){g.beginPath();g.arc(cx,cy,R*k,0,7);g.stroke()}
+ g.fillStyle='#B3ADD6';g.fillText('N',cx-4,cy-R-8);g.fillText('S',cx-4,cy+R+18);g.fillText('O',cx-R-16,cy+4);g.fillText('E',cx+R+6,cy+4);
+ const a=[cx+6,cy+R*.82],b=[cx-6,cy-R*.82];const spot=(x,col,al,t,tx)=>{const gr=g.createRadialGradient(x,cy,2,x,cy,58);gr.addColorStop(0,col);gr.addColorStop(1,'transparent');g.globalAlpha=al;g.fillStyle=gr;g.beginPath();g.ellipse(x,cy,44,70,0,0,7);g.fill();g.globalAlpha=1;g.fillStyle='#fff';g.fillText(t,tx,cy+4)};
+ spot(cx-64,'#38BDF8',.95,'HOT ovest 71%',cx-150);spot(cx+64,'#FB923C',.45,'est 29%',cx+50);
+ g.strokeStyle='#EEEBFA';g.setLineDash([5,4]);g.beginPath();g.moveTo(...a);g.lineTo(...b);g.stroke();g.setLineDash([]);g.strokeStyle='#38BDF8';g.lineWidth=2;for(const p of[a,b]){g.beginPath();g.moveTo(...p);g.lineTo(cx-64,cy);g.stroke()}g.lineWidth=1;
+ g.fillStyle='#fff';for(const[p,t]of[[a,'IC8TEM'],[b,'SM7XXX']]){g.beginPath();g.arc(...p,4,0,7);g.fill();g.fillText(t,p[0]+10,p[1]+4)}
+ const z=105*Math.PI/180,rr=R*(31/90),X=cx+rr*1.9*Math.sin(z),Y=cy-rr*1.9*Math.cos(z);g.fillStyle='#FDE68A';g.beginPath();g.arc(X,Y,6,0,7);g.fill();g.fillText('Geminidi',X-18,Y+22)}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('.win').forEach(x=>x.classList.toggle('on',x.classList.contains(b.dataset.v)));draw()});
+document.querySelector('[data-t]').onclick=e=>{const k=r.classList.toggle('chiaro');e.target.setAttribute('aria-pressed',k);document.querySelectorAll('.win').forEach(x=>x.classList.toggle('chiaro',k));draw()};
+draw();
+</script></body></html>

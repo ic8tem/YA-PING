@@ -1,0 +1,273 @@
+TITLE|Manuale d'uso di YA-MS
+SUB|Versione 1.8.28 - a cura di Costantino IC8TEM - novembre 2026
+H1|1. Introduzione
+H2|1.1 A che cosa serve YA-MS
+P|YA-MS aiuta a prevedere e a seguire in diretta le condizioni di meteor scatter tra la tua stazione e un corrispondente, da 28 a 432 MHz. Per ogni sciame meteorico attivo dice quanto la posizione del suo radiante favorisce la tua tratta (l'efficienza), in quali ore, da quale lato della tratta arrivano le riflessioni e dove conviene puntare l'antenna. Accanto alla previsione mostra i dati misurati in diretta: i conteggi del radar meteorico di Collm, le telecamere del Global Meteor Network, il radar CMOR, il trasmettitore GRAVES e il traffico meteor scatter raccolto dai cluster e da PSKReporter.
+P|Il programma è gratuito, funziona su Windows, Linux (anche Raspberry Pi) e macOS, ed è tradotto in 36 lingue. Non comanda la radio né il rotore: per il collegamento si usa il solito programma dei modi digitali (MSHV, WSJT-X).
+H2|1.2 Come leggere questo manuale
+P|Il manuale descrive le linguette una per una, partendo dal calcolo previsionale. Ogni capitolo dice che cosa mostra la linguetta, che cosa fa ogni comando e come leggere i risultati. Il capitolo 14 raccoglie le procedure più comuni, il capitolo 15 i problemi frequenti. Come si calcola l'efficienza, con le fonti e le verifiche, è spiegato nel documento "Spiegazione del calcolo dell'efficienza"; le equazioni complete sono nel Manuale dei calcoli (cartella doc).
+TAG|PROCEDURA|passi da seguire, nell'ordine.
+TAG|NOTA|informazione utile per capire o usare meglio una funzione.
+TAG|ATTENZIONE|errore frequente, limite del calcolo o comportamento da conoscere.
+P|I nomi dei comandi sono scritti come compaiono nel programma in italiano; nelle altre lingue hanno lo stesso posto e lo stesso ordine.
+H1|2. Installazione, avvio e aggiornamenti
+H2|2.1 Quale pacchetto scaricare
+P|Tutti i pacchetti sono nella pagina delle release su GitHub (github.com/ic8tem/YA-MS/releases). Non serve installare .NET: è già dentro il pacchetto.
+LI|Windows 64 bit: YA-MS-<versione>-windows-x64-setup.exe (installa in C:\YA-MS, senza diritti di amministratore) oppure lo zip portatile, da estrarre in una cartella qualsiasi. Per Windows a 32 bit gli stessi file con x86.
+LI|Linux (Debian, Ubuntu, Mint): il pacchetto .deb, da installare con sudo apt install ./ya-ms_<versione>_amd64.deb; al primo avvio il programma si copia in ~/YA-MS. Per le altre distribuzioni il .tar.gz, da estrarre ed eseguire con ./YA-MS.
+LI|Raspberry Pi 3, 4, 5, 400 e 500: il pacchetto raspberry-pi-64bit (Raspberry Pi OS 64 bit) oppure raspberry-pi-32bit, in .tar.gz o .deb.
+LI|Altri Linux ARM (per esempio Slackware ARM64 o schede armv7l): il pacchetto linux-arm64 oppure linux-armv7l, in .tar.gz, come per Linux.
+LI|Windows su ARM (PC con Snapdragon): il pacchetto windows-arm64. Fedora e openSUSE: il pacchetto .rpm (x86_64 o aarch64), con sudo dnf install oppure sudo zypper install.
+LI|Windows 7 SP1, 8 e 8.1: i pacchetti windows7-x64 e windows7-x86 (setup o zip portatile), compilati con .NET 6, l'ultimo che gira su questi sistemi. Su Windows 7 servono gli aggiornamenti KB2533623 e KB2999226. Gli altri pacchetti Windows richiedono Windows 10 o 11: su un Windows più vecchio l'installatore lo dice subito.
+LI|Arch, Manjaro e Arch Linux ARM: il pacchetto .pkg.tar.zst, con sudo pacman -U. Slackware64 e Slackware ARM64: il pacchetto .txz, con installpkg da root. Qualsiasi Linux: l'AppImage (x86_64 o aarch64), da rendere eseguibile e avviare. Alpine Linux: il pacchetto alpine-x64 o alpine-arm64, in .tar.gz.
+LI|macOS: il .dmg per Apple Silicon (M1 e successivi) o per Intel, oppure l'app.zip. Trascina YA-MS.app in una cartella tua (per esempio ~/YA-MS): la cartella data si crea accanto all'app.
+TAG|ATTENZIONE|Windows può mostrare "Windows ha protetto il PC": scegli "Ulteriori informazioni" e poi "Esegui comunque". Su macOS, la prima volta, apri l'app con il tasto destro e "Apri". Il programma non è firmato con un certificato a pagamento.
+H2|2.2 Il primo avvio
+P|All'avvio compare per pochi secondi la schermata con le Perseidi sopra il VLT dell'ESO. Al primo avvio YA-MS sceglie la lingua del sistema, se è una delle 36, altrimenti l'italiano; scarica la mappa d'Europa (Natural Earth) nella cartella data/mappa e mostra una tratta di esempio. Bastano pochi minuti per impostarlo per la tua stazione (capitolo 4).
+P|YA-MS si apre una sola volta: se lo avvii di nuovo mentre è già aperto, la seconda copia non parte e la finestra già aperta torna in primo piano, anche se era ridotta a icona. Così due copie non scrivono insieme sugli stessi file della cartella data. Dopo un aggiornamento la copia nuova aspetta che quella vecchia si sia chiusa.
+H2|2.3 La cartella data
+P|Tutte le impostazioni e tutti i dati stanno in un'unica cartella data accanto al programma: niente AppData, niente cartelle di sistema. Per spostare YA-MS su un altro computer basta copiare la cartella del programma con la sua cartella data. Il contenuto della cartella è descritto nel capitolo 13.
+H2|2.4 Aggiornamenti automatici
+P|Dalla versione 1.8.6 gli aggiornamenti sono automatici e silenziosi: all'avvio e poi ogni 30 minuti YA-MS controlla GitHub e, se c'è una versione nuova, la scarica, la installa e si riavvia da solo senza chiedere nulla (lo dice solo la barra di stato). Anche i file mancanti si riscaricano senza chiedere. La finestra descritta qui sotto compare solo premendo "Aggiornamenti" oppure se scrivi aggiornamenti_automatici=0 nel file data/config.ini.
+P|Dalla versione 1.8.0 YA-MS controlla da solo su GitHub, all'avvio e al massimo una volta al giorno, se è uscita una versione nuova. Se c'è, compare la finestra "Aggiornamento disponibile" con le novità e tre pulsanti:
+LI|Aggiorna adesso: scarica il pacchetto adatto al tuo sistema, sostituisce i file del programma, tiene la cartella data e riavvia YA-MS. I file del programma nella cartella data che la nuova versione cambia vengono prima copiati in data/backup/v<versione vecchia>; i tuoi file (impostazioni, archivi, spot, ADIF) non vengono toccati.
+LI|Più tardi: chiude la finestra; il controllo si ripete il giorno dopo.
+LI|Salta questa versione: non ripropone più quella versione all'avvio.
+P|Il pulsante "Aggiornamenti" in basso a destra, nella barra di stato, fa lo stesso controllo a mano, anche per una versione saltata.
+TAG|ATTENZIONE|L'aggiornamento automatico deve poter scrivere nella cartella del programma. Se non può (per esempio un programma copiato in una cartella di sistema), YA-MS lo dice e propone di aprire la pagina delle release per installare a mano. Le versioni fino alla 1.7.0 non hanno questa funzione: la prima volta l'aggiornamento va fatto a mano, installando sopra la versione precedente.
+TAG|NOTA|Per non controllare più le versioni nuove scrivi controlla_aggiornamenti=0 nel file data/config.ini.
+H2|2.5 File del programma mancanti
+P|All'avvio YA-MS controlla di avere tutti i suoi file (traduzioni, cataloghi, documenti). Se ne manca qualcuno, per esempio dopo una copia incompleta, la finestra "File mancanti" li elenca e propone "Scarica i file mancanti" da GitHub, nella stessa versione del programma, oppure "Continua senza". Lo stesso controllo si ripete premendo "Aggiornamenti".
+H1|3. La finestra principale
+H2|3.1 Le parti della finestra
+LI|In alto, due righe di comandi valide per tutte le linguette: strato E e antenna, ora del calcolo (capitolo 4). La tua stazione (locator, quota, banda e Calcola) sta in alto a destra nel Traffico in diretta.
+LI|La barra delle linguette principali, con a destra il pulsante Comandi e la lingua. Lo schema di colori (Tema) si sceglie nella linguetta Impostazioni.
+LI|Le sotto-linguette, in una riga più chiara, per le linguette che ne hanno.
+LI|In basso, la barra di stato: messaggi del calcolo, avvisi sulla connessione, e il pulsante "Aggiornamenti".
+H2|3.2 Le linguette
+LI|Live e dati real-time: Traffico in diretta, Flusso radar, Radar GRAVES, Raccolta dati (capitolo 9).
+LI|Calcolo previsionale: Calcolo previsionale, Geometria e attenuazione, Calcolo dell'efficienza, Attuazione sperimentale previsioni (capitoli 5-8).
+LI|Sciami in diretta, Sciami, Mappa quadrati (capitoli 10-11).
+LI|Documenti tecnici, ultima: Manuale d'uso, Fonti, Mappa dei radar europei, Spiegazione del calcolo dell'efficienza, Crediti (capitolo 12).
+H2|3.3 Lingua, colori, carattere
+LI|Lingua: 36 lingue. Cambiando lingua la finestra si ricostruisce nella stessa posizione e sulla stessa linguetta, senza riavviare. Numeri e date seguono la lingua scelta (virgola decimale in italiano, punto in inglese).
+LI|Tema: 12 schemi di colori; Chiaro è quello di partenza, Notte e Nero servono al buio, Scia meteorica è lo stile originale di YA-MS.
+LI|Carattere (linguetta Impostazioni): rimpicciolisce o ingrandisce tutto il testo dall'85 al 140 %, a passi del 5 %. Con caratteri grandi le linguette vanno a capo.
+LI|Modalità compatta: La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.
+LI|Comandi: ripiega e riapre le due righe di comandi, per dare spazio a mappe e grafici. La scelta viene ricordata.
+TAG|NOTA|Quasi ogni comando ha un fumetto: tieni fermo il mouse sopra il comando per leggere a che cosa serve e da quale fonte viene il valore di partenza.
+H1|4. Impostare la stazione e la tratta
+H2|4.1 La mia stazione (Traffico in diretta, in alto a destra)
+LI|Il mio locator e quota m: il tuo locator Maidenhead (4, 6 o 8 caratteri; si usa il centro del quadrato) e la quota della stazione sul livello del mare.
+LI|Banda MHz: 28, 50, 70, 144, 222 o 432 MHz. Serve per il guadagno e il lobo dell'antenna, per l'attenuazione e il bilancio, per la stima del flusso.
+LI|Calcola: ricalcola la tratta (campionamento dello strato E, meno di un secondo).
+H2|4.2 Riga 1: strato E e antenna
+LI|Quota scie km e dal radar: quota delle scie meteoriche. Con "dal radar" spuntato si usa la quota più frequente misurata dal radar di Collm (di solito 88-90 km); togli la spunta per scriverla a mano.
+LI|Elevazione lobo °: elevazione del massimo del lobo verticale della tua antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno: di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda.
+LI|diagramma d'antenna: accesa (di partenza), i punti di riflessione contano con il guadagno verticale delle due antenne: pieno attorno al massimo del lobo, sempre meno verso l'orizzonte e verso l'alto. Spenta, l'elevazione del lobo è un limite netto: i punti visti più in basso non contano.
+LI|Antenna Yagi: boom m: lunghezza del boom. Accanto il programma scrive la lunghezza in lunghezze d'onda, il guadagno (retta media delle tabelle VE7BQH della banda) e il lobo a -3 dB orizzontale e verticale. Se il boom è fuori dal campione VE7BQH della banda, la stima è poco precisa.
+TAG|ATTENZIONE|Con "diagramma d'antenna" spento e il lobo a qualche grado, su una tratta lunga le due stazioni possono non vedere nessun punto comune dello strato: tutte le efficienze valgono 0 e compare l'avviso "NESSUNA ZONA COMUNE" con il lobo o la quota delle scie che servirebbero. Esempio: JN70CN - JO76QP, 1791 km, lobo a 3°, scie a 88,5 km.
+H2|4.3 Riga 2: ora del calcolo
+LI|Ora: orologio UTC.
+LI|Data del calcolo (UTC): il giorno del calcolo. Vale per Calcolo previsionale, per la tabella delle 24 ore di Calcolo dell'efficienza e per la cronologia di Radar GRAVES. Di partenza è oggi e a mezzanotte segue il giorno nuovo.
+LI|Rifrazione troposferica (GFS): spenta all'avvio. Accesa, il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e tiene conto della curvatura del raggio fino alla quota delle scie: i punti bassi si vedono un po' più in alto e la zona comune si allarga. Se il GFS non risponde usa un'atmosfera media. Il resoconto di Geometria e attenuazione lo dice nella riga "Rifrazione".
+LI|Hot spot dal punto medio km e auto (AMS): distanza di Hot A e Hot B dal punto medio. Con "auto (AMS)" spuntato segue la tabella di J. Richardson citata da DJ5HG (13° di scarto a 1000 km, 10° oltre 1500 km); togli la spunta per scrivere 30-400 km a mano (MSHV usa 150 km).
+LI|Ore (da −12 a +36 h): sposta il momento del calcolo, a passi di 15 minuti. Accanto: "Calcolo per: adesso" oppure la data e l'ora scelte.
+LI|Tempo reale: torna al momento attuale.
+LI|La linea del tempo («Ore (da −12 a +36 h)» e «Tempo reale») sta in cima alla linguetta Calcolo previsionale, perché vale solo per quel calcolo.
+H2|4.4 Impostare la propria stazione
+TAG|PROCEDURA|1) Scrivi Il mio locator e la quota. 2) Scrivi il locator e la quota del corrispondente, oppure fai clic sulla mappa di Calcolo previsionale: clic sinistro = corrispondente, clic destro = la tua stazione. 3) Scegli la banda. 4) Scrivi la lunghezza del boom e l'elevazione del lobo della tua antenna. 5) Premi Calcola: la barra di stato conferma "Tratta calcolata: ... km, ... punti di riflessione campionati".
+TAG|NOTA|Le impostazioni vengono salvate in data/config.ini alla chiusura e a ogni calcolo: al prossimo avvio ritrovi la stessa tratta.
+H1|5. Calcolo previsionale
+P|La prima sotto-linguetta del gruppo Calcolo previsionale mette in una schermata dove cadono adesso le scie utili e dove puntare. Tutto si riferisce al momento scelto con la data e il cursore delle ore.
+H2|5.1 La striscia di riepilogo
+P|Sopra la mappa una striscia riassume il calcolo per quel momento: data e ora, indice della tratta (somma di ZHR × efficienza degli sciami attivi), lo sciame più utile con il suo ZHR e la sua efficienza (anche in dB rispetto al riferimento di DJ5HG), il numero di sciami sopra l'orizzonte e l'Hot consigliato con il suo azimut.
+H2|5.2 La mappa in pianta
+P|Accanto alla mappa, a destra, c'è una colonna unica. In alto il riquadro del corrispondente: prima il puntamento dell'antenna (Antenna az, sempre verso il corrispondente), poi il nominativo (scrivilo e premi Invio: il locator si prende dall'archivio CALL3, come in YAEC e LIVETROPOVHF), il locator e la quota. Il nominativo si può scrivere anche nella casella del locator. In basso c'è la legenda dei simboli della mappa: un clic sul titolo la ripiega.
+P|Se per quel nominativo scrivi un locator diverso da quello dell'archivio, si accende il pulsante «Memorizza» accanto alla casella del locator: premendolo il nuovo locator diventa una voce a mano (data/CALL3-MANUALE.TXT, che vale sopra tutte le altre fonti) e viene scritto subito anche dentro data/call3.txt.
+P|A sinistra la mappa d'Europa vista dall'alto (est a destra), con la scala dei gradi tutt'intorno:
+LI|linea verde: la tratta vera tra i due locator;
+LI|Hot A e Hot B: i due hot spot ai lati del punto medio. Rosso = consigliato, rosa = fuori dal lobo dell'antenna, grigio = già dentro il lobo (con un avviso);
+LI|lobo dell'antenna: il settore a -3 dB attorno all'azimut dell'antenna;
+LI|Limite A e Limite B, tenui: i bordi più lontani del cielo visto da entrambe le stazioni, non i punti da puntare;
+LI|linea gialla: la direzione in cui lo sciame selezionato (o il più favorevole) spazza il cielo; punti arancioni: i due puntamenti perpendicolari (azimut del radiante ±90°);
+LI|zone PREV, ellissi chiare: dove cadono adesso le scie più probabili, una per lato della tratta.
+P|Clic sinistro sulla mappa = locator del corrispondente, clic destro = locator della tua stazione; la tratta si ricalcola subito. Le caselle sopra l'elenco degli sciami accendono e spengono le direzioni degli Hot, la mappa d'Europa e la vista dall'alto.
+H2|5.3 L'elenco degli sciami
+P|Per ogni sciame: nome e sigla IMO, ZHR in questo momento, azimut ed elevazione del radiante dalla tua stazione, efficienza per la tratta, lato prevalente (A o B), puntamento migliore, sorgere e tramonto del radiante. Un clic su una riga seleziona lo sciame: la linea gialla e i punti arancioni lo seguono.
+H2|5.4 La piccola volta celeste e il testo del calcolo
+P|I radianti visti dalla tua stazione, con il codice IMO e il percorso giornaliero in ciano. Giallo = efficienza almeno 50 % e ZHR almeno 2; arancione = almeno 20 %; rosso scuro = meno; grigio = quasi inattivo. La linea arancione per lo zenit dà le direzioni d'antenna giuste, ortogonali allo scorrimento dello sciame. Accanto, il testo del calcolo: tratta, punto medio, Hot consigliato con la percentuale delle riflessioni previste, limiti della zona comune.
+H2|5.5 La sezione
+P|In basso a destra le scie più probabili viste dall'antenna verso il corrispondente: in orizzontale l'azimut rispetto al corrispondente (A a sinistra, B a destra), in verticale l'elevazione. Ogni scia è un segmento orientato verso il radiante, più spesso quanto più è probabile. Sono disegnati anche il lobo dell'antenna, il corrispondente e gli Hot.
+H2|5.6 Gli avvisi
+LI|ATTENZIONE: Hot A (o Hot B) entra nel lobo dell'antenna: con questo puntamento quell'hot spot è già coperto.
+LI|RADIANTE TROPPO ALTO: un radiante utile è sopra 70°; le scie scendono quasi verticali e riflettono poco verso la tratta.
+LI|RADIANTE BASSO LUNGO LA TRATTA: l'efficienza calcolata resta bassa, ma con scie radenti allineate DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.
+LI|TRATTA OLTRE L'ORIZZONTE DELLA SCIA: alla quota delle scie il punto medio è sotto l'orizzonte; l'avviso dice quale quota servirebbe.
+LI|NESSUNA ZONA COMUNE: nessun punto dello strato è visibile da entrambe le stazioni; l'avviso dice di quanto manca e che cosa servirebbe.
+H1|6. Geometria e attenuazione
+P|Un resoconto testuale della tratta, selezionabile e copiabile, e a destra il grafico dell'elevazione d'antenna in funzione della distanza dal punto di riflessione, per tre quote delle scie.
+H2|6.1 I dati di questa linguetta
+LI|Potenza W (400), Guadagno antenna dBi (14; stessa antenna ai due estremi), Segnale minimo dBm (-130), Densità scia q = 10^14 elettroni/m: servono al bilancio del collegamento.
+LI|Raggio iniziale della scia: doppio dell'ITU (Stober 2021, prudente, di partenza), ITU-R P.843, oppure escluso. Più grande è il raggio, più si perde alle frequenze alte.
+LI|Durata dei ping tra le bande: teorica λ² (McKinley, SM6FHZ; prudente, di partenza) oppure osservata (misure HamSCI MSQP di NN4SA, Perseidi 2026: da 50 a 144 MHz i ping si accorciano di 1,5 volte invece di 8).
+H2|6.2 Il resoconto
+LI|GEOMETRIA DELLA TRATTA: stazioni e quote, distanza, azimut, punto medio, quota delle scie, elevazione d'antenna verso il punto medio.
+LI|HOT A / HOT B: locator, azimut, scarto dalla direzione diretta, distanza ed elevazione di ciascun hot spot.
+LI|LIMITI DELLA ZONA COMUNE: portata alla quota delle scie fino all'orizzonte, il lobo d'antenna con il suo massimo e la sua larghezza verticale, Limite A e Limite B; guadagno e lobo della Yagi.
+LI|ATTENUAZIONE DI TRATTA: per punto medio, Hot A e Hot B, a 28, 50, 70, 144, 222 e 432 MHz (scia che attraversa il piano della tratta, il caso più sfavorevole).
+LI|BILANCIO: potenza ed EIRP, attenuazione, segnale in antenna, segnale minimo e margine; il caso migliore (scia nel piano della tratta) e il margine con l'attenuazione media di OH5IY.
+LI|REGOLE SPERIMENTALI TRA LE BANDE: numero, intensità e durata delle riflessioni rispetto a 144 MHz; ping massimo IARU; durata osservata dalle misure MSQP.
+TAG|NOTA|Un margine positivo dice che una scia sottodensa media basta a chiudere la tratta con la tua stazione; un margine negativo dice che servono scie più dense o meteore sovradense. È una stima: il riferimento resta l'esperienza in banda.
+H1|7. Calcolo dell'efficienza
+P|L'efficienza dice, in percentuale, quanto la posizione del radiante di uno sciame consente riflessioni sulla tua tratta: 100 % è la posizione più favorevole per quella tratta. Questa sotto-linguetta la mostra ora per ora per il giorno della "Data del calcolo", con i valori a metà di ogni ora.
+H2|7.1 La fascia sopra le linguette
+P|Questi riquadri stanno in una fascia sotto la riga dell'orario, sopra le linguette, sempre visibile anche con le righe dei comandi ripiegate: a sinistra i due riquadri del giorno scelto, poi i sei orizzonti di previsione, che partono da adesso.
+LI|ORA MIGLIORE DEL GIORNO: l'ora con l'indice della tratta più alto e il lato prevalente.
+LI|SCIAME PIÙ FAVOREVOLE: lo sciame che contribuisce di più, con l'ora, il lato e i due puntamenti migliori.
+LI|ADESSO · TRA 1, 3, 6, 12 E 24 ORE: per ogni orizzonte la media dell'ora che comincia lì (quattro campioni): indice della tratta, lato prevalente, sciame che contribuisce di più e, quando c'è il dato del radar, le riflessioni all'ora della previsione sperimentale. In ADESSO, senza dato del radar, compare l'Hot consigliato. Si aggiorna ogni minuto.
+P|Quando un riquadro non ha valori dice perché: nessuna zona comune, nessuno sciame attivo, oppure radianti sfavorevoli per tutto il giorno. Il fumetto di ogni riquadro spiega che cosa mostra. Sotto i riquadri, quando serve, l'avviso NESSUNA ZONA COMUNE e una fascia che spiega le lettere A e B.
+H2|7.2 Lo stile di previsione
+LI|Prudente (di partenza): quota delle scie dal radar, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ², k = 3, raggio iniziale doppio dell'ITU.
+LI|Aggressiva: quota dal radar, scie lunghe con il radiante basso, angolo β acceso, rifrazione GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (MSQP) e ping più lunghi nei punti radenti (fino a φ = 80°), k dagli indici r degli sciami attivi, raggio iniziale ITU.
+LI|Misto…: apre una finestra con quattro gruppi di fenomeni (radiante basso, indice di popolazione r, durata dei ping, raggio iniziale). Dentro ogni gruppo le scelte dovrebbero andare nella stessa direzione; se no, accanto allo stile compare ⚠ e il resoconto lo segnala. I pulsanti di aiuto impostano un gruppo intero. Si seleziona da solo anche quando cambi a mano una casella.
+LI|Soglia di decodifica con l'indice di massa (in prova, spenta): il numero di scie sopra la soglia cresce come potenza^(s−1), con s dagli indici r degli sciami attivi.
+LI|Scie più lunghe con il radiante basso (DJ5HG): con il radiante basso cadono meno meteore, ma le scie sono più lunghe e riflettono più spesso; sopra circa 9° i due effetti si compensano.
+LI|Angolo β tra scia e tratta (McKinley completo), nel riquadro arancione con la scritta "la scelta che pesa di più": accesa, le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono e prevalgono i radianti allineati alla tratta. Spenta, vale la regola classica: radiante migliore alto 15-70° e di traverso alla tratta.
+LI|Giudizio classico: aggiunge sotto ogni sciame la riga "classico" con il verdetto della regola dei radioamatori al punto medio della tratta: ✗ radiante sotto l'orizzonte, ◐ marginale (troppo basso, troppo alto o quasi allineato alla tratta), ● buono, ★ ottimo (di traverso alla tratta). Non cambia il calcolo.
+TAG|ATTENZIONE|L'angolo β cambia molto i valori sulle tratte lunghe: JN70CN - JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con β spento e 13 % con β acceso. Le due tesi hanno fonti diverse e un primo confronto con i conteggi BRAMS non le distingue: confronta i due casi con l'esperienza in banda. Le percentuali sono relative alla posizione migliore del radiante per quella tratta; per confrontare tratte diverse si usa l'efficienza in dB.
+TAG|NOTA|Le percentuali sono relative alla direzione migliore della tratta con lo stile scelto: lo stile aggressivo ha più dB, ma sulla sua scala percentuali più basse. Tra stili diversi confronta i dB.
+H2|7.3 Quanto fidarsi dei numeri
+P|Le ore migliori e il lato sono le informazioni più solide: cambiano poco con le impostazioni del calcolo. Le percentuali, invece, dipendono molto dalle scelte, soprattutto dall'angolo β. Il confronto con 181 767 spot MSK144 reali su 50 MHz (HamSCI, Perseidi dell'11-12 agosto 2025) conferma l'andamento orario dell'indice della tratta, ma mostra anche che quale coppia di stazioni si sente in una data ora dipende soprattutto dalle meteore sporadiche e dall'attività in aria, che il modello non contiene.
+TAG|NOTA|Usa il programma per scegliere l'ora e il lato verso cui girare l'antenna; non leggere le percentuali come probabilità di riuscita del collegamento.
+H2|7.4 Il grafico
+P|Per un massimo di cinque sciami: l'efficienza come linea continua e la formula di DH9GCD come linea punteggiata dello stesso colore; l'indice della tratta come barre sulla scala di destra. Le ore locali sono scritte sotto quelle UTC.
+P|Sul grafico una barra rossa verticale segna l'orario del calcolo (data e cursore delle ore della riga 3).
+H2|7.5 La tabella delle 24 ore
+LI|Una riga per ogni sciame attivo quel giorno, 24 colonne per le ore UTC.
+LI|63A: efficienza 63 %, la maggior parte delle riflessioni dal lato A; 41B: lato B; cella vuota: sotto l'1 %; ↑: radiante sopra 70° (troppo alto); colore più caldo = efficienza più alta.
+LI|A = a sinistra guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a destra (zona Hot B). Conviene girare l'antenna di 10-30° verso quel lato (side-scatter).
+LI|Righe azzurre DH9GCD %: la formula della direzione migliore di DH9GCD, per confronto; non considera né l'orizzonte né il lobo.
+LI|Riga Σ: indice della tratta, somma di ZHR × efficienza di tutti gli sciami attivi.
+LI|Riga arancione: la previsione sperimentale delle riflessioni all'ora, per le ore in cui esiste.
+TAG|PROCEDURA|Per scegliere l'ora di uno sked: imposta la data, guarda la riga Σ e il riquadro ORA MIGLIORE DEL GIORNO; nella riga dello sciame scelto leggi la lettera A o B e gira l'antenna di 10-30° verso quel lato. Tieni il mouse su una cella per leggere il dettaglio dell'Hot di quell'ora.
+H1|8. Attuazione sperimentale previsioni
+P|Trasforma i conteggi del radar di Collm (36,2 MHz) in una stima delle riflessioni all'ora su una banda radioamatoriale (144 MHz di partenza, da 28 a 1300 MHz), fa la previsione delle prossime 24 ore per la tua tratta e la confronta con un osservatore RMOB. Tutto qui è sperimentale: i numeri servono a confrontare ore e giorni.
+H2|8.1 I comandi
+LI|Frequenza di arrivo MHz: frequenza della previsione.
+LI|Esponente λ^k (3, SM6FHZ) e Fattore di stazione K (1): regola sulla frequenza e correzione per la tua stazione.
+LI|k dagli indici di popolazione: propone k dagli indici di popolazione r degli sciami attivi (GMN, altrimenti IMO; k = 3,75 · log10 r, pesato con lo ZHR) e chiede conferma prima di applicarlo.
+LI|Fonte dei conteggi: Collm (radar 36,2 MHz) di partenza. Se la tua stazione è entro 3500 km dal Giappone compaiono anche le voci "Giappone in diretta" (fari JA2SDA a Toyokawa e JE3AKE a Otsu, 53 MHz), con i conteggi automatici di HROFFT pubblicati da Ogaki ogni 10 minuti; la scelta resta salvata.
+LI|Giappone: conteggi HRO mensili (IPRMO)...: apre la finestra con i conteggi orari a mano degli osservatori giapponesi dei file mensili RMOJ. Scegli il mese e l'osservatore; Aggiorna da IPRMO scarica i mesi nuovi. Il primo grafico è la media del mese per ora UTC traslata alla tua frequenza, il secondo i totali giornalieri.
+LI|Carica file RMOB dal disco e Ricava l'esponente dal file RMOB: leggono un file mensile RMOB e ricavano k dalle ore in comune con Collm.
+LI|Osservatore RMOB, Scarica RMOB adesso e prelievo automatico ogni 5 minuti: il prelievo automatico è spento e va acceso solo con il permesso di RMOB. Questi comandi sono nella linguetta Impostazioni.
+H2|8.2 I risultati
+LI|Il grafico di ieri e oggi: meteore all'ora a Collm, valori traslati alla tua frequenza e, se caricati, i conteggi RMOB.
+LI|La previsione delle prossime 24 ore: la stessa ora del giorno prima, corretta per la variazione dell'indice degli sciami della tratta.
+LI|La tabella con il giudizio: buono, medio o scarso rispetto alla media delle 24 ore.
+TAG|NOTA|I conteggi automatici di Ogaki sono più alti di quelli a mano: sono valori relativi. Per tararli confrontali con i file mensili RMOJ dello stesso faro nella finestra del Giappone.
+TAG|NOTA|La durata delle riflessioni segue la scelta "Durata dei ping tra le bande" di Geometria e attenuazione; in forward scatter la durata cresce anche con sec²φ al punto medio della tratta.
+H1|9. Live e dati real-time
+H2|9.1 Traffico in diretta
+P|Una mappa azimutale equidistante centrata sulla tua stazione con tutto il traffico meteor scatter raccolto: per ogni collegamento la tratta nel colore della banda (28 marrone, 50 verde, 70 ciano, 144 arancione, 222 rosa, 432 viola), le due stazioni e la zona dello sciame delle scie più probabili a quell'ora. Lampeggiano solo le decodifiche della tua WSJT-X (UDP) in cui un corrispondente ti risponde.
+LI|Raggio della mappa: 600-3500 km. Spot da mostrare: ultimi 3, 15 o 30 minuti, ultima ora, ultime 3 o 24 ore.
+LI|Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.
+LI|Un clic su una tratta o su una riga della tabella evidenzia il collegamento e mostra il centro della zona dello sciame, la sua quota e le sue dimensioni.
+LI|I dettagli del contatto o della stazione in ascolto scelta compaiono in un riquadro in rilievo sopra la mappa, in alto a sinistra, sia con l'azimutale sia con il Mercatore.
+LI|Mostra chi è in ascolto: triangoli del colore della banda segnano le stazioni che, secondo PSKReporter, ricevono in MSK144, FSK441, PSK2K o JTMS su 28, 50, 70, 144 e 432 MHz nella finestra di tempo scelta. Un clic sul triangolo mostra nominativo, locator, modi e ultimo spot. Serve il flusso MQTT della linguetta Raccolta dati connesso.
+LI|Anche i monitor attivi della mappa di PSKReporter: triangoli vuoti per le stazioni che compaiono sulla mappa di pskreporter.info in MSK144, FSK441, PSK2K o JTMS ma non hanno ancora ricevuto nessuno spot (MQTT manda solo chi riceve qualcosa). YA-MS interroga il servizio di consultazione di PSKReporter una volta ogni 5 minuti per tutti i modi, come chiede il regolamento del servizio; un monitor resta sulla mappa almeno 11 minuti. Un clic sul triangolo mostra nominativo, locator, programma di decodifica e ora in cui il monitor era attivo. Acceso di partenza.
+LI|FT8 oltre i 1100 km senza tratte parallele: uno spot FT8 (da PSKReporter MQTT, dai cluster o da WSJT-X via UDP) tra stazioni lontane più di 1100 km che nei 3 minuti prima e dopo non ha tratte parallele (stessa banda, punto medio entro 300 km, direzione entro 15°, un'altra coppia di stazioni) si disegna in verde chiaro, come la sua riga nella tabella in basso a destra (senza lampeggio). L'E-sporadico e la tropo danno molte tratte vicine e parallele; uno spot isolato può essere una scia meteorica. Per questo YA-MS riceve da MQTT anche gli FT8 di 6 m, 4 m, 2 m, 1,25 m e 70 cm (mai i 28 MHz, in nessun caso). Questi spot non entrano nell'archivio MS. Acceso di partenza. Controlli in più con PSKReporter MQTT: lo spot non è isolato se la stazione ricevente sente in MQTT altre stazioni oltre i 1100 km nella stessa banda entro 3 minuti (banda aperta); gli spot dei cluster e di RBN valgono solo se la stessa coppia arriva anche da MQTT; gli skimmer RBN (nominativi con «-#») non entrano mai.
+LI|Le decodifiche della tua WSJT-X via UDP in cui un corrispondente ti risponde (il primo nominativo del messaggio è il tuo) si disegnano con un tratteggio che lampeggia, in qualsiasi modo e a qualsiasi distanza, e la loro riga nella tabella lampeggia su fondo giallo. È l'unico caso in cui qualcosa lampeggia.
+LI|Scambio tra gli utenti di YA-MS: quando un altro utente di YA-MS decodifica via UDP un messaggio rivolto alla tua stazione (in MSK144, FSK441, PSK2K o JTMS, oppure in FT8 oltre i 1100 km), il suo YA-MS te lo manda cifrato attraverso tre broker MQTT pubblici (HiveMQ, Mosquitto, EMQX); lo vedi con un tratteggio viola fisso e con una riga nella console UDP. Solo tu puoi leggerlo (chiavi ECDH P-256, AES-256 e HMAC-SHA256). Gli FT8 si mostrano solo se non hanno tratte parallele nei 3 minuti. Acceso di partenza; yams_scambio=0 in data/config.ini lo spegne.
+LI|Lo scambio si collega ai broker in modo cifrato (TLS: HiveMQ ed EMQX porta 8883, Mosquitto 8886) e torna alla porta 1883 solo se un broker rifiuta TLS. La prima chiave vista per ogni nominativo resta fissata in data/yams_chiavi.txt: se un corrispondente compare con una chiave diversa, il programma continua a usare quella conosciuta e nel riquadro UDP della Raccolta dati compare il pulsante «Accetta le chiavi nuove», da usare solo se sai che ha reinstallato YA-MS.
+LI|Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.
+LI|Sulla mappa si scrivono i nominativi di entrambe le stazioni di ogni spot, una volta sola per stazione. La proiezione si sceglie tra azimutale (centrata sulla tua stazione) e Mercatore. Il fumetto sulla colonna % sciame ne spiega il significato.
+H2|9.2 Flusso radar
+P|I conteggi orari delle meteore e le quote delle scie del radar SKiYMET di Collm (36,2 MHz) e l'ultima immagine del radar di Sodankylä (36,9 MHz).
+LI|Scarica adesso e Aggiornamento automatico di tutte le fonti ogni 5 minuti: ogni fonte viene riscaricata solo se è cambiata. L'aggiornamento automatico si imposta nella linguetta Impostazioni.
+LI|Esponente λ (SM6FHZ): esponente della stima sulla tua banda (linea arancione sulla scala di destra).
+LI|Quote delle scie: istogramma con moda, media, mediana e deviazione standard; con "dal radar" la moda diventa la quota di tutti i calcoli.
+TAG|ATTENZIONE|Se la scala del grafico di Collm non si riesce a leggere compare un avviso arancione e i valori vanno verificati. Senza connessione il programma usa gli ultimi dati salvati, lo dice una volta e riprova da solo ogni 5 minuti; la barra di stato diventa rossa finché la connessione non torna.
+H2|9.3 Radar GRAVES
+P|GRAVES trasmette in CW su 143,050 MHz da Broye-lès-Pesmes (JN27SI). La sotto-linguetta tratta GRAVES → te come una tratta meteor scatter a sé: calcola efficienza, Hot consigliato e zone PREV, verifica se la zona è dentro il fascio e quando il fascio la illumina.
+LI|Adesso: riporta il calcolo al tempo reale. Metti GRAVES come DX: il corrispondente diventa GRAVES. Sequenza del fascio: 0,8 s per passo (PE1ITR 2021) oppure 3,2 s (2007).
+LI|Le schede: ZONA UTILE NEL FASCIO, EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO (con le eco attese, sperimentali), TRATTA (dove puntare), PROSSIMO PASSAGGIO DEL FASCIO.
+LI|La ricostruzione cronologica del giorno e il dettaglio dei prossimi secondi.
+TAG|PROCEDURA|Per ascoltare GRAVES: USB su 143,049 MHz (tono a circa 1 kHz), AGC lento o spento, banda audio di almeno 2,4 kHz; antenna verso l'hot spot consigliato della scheda TRATTA, a bassa elevazione; orologio del PC sincronizzato. I ping sono brevi righe vicino alla portante nel waterfall.
+H2|9.4 Raccolta dati
+P|Raccoglie gli spot meteor scatter da tre flussi telnet (DX cluster, RBN, DM4X con gli spot di PSKReporter) e dal flusso MQTT di PSKReporter, ognuno nella sua sotto-linguetta, e li filtra.
+P|Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.
+LI|Scrivi in alto il tuo nominativo per il login. Ogni flusso ha host, porta, comandi dopo il login, Riconnetti, Connetti all'avvio e una console.
+LI|Il filtro accetta gli spot nelle frequenze tipiche del meteor scatter (50190-50300, 70100-70400, 144290-144399 kHz) o con un modo MS (MSK144, FSK441, PSK2K, JTMS, JT6M, <MS>), e scarta quelli che dichiarano un'altra propagazione. Finestre e parole si possono modificare; ognuna ha il suo contatore.
+LI|Gli spot CW si scartano subito (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano, salvo quelli segnati <MS>. La casella si può spegnere.
+LI|Gli spot tra stazioni più vicine di 500 km (≥ 144 MHz: 650 km) si scartano subito, perché a quella distanza il collegamento è diretto o troposferico e non meteor scatter: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta. La distanza si cambia sotto la casella.
+LI|I locator mancanti vengono presi dall'archivio CALL3; gli spot accettati vanno in data/spot_ms, un file al giorno, e nella mappa del Traffico in diretta.
+LI|Archivio CALL3 con le regole di LIVETROPOVHF. «Aggiorna adesso» scarica il CALL3.TXT da MMMonVHF (almeno 100.000 righe valide, il precedente resta in data/call3.bak); con «Aggiorna da solo ogni 12 ore» lo fa all'avvio. Sopra il file valgono, in ordine: voci a mano (data/CALL3-MANUALE.TXT), correzioni dal cluster (il locatore a 6 caratteri che chi spotta dichiara di sé), file aggiunti (data/CALL3-AGGIUNTE), poi CALL3.TXT e i locatori a 6 caratteri imparati dal vivo (data/LOC6.TXT). Un locatore ricevuto di 4 caratteri, o che finisce con LL o MM, si sostituisce con quello a 6 caratteri del database; i portatili (con la barra) solo con la voce esatta.
+LI|Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.
+LI|Dopo G7VRD c'è lo strato JTDX (data/grid_data.bin, circa 365.000 nominativi): vale solo per i nominativi senza locatore a 6 caratteri in tutte le altre fonti, solo nello stesso quadrato di quello ricevuto, e non si scrive mai dentro data/call3.txt.
+H2|9.5 Verifica sugli spot
+P|Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.
+H1|10. Sciami in diretta e catalogo degli sciami
+H2|10.1 Sciami in diretta
+P|A sinistra il flusso e lo ZHR misurati dal Global Meteor Network per gli sciami attivi, con i conteggi del giorno delle telecamere GMN per sciame (un conteggio, non un flusso: dipende da quante stazioni vedono il cielo sereno); a destra le mappe dei radianti del radar CMOR, comprese quelle degli sciami diurni. I file si riscaricano solo se cambiati, al massimo ogni 30 minuti, oppure con Scarica adesso.
+H2|10.2 Sciami
+P|Il catalogo usato da tutti i calcoli: gli sciami del calendario IMO 2026 e 2027 più la Sorgente Antielio. Gli sciami attivi oggi sono evidenziati.
+LI|Sigla, nome, periodo di attività, longitudine solare del massimo, prossimo massimo (UTC) e sua fonte (IMO o calcolato), radiante, velocità, indice di popolazione r, ZHR, tipo (visuale o radio diurno).
+LI|k: esponente della traslazione di frequenza dall'indice di popolazione (GMN se disponibile, altrimenti IMO).
+LI|IAU MDC: soluzioni, Δ radiante, Δλ, Δv: confronto con il catalogo dell'IAU Meteor Data Center (soluzioni pubblicate e differenze del catalogo del programma dalla loro mediana).
+LI|Il catalogo IAU MDC è già dentro i pacchetti (data/cataloghi), così il confronto funziona dal primo avvio anche senza le fonti in diretta; con le fonti in diretta accese si riscarica in silenzio al massimo una volta al mese.
+LI|GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network.
+TAG|NOTA|Il catalogo è il file data/sciami.csv e i massimi IMO sono in data/massimi_imo.csv: si possono modificare con un editor di testo. Una riga sbagliata viene segnalata all'avvio e ignorata.
+H1|11. Mappa quadrati
+P|I quadrati Maidenhead lavorati (arancione) e confermati (verde, QSL o LoTW) letti dal file ADIF del tuo log, su una mappa d'Europa, con una sotto-linguetta per banda: 50, 70, 144, 222 e 432 MHz.
+LI|Carica file ADIF: legge un file .adi o .adif; un nuovo file sostituisce il precedente. Cancella memoria: cancella i quadrati caricati.
+LI|Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = i QSO di quel quadrato.
+TAG|NOTA|YA-MS non si collega a LoTW: esporta l'ADIF dal tuo programma di log o da LoTW e caricalo qui.
+H1|12. Documenti tecnici
+LI|Manuale d'uso: questo documento.
+LI|Fonti: tutte le fonti del programma, con i riferimenti.
+LI|Mappa dei radar europei: dove si trovano Collm, Sodankylä, GRAVES e CMOR rispetto alla tua stazione, con il cielo visto da ciascun radar.
+LI|Spiegazione del calcolo dell'efficienza: come si calcola l'efficienza, passo per passo, con le etichette FONTE, RILIEVO e SCELTA.
+LI|Crediti: autore, contatti, licenza (PolyForm Noncommercial 1.0.0) e le schede con chi ha reso possibile YA-MS: articoli, programmi, dati, servizi e librerie, con la loro licenza.
+P|I documenti seguono la lingua dell'interfaccia quando la traduzione esiste, altrimenti sono in italiano. "Esporta in Word (.docx)" ne salva una copia dove vuoi; "Apri in Word" lo apre con il programma predefinito. Il Manuale dei calcoli, con tutte le equazioni, è nella cartella doc (italiano) e doc/manuali (le altre lingue).
+H1|13. La cartella data e le impostazioni
+H2|13.1 I file principali
+LI|config.ini: tutte le impostazioni (testo, chiave=valore).
+LI|lingue/: le traduzioni dell'interfaccia; mappa/: la mappa d'Europa.
+LI|sciami.csv, massimi_imo.csv, ant_radiante.csv: il catalogo degli sciami e la posizione della Sorgente Antielio; regole_sperimentali.csv: le regole tra le bande.
+LI|flusso_collm.csv, quote_collm.csv: archivi del radar di Collm; radar/: ultime immagini, file RMOB e dati delle fonti in diretta; fonti_radar.csv: indirizzi delle fonti, abilitabili una per una.
+LI|cataloghi/: catalogo IAU MDC; radar/diretta/: dati GMN e CMOR.
+LI|call3.txt: archivio dei locator; spot_ms/: spot meteor scatter raccolti; adif_quadrati.csv: quadrati dall'ADIF.
+LI|radar/rmoj/: file mensili RMOJ del Giappone; radar/hro_ogaki_*.csv: conteggi di Ogaki degli ultimi 3 giorni; radar/gfs_*.json: profili GFS per la rifrazione (validi 3 ore).
+LI|efficienza_spiegazione.*, spiegazione/, manuale_uso.*, manuale_uso/: i documenti tecnici.
+LI|backup/: copie dei file sostituiti da un aggiornamento; aggiornamento/: pacchetto scaricato (cancellato al riavvio).
+H2|13.3 La linguetta Impostazioni
+P|La linguetta Impostazioni raccoglie il funzionamento generale del programma: Aspetto (carattere, tema e lingua), Aggiornamenti del programma (controllo su GitHub all'avvio e ogni 30 minuti, aggiornamenti automatici e silenziosi, Controlla adesso), Fonti in diretta (aggiornamento automatico ogni 5 minuti), RMOB (osservatore, scarico adesso e prelievo automatico) e Programma (righe dei comandi e cartella dei dati). I parametri del calcolo restano nelle righe dei comandi sopra le linguette.
+H2|13.2 Alcune chiavi di config.ini
+LI|controlla_aggiornamenti=0: non controllare le versioni nuove; aggiornamenti_salta: versione saltata.
+LI|lobo_diagramma, angolo_beta, lunghezza_scie, giudizio_classico: le caselle del calcolo.
+LI|raggio_iniziale (0 = doppio dell'ITU, 1 = ITU, 2 = escluso), durata_ping (0 = λ², 1 = osservata).
+LI|rmob_osservatore, rmob_automatico, rmob_url: RMOB.
+LI|rifrazione_gfs (0 = spenta, 1 = accesa), prev_fonte (collm, toyokawa, otsu), rmoj_osservatore: rifrazione e fonti del Giappone.
+LI|psk_rimando=0: spegne il rimando a PSKReporter delle decodifiche MS (MSK144, FSK441, PSK2K, JTMS) ricevute via UDP. È acceso di partenza e lavora da solo: se il tuo nominativo non compare da più di 20 minuti tra chi manda rapporti a PSKReporter (il programma digitale non sta inviando), YA-MS manda ogni 5 minuti le stazioni MS che decodifichi, con te come ricevitore; appena il programma digitale riprende a inviare, YA-MS si ferma. Una riga nella console UDP dice quando parte e quando si ferma. Se in WSJT-X.ini (o JTDX.ini) l'invio a PSKReporter è spento, YA-MS rimanda subito, senza aspettare i 20 minuti.
+TAG|ATTENZIONE|Modifica config.ini solo con il programma chiuso: alla chiusura YA-MS lo riscrive.
+H1|14. Procedure tipiche
+H2|14.1 Preparare uno sked su uno sciame
+TAG|PROCEDURA|1) Imposta le due stazioni e premi Calcola. 2) In Sciami controlla il prossimo massimo dello sciame. 3) Metti quella data in Data del calcolo. 4) In Calcolo dell'efficienza guarda la riga dello sciame e la riga Σ: scegli le ore con l'efficienza più alta. 5) Annota il lato (A o B) e gira l'antenna di 10-30° verso quel lato. 6) In Geometria e attenuazione controlla il margine del bilancio.
+H2|14.2 Seguire una sessione in diretta
+TAG|PROCEDURA|1) Premi Tempo reale. 2) In Calcolo previsionale segui l'Hot consigliato e le zone PREV, che si aggiornano ogni minuto. 3) In Flusso radar controlla che il radar di Collm stia contando meteore. 4) In Traffico in diretta guarda chi sta lavorando e dove cadono le loro scie.
+H2|14.3 Provare la stazione con GRAVES
+TAG|PROCEDURA|1) In Radar GRAVES controlla la scheda ZONA UTILE NEL FASCIO. 2) Punta l'antenna come dice la scheda TRATTA. 3) Ascolta in USB su 143,049 MHz nelle finestre del prossimo passaggio del fascio. 4) Confronta i ping con le eco attese e con gli osservatori RMOB.
+H2|14.4 Tarare la previsione con RMOB
+TAG|PROCEDURA|1) In Attuazione sperimentale previsioni carica un file RMOB mensile di un osservatore sulla tua banda. 2) Premi Ricava l'esponente dal file RMOB e accetta k se le ore in comune sono abbastanza. 3) Regola il fattore di stazione K sul valore suggerito.
+H1|15. Problemi frequenti
+LI|Tutte le efficienze valgono 0: leggi l'avviso NESSUNA ZONA COMUNE. Con "diagramma d'antenna" spento abbassa l'elevazione del lobo; altrimenti la tratta è oltre l'orizzonte alla quota delle scie.
+LI|I valori sono molto più bassi di quelli di DH9GCD o di una versione vecchia: controlla la casella dell'angolo β (capitolo 7.2).
+LI|"Locator della stazione non valido": scrivi un locator di 4, 6 o 8 caratteri (per esempio JN70CN o JN70CN83).
+LI|Hot A e Hot B sono grigi: con l'antenna verso il corrispondente sono già dentro il lobo; non serve girare l'antenna.
+LI|Manca la mappa d'Europa: serve la connessione al primo avvio; il programma riprova da solo.
+LI|Il testo è troppo piccolo o i grafici non hanno spazio: usa Carattere e il pulsante Comandi.
+LI|Il passaggio del fascio di GRAVES sembra spostato: sincronizza l'orologio del PC con un server NTP; la sequenza del fascio a volte viene spostata dalla stazione di comando.
+LI|Linux, testo cinese o giapponese a quadratini: installa i font Noto CJK.
+H1|16. Contatti
+P|YA-MS è un programma gratuito per i radioamatori, a cura di Costantino IC8TEM (Capri). Segnalazioni, proposte e dati di confronto sono benvenuti: indica il sistema operativo, la versione di YA-MS e che cosa hai fatto. Codice e release: github.com/ic8tem/YA-MS. Contatti: ccerrotta@gmail.com, ic8tem@gmail.com, www.qrz.com/db/ic8tem. Chi vuole sostenere il lavoro può farlo su ko-fi.com/ic8tem.

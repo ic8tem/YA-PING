@@ -1,0 +1,1002 @@
+﻿# YA-MS - Japanese (ja) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+# Lines starting with # are comments. Missing entries are shown in Italian.
+(confermato)	(確認済)
+(destra)  B →	(右)  B →
+(lettura Collm: {0})	(Collm 読取: {0})
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	1ステップ 0.8 秒 · サイクル 4.8 秒 (PE1ITR 2021)
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	1ステップ 3.2 秒 · サイクル 19.2 秒 (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- Collm レーダー実測の最頻値
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  ビーム 水平 {2:F0}° / 垂直 {3:F0}°{4}
+A.R.	赤経
+ADESSO	現在
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} QSOグリッド)
+ALTRI RIFERIMENTI DELL'ARTICOLO	記事のその他の参考文献
+ATTENZIONE: {0}	注意: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	注意: {0} と {1} はアンテナのビーム内 ({3}° を中心に -3 dB で {2}°) にあり、この方向で既にカバーされています。地図上に灰色で表示。
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	注意: {0} はアンテナのビーム内 ({2}° を中心に -3 dB で {1}°) にあり、この方向で既にカバーされています。地図上に灰色で表示。
+Adesso	現在
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	全データソースを5分ごとに自動更新
+Andromedidi	アンドロメダ座流星群
+Antenna	アンテナ
+Antenna Yagi: boom m	八木アンテナ: ブーム長 m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	八木アンテナ: ブーム長 {0:F2} m = {2:F0} MHz で {1:F2} lambda -> 利得 {3:F1} dBi (VE7BQH 曲線),\n  -3 dB ビーム幅 水平 {4:F0}° / 垂直 {5:F0}° (Kraus 式を W4RNL の NEC シミュレーションで補正)
+Antenna az: -	アンテナ方位: -
+Antenna az: {0}° (verso il DX)	アンテナ方位: {0}° (DX 方向)
+Apri in Word	Word で開く
+Arietidi di maggio Sud diurne	5月おひつじ座南昼間流星群
+Arietidi diurne	おひつじ座昼間流星群
+Assi del flusso non trovati nella posizione attesa.	フラックスグラフの軸が想定位置に見つかりません。
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	損失 {0:F1} dB -> アンテナ受信信号 {1:F1} dBm、最小受信可能 {2:F0} dBm、マージン {3:+0.0;-0.0} dB
+Attività	活動期間
+Attuazione sperimentale previsioni	実験的予報
+Aurigidi	ぎょしゃ座流星群
+Azimut	方位角
+BILANCIO A {0:F0} MHz (punto medio)	{0:F0} MHz の回線計算 (中間点)
+Banda MHz	バンド MHz
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki「Graves」– アレイ、セクター、ビームのタイミング
+Bootidi di giugno	6月うしかい座流星群
+CALCOLO E TEORIA DELL'EFFICIENZA	効率の計算と理論
+COME ASCOLTARE I PING DI GRAVES	GRAVES のピングの聞き方
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	インターネット接続なし: 外部データ未更新 (5分後に再試行)
+Calcola	計算
+Calcolo dell'efficienza	効率の計算
+Calcolo non riuscito: {0}	計算失敗: {0}
+Camelopardalidi di ottobre	10月きりん座流星群
+Cancella memoria	メモリ消去
+Cancellare tutti i quadrati caricati dal file ADIF?	ADIF ファイルから読み込んだ全グリッドを消去しますか?
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	章: はじめに、E 層、幾何、放射点、反射、効率、結果の読み方、周波数、限界、出典
+Carattere	フォント
+Carica file ADIF...	ADIF ファイルを読込...
+Carica file RMOB dal disco...	RMOB ファイルをディスクから読込...
+Catalogo sciami	流星群カタログ
+Che cosa fare	やること
+Collm stessa ora	Collm 同時刻
+Collm {0} MHz (validi)	Collm {0} MHz (有効)
+Comae Berenicidi	かみのけ座流星群
+Comandi	操作
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	OH5IY の平均損失 (144 MHz で 200 dB、λ³ でスケーリング: {1:F0} MHz で {0:F1} dB) ではマージンは {2:+0.0;-0.0} dB
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	インターネット接続がありません。\n\nレーダーと RMOB のデータを更新できません: 最後に保存したデータを使用し、5分ごとに自動で再試行します。
+Connessione ripristinata.	接続が回復しました。
+Conteggio	カウント
+Controllo le fonti di dati esterne...	外部データソースを確認中...
+Corrispondente	相手局
+Corrispondente  {0}   quota {1:F0} m	相手局          {0}   標高 {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026)。
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (アンダーデンス流星痕の式)
+DATI DEGLI SCIAMI	流星群データ
+DATI RADAR IN DIRETTA	ライブ レーダーデータ
+DENTRO il lobo	ビーム内
+Decl.	赤緯
+Densita' scia q = 10^	流星痕密度 q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	今後 {0:F0} 秒の詳細: 有効ゾーンはどのビームステップにも入っていません
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	今後 {0:F0} 秒の詳細: セクター {1} のステップ (各 {2:F1} 秒) と有効ゾーンを照射するステップ
+Direzioni Hot A / Hot B	Hot A / Hot B の方向
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	距離            {0:F0} km   方位角 {1:F1}°   (相手局から {2:F1}°)
+Documento Word	Word 文書
+Documento esportato: {0}	文書を出力しました: {0}
+Draconidi di ottobre	10月りゅう座流星群
+E	東
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	GRAVES → 自局パスの現在の効率
+Effic. %	効率 %
+Efficienza - spiegazione	効率 - 解説
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	{1} の {0} の時間別効率 (UTC、各時 30 分の値)
+Efficienza tratta GRAVES → te	GRAVES → 自局パスの効率
+Elev.	仰角
+Elevazione d'antenna in funzione della distanza dallo scatter point	散乱点までの距離とアンテナ仰角
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	中間点へのアンテナ仰角: {0:F1}°   (記事の式、図 7)
+Elevazione lobo °	ビーム仰角 °
+Errore all'avvio: {0}	起動時エラー: {0}
+Esponente	指数
+Esponente dal confronto RMOB	RMOB 比較による指数
+Esponente non calcolabile con questi dati.	このデータでは指数を計算できません。
+Esponente λ (SM6FHZ)	λ 指数 (SM6FHZ)
+Esponente λ^k	λ^k の指数
+Esporta	出力
+Esporta il documento in Word	文書を Word に出力
+Esporta in Word (.docx)...	Word (.docx) に出力...
+FONTE PRINCIPALE	主な出典
+FONTI	出典
+Fattore di stazione K	局係数 K
+File ADIF	ADIF ファイル
+File ADIF del log	ログの ADIF ファイル
+File RMOB	RMOB ファイル
+File RMOB (conteggi orari del mese)	RMOB ファイル (月間の時間別カウント)
+File mancante: {0}	ファイルがありません: {0}
+Finestra utile	使用可能ウィンドウ
+Flusso radar	レーダーフラックス
+Flusso radar: nessun dato. Premi "Scarica adesso".	レーダーフラックス: データなし。「今すぐ取得」を押してください。
+Fonte del massimo	極大の出典
+Fonti	出典
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	グラフの形式が変更されました ({0}x{1}): 読み取れません。
+Formato file mensile, {0}/{1}.	月間ファイル形式、{0}/{1}。
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	会報の表形式 ({0}/{1}): 複数の観測者を含むファイルは続けて読み込まれます。観測者 1 人のファイルを使ってください。
+Frequenza di arrivo MHz	換算先周波数 MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk, WSJT-X マニュアル, WB2FKO (ピング), IU6GIR (143.050 MHz の活動), IARU Region 1 VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	パスの幾何 (WGS84 楕円体)
+GRAVES in linea diretta: az {0:F0}°	GRAVES 直接方向: 方位 {0:F0}°
+Geminidi	ふたご座流星群
+Geometria e attenuazione	幾何と損失
+Giorno per la tabella 24 h (UTC)	24 時間表の日付 (UTC)
+Giudizio	評価
+Guadagno antenna dBi (tx = rx)	アンテナ利得 dBi (送信 = 受信)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (古典的ホットスポット、アンテナ方向決め用)
+Hot A	Hot A
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: 方位 {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: 方位 {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	推奨 Hot
+Hot fuori lobo	ビーム外の Hot
+Hot nel lobo	ビーム内の Hot
+Hot spot dal punto medio km	中間点からのホットスポット km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	ピングはキャリア付近の短い線; 長い (オーバーデンス) 流星痕は幅が広くドップラーが見える
+IL CIELO VISTO DA GRAVES	GRAVES から見た空
+IMO {0} (giorno)	IMO {0} (日)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	相手局を GRAVES (JN27SI、標高 200 m) にしてメインパスを再計算します
+Il file scelto non e' un file locale.	選択したファイルはローカルファイルではありません。
+Il mio locator	自局ロケーター
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (流星群効率の概念)、www.kolumbus.fi/oh5iy (旧サイト)
+Impossibile leggere {0}: {1}	{0} を読み込めません: {1}
+Indice sciami tratta	パスの流星群指数
+Indice tratta (ZHR×eff.)	パス指数 (ZHR×効率)
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, 2025年5月 (lambda^3 / lambda^2 則、中間点、最良方向)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (最良方向を示す極座標グラフ)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (表 5, 6, 7)
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: 利得とビーム幅、G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW"、DARC 講演、2018年1月: DH9GCD の最良方向の式\n    (Sin(El) x Cos(El) x Sin(P-Az))、DJ5HG の円錐散乱と HOT-A / HOT-B の選択、\n    有効な放射点仰角 20-70 度、最良距離 1300-1500 km、KB0VUK の散在流星
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: VK3AUU、WA2PHW、DJ9BV 各型の利得推定
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (オーロラ、FAI、メテオスキャッター) と "QTFGUI Help" マニュアル 2007: 円錐散乱則、\n    しぶんぎ座流星群でのハンブルク - バルセロナの試験例 (モデルの検証に使用)
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (2 つの経験則の検証);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design と 70-CM Yagi Stacks Part 2 (David Tanner の VK3AUU 八木):\n    利得曲線の検証と水平ビーム幅の補正 (0.93 x Kraus) に用いた NEC シミュレーション
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	共通領域の限界 (各局の地平線が E 層と交わる曲線の交点、記事より)
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	高度グラフの目盛が変更されました: 高度の統計 (最頻値・平均・中央値) は有効ですが、絶対数は無効です。
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	ビームのシーケンスは PC の時計から計算します: NTP サーバーで同期してください (誤差は最大でも 0.数秒)。
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	シーケンスは UTC 時刻に連動しています (PE1ITR): 2021 年以降は各ステップ 0.8 秒、セクターのサイクル 4.8 秒; 2007 年は 3.2 秒と 19.2 秒でした。指令局はときどきシーケンスを数ステップずらします: 詳細は予測であり、受信して確認してください。流星痕はその持続中にビームが照射したときだけ聞こえます: 確率 ≈ min(1, (ステップ + 流星痕) / サイクル) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (143 MHz のアンダーデンス流星痕の典型的な持続時間 ≈ {1:F1} 秒)。
+Lato	側
+Lato A = a sinistra della tratta, B = a destra	A 側 = パスの左、B = 右
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	パーセントの横の文字は、反射の大部分がパスのどちら側から来るかを示します。A = 自局から相手局を見て左 (Hot A 領域)、B = 右 (Hot B 領域)。アンテナをその側へ 10-30° 振ると有利です (サイドスキャッター)。文字なし = 効率 1 % 未満。Σ 行: パス指数 = 活動中の全流星群の ZHR x 効率の合計。水色の行: DH9GCD の式 (DF5HC 2018) との比較。↑ = 自局から見た放射点仰角が 70° 超 (高すぎ)。
+Legenda	凡例
+Leonidi	しし座流星群
+Leonis Minoridi	こじし座流星群
+Limite A	限界 A
+Limite B	限界 B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	共通領域の限界: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	9月やまねこ座流星群
+Lingua dell'interfaccia	表示言語
+Liridi	こと座流星群
+Locator del corrispondente non valido	相手局のロケーターが無効です
+Locator della stazione non valido	自局のロケーターが無効です
+Mappa d'Europa	ヨーロッパ地図
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	ヨーロッパ地図は利用不可 (初回起動時にネット接続が必要)。
+Mappa quadrati	グリッド地図
+Mappa:	地図:
+Mappa: bordo = {0} km dalla stazione. {1}	地図: 端 = 自局から {0} km。{1}
+Mese non indicato: uso il mese corrente.	月の指定なし: 今月を使用します。
+Meteore/ora - ieri {0} e oggi {1} (UTC)	流星数/時 - 昨日 {0}、今日 {1} (UTC)
+Metti GRAVES come DX	GRAVES を相手局にする
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	流星群に対する最良の方向は到来方向に\n直交 (放射点方位角 ±90°、許容 ±40-50°、\nSM6FHZ)。平面図: 黄線 = 流星群の\n移動、橙の点 = アンテナ方向、楕円\nPREV = 現在最も可能性の高い流星痕。\n放射点をクリック: UTC 時刻付きの経路
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	Collm で実測し {0} MHz に換算 - 昨日 {1}、今日 {2} (UTC)
+Monocerotidi di dicembre	12月いっかくじゅう座流星群
+N	北
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}。反射継続時間 x ({1:F1}/{0:F0})^2 = x {5:F4}: {1:F1} MHz で 1 s のエコーは {0:F0} MHz では約 {6:F0} ms (IARU の {0:F0} MHz 最大ピング: {7:F0} ms)。\nSM6FHZ の経験則 (VUSHF 2025)。係数 K は受信局 (電力、アンテナ) の違いを表し、同じバンドの RMOB 観測者と比較して求めます。
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - 海岸線と国境 1:5000万、パブリックドメイン、www.naturalearthdata.com (ヨーロッパ地図)
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	推奨 Hot なし: 現在活動中の流星群がほとんどありません
+Nessuna fonte Collm in fonti_radar.csv	fonti_radar.csv に Collm のソースがありません
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	予想される流星痕なし: 活動中の流星群が地平線下か、このパスでの効率がゼロです。
+Nessuna zona comune dello strato E ({0})	E 層の共通領域なし ({0})
+No	いいえ
+No: fuori dai settori	いいえ: セクターの外
+No: sopra il fascio (circa 25°)	いいえ: ビームより上 (約 25°)
+No: sotto l'orizzonte di GRAVES	いいえ: GRAVES の地平線下
+Non ho riconosciuto il formato del file.	ファイル形式を認識できません。
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	フラックスの縦軸目盛を読み取れません (上端ラベル: {0}): 値は要確認。
+Non riesco ad aprire il documento: {0}	文書を開けません: {0}
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	注: レーダーデータの権利は各機関に属します。プログラムを配布する前に、自動取得の許可を得る必要があります。
+Nuovo locator del corrispondente dalla mappa: {0}	地図から相手局の新ロケーター: {0}
+Nuovo locator della stazione dalla mappa: {0}	地図から自局の新ロケーター: {0}
+O	西
+ORA MIGLIORE DEL GIORNO	本日の最良時間帯
+Ora	現在時刻
+Ora UTC	UTC 時刻
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	共通の時間数: {0}。RMOB/Collm 比の中央値 = {1:F4}。\n経験的指数 (K = 1 として): k = {2:F2}  (SM6FHZ 則: 3)。\n\nこの指数を適用しますか? (代わりに k = 3 のまま係数 K = {3:F2} に設定することもできます。)
+Orionidi	オリオン座流星群
+Orionidi di novembre	11月オリオン座流星群
+Osservatore RMOB	RMOB 観測者
+PREVISIONE SPERIMENTALE	実験的予報
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	ゾーン上の次のビーム通過
+Passo	ステップ
+Pegasidi di luglio	7月ペガスス座流星群
+Perseidi	ペルセウス座流星群
+Phoenicidi	ほうおう座流星群
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	平面図: 黄線 = 選択した (または最も有利な) 流星群の移動、楕円 PREV = 現在最も可能性の高い流星痕の位置。右は天球図 ({0} の出/入、UTC): 黄 = 効率 >= 50 % かつ ZHR >= 2、橙 >= 20 %、灰 = ほぼ不活発。
+Piscidi di aprile diurne	4月うお座昼間流星群
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	ビーム仰角 {0:F1}° での流星痕高度までの到達距離: {1:F0} km
+Potenza W	送信電力 W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	送信電力 {0:F0} W = {1:F1} dBm、EIRP = {2:F1} dBm (利得は dBi)
+Previsione /ora	予報 /時
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	{1} の今後 24 時間の {0} MHz 実験的予報
+Previsione {0} /ora	予報 {0} /時
+Previsione {0} MHz (rifl./ora)	予報 {0} MHz (反射/時)
+Pronto	準備完了
+Prossimo massimo (UTC)	次の極大 (UTC)
+Punt. migliore	最良方向
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	アンテナ方向 {0:F0}°: Hot A {1}, Hot B {2}
+Punto di riflessione	反射点
+Punto medio     {0}  ({1:F2}N {2:F2}E)	中間点          {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	中間点 (前方散乱)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	中間点 {0}、{1:F1} km での仰角: {2:F1}°
+Puppidi-Velidi	とも座・ほ座流星群
+Quadrantidi	しぶんぎ座流星群
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	4 つのフェーズドアレイが南の空を方位角 90° から 270° まで、45° の 4 セクター (D, C, B, A) でカバーします; 各セクターは 7.5° の 6 ステップに分かれ、4 セクターすべてで同時に、1 つずつ順に照射されます (ステップは方位角の低い側から 1〜6 と番号付け)。ビームの仰角方向の幅は約 25°: 流星痕の高度では 2 つの破線の円の間の色付きリングをカバーします。オレンジ/ピンクの点 = GRAVES → 自局パスの PREV ゾーン、緑の線 = 自局の方向、赤の線 = 自局から推奨ホットスポットへ (PE1ITR)。
+Quota scie      {0:F1} km (strato E){1}	流星痕高度      {0:F1} km (E 層){1}
+Quota scie km	流星痕高度 km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	流星痕高度 (Collm): 最頻値 {0:F1} km、平均 {1:F1}、中央値 {2:F1}、標準偏差 {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	GRAVES レーダー (Radar GRAVES タブ)
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	放射点が高すぎ ({0}° 超): {1}。流星痕がほぼ垂直に落ち、パス方向への反射が少なくなります (DF5HC, DH9GCD)。
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	バンド間の経験則 (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	時系列の再構成 · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	RMOB は GRAVES を流星の毎時カウントに使います: 自局のピングを 143.050 MHz の観測者と比較してください
+RMOB {0} (scala a destra)	RMOB {0} (右目盛)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: {2} UTC に {1} 時間分を読込
+RMOB – osservatori su 143,050 MHz	RMOB – 143.050 MHz の観測者
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; 月報 rmob.org/rmobtext (GRAVES 143.050 MHz の観測者: ヴェネツィア・プラネタリウム、ファエンツァ、ロヴェレート ほか)
+Radar GRAVES	GRAVES レーダー
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	Collm 流星レーダー、ライプツィヒ大学 (LIM) および IAP キュールングスボルン - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	放射点:
+Ricava l'esponente dal file RMOB	RMOB ファイルから指数を算出
+Ricevitore	受信機
+Riga {0} ignorata (colonne insufficienti)	{0} 行目を無視 (列が不足)
+Riga {0}: {1}	{0} 行目: {1}
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	144 MHz 比: 数/強度 x {0:F3} ({1:+0.0;-0.0} dB)、継続時間 x {2:F2}。IARU の {3:F0} MHz 最大ピング: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR「The 143.050 MHz Graves Radar, a VHF Beacon」(DUBUS 4/2007) および「Graves Radar Update April 2021」– pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	ホイール = ズーム、ドラッグ = 移動、グリッド上にマウス = QSO
+S	南
+SCIAME PIÙ FAVOREVOLE	最も有利な流星群
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	断面 - 相手局方向 (方位 {0}°) のアンテナから見た最も可能性の高い流星痕
+Scarica RMOB adesso	RMOB を今すぐ取得
+Scarica adesso	今すぐ取得
+Sciame	流星群
+Sciame più favorevole	最も有利な流星群
+Sciami	流星群
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	RMOB 観測者名をファイル名のとおりに入力してください (例: NOME_112026rmob.TXT -> NOME)。
+Segnale minimo dBm	最小信号 dBm
+Sequenza del fascio	ビームのシーケンス
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	同じ時間帯の Collm データと RMOB ファイルの両方が必要です。
+Sextantidi diurne	ろくぶんぎ座昼間流星群
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (最適な仰角とオフセット)
+Sigla	略号
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	両局から見える空の最も遠い端であり、アンテナを向ける点ではありません。
+Sorge	出
+Sorgente Antielio	反太陽源
+Stazione        {0}   quota {1:F0} m	自局            {0}   標高 {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	実験的推定 (SM6FHZ 則): {0:F0} MHz の流星数/時 = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; ピング継続時間 x {4:F3}。IARU の {0:F0} MHz 最大ピング: {5:F0} ms。目安値です。バンドでの実際の経験と比較してください。{6}
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	Swan Meteor Skyview (DL1DBC) - swan.ms (天球図のグラフィックの参考)
+Sì	はい
+Sì · settore {0}	はい · セクター {0}
+TRATTA	パス
+Tauridi Nord	おうし座北流星群
+Tauridi Sud	おうし座南流星群
+Tempo reale	リアルタイム
+Tipo	種類
+Tramonta	入
+Traslato	換算値
+Traslato {0}	換算 {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	パス計算完了: {0:F0} km、反射点 {1} 個を {2:F1} s でサンプリング。{3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	パスが流星痕高度での到達距離の 2 倍を超えています: 両局に共通する E 層領域がありません。
+Tratta troppo corta	パスが短すぎます
+Tratta {0}: {1:F0} km, az. {2:F0}°	パス {0}: {1:F0} km、方位 {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	Collm と RMOB ファイルの共通時間が少なすぎます ({0})。
+Tutti i file	すべてのファイル
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	USB 143.049 MHz (約 1 kHz のトーン) または 143.050 MHz、AGC はスローまたはオフ、音声帯域幅 2.4 kHz 以上
+Ursidi	こぐま座流星群
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	GRAVES → 自局パスの推奨ホットスポットへ (パスのカード)、低い仰角で
+Vista dall'alto (E a destra)	上空から見た図 (東が右)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia「GRAVES (system)」– Broye-lès-Pesmes の送信所 (北緯 47.348° 東経 5.515°)
+YA-MS - nessuna connessione	YA-MS - 接続なし
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	IC8TEM の YAEC – GRAVES レーダー タブ (このタブの元になったデザイン)
+ZHR ora	現在の ZHR
+ZONA UTILE NEL FASCIO DI GRAVES	GRAVES のビーム内の有効ゾーン
+a cura di Costantino IC8TEM	作成 Costantino IC8TEM
+adesso {0}	現在 {0}
+adesso · ancora {0:F1} s	現在 · 残り {0:F1} 秒
+alfa-Capricornidi	やぎ座α流星群
+alfa-Centauridi	ケンタウルス座α流星群
+alfa-Monocerotidi	いっかくじゅう座α流星群
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: 行を無視: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	アンテナを {0} へ: 方位 {1:F0}° · 仰角 {2:F1}°\nGRAVES 直接方向: 方位 {3:F0}°
+azimut rispetto al corrispondente	相手局方向に対する方位角
+beta-Tauridi diurne	おうし座β昼間流星群
+buono	良好
+calcolato da λ	λ から計算
+calcolo della tratta GRAVES → te in corso...	GRAVES → 自局パスを計算中...
+circumpolare	周極
+clic destro =	右クリック =
+clic sinistro =	左クリック =
+confermato (QSL o LoTW)	確認済 (QSL または LoTW)
+copia locale del {0} UTC	{0} UTC のローカルコピー
+corrispondente	相手局
+dal radar	レーダーより
+delta-Aquaridi Sud	みずがめ座δ南流星群
+eco	エコー
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	予想エコー ≈ {0:F0}/時 (実験的: 予測 × ビーム {1:F0} %)
+eco possibile (+{0:F1} s di scia)	エコー受信可能 (流星痕 +{0:F1} 秒)
+effic. %	効率 %
+effic. < 20%	効率 < 20%
+effic. >= 20%	効率 >= 20%
+effic. >= 50%	効率 >= 50%
+efficienza %	効率 %
+efficienza {0}% alle {1}:30, lato {2}	{1}:30 に効率 {0}%、{2} 側
+elettroni/m	電子/m
+epsilon-Geminidi	ふたご座ε流星群
+epsilon-Perseidi di settembre	9月ペルセウス座ε流星群
+errore {0}	エラー {0}
+errore: {0}	エラー: {0}
+eta-Aquaridi	みずがめ座η流星群
+eta-Eridanidi	エリダヌス座η流星群
+eta-Liridi	こと座η流星群
+fuori dal lobo	ビーム外
+gamma-Draconidi di luglio	7月りゅう座γ流星群
+gamma-Ursae Minoridi	こぐま座γ流星群
+gradi	度
+il giorno scelto non è oggi	選択した日は今日ではありません
+indice	指数
+indice sciami tratta (scala a destra)	パスの流星群指数 (右目盛)
+indice tratta	パス指数
+invariato	変化なし
+invariato (controllato alle {0} UTC)	変化なし ({0} UTC に確認)
+kappa-Cygnidi	はくちょう座κ流星群
+kappa-Leonidi diurne	しし座κ昼間流星群
+la mia stazione	自局
+lato prevalente {0} ({1:F0}%)	優勢な側 {0} ({1:F0}%)
+lavorato	交信済
+lim. A	限界 A
+lim. B	限界 B
+limiti zona comune	共通領域の限界
+lobo antenna	アンテナビーム
+lobo {0}°	ビーム {0}°
+mai scaricato	未取得
+mappa: bordo = {0} km dalla stazione	地図: 端 = 自局から {0} km
+max Σ {0:F1} alle {1:00}:30	最大 Σ {0:F1} ({1:00}:30)
+medio	普通
+meteore	流星
+meteore per km di quota	高度 1 km あたりの流星数
+meteore/ora radar	レーダー流星数/時
+meteore/ora stimate	推定流星数/時
+miglior punt.	最良方向
+mobile	移動
+nessun ADIF caricato	ADIF 未読込
+nessun file RMOB caricato	RMOB ファイル未読込
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	有効ゾーンを照射するビームステップなし\n流星痕を捉える確率 ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	ネットワーク接続なし
+nessuno sciame utile adesso: hot spot più adatto al fascio	現在有効な流星群なし: ビームに最も適したホットスポット
+nessuno sciame utile in questo giorno	この日は有効な流星群なし
+nessuno sciame utile in questo momento	現時点で有効な流星群なし
+nuovo dato	新データ
+nuovo dato alle {0} UTC	{0} UTC に新データ
+omega-Cetidi Nord diurne	くじら座ω北昼間流星群
+omega-Cetidi Sud diurne	くじら座ω南昼間流星群
+orizzonte del fascio	ビームの地平線
+orologio del PC sincronizzato	PC の時計は同期済み
+passi	ステップ
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	ステップ {0}{1} {2:F1} 秒ごと · {3} ...\n流星痕を捉える確率 ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	放射点経路
+pi-Puppidi	とも座π流星群
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	5 分ごとに自動取得 (RMOB の許可がある場合のみ有効にすること)
+previsione {0} MHz /ora	予報 {0} MHz /時
+puntamento migliore {0}° / {1}°	最良方向 {0}° / {1}°
+quasi inattivo	ほぼ不活発
+quota m	標高 m
+radio, diurno	電波・昼間
+rete assente: {0}	ネット接続なし: {0}
+riflessioni/ora	反射/時
+riflessioni/ora a {0} MHz	{0} MHz の反射/時
+scala letta dal grafico: 0-{0} meteore/ora	グラフから読んだ目盛: 0-{0} 流星/時
+scala non letta	目盛未読取
+scala tarata 0-1200 meteore/ora	校正済み目盛 0-1200 流星/時
+scarso	不良
+scartati	除外
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	最良の流星群 {0} {1}: ZHR {2:F0} × 効率 {3:F0} %
+scorrimento sciame	流星群の移動
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	線分 = 放射点方向を向いた流星痕 (高度 ±10 km)、太いほど可能性大
+sempre sotto	常に地平線下
+sigma-Hydridi	うみへび座σ流星群
+stima a {0} MHz (scala a destra)	{0} MHz 推定 (右目盛)
+tra {0:F1} s	{0:F1} 秒後
+traslato a {0} MHz (scala a destra)	{0} MHz に換算 (右目盛)
+tratta / DX	パス / DX
+tratta GRAVES → te non calcolata	GRAVES → 自局パスは未計算
+tu {0}	自局 {0}
+var.	変動
+varie (tab. 6 IMO)	各種 (IMO 表 6)
+visuale	眼視
+zeta-Perseidi diurne	ペルセウス座ζ昼間流星群
+zona PREV	PREV 領域
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} 時間
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nパス指数 {1:F1}\n優勢側 {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - 指数 {2:F1}\n優勢側 {3}\n{4}
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz、予想反射数/時\n現在 {1:F0} - 1 h 後 {2} - 2 h 後 {3}\n実験的 (Collm、SM6FHZ 則)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (放射点から、方位 {1}°)
+{0} (in rosso sulla mappa)	{0} (地図上で赤)
+{0} (~{1} calc.)	{0} (計算 ~{1})
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	{0} QSO 読込、50-432 MHz の QSO グリッド {1}、除外 QSO {2} (他バンドまたはグリッドなし)。
+{0} UTC (tempo reale)	{0} UTC (リアルタイム)
+{0} consigliato ora: az. {1}°	現在の推奨 {0}: 方位 {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	現在の推奨 {0}: 方位 {1}° (予想反射の {2}%)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	GRAVES から見た {0}: 方位 {1:F1}° · 仰角 {2:F1}° (ステップ {3}/6)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	GRAVES から見た {0}: 方位 {1:F1}° · 仰角 {2:F1}° (セクターは 90°〜270°、ビームは約 25° まで)
+{0} h	{0} 時間
+{0} · zona	{0} · ゾーン
+{0}: non lavorato	{0}: 未交信
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  自局から方位 {2:F0}° (偏差 {3:+0;-0}°)、相手局から {4:F0}°、距離 {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  自局から方位 {2:F1}° (直接方向から {3:+0.0;-0.0}°)、相手局から {4:F0}°、距離 {5:F0} km、仰角 {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: {1} 時間分を読込。
+{0}: {1} quadrati lavorati, {2} confermati	{0}: 交信済グリッド {1}、確認済 {2}
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143.050 MHz CW · JN27SI (Broye-lès-Pesmes、北緯 47.348° 東経 5.515°)
+Σ ZHR x effic.	Σ ZHR x 効率
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (左)
+# schemi di colori (nomi dei pastelli come in YAEC)
+Chiaro	ライト
+Notte	夜間
+Nero	ブラック
+Pastello azzurro	パステル水色
+Pastello arancione	パステルオレンジ
+Pastello acquamarina	パステルアクアマリン
+Pastello verde	パステルグリーン
+Pastello rosa	パステルピンク
+Pastello lilla	パステルライラック
+Pastello indaco	パステルインディゴ
+Pastello marrone	パステルブラウン
+Scia meteorica	流星痕
+Tema	テーマ
+locale	現地
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {3} UTC ({4} 現地時刻) に {2:F0} %
+a SINISTRA guardando verso il corrispondente	相手局方向を見て左側
+a DESTRA guardando verso il corrispondente	相手局方向を見て右側
+{0:F0} % delle riflessioni arriva da questo lato	反射の {0:F0} % がこちら側から届きます
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	{0:F0}° に向ける (相手局から {1:+0;-0}°)、仰角 {2:F1}°、ホットスポットまで {3:F0} km
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	左: Global Meteor Network (カメラ網、1日1回更新、赤線 = 最終更新) による活動中の流星群の実測フラックスと ZHR。右: CMOR レーダー (カナダ、北緯 43°) がほぼリアルタイムで検出した輻射点 (昼間の流星群を含む)。下は同じ輻射点を速度で色分けしたもの。
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: 輻射点マップ
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN と CMOR ({0} UTC): エラー {1} 件 ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN と CMOR を {0} UTC に確認しました (新しいファイル {1} 件)。GMN データ: CC BY 4.0。
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: 流星群の実測フラックスと ZHR。データ CC BY 4.0; Vida et al. 2021, MNRAS 506(4)、Vida et al. 2022, MNRAS 515(2)
+Nessun dato GMN: premi "Scarica adesso".	GMN のデータがありません: 「今すぐ取得」を押してください。
+Riepilogo dell'anno (ZHR misurati, GMN)	年間のまとめ (実測 ZHR、GMN)
+Sciami in diretta	流星群ライブ
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	ライブデータの提供元の位置。破線の円 = レーダーが見る空の範囲 (局の周囲約 300 km、流星痕は高度 90 km): あなたの経路の上空を見ているレーダーはなく、データは流星群の活発さを示します。点線 = あなたの局からの距離。
+Europa	ヨーロッパ
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Mondo	世界
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	地図上の一点ではなく、すべての大陸の多くの国に設置されたカメラ (主にアマチュア) の世界的なネットワークです。
+SGO, Finlandia	SGO、フィンランド
+Tavistock, Ontario (Canada)	タビストック、オンタリオ州 (カナダ)
+Univ. Lipsia / IAP Kühlungsborn	ライプツィヒ大学 / IAP キュールングスボルン
+aggiornamento una volta al giorno	1日1回更新
+dati CC BY 4.0 (Vida et al. 2021, 2022)	データ CC BY 4.0 (Vida et al. 2021, 2022)
+la tua stazione	あなたの局
+linguetta "{0}"	タブ「{0}」
+misura il flusso e lo ZHR di ogni sciame attivo	活動中の各流星群のフラックスと ZHR を測定
+osservatori RMOB che ascoltano GRAVES	GRAVES を受信している RMOB 観測者
+radar SKiYMET 36,2 MHz	SKiYMET レーダー 36.2 MHz
+radar meteorico 17-38 MHz, orbite	流星レーダー 17-38 MHz、軌道
+radar meteorico 36,9 MHz	流星レーダー 36.9 MHz
+trasmettitore 143,050 MHz	送信機 143.050 MHz
+{0} km dalla tua stazione	あなたの局から {0} km
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	「{0}」で採用: {1} (スポッター {2})、{3} MHz
+Aggiungi	追加
+Apri la cartella degli spot	スポットフォルダーを開く
+Bande (MHz)	バンド (MHz)
+CALL3: caricamento...	CALL3: 読み込み中...
+CALL3: nessun archivio (data/call3.txt)	CALL3: アーカイブなし (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} コールサイン
+Chiuso	閉じました
+Cluster con PSKReporter	PSKReporter 対応クラスター
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	PSKReporter のスポットを配信する DM4X のクラスター (dm4x.ddns.net、ポート 8500): WSJT-X と MSHV の MSK144 デコードがここに届きます。代わりに HamAlert (hamalert.org 7300、トリガー付きのアカウントが必要) も使えます。
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	ユーザーが選ぶクラスター。ON0DXK では VHF バンドがフィルターされています: set/filter dxbm/pass 6 (次に 4、2...) で有効にします。別の例: hamqth.com 7300。
+Commento	コメント
+Connetti	接続
+Connetti all'avvio	起動時に接続
+Contatori	カウンター
+DX cluster a scelta	任意の DX クラスター
+Disconnesso	切断されました
+Disconnetti	切断
+Filtro	フィルター
+Filtro degli spot meteor scatter	流星散乱スポットのフィルター
+Fonte	ソース
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	採用したスポットは data/spot_ms に1日1つの CSV ファイルで保存されます。不足しているロケーターは CALL3 アーカイブ (data/call3.txt) から取得します。
+Host	ホスト
+Importa CALL3.TXT...	CALL3.TXT を取り込む...
+Indirizzo mancante	アドレスがありません
+Invia	送信
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	「{0}」はありますが、行は正しい「DX de ...」スポットではありません。
+Loc DX	DX ロケーター
+Loc spotter	スポッターロケーター
+Manca il nominativo per il login	ログイン用のコールサインがありません
+Nominativo per il login	ログイン用コールサイン
+Non connesso	未接続
+Nuovo tentativo tra 30 s	30 秒後に再試行
+Porta	ポート
+Prova del filtro	フィルターのテスト
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: ポート 7000 = CW と RTTY、ポート 7001 = FT8。コールサインだけでログインします。RBN のスキマーは MS モードをほとんどデコードしないため、主にコメントに <MS> があるスポット用です。
+Raccolta dati	データ収集
+Reverse Beacon Network	Reverse Beacon Network
+Riconnetti	再接続
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	不採用: 「{0}」はありますが、周波数 {1:F1} kHz は選択したバンドにありません。
+Scrivi il nominativo per il login prima di connettere.	接続する前にログイン用コールサインを入力してください。
+Spot meteor scatter raccolti (i più recenti in alto)	収集した流星散乱スポット (新しいものが上)
+Svuota la tabella	表をクリア
+collegamento via meteor scatter	流星散乱による交信
+comandi dopo il login, separati da ;	ログイン後のコマンド (; 区切り)
+comando da inviare (es. sh/dx 20)	送信するコマンド (例: sh/dx 20)
+modo digitale MS	MS デジタルモード
+nominativo	コールサイン
+nuova parola	新しい語
+parola aggiunta	追加した語
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	受信行数          {0}\n読み取りスポット  {1}\n採用 MS スポット  {2}\n不採用 (語)       {3}\n不採用 (バンド)   {4}\n直近1時間の MS    {5}
+righe {0}, spot letti {1}, MS {2}	行 {0}、スポット {1}、MS {2}
+{0} spot MS in memoria	メモリー内の MS スポット {0} 件
+righe sotto 27990 kHz scartate: {0}	27990 kHz 未満で破棄した行: {0}
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	27990.0 kHz 未満のクラスター行をすぐに破棄する (コンソールに表示せず、保存もしない)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	第1基準: 流星散乱スポットの典型的な周波数 (kHz)
+2° criterio: modi digitali MS e <MS>	第2基準: MS デジタルモードと <MS>
+La riga non è uno spot "DX de ..." valido.	行は正しい「DX de ...」スポットではありません。
+SCARTATO: frequenza sotto 27990,0 kHz.	不採用: 周波数が 27990.0 kHz 未満です。
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	不採用: MS ウィンドウ外で、フィルターの語もありません。
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	不採用: コメントが別の伝搬 ({0}) を示しており、MS モードがありません。
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	これらのウィンドウ内のスポットは、モード名がなくても採用します。ただし、コメントが次のいずれかの表記で別の伝搬を示す場合は除きます:
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	ウィンドウ外のスポットと、別の伝搬の表記があるスポットに適用します: 有効な語のいずれかを含めば残します (大文字・小文字・混在を問いません)。MSK144、FSK441、PSK2K、JTMS、JT6M は流星散乱専用のデジタルモードなので、そのスポットは確実に MS です。<MS> は交信が流星散乱で行われたことを一般的に示します。
+accettati per finestra di frequenza: {0}	周波数ウィンドウで採用: {0}
+finestra {0} kHz	ウィンドウ {0} kHz
+scartati per altra propagazione: {0}	別の伝搬のため不採用: {0}
+Spot MS raccolti	収集した MS スポット
+antenna {0}°	アンテナ {0}°
+Calcolo previsionale	予測計算
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	地図上の経路または表の行をクリックすると、交信とその雲の詳細を表示します。
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX クラスター
+Documenti tecnici	技術資料
+Foto	写真
+Mappa dei radar europei	ヨーロッパのレーダー地図
+Nuvola	雲
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	流星散乱のための流星群効率のライブ予測と計算
+Raggio della mappa	地図の半径
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	「データ収集」タブの MS スポット。各交信の雲は、その経路と時刻で最も可能性の高い流星痕が集中する場所を示します (鏡面反射、活動中の流星群の合計)。破線の雲 = 散在流星のみ。局が地図の外にあるスポットは描きません。届いたばかり (3 分未満) のスポットは 1 分間点滅します。
+Spot da mostrare	表示するスポット
+Stazione	局
+Traffico MS in diretta · {0}	MS トラフィック (ライブ) · {0}
+Traffico in diretta	ライブトラフィック
+Traffico meteor scatter in diretta	流星散乱トラフィック (ライブ)
+a cura di	制作
+hot spot (solo sporadiche) {0}	ホットスポット (散在流星のみ) {0}
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	この経路では雲を計算できません (短すぎるか長すぎます)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	雲 {0}: 反射の {1:F0} %、{2:F0} × {3:F0} km、軸 {4:F0}°
+sporadiche	散在流星
+ultime 24 ore	直近 24 時間
+ultime {0} ore	直近 {0} 時間
+ultimi {0} minuti	直近 {0} 分
+versione	バージョン
+{0} MHz: {1}	{0} MHz: {1}
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	地図上の交信 {0} · 地図外 {1} · ロケーターなし {2}
+ultima ora	直近 1 時間
+Live e dati real-time	ライブとリアルタイムデータ
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	レーダーのデータがありません: サブタブ「ライブとリアルタイムデータ › レーダーフラックス」から取得してください。
+nessun dato radar: vedi Live e dati real-time › Flusso radar	レーダーのデータなし: 「ライブとリアルタイムデータ › レーダーフラックス」を参照
+Argomenti di partenza	既定のトピック
+Calcolo per {0} UTC	{0} UTC の計算
+Calcolo per: adesso	計算時刻: 現在
+Calcolo per: {0} UTC	計算時刻: {0} UTC
+Connessione a {0}...	{0} に接続中...
+Connesso: {0} argomenti	接続済み: トピック {0} 件
+Errore: {0}	エラー: {0}
+Indice della tratta Σ ZHR×η: {0}	パス指数 Σ ZHR×η: {0}
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	強調表示の行は今日 (UTC) 活動中の流星群です
+Nessuno sciame utile in questo momento	現在有効な流星群はありません
+PSKReporter MQTT	PSKReporter MQTT
+Riconnessione tra {0} s	{0} 秒後に再接続
+Riporta il momento del calcolo al tempo reale	計算時刻をリアルタイムに戻す
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	最も有効な流星群: {0} (ZHR {1}、効率 {2} %)
+Sciami sopra l'orizzonte: {0}	地平線上の流星群: {0}
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	MQTT による PSKReporter のライブスポット (mqtt.pskreporter.info、M0LTE のサービス): ログイン不要で、送信局と受信局のロケーター付きで届きます。トピックは 1 行に 1 つ、または ; で区切ります。形式 pskr/filter/v2/バンド/モード/送信コール/受信コール/... (+ = 任意、# = 残り全部)。
+adesso	現在
+{0} UTC (momento del calcolo)	{0} UTC (計算時刻)
+{0} h rispetto ad adesso	現在から {0} 時間
+Data del calcolo (UTC)	計算日 (UTC)
+Ore (da −12 a +36 h)	時間 (−12〜+36 h)
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: 中点から {0} km のホットスポット (手入力値)。
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: 中点から {0} km のホットスポット、ずれ {1}° (J. Richardson の AMS 表、DJ5HG)。
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	前方散乱では継続時間は sec²φ にも比例して長くなります (φ = パス中点で {0:F0}°。Collm は後方散乱で φ = 0): x {1:F1}。Collm で 1 秒のエコーはパス上で約 {2:F0} ms 続きます。
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	中点の両側 {0:F0} km、パスに垂直な点 (手入力値。MSHV は 150 km)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	中点の両側 {0:F0} km、パスに垂直な点: J. Richardson の AMS 表によるずれ {1:F1}° (1000 km で 13°、1250 で 11°、1500 と 2000 で 10°)、DJ5HG が引用
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	低い放射点がパスに沿っています: {0}。計算上の効率は低いままですが、パスに沿った浅い流星痕では DJ5HG はまれで強い反射を予想しています。聞く価値があります。
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	DJ5HG が引用する J. Richardson の AMS 表によるホットスポットのアンテナのずれ: 1000 km で 13°、1250 km で 11°、1500 km と 2000 km で 10°。チェックを外すと距離を手入力できます (MSHV は 150 km)。
+Scie più lunghe con il radiante basso (DJ5HG)	低い放射点で流星痕が長い (DJ5HG)
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	オフ (慎重): 各流星痕を放射点仰角の正弦で重み付けします。放射点が低いと 1 km² あたりの流星が少ないためです。\nオン: DJ5HG (2004) のとおり、放射点が低いと流星痕は長く (層の有効厚さ 15 km を仰角の正弦で割った長さ、最大 100 km)、反射の法則を満たしやすくなります。両者は仰角約 9° 以上で打ち消し合い、低い放射点の効率は上がり、高い放射点では変わりません。
+auto (AMS)	自動 (AMS)
+{0} dB rispetto al riferimento di DJ5HG	DJ5HG の基準に対して {0} dB
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> 流星痕高度で中間点が地平線下: パスが1ホップの幾何学的到達距離を超えています (高さ {0:F0} km 以上の流星痕が必要)
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	パス損失 (アンダーデンス流星痕, McKinley 1961 および ITU-R P.843; アンテナ利得を除く)
+Angolo β tra scia e tratta (McKinley completo)	流星痕とパスのなす角 β (McKinley の完全式)
+Come DJ5HG	DJ5HG 方式
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	本記事より: 約 90 km の E 層の流星痕 (SKiYMET レーダー)、仰角の式、Hot A / Hot B、サイドスキャッター、パス損失、IARU のピング継続時間。
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	流星痕の電子線密度 q = {0:E1} 電子/m。基準値: 172-190 dB (GM8JBJ が引用した G4BAO の計算)、144 MHz で平均 200 dB (OH5IY)
+Impostazione del calcolo:	計算の設定:
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (Kaiser & Closs 1952 より; John Worsnop G4BAO の計算 172-190 dB を引用)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): dB の固定基準、低い放射点での長い流星痕、\n    ハンブルクとミュンヘンからのパスの曲線; ホットスポット距離のための J. Richardson の AMS 表
+Personalizzata	カスタム
+Prudente	慎重
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	流星痕高度とオプションを手動で選択。高度、"レーダーより" チェックボックス、長い流星痕、角 β を変更すると自動的に選択されます。
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	固定高度 102 km、低い放射点での長い流星痕と角 β。DJ5HG (2004) の "Die Geometrie von Meteorscatterverbindungen" と同じです。\nその曲線との比較: 平均 2 dB 低く、典型的なばらつき 5 dB; パスに沿った放射点が優勢になります。
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	勧告 ITU-R P.843-1 (1997): 流星痕とパス平面のなす角 beta、流星痕の初期半径、周波数に応じた平均高度
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	流星痕の地平線を越えるパス: 流星痕高度 {0:F1} km では中間点が地平線下 {1:F1}° です。高さ {2:F0} km 以上の流星痕が必要です: 最も高い流星痕でのみ交信可能で、効率と損失はモデルの限界にあります。
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	オン (慎重、初期設定): 各流星痕の電力は McKinley と ITU-R P.843 の完全式 1 / (1 − cos²β sin²φ) に従います: パス平面を横切る流星痕は、平面内にあるものより 10-15 dB 弱く、過大評価される流星痕はありません。\n効果: パスに垂直な放射点ではなく、パスに沿った放射点が優勢になります; DJ5HG の曲線の時間変化によく合い、放射点が低いときに深い極小が現れます。\nオフ: 各流星痕をパス平面内にあるものとして重み付けします (β = 0、バージョン 1.6 までと同じ): パスに垂直な放射点の規則 (SM6FHZ, DH9GCD) に従いますが、平面を横切る流星痕を過大評価します。
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	損失の内訳 (β = 90°、慎重): 流星痕の初期半径 {0:F1} dB ({3:F0} MHz の ITU 平均高度 {2:F1} km で r0 = {1:F2} m)。流星痕がパス平面内にある場合 (β = 0°、最良の場合)、損失は {4:F1} dB に下がり ({5:F1} dB)、マージンは {6:+0.0;-0.0} dB に増えます
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	最も慎重な値 (初期設定): Collm レーダーで測定した流星痕高度 ("レーダーより" チェックボックス)、通常の流星痕、角 β オン。\nDJ5HG の曲線 (しぶんぎ座流星群、ハンブルクからのパス) との比較: 平均 7 dB 低く、時間変化は同じ (形のずれ約 3 dB)。
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	慎重な値: パス平面を横切る流星痕 (β = 90°、最悪の場合)、各周波数のエコー平均高度での流星痕の初期半径 (ITU-R P.843) を含む
+FONTE	出典
+RILIEVO	検証
+SCELTA	選択
+(sopra 144 MHz nessuna misura: λ²)	（144 MHz より上は測定なし：λ²）
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	ping の継続時間がバンドごとにどう変わるか。\n理論値（慎重、既定）：継続時間は λ² に比例（McKinley 1961、SM6FHZ の規則）：50 から 144 MHz で ping は 1/8 に短くなる。\n観測値：HamSCI の MSQP で 2026 年ペルセウス座流星群の間に NN4SA (EM64) が測定した中央値（R. Suggs NN4NT）：28 MHz で 148 ms、50 MHz で 78 ms、144 MHz で 53 ms。50 から 144 MHz で ping は 1/1.5 にしか短くならない。受信局は 1 局のみの予備的な解析。144 MHz より上は測定がなく λ² を使う。
+Durata dei ping tra le bande	バンド間の ping 継続時間
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	観測継続時間（HamSCI MSQP、NN4SA、2026 年ペルセウス座流星群。28 / 50 / 144 MHz の中央値 148 / 78 / 53 ms）：{1:F0} MHz で約 {0:F0} ms、144 MHz に対して x {2:F2}{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	λ² の代わりに HamSCI MSQP の測定（NN4SA、2026 年ペルセウス座流星群）による継続時間：x {0:F3}。{1:F1} MHz で 1 s のエコーは {3:F0} MHz で約 {2:F0} ms 続く。
+Raggio iniziale della scia	流星痕の初期半径
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	流星痕の初期半径 r0：大きいほど高い周波数で損失が増える。\nITU の 2 倍（慎重、既定）：CMOR レーダーは 17、29、38 MHz で 85～95 km の r0 を 0.5-2 m、多くは 1-1.5 m と求め、ばらつきは 2 倍程度。従来の測定の約 2 倍（Stober ほか 2021）。\nITU-R P.843：log10 r0 = 0.035 h − 3.45（90 km で 0.5 m）、平均値。\n除外：初期半径の係数なし。
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	初期半径：ITU-R P.843 の平均値（r0 = {0:F2} m）なら係数は {1:F1} dB。現在の選択 {2}。CMOR の測定：85～95 km で r0 は 0.5-2 m、ばらつき 2 倍程度（Stober ほか 2021）
+doppio dell'ITU (Stober 2021, prudente)	ITU の 2 倍（Stober 2021、慎重）
+escluso	除外
+osservata (HamSCI MSQP, NN4SA 2026)	観測値（HamSCI MSQP、NN4SA 2026）
+teorica λ² (McKinley, SM6FHZ; prudente)	理論値 λ²（McKinley、SM6FHZ、慎重）
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	各流星群の下に「古典」の行を追加します。経路の中点で計算したアマチュア無線の規則による判定です。\n✗ 輻射点が地平線の下、◐ ぎりぎり（輻射点が 15° 未満か 70° 超、または経路方向から 30° 未満）、● 良い、★ 最良（輻射点が 15° と 70° の間で、経路方向から 60° 超）。\nしきい値は meteor-mcp（qso-graph、2026）と同じで、DH9GCD の式や SM6FHZ の規則と同じ考え方です。計算は変わりません。角度 β についての二つの見方を比べるためのものです。
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	いま活動中の各流星群について k = 3.75·log10 r を計算し（r は GMN の表、なければ IMO の目録から）、ZHR で重み付けした平均をとります。\n理論：質量指数 s = 1 + 2.5·log10 r のとき、一定のしきい値を超える流星痕の数は λ^(1.5·(s − 1)) に比例します（IZ5TEK、OH5IY）。\n既定値は k = 3（SM6FHZ の経験則）のままで、より慎重です。k が小さいほど高い周波数での反射が多く予測されます。\n注意：Collm の計数は大半が散在流星で、GMN はその r を公表していません。
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	カメラによる計数で、フラックスではありません。晴れて暗い空の局がいくつあるかで変わります。
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	プログラムの輻射点と MDC の輻射点の距離：中央値 {0:F1}°、最大 {1:F1}°。
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	幾何学についての二つの見方（出典が異なります）。\nオン（慎重、既定）：McKinley（1961）と ITU-R P.843 の完全な式 1 / (1 − cos²β sin²φ)。β は流星痕と経路面のなす角です。経路面を横切る流星痕は面内にあるものより 10-15 dB 価値が低く、過大評価される流星痕はありません。経路に沿った輻射点が優勢になります。この選択で YA-MS は DJ5HG の時間別曲線（2004）の形によりよく沿います。\nオフ：すべての流星痕を経路面内にあるとみなします（β = 0）。バージョン 1.6 までと同じです。アマチュア無線の古典的な規則が当てはまり、最良の輻射点は高さ 15-70° で経路を横切る向き、経路に沿ったものはぎりぎりです（SM6FHZ、DH9GCD、qso-graph の meteor-mcp）。\n二つの見方はまだ独立した測定と比べられていません。「古典的判定」のチェックボックスで、効率の下に古典規則の判定を 1 時間ごとに表示します。
+GMN oggi	GMN 本日
+Giudizio classico	古典的判定
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network：{1} から {2} UTC までに確認された軌道 {0} 本、うち散在 {3} 本。カメラによる計数で、フラックスではありません。データ CC BY 4.0。
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC（{0}）：解 {1} 件。中央値：λ {2:F1}°、赤経 {3:F1}°、赤緯 {4:+0.0;-0.0}°、v {5:F1} km/s。
+IAU MDC: soluzioni	IAU MDC：解
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	ZHR で重み付けした平均：k = {0:F2}（SM6FHZ の規則：3、より慎重）。\n\nこの指数を適用しますか？
+Nessuno sciame attivo con un indice di popolazione valido.	有効な個数指数をもつ活動中の流星群がありません。
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	GMN が {0} から {1} UTC までに確認した軌道：{2}（散在 {3}）
+classico	古典
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3.75·log10 r = {0}、r = {1}（{2}）。SM6FHZ の経験則は k = 3 で、より慎重です。
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = 個数指数 r から求める周波数換算の指数（GMN があれば GMN、なければ IMO）：k = 3.75·log10 r。IAU MDC：IAU Meteor Data Center の目録に掲載された解。Δ = プログラムの IMO 目録 − MDC の解の中央値（輻射点は同じ太陽黄経で比較）。GMN 本日：Global Meteor Network の最新の日別ファイルで確認された軌道（計数で、フラックスではありません）。
+k dagli indici di popolazione	個数指数から k
+Δ radiante	Δ 輻射点
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	幾何学についての二つの見方（出典が異なります）。\nオン（慎重、既定）：McKinley（1961）と ITU-R P.843 の完全な式 1 / (1 − cos²β sin²φ)。β は流星痕と経路面のなす角です。経路面を横切る流星痕は面内にあるものより 10-15 dB 価値が低く、過大評価される流星痕はありません。経路に沿った輻射点が優勢になります。この選択で YA-MS は DJ5HG の時間別曲線（2004）の形によりよく沿います。\nオフ：すべての流星痕を経路面内にあるとみなします（β = 0）。バージョン 1.6 までと同じです。アマチュア無線の古典的な規則が当てはまり、最良の輻射点は高さ 15-70° で経路を横切る向き、経路に沿ったものはぎりぎりです（SM6FHZ、DH9GCD、qso-graph の meteor-mcp）。\nSonneberg の BRAMS 計数との最初の比較（2026 年ペルセウス座流星群、471 km）では両者を区別できません。「古典的判定」のチェックボックスで、効率の下に古典規則の判定を 1 時間ごとに表示します。
+... e altri {0}	……ほか {0} 件
+Aggiorna adesso	今すぐ更新
+Aggiornamenti	更新
+Aggiornamento disponibile	更新があります
+Aggiornamento installato	更新をインストールしました
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	一部の変更はプログラムの再起動後に反映されます。
+Apri la pagina delle release	リリースページを開く
+Chiudi	閉じる
+Continua senza	ダウンロードせずに続行
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	インターネット接続を確認するか、リリースページから完全なパッケージをもう一度ダウンロードしてください。
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	GitHub で YA-MS の新しいバージョンがあるか確認し、あればインストールします。プログラムのファイルが欠けていないかも確認します。
+Controllo degli aggiornamenti su GitHub...	GitHub で更新を確認しています...
+File mancanti	不足しているファイル
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	プログラムはパッケージ {0} をダウンロードし、自身のファイルを置き換え、data フォルダーは残し（変更されたプログラムのファイルは先に data/backup にコピー）、再起動します。
+Installazione dell'aggiornamento...	更新をインストールしています...
+L'aggiornamento non è riuscito: {0}	更新に失敗しました: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	プログラムのファイルが {0} 個不足しています:\n{1}\n\nGitHub からダウンロードしますか（バージョン {2}）？
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	このリリースにはこのシステム用のパッケージがありません（{0}）。リリースページから手動でダウンロードしてください。
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	プログラムのフォルダーに書き込めません（{0}）。新しいバージョンを手動でインストールしてください。
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	GitHub で公開されたバージョンを読み取れません: {0}
+Più tardi	後で
+Riavvia YA-MS a mano: {0}	YA-MS を手動で再起動してください: {0}
+Salta questa versione	このバージョンをスキップ
+Scarica i file mancanti	不足しているファイルをダウンロード
+Scaricamento dei file mancanti: {0} di {1}	不足しているファイルをダウンロード中: {0} / {1}
+Scaricamento dell'aggiornamento...	更新をダウンロードしています...
+Scaricamento dell'aggiornamento: {0} %	更新をダウンロードしています: {0} %
+Scaricati {0} file mancanti.	不足していたファイルを {0} 個ダウンロードしました。
+Scaricati {0} file su {1}.	{1} 個中 {0} 個のファイルをダウンロードしました。
+YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} をインストールしました。プログラムを再起動します。
+YA-MS è aggiornato (versione {0}).	YA-MS は最新です（バージョン {0}）。
+YA-MS.app non trovato nel pacchetto	パッケージに YA-MS.app が見つかりません
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	data フォルダーのファイルを {0} 個置き換えました。以前のコピーは data/backup/v{1} にあります。
+{0} non trovato nel pacchetto	パッケージに {0} が見つかりません
+È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} が公開されています（現在は {1}）。
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	ローブを 0° にしても足りません。少なくとも高度 {0:F0} km の流星痕が必要です。
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	現在の時間帯の経路指数、優勢な側、推奨される Hot spot。選んだ日が今日の場合のみ表示されます。
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	選んだ日のうち経路指数（活動中のすべての流星群の ZHR × 効率の合計）が最も高い時間帯と、反射の大部分が届く経路の側。
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD の式（青い行）は地平線もローブも考慮しないため、ここでも値が出ます。
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	選んだ日に最も大きく寄与する（ZHR × 効率）流星群と、その時間帯、側、最適なアンテナ方向 2 つ。
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	共通ゾーンなし：流星痕の高度 {0:F1} km、アンテナのローブ {1:F1}° では、各局が見える層は {2:F0} km までですが、経路（{3:F0} km）の中点は {4:F0} km 先にあります。計算では両局が少なくともこの仰角で見える点だけを使います。ここには 1 点もないため、効率はすべて 0 です。
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	推奨 Hot spot なし：2 局が層の共通ゾーンを見ていません（警告を参照）
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	計算を得るには：ローブの仰角を {0:F1}° 以下にするか、流星痕の高度を {1:F0} km 以上にします。
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	計算を得るには：ローブの仰角を {0:F1}° 以下にします。
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	選んだバンドで予想される 1 時間あたりの反射数。Collm レーダーのカウントを SM6FHZ の規則で換算して求めます。レーダーのデータが必要です（ライブ・リアルタイムデータ › レーダーフラックス）。経路の幾何学には依存しません。
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	値なし：活動中の {0} 個の流星群の輻射点が、一日中地平線の下にあるか、この経路に不利な位置にあります（効率 1 % 未満）
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	値なし：この日は ZHR が 1 以上の活動中の流星群がありません（IMO カタログ）
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	値なし：2 局が E 層の共通ゾーンを見ていません（下の警告を参照）
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	ローブ仰角の扱い方。\nオン（既定）：反射点を各局のアンテナの垂直パターンで重み付けします。ローブは横に書いた仰角で最大となり、垂直幅はブーム長から計算します（VE7BQH 曲線、Kraus）。最大より下では大地の影響で利得が地平線で 0 まで下がります。低い点は小さく数えますが、数えます。長い経路でも効率は消えません。\nオフ：ローブ仰角は厳しい下限です（1.8.0 版までと同じ）。どちらかの局からその仰角より下に見える点は数えません。長い経路でローブが数度上にあると、効率がすべて 0 になることがあります。
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	アンテナの垂直ローブの最大の仰角。0° に固定した八木アンテナでも、大地反射のため主ローブは地平線より数度上にあります（通常 3〜8°、波長で測ったアンテナの高さによります）。\n「アンテナパターン」がオンのとき、この値はローブの最大です。それより下の点は地平線で 0 になるまで次第に軽くなり、上の点はブームから計算した垂直ローブに従います。チェックをオフにすると厳しい下限となり、下の点は数えません。
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	共通ゾーンなし：流星痕の高度 {0:F1} km では、各局が層を見られるのは地平線まで、{1:F0} km までですが、経路（{2:F0} km）の中点は {3:F0} km 先にあります。両局から見える反射点が 1 つもないため、効率はすべて 0 です。
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	流星痕の高度での地平線までの到達距離：{0:F0} km。最大 {1:F1}°、-3 dB 垂直幅 {2:F0}° のアンテナローブ：ローブの外の点は軽く、最大より下の点は地平線で 0 まで下がります
+Servono scie ad almeno {0:F0} km.	高度 {0:F0} km 以上の流星痕が必要です。
+Spiegazione del calcolo dell'efficienza	効率の計算の説明
+diagramma d'antenna	アンテナパターン
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	幾何学についての二つの見方（出典が異なります）。\nオン（慎重、既定）：McKinley（1961）と ITU-R P.843 の完全な式 1 / (1 − cos²β sin²φ)。β は流星痕と経路面のなす角です。経路面を横切る流星痕は面内にあるものより 10-15 dB 価値が低く、過大評価される流星痕はありません。経路に沿った輻射点が優勢になります。この選択で YA-MS は DJ5HG の時間別曲線（2004）の形によりよく沿います。 長い経路では値を大きく下げます：JN70CN – JO76QP（1791 km）、2026/12/14 のふたご座流星群で、オフ 98 %、オン 13 %。\nオフ：すべての流星痕を経路面内にあるとみなします（β = 0）。バージョン 1.6 までと同じです。アマチュア無線の古典的な規則が当てはまり、最良の輻射点は高さ 15-70° で経路を横切る向き、経路に沿ったものはぎりぎりです（SM6FHZ、DH9GCD、qso-graph の meteor-mcp）。\nSonneberg の BRAMS 計数との最初の比較（2026 年ペルセウス座流星群、471 km）では両者を区別できません。「古典的判定」のチェックボックスで、効率の下に古典規則の判定を 1 時間ごとに表示します。
+Manuale d'uso	ユーザーマニュアル
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	章：インストール、ウィンドウ、局と経路、予測計算、幾何、効率、予測、ライブデータ、流星群、グリッドマップ、ドキュメント、data フォルダー、手順、問題
+PROCEDURA	手順
+NOTA	注記
+ATTENZIONE	注意
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	ローブ仰角の扱い方。\nオン（既定）：反射点を各局のアンテナの垂直パターンで重み付けします。ローブは横に書いた仰角で最大となり、垂直幅はブーム長から計算します（VE7BQH 曲線、Kraus）。最大より下では大地の影響で利得が地平線で 0 まで下がります。低い点は小さく数えますが、数えます。長い経路でも効率は消えません。 実際のアンテナを表すため、既定でオンです：JN70CN – JO76QP（1791 km）、ローブ 3°、流星痕 88.5 km、2026/12/14 のふたご座流星群で、オン 7 %、オフでは値なし。\nオフ：ローブ仰角は厳しい下限です（1.8.0 版までと同じ）。どちらかの局からその仰角より下に見える点は数えません。長い経路でローブが数度上にあると、効率がすべて 0 になることがあります。
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	幾何学についての二つの見方（出典が異なります）。\nオン（慎重、既定）：McKinley（1961）と ITU-R P.843 の完全な式 1 / (1 − cos²β sin²φ)。β は流星痕と経路面のなす角です。経路面を横切る流星痕は面内にあるものより 10-15 dB 価値が低く、過大評価される流星痕はありません。経路に沿った輻射点が優勢になります。この選択で YA-MS は DJ5HG の時間別曲線（2004）の形によりよく沿います。\nオフ：すべての流星痕を経路面内にあるとみなします（β = 0）。バージョン 1.6 までと同じです。アマチュア無線の古典的な規則が当てはまり、最良の輻射点は高さ 15-70° で経路を横切る向き、経路に沿ったものはぎりぎりです（SM6FHZ、DH9GCD、qso-graph の meteor-mcp）。\nSonneberg の BRAMS 計数との最初の比較（2026 年ペルセウス座流星群、471 km）では両者を区別できません。「古典的判定」のチェックボックスで、効率の下に古典規則の判定を 1 時間ごとに表示します。\nどれほど効くか：結果を最も大きく変える選択です。JN70CN – JO76QP（1791 km）、2026/12/14 のふたご座流星群では、最大効率が 98 %（オフ）から 13 %（オン）に変わり、7 倍の差になります。他の細かな改良はずっと小さく、初期半径と ping の長さは数 dB で 144 MHz 以上のみ、アンテナパターンは地平線の限界に近い経路でのみ効き、流星痕の高度は 1 時間ごとに ±7 km 変わります。一方、最良の時間帯と側はどちらの選択でもほぼ同じです。
+la scelta che pesa di più	最も影響の大きい選択
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	CW のスポットをすぐに捨てる（コメントに CW または WPM、または 28000-28070 kHz）：コンソールに表示せず、保存もしません。<MS> 付きのスポットは残します。
+spot CW scartati: {0}	捨てた CW スポット：{0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	MSK144、FSK441、PSK2K、JTMS で受信中の局を表示（PSKReporter MQTT、三角形）
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} が {2} MHz で受信中（{3}）
+ultimo spot ricevuto {0} UTC · {1} spot	最後に受信したスポット {0} UTC · {1} 件
+{0:F0} km · azimut {1:F0}°	{0:F0} km · 方位 {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	受信中の局 {0}（PSKReporter MQTT）
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	MQTT 未接続：「データ収集」タブから接続してください
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	（km）より近い局どうしのスポットを直ちに破棄します。この距離では直接波または対流圏伝搬のためです。コンソールに表示されず、保存もされません。ロケーターが欠けている場合はスポットを残します。
+spot entro {0} km scartati: {1}	{0} km 以内で破棄したスポット: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	すべてのバンドのスポットが表示されます。データ収集で選んでいないバンドのものも表示されます（これらは保存されません）。CW のスポットと近すぎる局どうしのスポットは、データ収集で破棄する設定なら表示されません。
+Aggiorna da solo ogni 12 ore	12 時間ごとに自動更新
+Aggiornamento di CALL3 già in corso.	CALL3 の更新はすでに実行中です。
+Aggiornamento di CALL3 non riuscito: {0}	CALL3 の更新に失敗しました: {0}
+Aggiungi un file...	ファイルを追加...
+Annulla	キャンセル
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	MMMonVHF から CALL3.TXT を更新しました ({0:dd/MM/yyyy HH:mm})。以前のものは data/call3.bak にあります。
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	ダウンロードしたファイルが無効です (有効な行 {0}): CALL3 は変更されていません。
+Mercatore	メルカトル
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	手入力のコールサインとロケーター (data/CALL3-MANUALE.TXT): すべてに優先し、局自身が送るロケーターよりも優先されます。
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	雲: その経路のその時間の有効反射のうち、地図に描かれた最も可能性の高い雲に入る割合 (流星痕での鏡面反射、活動中の流星群の合計)。高いほど、良い流星痕がアンテナを向けるべき一つの領域に集中しています。「散在」= 有効な反射を与える活動中の流星群がない: 経路の両側に散らばった散在流星だけが残ります (破線の雲)。
+Proiezione della mappa	地図の投影法
+Salva	保存
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	MMMonVHF (www.mmmonvhf.de) から最新の CALL3.TXT をダウンロードして確認し (有効な行が 100,000 以上でなければ何も変更しない)、以前のものを data/call3.bak に保存して置き換えます。手入力、追加ファイル、クラスターからの修正、学習したロケーターは上位に残り、変更されません。
+Scarico CALL3.TXT da mmmonvhf.de...	mmmonvhf.de から CALL3.TXT をダウンロード中...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	相手局のコールサインを入力して Enter を押すと、ロケーターが CALL3 データベース (手入力、追加ファイル、修正を含む) から取得されます。コールサインはロケーター欄に入力することもできます。
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	CALL3.TXT 形式のファイル (コールサイン,ロケーター。セミコロン、タブ、スペースも可) は data/CALL3-AGGIUNTE にコピーされ、CALL3.TXT より優先されます。複数ある場合はアルファベット順で最後のものが優先です。
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	1 行に 1 件: コールサイン,ロケーター。すべてに優先し、局自身が送るロケーターよりも優先されます。
+Voci a mano	手入力
+Voci a mano...	手入力...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	手入力 {0} · 追加ファイル {1} · クラスターから {2} · 学習 {3}
+azimutale (centrata sulla mia stazione)	正距方位 (自局が中心)
+locator	ロケーター
+{0} nel CALL3: {1}	CALL3 の {0}: {1}
+{0} non è nel CALL3: scrivi il locator a mano	{0} は CALL3 にありません: ロケーターを手で入力してください
+Cerca su G7VRD i locator mancanti	不足しているロケーターを G7VRD で探す
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	最後の情報源（LIVETROPOVHF と同じ）: ほかのどの情報源にも 6 文字のロケーターがないコールサインについて、プログラムが 30 分ごとに自動で G7VRD の公開 API（api.g7vrd.co.uk）に 40 コールサインずつ問い合わせます。各コールサインは 1 日 1 回までです。受け入れるのは 6 文字のロケーターだけで、マスの中心（LL や MM）は除き、受信したものと同じマス内に限ります。結果は data/CALL3-G7VRD.TXT に保存され、ほかの修正と同じく data/call3.txt にも書き込まれます。
+Ascolta	受信
+Avvia	開始
+Avvia all'apertura	起動時に開始
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	LIVETROPOVHF と同じく、プログラムはデジタルモードソフトの UDP メッセージを受信し（WSJT-X では 設定、Reporting、UDP Server 127.0.0.1 ポート 2237）、ほかのプログラム（GridTracker、JTAlert、ログ）のために転送ポートへそのまま繰り返します。デコードされた各局は自局が受信したスポットになり、ほかの 2 局間の終了メッセージ（RR73、73、RRR）はその QSO の経路になります。スポットはほかと同じフィルターを通ります。
+Ferma	停止
+Inoltra i pacchetti a	パケットの転送先
+WSJT-X / JTDX / MSHV via UDP	UDP 経由の WSJT-X / JTDX / MSHV
+fermo	停止中
+in ascolto su {0}:{1}	{0}:{1} で受信中
+non in ascolto: {0}	受信していません: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	パケット {0}、デコード {1}、QSO {2}、MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	YA-MS から来たこれらのフィルター（CW、最小距離、周波数ウィンドウ、MS モード、バンド）は METEOR SCATTER タブにだけ適用され、どのスポットをその収集に入れるかを決めます。ほかのタブはすべてのスポットを受け取り、それぞれのフィルターを使います。
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	PSKReporter マップのアクティブなモニターも表示（スポット未受信でも可、白抜き三角、5 分ごとに更新）
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	{0} UTC に PSKReporter マップ上でアクティブなモニター、受信スポットなし
+{0} solo monitor attivi	アクティブなモニターのみ {0} 局
+mappa di PSKReporter non raggiungibile: {0}	PSKReporter マップに接続できません: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	3 分以内に平行パスのない 1100 km 超の FT8 (薄い緑)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	3 分以内に平行パスのない 1100 km 超の FT8: スポラディック E や対流圏伝搬には見えず、流星散乱の可能性
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: 相手局が自局に応答しています (自局あてのメッセージ)
+Impostazioni	設定
+Aspetto	外観
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	テーマと言語は右上のタブの横にもあります。
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	GitHub で新しいバージョンを確認 (起動時と 30 分ごと)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	自動サイレント更新: 確認なしでダウンロード、インストール、再起動
+Controlla adesso	今すぐ確認
+Aggiornamenti del programma	プログラムの更新
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	自動更新なしの場合、新しいバージョンが出ると「今すぐ更新」「後で」「このバージョンをスキップ」のウィンドウが表示されます。
+Fonti in diretta	ライブのデータ源
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	Collm と Sodankylä のレーダー、Global Meteor Network、CMOR、選択時は RMOB。
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	タブの上にコマンド行を表示 (「操作」ボタンと同じ)
+Programma	プログラム
+Cartella dei dati	データフォルダー
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	{0} が受信 (YA-MS): このメッセージは自局宛てです
+% sciame	% 流星群
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	流星群ゾーン {0}: 反射の {1:F0} %、{2:F0} × {3:F0} km、軸 {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	この経路では流星群ゾーンを計算できません (短すぎるか長すぎます)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	地図の経路または表の行をクリックすると、交信とその流星群ゾーンの詳細を表示します。
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	「データ収集」タブのスポット。各交信について、流星群ゾーンはその経路と時刻で最も可能性の高い流星痕が集まる場所を示します (鏡面反射、活動中の流星群の合計)。破線のゾーン = 散在流星のみ。片方の局が地図の外にあるスポットは描きません。点滅するのは、自局の WSJT-X (UDP) のデコードのうち相手局が自局に応答しているものだけです。
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% 流星群: その経路のその時刻の有効な反射のうち、地図に描いた流星群ゾーンに入る割合 (鏡面反射、活動中の流星群の合計)。高いほど、良い流星痕がアンテナを向ける一つの領域に集中します。「散在」= 活動中の流星群が有効な反射を与えない: 経路の両側に散在流星だけが残ります (破線のゾーン)。
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	メルカトル図はマウスでドラッグして移動できます。ダブルクリックで自局中心に戻ります。方位図は常に自局中心です。
+Memorizza	保存
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	入力したロケーターは CALL3 データベースのものと異なります：押すと更新して保存します（手動エントリ、call3.txt にもすぐ書き込みます）。
+{0} memorizzato nel CALL3: {1}	{0} を CALL3 に保存しました：{1}
+TRA 1 ORA	1時間後
+TRA {0} ORE	{0}時間後
+lato {0} · {1}	{0}側 · {1}
+nessuno sciame utile	有効な流星群なし
+{0:F0} rifl./ora previste	{0:F0} 反射/時 の見込み
+indice {0:F1}	指数 {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	選んだパスの予報：その時点から始まる1時間の平均（1時間に4サンプル）。パス指数 = 活動中の流星群の ZHR × 効率の合計。続いてパスの優勢な側と、最も寄与する流星群。1時間あたりの反射数は、レーダーのデータがあるとき実験的予報（Collm レーダー、SM6FHZ の規則）から得ます。
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	主な出典：流星散乱の幾何、Hot A と Hot B、アンテナの仰角、パス損失。
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	流星群の効率という考え方。YA-MS の計算はここから生まれました。
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	方向別の効率を求める最初の計算ツールとそのテスト値。
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	実験的予報の λ³ と λ² の規則、パスの中点、最適方向。
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	円錐散乱、Hot A と Hot B の選択、モデル検証に使ったハンブルク - バルセロナのテストケース。
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	効率の計算の比較行で使う最適方向の式。
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	ブーム長に対する利得とアンテナのローブ幅。
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	アンダーデンス流星痕の損失、流星痕とパスのなすベータ角、流星痕の初期半径。
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	流星群カレンダー：活動期間、極大、輻射点、速度、ZHR。
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	確立した流星群のカタログ。「流星群」タブで輻射点を比較するため。
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	流星群の実測フラックスと ZHR、その日の軌道。
+Il flusso orario delle meteore, base della previsione sperimentale.	1 時間ごとの流星フラックス。実験的予報の基礎です。
+Il conteggio delle meteore in diretta.	流星のリアルタイム計数。
+Le mappe dei radianti misurate dal radar canadese.	カナダのレーダーが測定した輻射点マップ。
+I conteggi radio orari degli osservatori amatoriali.	アマチュア観測者による 1 時間ごとの電波計数。
+Posizione del trasmettitore, settori e tempi del fascio.	送信所の位置、ビームのセクターと時間。
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	ライブトラフィックのスポットと受信局、およびレポートの転送。
+Gli spot della Raccolta dati.	データ収集のスポット。
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	コールサインとロケーターのデータベース。12 時間ごとに更新。
+Il locator dei nominativi che mancano nel CALL3.	CALL3 にないコールサインのロケーター。
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	ロケーターファイル grid_data.bin。不足したロケーターの最後の層として使います。
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	YA-MS がデコードを受け取る UDP プロトコル。JTDX や MSHV からも受け取ります。
+Il riferimento per la posizione degli hot spot ai lati della tratta.	パスの両側にあるホットスポットの位置の参考。
+Un confronto per la previsione degli sciami.	流星群予報の比較対象。
+Il riferimento per la grafica della volta celeste.	天球ドームの描画の参考。
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	YA-MS ユーザー間の暗号化メッセージ交換。
+Le coste e i confini delle mappe.	地図の海岸線と国境。
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	マルチプラットフォームのインターフェース（Windows、Linux、Mac）と実行環境。
+Il carattere dell'interfaccia.	インターフェースの書体。
+fonte citata	引用した出典
+solo idee e formule, nessun codice	考え方と式のみ、コードなし
+dati dell'ente, citati	機関のデータ、出典明記
+dati pubblici, citazione richiesta	公開データ、出典の明記が必要
+servizio pubblico gratuito	無料の公開サービス
+dominio pubblico	パブリックドメイン
+Crediti	クレジット
+Crediti e ringraziamenti	クレジットと謝辞
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	YA-MS は、データとコードを公開しているアマチュア無線家、研究者、機関の仕事のおかげで成り立っています。皆さま一人ひとりに心から感謝します。
+Autore	作者
+Licenza	ライセンス
+licenza	ライセンス
+Contatti	連絡先
+Codice sorgente	ソースコード
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	YA-MS は、PolyForm Noncommercial License 1.0.0 に基づき、あらゆる非商用目的（個人、アマチュア無線、学習・研究、学校・団体・公的機関による利用を含む）に無料で使用できます（ファイル LICENSE.md、英語の原文が正本です）。作者の許可なく商用利用することはできません。無保証で配布されます。1.8.27 までのバージョンは引き続き GNU GPL-3.0 です。
+Modalità compatta	コンパクトモード
+automatica (finestra alta meno di 850 pixel)	自動（ウィンドウの高さが 850 ピクセル未満）
+sempre	常に
+mai	しない
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	コンパクトモードでは、起動時にコマンド行を折りたたみ、予報時点の帯を短くし、長い説明を隠します（ツールチップには残ります）。13〜15 インチのノートパソコンに便利です。
+un'altra copia di YA-MS sta già interrogando PSKReporter	別の YA-MS がすでに PSKReporter に問い合わせています
+troppe richieste (429): nuova prova alle {0} UTC	リクエストが多すぎます（429）：{0} UTC に再試行
+La lingua è anche in alto a destra, accanto alle linguette.	言語はタブの横、右上にもあります。
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  比較: DL6WU 曲線 (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - 50、144、432 MHz の八木の利得表 (dxmaps.com): バンドごとの平均直線、\n    50 MHz G(dBi) = 7.36 log(L/lambda) + 11.67; 144 MHz 8.27 log + 11.31; 432 MHz 8.68 log + 11.03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: ブーム長に対する利得曲線、\n    1 オクターブあたり 2.35 dB、G(dBi) = 7.81 log(L/lambda) + 11.35 (W8IO, w8io.com は 7.773 log + 11.43 と記載); 比較用
+(stima poco precisa: boom fuori dal campione VE7BQH)	(推定精度低: ブームが VE7BQH の標本範囲外)
+Aggiorna da IPRMO	IPRMO から更新
+Collm, Germania (radar 36,2 MHz)	コルム（ドイツ、レーダー 36.2 MHz）
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	日本の観測者が流星観測用アマチュア無線ビーコンのエコーを手で数えた値（HROFFT）で、IPRMO が数週間遅れで毎月公開しています。校正と記録用であり、リアルタイム予測用ではありません。観測者ごとにアンテナと受信機が異なるため、異なる観測者同士ではなく、同じ観測者の月どうしを比べてください。換算はこのタブで設定した SM6FHZ の規則（λ^k、係数 K）によります。
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	予測の元になる計数。日本の項目（大垣の HROFFT による 53 MHz アマチュア無線ビーコンの自動計数、10 分ごと）は、QTH が日本から 3500 km 以内のときだけ表示されます。
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	53 MHz アマチュア無線ビーコン（JA2SDA、JE3AKE、JJ1RLQ）に対する日本の観測者の時間別計数（IPRMO の月報ファイルから）：到着周波数に換算した UTC 時間ごとの平均と、日ごとの合計。
+Fonte dei conteggi	計数の出典
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	出典：{0}。HROFFT による 10 分ごとの自動計数で、手計数より少し多めです。相対値なので、RMOJ 月報ファイル（日本ボタン）で校正してください。
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	GFS が使えません（{0}）：ITU-R P.453 の基準大気を使います
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	日本リアルタイム：{0} {1} {2:F3} MHz（大垣）
+Giappone: conteggi HRO mensili (IPRMO)	日本：HRO 月間計数（IPRMO）
+Giappone: conteggi HRO mensili (IPRMO)...	日本：HRO 月間計数（IPRMO）...
+Media del mese per ora UTC - {0}	UTC 時間ごとの月平均 - {0}
+Mese	月
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	大垣からのデータなし：HROFFT 画像を待っています（10 分ごとに 1 枚）。
+Nessun dato: premi Aggiorna da IPRMO.	データなし：「IPRMO から更新」を押してください。
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	有効な時間 {0}、うち推定（60 分未満）{1}；欠測または妨害の時間 {2}；スポラディック E のため除外した時間 {3}。
+Osservatore	観測者
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	観測者：{0}（{1}）。ビーコン：{2} {3}（{4:F3} MHz）。表は {5}、UTC に換算。
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	大気屈折        中間点方向 +{0:F2}°、流星痕高度での到達距離 +{1:F0} km（{2}）
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	大気屈折        適用なし（チェックなし）：直進光線の幾何
+Rifrazione troposferica (GFS)	対流圏屈折（GFS）
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	起動時はオフ（慎重側の値）。オン：GFS モデルから両局上空の気温・湿度プロファイルを取得し、流星痕の高度まで電波の経路を追跡します。低い点は少し高く見え、共通ゾーンが広がります（地平線で約 60-70 km）。10° を超えると影響は無視できます。対流圏内だけを進む電波に当てはまる k = 4/3 は使いません。
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	日合計（データが 20 時間以上ある日、24 時間に換算）
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	換算：x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}。
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	ビーコン → 観測者の経路 {0:F0} km、中間点 {1}。
+atmosfera di riferimento ITU-R P.453	ITU-R P.453 の基準大気
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	大垣の HROFFT 自動計数、ビーコン {0} {1}
+dati GFS incompleti	GFS データが不完全
+echi al giorno (UTC)	1 日あたりのエコー（UTC）
+echi/giorno	エコー/日
+echi/ora	エコー/時
+ora fuori dalla previsione GFS	GFS 予報の範囲外の時刻
+profili {0} su {1} e {2}	{1} と {2} 上空の {0} プロファイル
+scarico...	取得中...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	いま {0} 枚の画像を読み取り、最新は {1} UTC
+{0} mesi disponibili, {1} scaricati ora	{0} か月分あり、いま {1} 件取得
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	日本の HRO 月間計数（ビーコン JA2SDA、JE3AKE、JJ1RLQ）。
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	53 MHz の日本のビーコンのリアルタイム自動計数。
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	オプションの対流圏屈折に使う気温と湿度のプロファイル。
+La formula della rifrattività e l'atmosfera di riferimento.	屈折率の式と基準大気。
+L'ellissoide della Terra (semiasse e schiacciamento).	地球楕円体 (長半径と扁平率)。
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	WGS84 楕円体の測地線上の距離、方位角、パスの点。
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	MMMonVHF は現在、サイトにログインしたユーザーにだけ CALL3.TXT を提供しています。CALL3 は変更していません。自分のアカウントで www.mmmonvhf.de にログインし、ダウンロードページから CALL3.TXT を取得して「{0}」で読み込んでください。
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	MMMonVHF はサイトへのログインを求めています。コンピューター上で見つかった最新の CALL3.TXT を使いました（{0}）。
+Il pacchetto scaricato non è completo: aggiornamento annullato	ダウンロードしたパッケージが不完全です：更新を中止しました
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	ダウンロードしたパッケージのハッシュが GitHub のものと一致しません：更新を中止しました
+chiave nuova di {0} accettata	{0} の新しい鍵を受け入れました
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	ブローカーにあなたのコールサインで別の鍵がありました：あなたの鍵を再公開しました
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	{0} の鍵が変わりました：新しい鍵を受け入れるまで既知の鍵を使い続けます
+Accetta le chiavi nuove ({0})	新しい鍵を受け入れる ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	YA-MS ユーザー間の交換：これらのコールサインの鍵は既知のものと異なります。局がプログラムを再インストールしたと分かっている場合のみ受け入れてください。
+Contatti dell'autore e ringraziamenti	作者への連絡と謝辞
+Profilo QRZ.com	QRZ.com プロフィール
+Scheda del nominativo, QSL e recapiti aggiornati.	コールサインのページ、QSL、最新の連絡先。
+Apri nel browser	ブラウザーで開く
+Posta elettronica	電子メール
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	不具合の報告、訂正、翻訳、新しいデータはこちらへ。
+Scrivi una mail	メールを書く
+Copia indirizzo	アドレスをコピー
+Ringraziamenti	謝辞
+per il confronto continuo sulla materia del meteor scatter	流星散乱通信（meteor scatter）について絶えず意見を交わしてくれたことに
+per l'idea del software previsionale e per le richieste in itinere	予測ソフトウェアのアイデアと開発中の要望に
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	リリースにパッケージの署名がありません。安全のため自動更新は行いません。リリースページからプログラムをダウンロードしてください。
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	パッケージの署名が無効です。更新は行いません。
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	ダウンロードしたパッケージが署名と一致しません。更新は行いません。
+Aggressiva	積極的
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	伝搬損失（β = 90°、慎重）：飛跡の初期半径 {0:F1} dB（{3:F0} MHz のエコー高度 {2:F1} km で r0 = {1:F2} m）。飛跡が経路面内にあるとき（β = 0°、最良の場合）損失は {4:F1} dB（{5:F1} dB）に下がり、マージンは {6:+0.0;-0.0} dB に上がります
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	手動で選んだ設定。2つのスタイルのチェックボックスのどれかを変えると自動で選ばれます。
+Ping più lunghi nei punti radenti (sec²φ)	かすめる点でのより長い ping（sec²φ）
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	積極的な予測：どの選択も有利な側に寄せます（常に公表された出典あり）。\n飛跡高度は Collm レーダーから、放射点が低いときの長い飛跡（DJ5HG 2004）、角度 β オン、GFS モデルによる屈折、中間点の地平線下 −20° までの放射点、観測された継続時間（HamSCI MSQP）とかすめる点でのより長い ping（McKinley）、活動中の流星群の個数指数による指数 k、ITU-R P.843 の初期半径。
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	慎重な予測（既定）：どの選択も期待を低めに保ちます。\n飛跡高度は Collm レーダーから、通常の飛跡、角度 β オン、屈折オフ、放射点は中間点の地平線で打ち切り、かすめる点のボーナスなしの理論継続時間 λ²、指数 k = 3（SM6FHZ）、初期半径は ITU 値の2倍（Stober 2021）。
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	エコー高度：{0:F0} MHz の ITU-R P.843 平均値（124 − 17 log f）、Collm レーダーの測定なし
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	エコー高度：Collm レーダー {1:F1} MHz で {0:F1} km、10 倍ごとに −17 km で {2:F0} MHz に換算（ITU-R P.843）：{3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	中間点の地平線下 −20° までの放射点
+Soglia di decodifica con l'indice di massa	質量指数による復号しきい値
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	オフ（慎重）：放射点が中間点の地平線より下のとき効率ゼロ。\nオン：中間点から遠い反射点は鉛直方向が異なる（2000 km の経路で約 17°）ため、中間点で沈んだばかりの放射点もそれらにとってはまだ高い位置にあります。各点は自分の仰角を使い、中間点で −20° まで扱います。
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	オフ（慎重）：各点を受信電力で重み付けします。\nオン：エコーのエネルギー（電力×継続時間）で重み付けします。McKinley（1961）と ITU-R P.843 によれば継続時間は sec²φ とともに増えるため、中間点から遠いかすめる点ほど重くなります。
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	オフ：各点を受信電力で重み付けします（質量指数 s = 2 と同じ）。\nオン（試験）：復号しきい値を超える飛跡の数は 電力^(s−1) で増えます。s = 1 + 2,5 log10 r は活動中の流星群の個数指数 r を ZHR で重み付けした平均から求めます。r が大きい（暗い流星が多い）と最も強い点の比重が少し下がります。
+Stile di previsione:	予測スタイル：
+Applica	適用
+Durata dei ping	ping の継続時間
+Durata: teorica λ² o misure HamSCI MSQP	継続時間：理論値 λ² または HamSCI MSQP の測定
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	指数 k：3（SM6FHZ）または活動中の流星群の r 指数から
+Ho conteggi RMOB della mia stazione	自局の RMOB カウントがある
+Indice di popolazione r	個数指数 r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	観測された継続時間とかすめる点のボーナスは同じ効果を表します。どちらか一つの考え方を選んでください。
+Lavoro a 432 MHz	432 MHz で運用している
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	3つの選択は同じ状況を表します：放射点が地平線近くにあり、反射点が中間点から遠い。
+Misto coerente: ogni gruppo segue una sola logica.	整合した組み合わせ：各グループが一つの考え方に従っています。
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	整合性の低い組み合わせ：{0} 個のグループで同じ現象に逆の選択をしています。適用はできますが、計算レポートに表示されます。
+Misto…	混合…
+Ogni scelta tiene bassa l'attesa	どの選択も期待を低めに保つ
+Ogni scelta va verso il caso favorevole	どの選択も有利な側に寄せる
+Perché vuoi un misto?	なぜ混合にしたいですか？
+Radiante basso	低い放射点
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	初期半径：ITU 値の2倍（Stober 2021）または ITU-R P.843
+Scegli tu, per gruppi	グループごとに自分で選ぶ
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	質量指数による復号しきい値（試験中、チェック対象外）
+Stile di previsione	予測スタイル
+Stile di previsione: {0}	予測スタイル：{0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	混合スタイル：現象のグループごとに選ぶのを助け、選択の整合性を確認するウィンドウを開きます。2つのスタイルのチェックボックスを手で変えたときにも自動で選ばれます。
+Stile puro: coerente.	純粋なスタイル：整合しています。
+Tratta lunga, vicino al limite	長い経路、限界に近い
+coerente	整合
+poco congruente	整合性が低い
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	不正確なロケーター (4 文字のみ) も、CALL3 に同じスクエア内の 6 文字のロケーターがある場合は CALL3 から取得します。それ以外はスポットのスクエアの中心のままです。
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	マージンから求める ping の有効時間: t = τ·ln(P/Pしきい値) = τ × マージン / 4,34 dB。τ = λ² sec²φ / (32 π² D) は電力の減衰時定数 (McKinley)、D = {0:F1} m²/s (高度 {1:F1} km、Greenhow と Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	慎重スタイル (sec²φ なし、β = 90°): τ = {0:F1} ms、マージン {1:+0.0;-0.0} dB -> {2:F0} ms。  積極スタイル (sec²φ、φ = {3:F0}°、β = 0°): τ = {4:F0} ms、マージン {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	スポットによる検証
+Calcola sulle ultime 24 ore	直近24時間で計算
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	上で選んだバンドのデータ収集のスポット、500 (≥ 144 MHz: 650)〜2300 km の経路。観測: スポットのある経路数をその時間に送信している局数で割った値 (運用の多寡の影響を除く)。予測: 現在の設定で、最も多く使われた60経路の流星群指数。各曲線は自身の最大値で正規化: 形が重要です。散在流星は予測に含まれません。
+Osservato e previsto, ora per ora (UTC)	観測と予測、1時間ごと (UTC)
+% del massimo	最大値に対する %
+Calcolo in corso...	計算中...
+Osservato (tratte per stazione attiva)	観測 (アクティブ局あたりの経路)
+Previsto (indice degli sciami)	予測 (流星群指数)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	直近24時間に {0} MHz のスポットがありません: データ収集 (PSKReporter MQTT) を開始し、後で再試行してください。
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: スポット {1} 件、計算した経路 {2}。観測の最大 {3} UTC、予測の最大 {4} UTC。曲線の相関: {5} (1 = 同じ形、0 = 無関係)。

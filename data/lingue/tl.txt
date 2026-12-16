@@ -1,0 +1,1000 @@
+﻿# YA-MS - Tagalog (tl) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+(confermato)	(kumpirmado)
+(destra)  B →	(kanan)   B →
+(lettura Collm: {0})	(basa sa Collm: {0})
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> ang gitnang punto ay nasa ilalim ng horizon sa taas ng mga bakas: lampas ang landas sa heometrikong abot ng iisang hop (kailangan ng mga bakas na hindi bababa sa {0:F0} km ang taas)
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	0.8 s bawat hakbang · siklo 4.8 s (PE1ITR 2021)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	Unang pamantayan: karaniwang frequency ng mga spot na meteor scatter (kHz)
+2° criterio: modi digitali MS e <MS>	Ikalawang pamantayan: mga digital mode ng MS at <MS>
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	3.2 s bawat hakbang · siklo 19.2 s (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- moda na sinukat ng radar ng Collm
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  lobe {2:F0}° pahalang / {3:F0}° patayo{4}
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	Kaliwa: sinukat na flux at ZHR ng mga aktibong shower mula sa Global Meteor Network (mga camera, araw-araw na update; pulang linya = huling update). Kanan: mga radiant na nakita ng radar ng CMOR (Canada, 43° N) halos real time, kasama ang mga shower sa araw; sa ibaba, ang parehong mga radiant na kinulayan ayon sa bilis.
+A.R.	R.A.
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	TINANGGAP para sa "{0}": {1} ni {2}, {3} MHz
+ADESSO	NGAYON
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} grid square ng QSO)
+ALTRI RIFERIMENTI DELL'ARTICOLO	IBA PANG SANGGUNIAN NG ARTIKULO
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	PATH LOSS NG LANDAS (underdense na bakas, McKinley 1961 at ITU-R P.843; hindi kasama ang gain ng antena)
+ATTENZIONE: {0}	BABALA: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	BABALA: ang {0} at {1} ay pasok sa lobe ng antena ({2}° sa -3 dB sa paligid ng {3}°): sa tutok na ito ay sakop na sila. Kulay abo sa mapa.
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	BABALA: ang {0} ay pasok sa lobe ng antena ({1}° sa -3 dB sa paligid ng {2}°): sa tutok na ito ay sakop na ito. Kulay abo sa mapa.
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Naka-on (maingat, panimulang setting): ang power ng bawat bakas ay sumusunod sa buong formula ni McKinley at ng ITU-R P.843, 1 / (1 − cos²β sin²φ): ang mga bakas na tumatawid sa plane ng landas ay 10-15 dB na mas mahina kaysa sa mga nakahiga rito, at walang bakas na sobrang tinataya.\nEpekto: nangingibabaw ang mga radiant na nakahanay sa landas, hindi ang mga patayo; mas nasusundan ang mga kurba ni DJ5HG oras-oras, na may malalalim na minimum kapag mababa ang radiant.\nNaka-off: bawat bakas ay tinitimbang na parang nasa plane ng landas (β = 0), gaya hanggang bersiyon 1.6: sumusunod sa tuntunin ng mga radiant na patayo sa landas (SM6FHZ, DH9GCD), pero sobrang tinataya ang mga bakas na tumatawid sa plane.
+Adesso	Ngayon
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	Awtomatikong pag-update ng lahat ng source bawat 5 minuto
+Aggiungi	Idagdag
+Andromedidi	Andromedids
+Angolo β tra scia e tratta (McKinley completo)	Anggulong β sa pagitan ng bakas at landas (buong McKinley)
+Antenna	Antena
+Antenna Yagi: boom m	Yagi antena: boom m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	Yagi antena: boom {0:F2} m = {1:F2} lambda sa {2:F0} MHz -> gain {3:F1} dBi (kurba ng VE7BQH),\n  lobe sa -3 dB {4:F0}° pahalang / {5:F0}° patayo (Kraus na itinama gamit ang NEC simulation ni W4RNL)
+Antenna az: -	Antena az: -
+Antenna az: {0}° (verso il DX)	Antena az: {0}° (patungo sa DX)
+Apri in Word	Buksan sa Word
+Apri la cartella degli spot	Buksan ang folder ng mga spot
+Argomenti di partenza	Mga default na topic
+Arietidi di maggio Sud diurne	Southern May Arietids sa araw
+Arietidi diurne	Arietids sa araw
+Assi del flusso non trovati nella posizione attesa.	Hindi nakita ang mga axis ng flux sa inaasahang posisyon.
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	Path loss {0:F1} dB -> signal sa antena {1:F1} dBm, pinakamababang matatanggap {2:F0} dBm, margin {3:+0.0;-0.0} dB
+Attività	Aktibidad
+Attuazione sperimentale previsioni	Eksperimental na pagtataya
+Aurigidi	Aurigids
+Azimut	Azimuth
+BILANCIO A {0:F0} MHz (punto medio)	LINK BUDGET SA {0:F0} MHz (gitnang punto)
+Banda MHz	Banda MHz
+Bande (MHz)	Mga band (MHz)
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki, "Graves" – mga array, sektor at tiyempo ng beam
+Bootidi di giugno	June Bootids
+CALCOLO E TEORIA DELL'EFFICIENZA	EPISYENSYA: KALKULASYON AT TEORYA
+CALL3: caricamento...	CALL3: naglo-load...
+CALL3: nessun archivio (data/call3.txt)	CALL3: walang archive (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} call sign
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mga mapa ng radiant
+COME ASCOLTARE I PING DI GRAVES	PAANO MARINIG ANG MGA PING NG GRAVES
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	WALANG KONEKSIYON SA INTERNET: hindi na-update ang panlabas na datos (susubok muli sa loob ng 5 minuto)
+Calcola	Kalkulahin
+Calcolo dell'efficienza	Kalkulasyon ng episyensya
+Calcolo non riuscito: {0}	Hindi nagtagumpay ang kalkulasyon: {0}
+Calcolo per {0} UTC	Kalkulasyon para sa {0} UTC
+Calcolo per: adesso	Kalkulasyon para sa: ngayon
+Calcolo per: {0} UTC	Kalkulasyon para sa: {0} UTC
+Calcolo previsionale	Kalkulasyon ng pagtataya
+Camelopardalidi di ottobre	October Camelopardalids
+Cancella memoria	Burahin ang memorya
+Cancellare tutti i quadrati caricati dal file ADIF?	Burahin ang lahat ng grid square na ikinarga mula sa ADIF file?
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	Mga kabanata: panimula, E layer, heometriya, radiant, repleksiyon, episyensya, pagbasa ng resulta, frequency, mga limitasyon, mga source
+Carattere	Font
+Carica file ADIF...	Ikarga ang ADIF file...
+Carica file RMOB dal disco...	Ikarga ang RMOB file mula sa disk...
+Catalogo sciami	Katalogo ng mga shower
+Che cosa fare	Ano ang gagawin
+Chiaro	Maliwanag
+Chiuso	Sarado
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	I-click ang isang landas sa mapa o isang hanay ng talahanayan para sa mga detalye ng contact at ng ulap nito.
+Cluster con PSKReporter	Cluster na may PSKReporter
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	Cluster ni DM4X na may mga spot ng PSKReporter (dm4x.ddns.net, port 8500): dito dumarating ang mga MSK144 decode ng WSJT-X at MSHV. Bilang alternatibo, HamAlert (hamalert.org 7300, kailangan ng account na may mga trigger).
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster na pinili ng user. Sa ON0DXK, naka-filter ang mga VHF band: i-enable ang mga ito gamit ang set/filter dxbm/pass 6 (pagkatapos 4, 2...). Isa pang halimbawa: hamqth.com 7300.
+Collm stessa ora	Collm sa parehong oras
+Collm {0} MHz (validi)	Collm {0} MHz (balido)
+Comae Berenicidi	Comae Berenicids
+Comandi	Mga kontrol
+Come DJ5HG	Tulad ng DJ5HG
+Commento	Komento
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Sa karaniwang path loss ni OH5IY (200 dB sa 144 MHz, iniskala sa λ³: {0:F1} dB sa {1:F0} MHz) ang margin ay magiging {2:+0.0;-0.0} dB
+Connessione a {0}...	Kumokonekta sa {0}...
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	Walang koneksiyon sa internet.\n\nHindi ma-update ang datos ng mga radar at ng RMOB: ginagamit ng programa ang huling na-save na datos at kusang sumusubok muli bawat 5 minuto.
+Connessione ripristinata.	Naibalik ang koneksiyon.
+Connesso: {0} argomenti	Nakakonekta: {0} topic
+Connetti	Kumonekta
+Connetti all'avvio	Kumonekta sa pagsisimula
+Contatori	Mga counter
+Conteggio	Pagbilang
+Controllo le fonti di dati esterne...	Sinusuri ang mga panlabas na source ng datos...
+Corrispondente	DX station
+Corrispondente  {0}   quota {1:F0} m	DX station      {0}   altitude {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (ekwasyon ng underdense na bakas)
+DATI DEGLI SCIAMI	DATOS NG MGA SHOWER
+DATI RADAR IN DIRETTA	LIVE NA DATOS NG RADAR
+DENTRO il lobo	LOOB ng lobe
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX cluster
+DX cluster a scelta	DX cluster na iyong pinili
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	Mula rito: mga bakas sa E layer sa humigit-kumulang 90 km (SKiYMET radar), formula ng elevation, Hot A / Hot B, side-scatter, path loss ng landas, tagal ng ping ayon sa IARU.
+Data del calcolo (UTC)	Petsa ng kalkulasyon (UTC)
+Decl.	Decl.
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	Densidad ng bakas q = {0:E1} electron/m. Mga sanggunian: 172-190 dB (mga kalkulasyon ni G4BAO na sinipi ni GM8JBJ), 200 dB karaniwan sa 144 MHz (OH5IY)
+Densita' scia q = 10^	Densidad ng bakas q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	Detalye ng susunod na {0:F0} s: wala sa anumang hakbang ng beam ang magagamit na sona
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	Detalye ng susunod na {0:F0} s: mga hakbang ng sektor {1} ({2:F1} s bawat isa) at ang hakbang na tumatama sa magagamit na sona
+Direzioni Hot A / Hot B	Mga direksiyong Hot A / Hot B
+Disconnesso	Nadiskonekta
+Disconnetti	Idiskonekta
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	Layo            {0:F0} km   azimuth {1:F1}°   (mula sa DX station {2:F1}°)
+Documenti tecnici	Mga teknikal na dokumento
+Documento Word	Word na dokumento
+Documento esportato: {0}	Na-export ang dokumento: {0}
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	Kung nasaan ang mga source ng live na datos. Mga putol-putol na bilog = bahagi ng langit na nakikita ng radar (mga 300 km sa paligid ng istasyon, bakas sa 90 km): walang radar na tumitingin sa langit sa itaas ng iyong landas, sinasabi ng datos kung gaano kaaktibo ang shower. Mga tuldok-tuldok na linya = layo mula sa iyong istasyon.
+Draconidi di ottobre	October Draconids
+E	E
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	EPISYENSYA NG LANDAS GRAVES → IKAW NGAYON
+Effic. %	Epis. %
+Efficienza - spiegazione	Episyensya - paliwanag
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Episyensya bawat oras para sa {0} sa {1} (UTC, halaga sa kalahating oras)
+Efficienza tratta GRAVES → te	Episyensya ng landas GRAVES → ikaw
+Elev.	Elev.
+Elevazione d'antenna in funzione della distanza dallo scatter point	Elevation ng antena ayon sa layo mula sa scatter point
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	Elevation ng antena patungo sa gitnang punto: {0:F1}°   (formula ng artikulo, Larawan 7)
+Elevazione lobo °	Elevation ng lobe °
+Errore all'avvio: {0}	Error sa pagsisimula: {0}
+Errore: {0}	Error: {0}
+Esponente	Exponent
+Esponente dal confronto RMOB	Exponent mula sa paghahambing sa RMOB
+Esponente non calcolabile con questi dati.	Hindi makalkula ang exponent sa datos na ito.
+Esponente λ (SM6FHZ)	Exponent ng λ (SM6FHZ)
+Esponente λ^k	Exponent ng λ^k
+Esporta	I-export
+Esporta il documento in Word	I-export ang dokumento sa Word
+Esporta in Word (.docx)...	I-export sa Word (.docx)...
+Europa	Europa
+FONTE PRINCIPALE	PANGUNAHING SOURCE
+FONTI	MGA SOURCE
+Fattore di stazione K	Station factor K
+File ADIF	ADIF file
+File ADIF del log	ADIF file ng log
+File RMOB	RMOB file
+File RMOB (conteggi orari del mese)	RMOB file (bilang bawat oras ng buwan)
+File mancante: {0}	Nawawalang file: {0}
+Filtro	Filter
+Filtro degli spot meteor scatter	Filter ng mga spot na meteor scatter
+Finestra utile	Magagamit na window
+Flusso radar	Flux ng radar
+Flusso radar: nessun dato. Premi "Scarica adesso".	Flux ng radar: walang datos. Pindutin ang "I-download ngayon".
+Fonte	Source
+Fonte del massimo	Pinagmulan ng peak
+Fonti	Mga source
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	Nagbago ang format ng graph ({0}x{1}): hindi mabasa.
+Formato file mensile, {0}/{1}.	Format ng buwanang file, {0}/{1}.
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	Format ng talahanayan ng bulletin ({0}/{1}): kung may ilang observer ang file, sunud-sunod silang binabasa; gumamit ng file na may iisang observer lamang.
+Foto	Larawan
+Frequenza di arrivo MHz	Target na frequency MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk, manwal ng WSJT-X, WB2FKO (mga ping), IU6GIR (aktibidad sa 143.050 MHz), IARU Region 1 VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	HEOMETRIYA NG LANDAS (WGS84 ellipsoid)
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN at CMOR noong {0} UTC: {1} error ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	Sinuri ang GMN at CMOR noong {0} UTC ({1} bagong file). Datos ng GMN: CC BY 4.0.
+GRAVES in linea diretta: az {0:F0}°	GRAVES sa tuwirang landas: az {0:F0}°
+Geminidi	Geminids
+Geometria e attenuazione	Heometriya at path loss
+Giorno per la tabella 24 h (UTC)	Araw para sa 24 h na talahanayan (UTC)
+Giudizio	Pagtatasa
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Ang mga tinanggap na spot ay sine-save sa data/spot_ms, isang CSV file bawat araw. Ang nawawalang locator ay kinukuha mula sa archive ng CALL3 (data/call3.txt).
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: sinukat na flux at ZHR ng mga shower. Datos CC BY 4.0; Vida et al. 2021, MNRAS 506(4), at Vida et al. 2022, MNRAS 515(2)
+Guadagno antenna dBi (tx = rx)	Gain ng antena dBi (tx = rx)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (klasikong hot spot, para sa pagtutok ng antena)
+Host	Host
+Hot A	Hot A
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: mga hot spot sa {0} km mula sa gitnang punto (mano-manong inilagay na halaga).
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: mga hot spot sa {0} km mula sa gitnang punto, paglihis {1}° (AMS table ni J. Richardson, DJ5HG).
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	Inirerekomendang Hot
+Hot fuori lobo	Hot sa labas ng lobe
+Hot nel lobo	Hot sa loob ng lobe
+Hot spot dal punto medio km	Hot spot mula sa gitnang punto km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	Ang mga ping ay maiikling linya malapit sa carrier; ang mahahabang bakas (overdense) ay mas malapad at nagpapakita ng Doppler
+IL CIELO VISTO DA GRAVES	ANG LANGIT MULA SA GRAVES
+IMO {0} (giorno)	IMO {0} (araw)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	Ang DX station ay nagiging GRAVES (JN27SI, altitude 200 m) at muling kinakalkula ang pangunahing landas
+Il file scelto non e' un file locale.	Ang napiling file ay hindi lokal na file.
+Il mio locator	Ang aking locator
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (konsepto ng episyensya ng shower), www.kolumbus.fi/oh5iy (makasaysayang site)
+Importa CALL3.TXT...	Mag-import ng CALL3.TXT...
+Impossibile leggere {0}: {1}	Hindi mabasa ang {0}: {1}
+Impostazione del calcolo:	Setting ng kalkulasyon:
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	Sa forward scatter, humahaba rin ang tagal kasabay ng sec²φ (φ = {0:F0}° sa gitnang punto ng landas; sumusukat ang Collm sa backscatter, φ = 0): x {1:F1}, kaya ang 1 s na echo sa Collm ay tumatagal nang mga {2:F0} ms sa landas.
+Indice della tratta Σ ZHR×η: {0}	Indeks ng landas Σ ZHR×η: {0}
+Indice sciami tratta	Indeks ng mga shower sa landas
+Indice tratta (ZHR×eff.)	Indeks ng landas (ZHR×epis.)
+Indirizzo mancante	Walang address
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, Mayo 2025 (mga patakarang lambda^3 at lambda^2, gitnang punto, pinakamahusay na direksyon)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (polar plot na may pinakamahusay na direksyon)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (mga talahanayan 5, 6 at 7)
+Invia	Ipadala
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: gain at lapad ng lobe, G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW", kumperensiya ng DARC, Enero 2018: formula ng pinakamahusay na direksyon\n    ni DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), pagkalat na hugis-kono at pagpili ng HOT-A / HOT-B ni DJ5HG,\n    magagamit na radiant sa pagitan ng 20 at 70 digri, pinakamahusay na layo 1300-1500 km, sporadic na meteor ni KB0VUK
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: tantiya ng gain para sa mga bersiyong VK3AUU, WA2PHW at DJ9BV
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (mula kina Kaiser & Closs 1952; sinisipi ang mga kalkulasyon ni John Worsnop G4BAO, 172-190 dB)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): nakapirming sanggunian sa dB, mahahabang bakas kapag mababa ang radiant,\n    mga kurba ng mga landas mula Hamburg at mula Munich; AMS table ni J. Richardson para sa layo ng mga hot spot
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI at meteor scatter) at manwal na "QTFGUI Help" 2007: batas ng pagkalat na hugis-kono,\n    test case na Hamburg - Barcelona sa Quadrantids, ginamit upang suriin ang modelo
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (pagsusuri ng dalawang patakaran);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design at 70-CM Yagi Stacks Part 2 (VK3AUU Yagi ni David Tanner):\n    mga NEC simulation na ginamit upang suriin ang kurba ng gain at itama ang pahalang na lobe (0.93 x Kraus)
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	MGA HANGGANAN NG KARANIWANG SONA (mga pagtatagpo ng kurba kung saan sinasalubong ng horizon ng bawat istasyon ang E layer, artikulo)
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	Nandiyan ang salitang "{0}", pero ang linya ay hindi wastong "DX de ..." na spot.
+La riga non è uno spot "DX de ..." valido.	Ang linya ay hindi wastong "DX de ..." na spot.
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	Nagbago ang iskala ng graph ng taas: balido pa rin ang estadistika ng taas (moda, mean, median), ang absolutong bilang ay hindi na.
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	Ang sequence ng beam ay kinakalkula mula sa orasan ng PC: i-synchronize ito sa isang NTP server (error na ilang ikasampu ng segundo lamang).
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	Ang sequence ay nakatali sa oras UTC (PE1ITR): mula 2021 ang bawat hakbang ay 0.8 s at ang siklo ng isang sektor ay 4.8 s; noong 2007 ay 3.2 s at 19.2 s. Paminsan-minsan, inililipat ng command station ang sequence nang ilang hakbang: ang detalye ay isang hula na dapat kumpirmahin sa pakikinig. Naririnig lamang ang isang bakas kung tinatamaan ito ng beam habang tumatagal ito: probabilidad ≈ min(1, (hakbang + bakas) / siklo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (karaniwang tagal ng underdense na bakas sa 143 MHz ≈ {1:F1} s).
+Lato	Panig
+Lato A = a sinistra della tratta, B = a destra	Panig A = kaliwa ng landas, B = kanan
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	Ang mga titik sa tabi ng porsiyento ay nagsasabi kung saang panig ng landas dumarating ang karamihan ng repleksiyon. A = KALIWA kung titingin mula sa iyong istasyon patungo sa DX station (sona Hot A); B = KANAN (sona Hot B). Mainam na ibaling ang antena nang 10-30° sa panig na iyon (side-scatter). Walang titik = episyensya na mas mababa sa 1 %. Hanay Σ: indeks ng landas = kabuuan ng ZHR x episyensya ng lahat ng aktibong shower. Mapusyaw na asul na hanay: paghahambing sa formula ni DH9GCD (DF5HC 2018). ↑ = radiant na higit sa 70° mula sa iyong istasyon (masyadong mataas).
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	Ang mga naka-highlight na hilera ay ang mga shower na aktibo ngayong araw (UTC)
+Legenda	Leyenda
+Leonidi	Leonids
+Leonis Minoridi	Leonis Minorids
+Limite A	Hangganan A
+Limite B	Hangganan B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	Mga hangganan ng karaniwang sona: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	September Lyncids
+Lingua dell'interfaccia	Wika ng interface
+Liridi	Lyrids
+Live e dati real-time	Live at real-time na datos
+Loc DX	Loc ng DX
+Loc spotter	Loc ng spotter
+Locator del corrispondente non valido	Hindi balidong locator ng DX station
+Locator della stazione non valido	Hindi balidong locator ng istasyon
+Manca il nominativo per il login	Walang call sign para sa login
+Mappa d'Europa	Mapa ng Europa
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	Hindi available ang mapa ng Europa (kailangan ng network sa unang pagsisimula).
+Mappa dei radar europei	Mapa ng mga radar sa Europa
+Mappa quadrati	Mapa ng grid square
+Mappa:	Mapa:
+Mappa: bordo = {0} km dalla stazione. {1}	Mapa: gilid = {0} km mula sa istasyon. {1}
+Mese non indicato: uso il mese corrente.	Walang nakasaad na buwan: ginagamit ang kasalukuyang buwan.
+Meteore/ora - ieri {0} e oggi {1} (UTC)	Meteor/oras - kahapon {0} at ngayon {1} (UTC)
+Metti GRAVES come DX	Gawing DX ang GRAVES
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	Pinakamahusay na tutok para sa shower: PATAYO (perpendicular) sa direksyon\nng pagdating (azimuth ng radiant +-90°, tolerance +-40-50°,\nSM6FHZ). Plano: dilaw na linya = pag-usad\nng shower, kahel na tuldok = mga tutok, PREV na\nellipse = pinakamalamang na bakas ngayon.\nI-click ang radiant: daanan na may oras sa UTC
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	Sinukat sa Collm at iniskala sa {0} MHz - kahapon {1} at ngayon {2} (UTC)
+Mondo	Mundo
+Monocerotidi di dicembre	December Monocerotids
+N	N
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Tagal ng repleksiyon x ({1:F1}/{0:F0})^2 = x {5:F4}: ang echo na 1 s sa {1:F1} MHz ay tumatagal nang mga {6:F0} ms sa {0:F0} MHz (pinakamahabang ping ayon sa IARU sa {0:F0} MHz: {7:F0} ms).\nMga eksperimental na patakaran ni SM6FHZ (VUSHF 2025). Isinasaalang-alang ng factor K ang tumatanggap na istasyon (power, antena): nakukuha ito sa paghahambing sa isang RMOB observer sa parehong banda.
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - mga baybayin at hangganan 1:50 milyon, pampublikong domain, www.naturalearthdata.com (mapa ng Europa)
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Sa path loss (β = 90°, maingat): unang radius ng bakas {0:F1} dB (r0 = {1:F2} m sa karaniwang taas ng ITU na {2:F1} km para sa {3:F0} MHz). Kapag nasa plane ng landas ang bakas (β = 0°, pinakamainam na kaso), bumababa ang path loss sa {4:F1} dB ({5:F1} dB) at tumataas ang margin sa {6:+0.0;-0.0} dB
+Nero	Itim
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Walang inirerekomendang Hot: halos walang aktibong shower sa ngayon
+Nessun dato GMN: premi "Scarica adesso".	Walang datos ng GMN: pindutin ang "I-download ngayon".
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	Walang datos ng radar: i-download ito mula sa sub-tab na Live at real-time na datos › Flux ng radar.
+Nessuna fonte Collm in fonti_radar.csv	Walang Collm na source sa fonti_radar.csv
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	Walang inaasahang bakas: ang mga aktibong shower ay nasa ilalim ng horizon o walang episyensya para sa landas na ito.
+Nessuna zona comune dello strato E ({0})	Walang karaniwang sona ng E layer ({0})
+Nessuno sciame utile in questo momento	Walang kapaki-pakinabang na shower sa sandaling ito
+No	Hindi
+No: fuori dai settori	Hindi: labas sa mga sektor
+No: sopra il fascio (circa 25°)	Hindi: nasa itaas ng beam (mga 25°)
+No: sotto l'orizzonte di GRAVES	Hindi: nasa ilalim ng horizon ng GRAVES
+Nominativo per il login	Call sign para sa login
+Non connesso	Hindi nakakonekta
+Non ho riconosciuto il formato del file.	Hindi nakilala ang format ng file.
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	Hindi mabasa ang patayong iskala ng flux (label sa itaas: {0}): kailangang suriin ang mga halaga.
+Non riesco ad aprire il documento: {0}	Hindi mabuksan ang dokumento: {0}
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	Hindi ito isang punto sa mapa: isa itong pandaigdigang network ng mga camera (karamihan ay amateur) sa maraming bansa sa bawat kontinente.
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	Paalala: ang datos ng mga radar ay pag-aari ng kani-kanilang institusyon. Bago ipamahagi ang programa, kailangang humingi ng pahintulot na awtomatikong kunin ang mga ito.
+Notte	Gabi
+Nuovo locator del corrispondente dalla mappa: {0}	Bagong locator ng DX station mula sa mapa: {0}
+Nuovo locator della stazione dalla mappa: {0}	Bagong locator ng istasyon mula sa mapa: {0}
+Nuovo tentativo tra 30 s	Susubok muli sa loob ng 30 s
+Nuvola	Ulap
+O	W
+ORA MIGLIORE DEL GIORNO	PINAKAMAHUSAY NA ORAS NG ARAW
+Ora	Oras
+Ora UTC	Oras UTC
+Ore (da −12 a +36 h)	Mga oras (mula −12 hanggang +36 h)
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Mga oras na magkatugma: {0}. Median na ratio RMOB/Collm = {1:F4}.\nEmpirikal na exponent (na may K = 1): k = {2:F2}  (patakaran ni SM6FHZ: 3).\n\nGamitin ang exponent na ito? (Bilang alternatibo, panatilihin ang k = 3 at i-adjust ang factor K = {3:F2}.)
+Orionidi	Orionids
+Orionidi di novembre	November Orionids
+Osservatore RMOB	RMOB observer
+PREVISIONE SPERIMENTALE	EKSPERIMENTAL NA PAGTATAYA
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	SUSUNOD NA PAGDAAN NG BEAM SA SONA
+PSKReporter MQTT	PSKReporter MQTT
+Passo	Hakbang
+Pastello acquamarina	Pastel na aquamarine
+Pastello arancione	Pastel na kahel
+Pastello azzurro	Pastel na mapusyaw na asul
+Pastello indaco	Pastel na indigo
+Pastello lilla	Pastel na lila
+Pastello marrone	Pastel na kayumanggi
+Pastello rosa	Pastel na rosas
+Pastello verde	Pastel na berde
+Pegasidi di luglio	July Pegasids
+Perseidi	Perseids
+Personalizzata	Custom
+Phoenicidi	Phoenicids
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Plano: dilaw na linya = pag-usad ng napiling shower (o ng pinakapaborable), PREV na ellipse = kung saan bumabagsak ngayon ang pinakamalamang na bakas. Tanaw ng langit sa kanan (Sikat/Lubog sa UTC ng {0}): dilaw = episyensya >= 50 % at ZHR >= 2, kahel >= 20 %, abo = halos hindi aktibo.
+Piscidi di aprile diurne	April Piscids sa araw
+Porta	Port
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	Abot sa taas ng mga bakas na may lobe sa {0:F1}°: {1:F0} km
+Potenza W	Power W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	Power {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (gain sa dBi)
+Previsione /ora	Pagtataya /oras
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	Live na pagtataya at kalkulasyon ng episyensya ng mga meteor shower para sa meteor scatter
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	Eksperimental na pagtataya ng susunod na 24 oras sa {0} MHz para sa {1}
+Previsione {0} /ora	Pagtataya {0} /oras
+Previsione {0} MHz (rifl./ora)	Pagtataya {0} MHz (repl./oras)
+Pronto	Handa
+Prossimo massimo (UTC)	Susunod na peak (UTC)
+Prova del filtro	Pagsubok ng filter
+Prudente	Maingat
+Punt. migliore	Pinakamahusay na tutok
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	Tutok {0:F0}°: Hot A {1}, Hot B {2}
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	Mga punto sa {0:F0} km sa magkabilang gilid ng gitnang punto, patayo sa landas (mano-manong inilagay na halaga; gumagamit ang MSHV ng 150 km)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	Mga punto sa {0:F0} km sa magkabilang gilid ng gitnang punto, patayo sa landas: paglihis {1:F1}° mula sa AMS table ni J. Richardson (13° sa 1000 km, 11° sa 1250, 10° sa 1500 at 2000), na inilathala ni DJ5HG
+Punto di riflessione	Punto ng repleksiyon
+Punto medio     {0}  ({1:F2}N {2:F2}E)	Gitnang punto   {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	Gitnang punto (forward)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Gitnang punto {0}, elev. para sa {1:F1} km: {2:F1}°
+Puppidi-Velidi	Puppid-Velids
+Quadrantidi	Quadrantids
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Apat na phased array ang sumasakop sa katimugang langit, mula 90° hanggang 270° na azimuth, sa apat na sektor na 45° (D, C, B, A); ang bawat sektor ay hinati sa 6 na hakbang na 7.5°, tinatamaan nang isa-isa, sabay-sabay sa lahat ng apat na sektor (mga hakbang na may bilang 1 hanggang 6 simula sa pinakamababang azimuth). Ang beam ay mga 25° ang lapad sa elevation: sa taas ng mga bakas, sinasakop nito ang may-kulay na singsing sa pagitan ng dalawang putol-putol na bilog. Kahel/rosas na tuldok = mga PREV na sona ng landas GRAVES → ikaw, berdeng linya = direksyon ng iyong istasyon, pulang linya = mula sa iyong istasyon patungo sa inirerekomendang hot spot (PE1ITR).
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Taas ng bakas at mga opsiyong pinili nang mano-mano. Kusang napipili kapag binago mo ang taas, ang kahong "mula sa radar", ang mahahabang bakas o ang anggulong β.
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Nakapirming taas na 102 km, mas mahahabang bakas kapag mababa ang radiant at anggulong β, gaya sa "Die Geometrie von Meteorscatterverbindungen" ni DJ5HG (2004).\nPaghahambing sa kanyang mga kurba: sa karaniwan 2 dB na mas mababa, karaniwang paglihis 5 dB; nangingibabaw ang mga radiant na nakahanay sa landas.
+Quota scie      {0:F1} km (strato E){1}	Taas ng bakas   {0:F1} km (E layer){1}
+Quota scie km	Taas ng bakas km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Taas ng mga bakas (Collm): pinakamadalas {0:F1} km, mean {1:F1}, median {2:F1}, std dev {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	GRAVES RADAR (tab na Radar GRAVES)
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	MABABANG RADIANT SA KAHABAAN NG LANDAS: {0}. Nananatiling mababa ang kinalkulang episyensya, pero sa mga pahilis na bakas na nakahanay sa landas, inaasahan ni DJ5HG ang bihira at malalakas na repleksiyon: sulit makinig.
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	MASYADONG MATAAS ANG RADIANT (higit sa {0}°): {1}. Halos patayong bumabagsak ang mga bakas at kaunti lang ang repleksiyon patungo sa landas (DF5HC, DH9GCD).
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: port 7000 = CW at RTTY, port 7001 = FT8. Login gamit ang call sign lamang. Bihirang mag-decode ng mga MS mode ang mga RBN skimmer: pangunahing kapaki-pakinabang ito para sa mga spot na may <MS> sa komento.
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	MGA EKSPERIMENTAL NA PATAKARAN SA PAGITAN NG MGA BANDA (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	KRONOLOHIKONG REKONSTRUKSIYON · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	Ginagamit ng RMOB ang GRAVES para sa bilang ng meteor bawat oras: ihambing ang iyong mga ping sa mga observer sa 143.050 MHz
+RMOB {0} (scala a destra)	RMOB {0} (iskala sa kanan)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: {1} oras na nabasa noong {2} UTC
+RMOB – osservatori su 143,050 MHz	RMOB – mga observer sa 143.050 MHz
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; buwanang bulletin rmob.org/rmobtext (mga observer ng GRAVES 143.050 MHz: Planetarium ng Venice, Faenza, Rovereto at iba pa)
+Raccolta dati	Pangongolekta ng data
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	Rekomendasyon ITU-R P.843-1 (1997): anggulong beta sa pagitan ng bakas at plane ng landas, unang radius ng bakas, karaniwang taas ayon sa frequency
+Radar GRAVES	GRAVES radar
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	Meteor radar ng Collm, Leipzig University (LIM) at IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	Radiant:
+Raggio della mappa	Radius ng mapa
+Reverse Beacon Network	Reverse Beacon Network
+Ricava l'esponente dal file RMOB	Kunin ang exponent mula sa RMOB file
+Ricevitore	Receiver
+Riconnessione tra {0} s	Kumokonekta muli sa loob ng {0} s
+Riconnetti	Kumonekta muli
+Riepilogo dell'anno (ZHR misurati, GMN)	Buod ng taon (sinukat na ZHR, GMN)
+Riga {0} ignorata (colonne insufficienti)	Hindi pinansin ang linya {0} (kulang ang mga column)
+Riga {0}: {1}	Linya {0}: {1}
+Riporta il momento del calcolo al tempo reale	Ibalik sa real time ang oras ng kalkulasyon
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	Kumpara sa 144 MHz: bilang/lakas x {0:F3} ({1:+0.0;-0.0} dB), tagal x {2:F2}. Pinakamahabang ping ayon sa IARU sa {3:F0} MHz: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) at "Graves Radar Update April 2021" – pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	Gulong = zoom, hilahin = ilipat, mouse sa ibabaw ng grid square = mga QSO
+S	S
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	TINANGGIHAN: natagpuan ang "{0}", pero ang frequency na {1:F1} kHz ay wala sa napiling band.
+SCARTATO: frequenza sotto 27990,0 kHz.	TINANGGIHAN: frequency na mas mababa sa 27990.0 kHz.
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	TINANGGIHAN: nasa labas ng mga MS window at walang salita ng filter.
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	TINANGGIHAN: ang komento ay nagsasaad ng ibang propagasyon ({0}) at walang MS mode.
+SCIAME PIÙ FAVOREVOLE	PINAKAPABORABLENG SHOWER
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	SEKSIYON - ang pinakamalamang na bakas na nakikita mula sa antena patungo sa DX station (az. {0}°)
+SGO, Finlandia	SGO, Finland
+Scarica RMOB adesso	I-download ang RMOB ngayon
+Scarica adesso	I-download ngayon
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	Agad itapon ang mga linya ng cluster na mas mababa sa 27990.0 kHz (hindi lumalabas sa console at hindi iniimbak)
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	Paglihis ng antena ng mga hot spot mula sa AMS table ni J. Richardson na inilathala ni DJ5HG: 13° sa 1000 km, 11° sa 1250 km, 10° sa 1500 at 2000 km. Alisin ang tsek para mano-manong isulat ang layo (gumagamit ang MSHV ng 150 km).
+Scia meteorica	Bakas ng meteor
+Sciame	Shower
+Sciame più favorevole	Pinakapaborableng shower
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	Pinakakapaki-pakinabang na shower: {0} (ZHR {1}, episyensya {2} %)
+Sciami	Mga shower
+Sciami in diretta	Mga live na shower
+Sciami sopra l'orizzonte: {0}	Mga shower sa itaas ng horizon: {0}
+Scie più lunghe con il radiante basso (DJ5HG)	Mas mahahabang bakas kapag mababa ang radiant (DJ5HG)
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	Isulat ang pangalan ng RMOB observer gaya ng nasa pangalan ng file nito (hal. PANGALAN_112026rmob.TXT -> PANGALAN).
+Scrivi il nominativo per il login prima di connettere.	Ilagay ang call sign para sa login bago kumonekta.
+Segnale minimo dBm	Pinakamahinang signal dBm
+Sequenza del fascio	Sequence ng beam
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	Kailangan ang datos ng Collm at isang RMOB file na sumasaklaw sa parehong mga oras.
+Sextantidi diurne	Sextantids sa araw
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (pinakamainam na elevation at offset)
+Sigla	Kodigo
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	Ito ang pinakamalayong gilid ng langit na nakikita ng dalawang istasyon, hindi mga puntong dapat tutukan.
+Sorge	Sikat
+Sorgente Antielio	Antihelion Source
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Naka-off (maingat): bawat bakas ay tinitimbang ng sine ng elevation ng radiant, dahil kapag mababa ang radiant ay mas kaunti ang meteor na bumabagsak bawat km².\nNaka-on: gaya ni DJ5HG (2004), kapag mababa ang radiant ay mas mahaba ang mga bakas (ang magagamit na kapal ng layer, 15 km, hinati sa sine ng elevation, hanggang 100 km) at mas madalas nilang natutugunan ang batas ng repleksiyon. Nagkakansela ang dalawang epekto sa itaas ng mga 9° na elevation: tumataas ang episyensya kapag mababa ang radiant, hindi nagbabago kapag mataas.
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	Mga MS spot mula sa tab na "Pangongolekta ng data". Para sa bawat contact, ipinapakita ng ulap kung saan nagtitipon ang mga pinakamalamang na bakas para sa landas at oras na iyon (specular na repleksyon, kabuuan ng mga aktibong shower). Mga putol-putol na ulap = mga sporadic na meteor lamang. Hindi iginuguhit ang mga spot na may istasyong nasa labas ng mapa; ang mga kararating lang (wala pang 3 minuto) ay kumikislap nang isang minuto.
+Spot MS raccolti	Mga nakolektang MS spot
+Spot da mostrare	Mga spot na ipapakita
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	Live na mga spot ng PSKReporter sa pamamagitan ng MQTT (mqtt.pskreporter.info, serbisyo ni M0LTE): walang login, dumarating ang mga spot na may locator na ng nagpapadala at ng tumatanggap. Isang topic bawat linya o pinaghihiwalay ng ;  format pskr/filter/v2/band/mode/tx call/rx call/... (+ = kahit ano, # = ang natitira).
+Spot meteor scatter raccolti (i più recenti in alto)	Mga nakolektang spot na meteor scatter (pinakabago sa itaas)
+Stazione	Istasyon
+Stazione        {0}   quota {1:F0} m	Istasyon        {0}   altitude {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	Eksperimental na tantiya (mga patakaran ni SM6FHZ): meteor/oras sa {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; tagal ng ping x {4:F3}. Pinakamahabang ping ayon sa IARU sa {0:F0} MHz: {5:F0} ms. Mga tinatayang halaga, ihambing sa karanasan sa banda.{6}
+Svuota la tabella	Linisin ang talahanayan
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	Swan Meteor Skyview ni DL1DBC - swan.ms (sanggunian para sa grapika ng tanaw ng langit)
+Sì	Oo
+Sì · settore {0}	Oo · sektor {0}
+TRATTA	LANDAS
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	LAMPAS ANG LANDAS SA HORIZON NG BAKAS: sa mga bakas na {0:F1} km, ang gitnang punto ay {1:F1}° sa ilalim ng horizon. Kailangan ng mga bakas na hindi bababa sa {2:F0} km ang taas: posible lang ang QSO sa pinakamatataas na bakas, nasa hangganan ng modelo ang episyensya at path loss.
+Tauridi Nord	Northern Taurids
+Tauridi Sud	Southern Taurids
+Tavistock, Ontario (Canada)	Tavistock, Ontario (Canada)
+Tema	Tema
+Tempo reale	Real time
+Tipo	Uri
+Traffico MS in diretta · {0}	Live na trapikong MS · {0}
+Traffico in diretta	Live na trapiko
+Traffico meteor scatter in diretta	Live na trapikong meteor scatter
+Tramonta	Lubog
+Traslato	Iniskala
+Traslato {0}	Iniskala {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	Nakalkula ang landas: {0:F0} km, {1} punto ng repleksiyon na na-sample sa {2:F1} s. {3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	Mas mahaba ang landas kaysa sa doble ng abot sa taas ng mga bakas: walang nakikitang karaniwang sona ng E layer ang dalawang istasyon.
+Tratta troppo corta	Masyadong maikli ang landas
+Tratta {0}: {1:F0} km, az. {2:F0}°	Landas {0}: {1:F0} km, az. {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	Masyadong kaunti ang magkatugmang oras ({0}) ng Collm at ng RMOB file.
+Tutti i file	Lahat ng file
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	USB sa 143.049 MHz (tono sa mga 1 kHz) o 143.050 MHz, mabagal o patay na AGC, audio bandwidth na hindi bababa sa 2.4 kHz
+Univ. Lipsia / IAP Kühlungsborn	Univ. ng Leipzig / IAP Kühlungsborn
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Tinatanggap ang spot sa mga window na ito kahit walang pangalan ng mode, maliban kung ang komento ay nagsasaad ng ibang propagasyon gamit ang isa sa mga tag na ito:
+Ursidi	Ursids
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Para sa mga spot na nasa labas ng mga window at sa mga may tag ng ibang propagasyon: iniingatan ang mga ito kung naglalaman ng isa sa mga naka-on na salita, nakasulat man sa malalaki, maliliit o halong titik. Ang MSK144, FSK441, PSK2K, JTMS at JT6M ay mga digital mode na ginagamit lamang para sa meteor scatter: tiyak na MS ang spot. Ang <MS> ay pangkalahatang nagsasabi na ang contact ay ginawa sa pamamagitan ng meteor scatter.
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Pinakamaingat na mga halaga, panimulang setting: taas ng bakas na sinukat ng Collm radar (kahong "mula sa radar"), karaniwang mga bakas, naka-on ang anggulong β.\nPaghahambing sa mga kurba ni DJ5HG (Quadrantids, mga landas mula Hamburg): sa karaniwan 7 dB na mas mababa, na may parehong takbo bawat oras (paglihis ng hugis mga 3 dB).
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Maingat na mga halaga: bakas na tumatawid sa plane ng landas (β = 90°, pinakamasamang kaso), kasama ang unang radius ng bakas (ITU-R P.843) sa karaniwang taas ng mga echo para sa bawat frequency
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Patungo sa inirerekomendang hot spot ng landas GRAVES → ikaw (kahon na Landas), sa mababang elevation
+Vista dall'alto (E a destra)	Tanaw mula sa itaas (E sa kanan)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – transmitter sa Broye-lès-Pesmes (47.348° N 5.515° E)
+YA-MS - nessuna connessione	YA-MS - walang koneksiyon
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC ni IC8TEM – tab na GRAVES radar (ang burador na pinagmulan nito)
+ZHR ora	ZHR ngayon
+ZONA UTILE NEL FASCIO DI GRAVES	MAGAGAMIT NA SONA SA BEAM NG GRAVES
+a DESTRA guardando verso il corrispondente	sa KANAN kung titingin patungo sa DX station
+a SINISTRA guardando verso il corrispondente	sa KALIWA kung titingin patungo sa DX station
+a cura di	inihanda ni
+a cura di Costantino IC8TEM	inihanda ni Costantino IC8TEM
+accettati per finestra di frequenza: {0}	tinanggap dahil sa frequency window: {0}
+adesso	ngayon
+adesso {0}	ngayon {0}
+adesso · ancora {0:F1} s	ngayon · {0:F1} s pa
+aggiornamento una volta al giorno	ina-update isang beses bawat araw
+alfa-Capricornidi	alpha Capricornids
+alfa-Centauridi	alpha Centaurids
+alfa-Monocerotidi	alpha Monocerotids
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: hindi pinansin ang linya: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	antena patungo sa {0}: az {1:F0}° · el {2:F1}°\nGRAVES sa tuwirang landas: az {3:F0}°
+antenna {0}°	antena {0}°
+auto (AMS)	auto (AMS)
+azimut rispetto al corrispondente	azimuth kaugnay ng DX station
+beta-Tauridi diurne	beta Taurids sa araw
+buono	mabuti
+calcolato da λ	kinalkula mula sa λ
+calcolo della tratta GRAVES → te in corso...	kinakalkula ang landas GRAVES → ikaw...
+circumpolare	circumpolar
+clic destro =	kanang click =
+clic sinistro =	kaliwang click =
+collegamento via meteor scatter	QSO sa pamamagitan ng meteor scatter
+comandi dopo il login, separati da ;	mga command pagkatapos ng login, hinihiwalay ng ;
+comando da inviare (es. sh/dx 20)	command na ipapadala (hal. sh/dx 20)
+confermato (QSL o LoTW)	kumpirmado (QSL o LoTW)
+copia locale del {0} UTC	lokal na kopya ng {0} UTC
+corrispondente	DX station
+dal radar	mula sa radar
+dati CC BY 4.0 (Vida et al. 2021, 2022)	datos CC BY 4.0 (Vida et al. 2021, 2022)
+delta-Aquaridi Sud	Southern delta Aquariids
+eco	echo
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	inaasahang echo ≈ {0:F0}/oras (eksperimental: pagtataya × beam {1:F0} %)
+eco possibile (+{0:F1} s di scia)	posible ang echo (+{0:F1} s ng bakas)
+effic. %	epis. %
+effic. < 20%	epis. < 20%
+effic. >= 20%	epis. >= 20%
+effic. >= 50%	epis. >= 50%
+efficienza %	episyensya %
+efficienza {0}% alle {1}:30, lato {2}	episyensya {0}% sa {1}:30, panig {2}
+elettroni/m	electron/m
+epsilon-Geminidi	epsilon Geminids
+epsilon-Perseidi di settembre	September epsilon Perseids
+errore {0}	error {0}
+errore: {0}	error: {0}
+eta-Aquaridi	eta Aquariids
+eta-Eridanidi	eta Eridanids
+eta-Liridi	eta Lyrids
+finestra {0} kHz	window {0} kHz
+fuori dal lobo	labas sa lobe
+gamma-Draconidi di luglio	July gamma Draconids
+gamma-Ursae Minoridi	gamma Ursae Minorids
+gradi	digri
+hot spot (solo sporadiche) {0}	hot spot (sporadic lamang) {0}
+il giorno scelto non è oggi	ang napiling araw ay hindi ngayon
+indice	indeks
+indice sciami tratta (scala a destra)	indeks ng mga shower sa landas (iskala sa kanan)
+indice tratta	indeks ng landas
+invariato	walang pagbabago
+invariato (controllato alle {0} UTC)	walang pagbabago (sinuri noong {0} UTC)
+kappa-Cygnidi	kappa Cygnids
+kappa-Leonidi diurne	kappa Leonids sa araw
+la mia stazione	ang istasyon ko
+la tua stazione	ang iyong istasyon
+lato prevalente {0} ({1:F0}%)	nangingibabaw na panig {0} ({1:F0}%)
+lavorato	nakontak
+lim. A	hang. A
+lim. B	hang. B
+limiti zona comune	mga hangganan ng karaniwang sona
+linguetta "{0}"	tab na "{0}"
+lobo antenna	lobe ng antena
+lobo {0}°	lobe {0}°
+locale	lokal
+mai scaricato	hindi pa na-download
+mappa: bordo = {0} km dalla stazione	mapa: gilid = {0} km mula sa istasyon
+max Σ {0:F1} alle {1:00}:30	max Σ {0:F1} sa {1:00}:30
+medio	katamtaman
+meteore	meteor
+meteore per km di quota	meteor bawat km ng taas
+meteore/ora radar	meteor/oras ng radar
+meteore/ora stimate	tinatayang meteor/oras
+miglior punt.	pinakamahusay na tutok
+misura il flusso e lo ZHR di ogni sciame attivo	sinusukat ang flux at ZHR ng bawat aktibong shower
+mobile	gumagalaw
+modo digitale MS	MS digital mode
+nessun ADIF caricato	walang ADIF na ikinarga
+nessun dato radar: vedi Live e dati real-time › Flusso radar	walang datos ng radar: tingnan ang Live at real-time na datos › Flux ng radar
+nessun file RMOB caricato	walang RMOB file na ikinarga
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	walang hakbang ng beam na tumatama sa magagamit na sona\nbakas na nasalo ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	walang aktibong network
+nessuno sciame utile adesso: hot spot più adatto al fascio	walang magagamit na shower ngayon: hot spot na pinakaangkop sa beam
+nessuno sciame utile in questo giorno	walang magagamit na shower sa araw na ito
+nessuno sciame utile in questo momento	walang magagamit na shower sa sandaling ito
+nominativo	call sign
+nuova parola	bagong salita
+nuovo dato	bagong datos
+nuovo dato alle {0} UTC	bagong datos noong {0} UTC
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	hindi makalkula ang ulap para sa landas na ito (masyadong maikli o masyadong mahaba)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	ulap {0}: {1:F0} % ng mga repleksyon, {2:F0} × {3:F0} km, axis sa {4:F0}°
+omega-Cetidi Nord diurne	Northern omega Cetids sa araw
+omega-Cetidi Sud diurne	Southern omega Cetids sa araw
+orizzonte del fascio	horizon ng beam
+orologio del PC sincronizzato	naka-sync ang orasan ng PC
+osservatori RMOB che ascoltano GRAVES	mga RMOB observer na nakikinig sa GRAVES
+parola aggiunta	idinagdag na salita
+passi	mga hakbang
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	hakbang {0}{1} bawat {2:F1} s · sa {3} ...\nbakas na nasalo ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	daanan ng rad.
+pi-Puppidi	pi Puppids
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	awtomatikong pag-download bawat 5 minuto (i-on lamang kung may pahintulot ng RMOB)
+previsione {0} MHz /ora	pagtataya {0} MHz /oras
+puntamento migliore {0}° / {1}°	pinakamahusay na tutok {0}° / {1}°
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	itutok sa {0:F0}° ({1:+0;-0}° mula sa DX station), elevation {2:F1}°, hot spot sa {3:F0} km
+quasi inattivo	halos hindi aktibo
+quota m	altitude m
+radar SKiYMET 36,2 MHz	SKiYMET radar 36.2 MHz
+radar meteorico 17-38 MHz, orbite	meteor radar 17-38 MHz, mga orbit
+radar meteorico 36,9 MHz	meteor radar 36.9 MHz
+radio, diurno	radyo, sa araw
+rete assente: {0}	walang network: {0}
+riflessioni/ora	repleksiyon/oras
+riflessioni/ora a {0} MHz	repleksiyon/oras sa {0} MHz
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	natanggap na linya   {0}\nnabasang spot        {1}\ntinanggap na MS spot {2}\ntinanggihan (salita) {3}\ntinanggihan (band)   {4}\nMS spot huling oras  {5}
+righe sotto 27990 kHz scartate: {0}	itinapong linya sa ilalim ng 27990 kHz: {0}
+righe {0}, spot letti {1}, MS {2}	linya {0}, nabasang spot {1}, MS {2}
+scala letta dal grafico: 0-{0} meteore/ora	iskalang nabasa mula sa graph: 0-{0} meteor/oras
+scala non letta	hindi nabasa ang iskala
+scala tarata 0-1200 meteore/ora	kalibradong iskala 0-1200 meteor/oras
+scarso	mahina
+scartati	itinapon
+scartati per altra propagazione: {0}	tinanggihan dahil sa ibang propagasyon: {0}
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	pinakamahusay na shower {0} {1}: ZHR {2:F0} × epis. {3:F0} %
+scorrimento sciame	pag-usad ng shower
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	mga segment = mga bakas (±10 km sa paligid ng taas) na nakaharap sa radiant; mas makapal = mas malamang
+sempre sotto	laging nasa ilalim
+sigma-Hydridi	sigma Hydrids
+sporadiche	sporadic
+stima a {0} MHz (scala a destra)	tantiya sa {0} MHz (iskala sa kanan)
+tra {0:F1} s	sa loob ng {0:F1} s
+traslato a {0} MHz (scala a destra)	iniskala sa {0} MHz (iskala sa kanan)
+trasmettitore 143,050 MHz	transmitter 143.050 MHz
+tratta / DX	landas / DX
+tratta GRAVES → te non calcolata	hindi nakalkula ang landas GRAVES → ikaw
+tu {0}	ikaw {0}
+ultima ora	huling oras
+ultime 24 ore	huling 24 oras
+ultime {0} ore	huling {0} oras
+ultimi {0} minuti	huling {0} minuto
+var.	var.
+varie (tab. 6 IMO)	iba-iba (tab. 6 IMO)
+versione	bersyon
+visuale	biswal
+zeta-Perseidi diurne	zeta Perseids sa araw
+zona PREV	PREV na sona
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nindeks ng landas {1:F1}\nnangingibabaw na panig {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indeks {2:F1}\nnangingibabaw na panig {3}\n{4}
+{0:F0} % delle riflessioni arriva da questo lato	{0:F0} % ng mga repleksiyon ay dumarating mula sa panig na ito
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, inaasahang repleksiyon/oras\nngayon {1:F0} - sa loob ng 1 h {2} - sa loob ng 2 h {3}\neksperimental (Collm, mga patakaran ni SM6FHZ)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (mula sa radiant, az. {1}°)
+{0} (in rosso sulla mappa)	{0} (pula sa mapa)
+{0} (~{1} calc.)	{0} (~{1} kalk.)
+{0} MHz: {1}	{0} MHz: {1}
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	{0} QSO ang nabasa, {1} grid square ng QSO sa mga bandang 50-432 MHz, {2} QSO ang itinapon (ibang banda o walang grid square).
+{0} UTC (momento del calcolo)	{0} UTC (oras ng kalkulasyon)
+{0} UTC (tempo reale)	{0} UTC (real time)
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} consigliato ora: az. {1}°	{0} inirerekomenda ngayon: az. {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	{0} inirerekomenda ngayon: az. {1}° ({2}% ng inaasahang repleksiyon)
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	{0} contact sa mapa · {1} sa labas ng mapa · {2} walang locator
+{0} dB rispetto al riferimento di DJ5HG	{0} dB kumpara sa sanggunian ni DJ5HG
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	{0} mula sa GRAVES: az {1:F1}° · el {2:F1}° (hakbang {3} ng 6)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	{0} mula sa GRAVES: az {1:F1}° · el {2:F1}° (mga sektor mula 90° hanggang 270°, beam hanggang mga 25°)
+{0} h	{0} h
+{0} h rispetto ad adesso	{0} h mula ngayon
+{0} km dalla tua stazione	{0} km mula sa iyong istasyon
+{0} spot MS in memoria	{0} MS spot sa memorya
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {2:F0} % sa {3} UTC ({4} lokal na oras)
+{0} · zona	{0} · sona
+{0}: non lavorato	{0}: hindi pa nakontak
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  az. mula sa akin {2:F0}° (paglihis {3:+0;-0}°), mula sa DX station {4:F0}°, layo {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  az. mula sa akin {2:F1}° (paglihis {3:+0.0;-0.0}° mula sa tuwirang direksyon), mula sa DX station {4:F0}°, layo {5:F0} km, elevation {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: {1} oras na nabasa.
+{0}: {1} quadrati lavorati, {2} confermati	{0}: {1} grid square na nakontak, {2} kumpirmado
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143.050 MHz CW · JN27SI (Broye-lès-Pesmes, 47.348° N 5.515° E)
+Σ ZHR x effic.	Σ ZHR x epis.
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (kaliwa)
+FONTE	SANGGUNIAN
+RILIEVO	PAGSUSURI
+SCELTA	PAGPILI
+(sopra 144 MHz nessuna misura: λ²)	(walang sukat sa itaas ng 144 MHz: λ²)
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	Kung paano nagbabago ang tagal ng mga ping mula sa isang band patungo sa iba.\nTeoretikal (maingat, default): ang tagal ay proporsyonal sa λ² (McKinley 1961; tuntunin ni SM6FHZ): mula 50 hanggang 144 MHz, 8 beses na umiikli ang mga ping.\nNaobserbahan: mga median na sinukat ni NN4SA (EM64) noong Perseids 2026 sa MSQP ng HamSCI (R. Suggs NN4NT): 148 ms sa 28 MHz, 78 ms sa 50 MHz, 53 ms sa 144 MHz; mula 50 hanggang 144 MHz, 1.5 beses lang umiikli ang mga ping. Iisang istasyong tumatanggap, paunang pagsusuri; sa itaas ng 144 MHz walang sukat at λ² ang ginagamit.
+Durata dei ping tra le bande	Tagal ng mga ping sa pagitan ng mga band
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	Naobserbahang tagal (HamSCI MSQP, NN4SA, Perseids 2026; median 148 / 78 / 53 ms sa 28 / 50 / 144 MHz): mga {0:F0} ms sa {1:F0} MHz, x {2:F2} kumpara sa 144 MHz{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	Tagal ayon sa mga sukat ng HamSCI MSQP (NN4SA, Perseids 2026) sa halip na λ²: x {0:F3}, kaya ang 1 s na echo sa {1:F1} MHz ay tumatagal nang mga {2:F0} ms sa {3:F0} MHz.
+Raggio iniziale della scia	Panimulang radius ng bakas
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	Panimulang radius ng bakas r0: kung mas malaki, mas malaki ang nawawala sa matataas na frequency.\nDoble ng ITU (maingat, default): nakita ng radar na CMOR sa 17, 29 at 38 MHz ang r0 na 0.5-2 m sa pagitan ng 85 at 95 km, karamihan 1-1.5 m, na may pagkalat na factor na dalawa; mga doble ng mga naunang sukat (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0.035 h − 3.45 (0.5 m sa 90 km), karaniwang halaga.\nHindi kasama: walang factor ng panimulang radius.
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	Panimulang radius: sa karaniwang halaga ng ITU-R P.843 (r0 = {0:F2} m) ang factor ay magiging {1:F1} dB; kasalukuyang pinili {2}. Mga sukat ng CMOR: r0 na 0.5-2 m sa pagitan ng 85 at 95 km, pagkalat na factor na dalawa (Stober et al. 2021)
+doppio dell'ITU (Stober 2021, prudente)	doble ng ITU (Stober 2021, maingat)
+escluso	hindi kasama
+osservata (HamSCI MSQP, NN4SA 2026)	naobserbahan (HamSCI MSQP, NN4SA 2026)
+teorica λ² (McKinley, SM6FHZ; prudente)	teoretikal λ² (McKinley, SM6FHZ; maingat)
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	Nagdaragdag sa ilalim ng bawat shower ng hanay na "klasiko": ang hatol ng tuntunin ng mga radio amateur, kinuwenta sa gitnang punto ng path.\n✗ radiant sa ilalim ng abot-tanaw; ◐ marginal (radiant na mas mababa sa 15° o higit sa 70°, o wala pang 30° mula sa direksyon ng path); ● mabuti; ★ pinakamahusay (radiant sa pagitan ng 15° at 70° at higit sa 60° mula sa direksyon ng path).\nMga threshold gaya ng sa meteor-mcp (qso-graph, 2026); kaparehong ideya ng formula ni DH9GCD at ng mga tuntunin ni SM6FHZ. Hindi nito binabago ang kuwenta: para ito sa paghahambing ng dalawang pananaw sa anggulong β.
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Kinukuwenta ang k = 3.75·log10 r para sa bawat shower na aktibo ngayon (r mula sa talahanayan ng GMN, kung wala ay mula sa katalogo ng IMO) at kinukuha ang average na tinimbang ng ZHR.\nTeorya: sa mass index na s = 1 + 2.5·log10 r, ang bilang ng bakas na lampas sa isang nakapirming threshold ay sumusunod sa λ^(1.5·(s − 1)) (IZ5TEK, OH5IY).\nNananatiling default ang k = 3 (empirikal na tuntunin ni SM6FHZ), mas maingat: ang mas mababang k ay humuhula ng mas maraming repleksyon sa matataas na frequency.\nPaalala: ang mga bilang ng Collm ay karamihang sporadic na meteor, na walang r na inilalathala ang GMN.
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Bilang ng mga camera, hindi flux: depende kung ilang istasyon ang may maaliwalas at madilim na langit.
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Layo ng radiant ng programa sa mga radiant ng MDC: median {0:F1}°, pinakamalaki {1:F1}°.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dalawang pananaw sa heometriya, na may magkaibang sanggunian.\nNaka-on (maingat, default): buong formula nina McKinley (1961) at ITU-R P.843, 1 / (1 − cos²β sin²φ), kung saan ang β ay anggulo sa pagitan ng bakas at ng plane ng path. Ang mga bakas na tumatawid sa plane ay 10-15 dB na mas mababa ang halaga kaysa sa mga nakahimlay rito at walang bakas na sobrang tinatantiya: nangingibabaw ang mga radiant na nakahanay sa path. Sa pagpiling ito mas sinusundan ng YA-MS ang hugis ng mga oras-oras na kurba ni DJ5HG (2004).\nNaka-off: bawat bakas ay binibilang na parang nasa plane ng path (β = 0), gaya hanggang bersyon 1.6. Umiiral ang klasikong tuntunin ng mga radio amateur: ang pinakamahusay na radiant ay 15-70° ang taas at pahalang sa path, ang nakahanay ay marginal (SM6FHZ, DH9GCD, meteor-mcp ng qso-graph).\nHindi pa naihahambing ang dalawang pananaw sa malayang mga sukat: ipinapakita ng kahong "Klasikong hatol" ang hatol ng klasikong tuntunin sa ilalim ng efficiency, oras-oras.
+GMN oggi	GMN ngayon
+Giudizio classico	Klasikong hatol
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} kumpirmadong trajectory mula {1} hanggang {2} UTC, {3} rito ang sporadic. Bilang ng mga camera, hindi flux. Data CC BY 4.0.
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC ({0}): {1} solusyon. Mga median: λ {2:F1}°, R.A. {3:F1}°, dek. {4:+0.0;-0.0}°, v {5:F1} km/s.
+IAU MDC: soluzioni	IAU MDC: mga solusyon
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	Average na tinimbang ng ZHR: k = {0:F2} (tuntunin ni SM6FHZ: 3, mas maingat).\n\nIlalapat ba ang exponent na ito?
+Nessuno sciame attivo con un indice di popolazione valido.	Walang aktibong shower na may wastong population index.
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	Mga trajectory na kinumpirma ng GMN mula {0} hanggang {1} UTC: {2} (sporadic {3})
+classico	klasiko
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3.75·log10 r = {0}, kung saan r = {1} ({2}). Ang empirikal na tuntunin ni SM6FHZ ay gumagamit ng k = 3, mas maingat.
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = exponent ng conversion ng frequency mula sa population index na r (GMN kung mayroon, kung wala ay IMO): k = 3.75·log10 r. IAU MDC: mga solusyong inilathala sa katalogo ng IAU Meteor Data Center; Δ = katalogo ng IMO ng programa bawas ang median ng mga solusyon ng MDC (radiant na inihambing sa parehong solar longitude). GMN ngayon: mga trajectory na kinumpirma sa pinakahuling pang-araw-araw na file ng Global Meteor Network (bilang, hindi flux).
+k dagli indici di popolazione	k mula sa mga population index
+Δ radiante	Δ radiant
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dalawang pananaw sa heometriya, na may magkaibang sanggunian.\nNaka-on (maingat, default): buong formula nina McKinley (1961) at ITU-R P.843, 1 / (1 − cos²β sin²φ), kung saan ang β ay anggulo sa pagitan ng bakas at ng plane ng path. Ang mga bakas na tumatawid sa plane ay 10-15 dB na mas mababa ang halaga kaysa sa mga nakahimlay rito at walang bakas na sobrang tinatantiya: nangingibabaw ang mga radiant na nakahanay sa path. Sa pagpiling ito mas sinusundan ng YA-MS ang hugis ng mga oras-oras na kurba ni DJ5HG (2004).\nNaka-off: bawat bakas ay binibilang na parang nasa plane ng path (β = 0), gaya hanggang bersyon 1.6. Umiiral ang klasikong tuntunin ng mga radio amateur: ang pinakamahusay na radiant ay 15-70° ang taas at pahalang sa path, ang nakahanay ay marginal (SM6FHZ, DH9GCD, meteor-mcp ng qso-graph).\nAng unang paghahambing sa mga bilang ng BRAMS sa Sonneberg (Perseids 2026, 471 km) ay hindi nakapagbubukod sa dalawa: ipinapakita ng kahong "Klasikong hatol" ang hatol ng klasikong tuntunin sa ilalim ng efficiency, oras-oras.
+... e altri {0}	... at {0} pa
+Aggiorna adesso	I-update ngayon
+Aggiornamenti	Mga update
+Aggiornamento disponibile	May available na update
+Aggiornamento installato	Na-install ang update
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	May mga pagbabagong makikita lang pagkatapos i-restart ang programa.
+Apri la pagina delle release	Buksan ang pahina ng mga release
+Chiudi	Isara
+Continua senza	Magpatuloy nang wala ang mga ito
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Suriin ang koneksyon sa Internet, o i-download ulit ang buong package mula sa pahina ng mga release.
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Tinitingnan sa GitHub kung may mas bagong bersyon ng YA-MS at, kung mayroon, ini-install ito; tinitingnan din na walang nawawalang file ng programa.
+Controllo degli aggiornamenti su GitHub...	Naghahanap ng mga update sa GitHub...
+File mancanti	Mga nawawalang file
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Dina-download ng programa ang package na {0}, pinapalitan ang mga file nito, pinapanatili ang folder na data (kinokopya muna sa data/backup ang mga nabagong file ng programa) at nagre-restart.
+Installazione dell'aggiornamento...	Ini-install ang update...
+L'aggiornamento non è riuscito: {0}	Nabigo ang update: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	Nawawala ang {0} file ng programa:\n{1}\n\nI-download ba mula sa GitHub (bersyon {2})?
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	Walang package ang release para sa sistemang ito ({0}): i-download ito nang mano-mano mula sa pahina ng mga release.
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	Hindi ako makasulat sa folder ng programa ({0}): i-install nang mano-mano ang bagong bersyon.
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	Hindi mabasa ang mga bersyong inilathala sa GitHub: {0}
+Più tardi	Mamaya
+Riavvia YA-MS a mano: {0}	I-restart nang mano-mano ang YA-MS: {0}
+Salta questa versione	Laktawan ang bersyong ito
+Scarica i file mancanti	I-download ang mga nawawalang file
+Scaricamento dei file mancanti: {0} di {1}	Dina-download ang mga nawawalang file: {0} sa {1}
+Scaricamento dell'aggiornamento...	Dina-download ang update...
+Scaricamento dell'aggiornamento: {0} %	Dina-download ang update: {0} %
+Scaricati {0} file mancanti.	Na-download ang {0} nawawalang file.
+Scaricati {0} file su {1}.	Na-download ang {0} sa {1} file.
+YA-MS {0} è installato. Il programma ora si riavvia.	Na-install ang YA-MS {0}. Magre-restart na ang programa.
+YA-MS è aggiornato (versione {0}).	Updated ang YA-MS (bersyon {0}).
+YA-MS.app non trovato nel pacchetto	Hindi nakita ang YA-MS.app sa package
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	Napalitan ang {0} file sa folder na data: nasa data/backup/v{1} ang mga naunang kopya.
+{0} non trovato nel pacchetto	Hindi nakita ang {0} sa package
+È disponibile YA-MS {0} (questa è la {1}).	May available na YA-MS {0} (ito ay {1}).
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Kahit nasa 0° ang lobe ay hindi sapat: kailangan ng mga bakas na hindi bababa sa {0:F0} km ang taas.
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Ang index ng daanan sa kasalukuyang oras, ang nangingibabaw na panig at ang inirerekomendang Hot spot. Ipinapakita lang kung ngayon ang napiling araw.
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Ang oras ng napiling araw na may pinakamataas na index ng daanan (kabuuan ng ZHR × kahusayan ng lahat ng aktibong ulan ng bulalakaw) at ang panig ng daanan kung saan nanggagaling ang karamihan ng mga repleksyon.
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	Hindi isinasaalang-alang ng pormula ni DH9GCD (mga asul na hilera) ang abot-tanaw o ang lobe, kaya nagbibigay pa rin ito ng mga halaga rito.
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Ang ulan ng bulalakaw na may pinakamalaking ambag (ZHR × kahusayan) sa napiling araw, kasama ang oras, panig at ang dalawang pinakamahusay na direksyon ng antena.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	WALANG PINAGSASALUHANG SONA: sa mga bakas na nasa {0:F1} km at antenna lobe na nasa {1:F1}°, nakikita ng bawat istasyon ang layer hanggang {2:F0} km, ngunit ang gitnang punto ng daanan ({3:F0} km) ay {4:F0} km ang layo. Ang kalkulasyon ay nagtatabi lang ng mga puntong nakikita ng dalawang istasyon nang hindi bababa sa elevation na iyon: wala ni isa rito, kaya 0 lahat ng kahusayan.
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Walang inirerekomendang Hot spot: walang pinagsasaluhang sona ng layer na nakikita ng dalawang istasyon (tingnan ang babala)
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Para magkaroon ng kalkulasyon: elevation ng lobe na {0:F1}° o mas mababa, o mga bakas na hindi bababa sa {1:F0} km ang taas.
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Para magkaroon ng kalkulasyon: elevation ng lobe na {0:F1}° o mas mababa.
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Inaasahang mga repleksyon bawat oras sa napiling band, nakuha sa pag-convert ng mga bilang ng radar ng Collm gamit ang mga tuntunin ni SM6FHZ. Kailangan ang data ng radar (Live at real-time na data › Daloy ng radar). Hindi nakadepende sa heometriya ng daanan.
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	walang halaga: buong araw ang radiant ng {0} aktibong ulan ng bulalakaw ay nasa ilalim ng abot-tanaw o nasa posisyong hindi kanais-nais para sa daanang ito (kahusayan na mas mababa sa 1 %)
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	walang halaga: sa araw na ito ay walang aktibong ulan ng bulalakaw na may ZHR na hindi bababa sa 1 (katalogo ng IMO)
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	walang halaga: walang pinagsasaluhang sona ng E layer na nakikita ng dalawang istasyon (tingnan ang babala sa ibaba)
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Paano binibilang ang elevation ng lobe.\nNakabukas (default): tinitimbang ang mga punto ng repleksyon ayon sa patayong pattern ng antena ng bawat istasyon. Ang rurok ng lobe ay nasa elevation na nakasulat sa tabi at ang patayong lapad ay kinakalkula mula sa boom (kurba ng VE7BQH, Kraus); sa ilalim ng rurok, pinabababa ng lupa ang gain hanggang zero sa abot-tanaw. Mas maliit ang bilang ng mababang punto, pero binibilang pa rin: sa mahabang daanan hindi nawawala ang kahusayan.\nNakasara: ang elevation ng lobe ay mahigpit na hangganan (gaya hanggang bersyon 1.8.0). Hindi binibilang ang mga puntong nakikita ng alinmang istasyon sa ilalim ng elevation na iyon; sa mahabang daanan na ang lobe ay ilang digri pataas, maaaring 0 lahat ng kahusayan.
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Elevation ng rurok ng patayong lobe ng antena. Ang direksyonal na antenang nakapirmi sa 0° ay may pangunahing lobe pa rin na ilang digri sa itaas ng abot-tanaw dahil sa repleksyon sa lupa (karaniwang 3-8°, depende sa taas ng antena sa haba ng alon).\nKapag nakabukas ang "pattern ng antena", ang halagang ito ang rurok ng lobe: ang mga punto sa ilalim ay pagaan nang pagaan hanggang zero sa abot-tanaw, ang mga nasa itaas ay sumusunod sa patayong lobe na kinalkula mula sa boom. Kapag nakasara ang kahon, mahigpit na hangganan ito: hindi binibilang ang mga punto sa ilalim.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	WALANG PINAGSASALUHANG SONA: sa mga bakas na nasa {0:F1} km, nakikita lang ng bawat istasyon ang layer hanggang sa abot-tanaw, sa {1:F0} km, ngunit ang gitnang punto ng daanan ({2:F0} km) ay {3:F0} km ang layo. Walang puntong repleksyon na nakikita ng dalawang istasyon, kaya 0 lahat ng kahusayan.
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Abot sa taas ng mga bakas hanggang sa abot-tanaw: {0:F0} km. Lobe ng antena na may rurok sa {1:F1}° at patayong lapad na {2:F0}° sa -3 dB: mas magaan ang mga puntong nasa labas ng lobe, ang mga nasa ilalim ng rurok ay bumababa sa zero sa abot-tanaw
+Servono scie ad almeno {0:F0} km.	Kailangan ng mga bakas na hindi bababa sa {0:F0} km ang taas.
+Spiegazione del calcolo dell'efficienza	Paliwanag ng pagkalkula ng kahusayan
+diagramma d'antenna	pattern ng antena
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dalawang pananaw sa heometriya, na may magkaibang sanggunian.\nNaka-on (maingat, default): buong formula nina McKinley (1961) at ITU-R P.843, 1 / (1 − cos²β sin²φ), kung saan ang β ay anggulo sa pagitan ng bakas at ng plane ng path. Ang mga bakas na tumatawid sa plane ay 10-15 dB na mas mababa ang halaga kaysa sa mga nakahimlay rito at walang bakas na sobrang tinatantiya: nangingibabaw ang mga radiant na nakahanay sa path. Sa pagpiling ito mas sinusundan ng YA-MS ang hugis ng mga oras-oras na kurba ni DJ5HG (2004). Sa mahahabang daanan malaki ang ibinababa nito sa mga halaga: JN70CN – JO76QP (1791 km), Geminids noong 14/12/2026, 98 % kapag nakasara ang kahon at 13 % kapag nakabukas.\nNaka-off: bawat bakas ay binibilang na parang nasa plane ng path (β = 0), gaya hanggang bersyon 1.6. Umiiral ang klasikong tuntunin ng mga radio amateur: ang pinakamahusay na radiant ay 15-70° ang taas at pahalang sa path, ang nakahanay ay marginal (SM6FHZ, DH9GCD, meteor-mcp ng qso-graph).\nAng unang paghahambing sa mga bilang ng BRAMS sa Sonneberg (Perseids 2026, 471 km) ay hindi nakapagbubukod sa dalawa: ipinapakita ng kahong "Klasikong hatol" ang hatol ng klasikong tuntunin sa ilalim ng efficiency, oras-oras.
+Manuale d'uso	Manwal ng paggamit
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Mga kabanata: pag-install, window, istasyon at daanan, pagkalkula ng pagtataya, heometriya, kahusayan, mga pagtataya, live na data, mga ulan ng bulalakaw, mapa ng mga parisukat, mga dokumento, folder na data, mga pamamaraan, mga problema
+PROCEDURA	PAMAMARAAN
+NOTA	PAALALA
+ATTENZIONE	MAG-INGAT
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Paano binibilang ang elevation ng lobe.\nNakabukas (default): tinitimbang ang mga punto ng repleksyon ayon sa patayong pattern ng antena ng bawat istasyon. Ang rurok ng lobe ay nasa elevation na nakasulat sa tabi at ang patayong lapad ay kinakalkula mula sa boom (kurba ng VE7BQH, Kraus); sa ilalim ng rurok, pinabababa ng lupa ang gain hanggang zero sa abot-tanaw. Mas maliit ang bilang ng mababang punto, pero binibilang pa rin: sa mahabang daanan hindi nawawala ang kahusayan. Nakabukas ito bilang default dahil inilalarawan nito ang tunay na antena: JN70CN – JO76QP (1791 km), lobe sa 3°, mga bakas sa 88.5 km, Geminids noong 14/12/2026: 7 % kapag nakabukas ang kahon, walang halaga kapag nakasara.\nNakasara: ang elevation ng lobe ay mahigpit na hangganan (gaya hanggang bersyon 1.8.0). Hindi binibilang ang mga puntong nakikita ng alinmang istasyon sa ilalim ng elevation na iyon; sa mahabang daanan na ang lobe ay ilang digri pataas, maaaring 0 lahat ng kahusayan.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	Dalawang pananaw sa heometriya, na may magkaibang sanggunian.\nNaka-on (maingat, default): buong formula nina McKinley (1961) at ITU-R P.843, 1 / (1 − cos²β sin²φ), kung saan ang β ay anggulo sa pagitan ng bakas at ng plane ng path. Ang mga bakas na tumatawid sa plane ay 10-15 dB na mas mababa ang halaga kaysa sa mga nakahimlay rito at walang bakas na sobrang tinatantiya: nangingibabaw ang mga radiant na nakahanay sa path. Sa pagpiling ito mas sinusundan ng YA-MS ang hugis ng mga oras-oras na kurba ni DJ5HG (2004).\nNaka-off: bawat bakas ay binibilang na parang nasa plane ng path (β = 0), gaya hanggang bersyon 1.6. Umiiral ang klasikong tuntunin ng mga radio amateur: ang pinakamahusay na radiant ay 15-70° ang taas at pahalang sa path, ang nakahanay ay marginal (SM6FHZ, DH9GCD, meteor-mcp ng qso-graph).\nAng unang paghahambing sa mga bilang ng BRAMS sa Sonneberg (Perseids 2026, 471 km) ay hindi nakapagbubukod sa dalawa: ipinapakita ng kahong "Klasikong hatol" ang hatol ng klasikong tuntunin sa ilalim ng efficiency, oras-oras.\nGaano kabigat ito: ito ang pagpiling pinakamalaki ang epekto sa mga resulta. Sa JN70CN – JO76QP (1791 km), Geminids noong 14/12/2026, bumababa ang pinakamataas na kahusayan mula 98 % (nakasara) tungo 13 % (nakabukas), 7 ulit. Mas maliit ang ibang mga pagpipino: ang unang radius at haba ng ping ay ilang dB lang at sa itaas lamang ng 144 MHz, mahalaga ang pattern ng antena sa mga daanang malapit sa hangganan ng abot-tanaw, nag-iiba ang taas ng mga bakas nang ±7 km bawat oras. Ang pinakamagagandang oras at ang panig naman ay halos pareho sa dalawang pagpili.
+la scelta che pesa di più	ang pagpiling pinakamabigat
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	Itapon agad ang mga spot na CW (CW o WPM sa komento, o 28000-28070 kHz): hindi lumalabas sa console at hindi sine-save. Nananatili ang mga may markang <MS>.
+spot CW scartati: {0}	mga spot na CW na itinapon: {0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	Ipakita kung sino ang nakikinig sa MSK144, FSK441, PSK2K at JTMS (PSKReporter MQTT, mga tatsulok)
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} nakikinig sa {2} MHz ({3})
+ultimo spot ricevuto {0} UTC · {1} spot	huling spot na natanggap {0} UTC · {1} spot
+{0:F0} km · azimut {1:F0}°	{0:F0} km · azimuth {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	{0} istasyong nakikinig (PSKReporter MQTT)
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	Hindi nakakonekta ang MQTT: ikonekta mula sa tab na "Pangongolekta ng data"
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	Itapon agad ang mga spot sa pagitan ng mga istasyong mas malapit kaysa (km), dahil sa layong iyon ang ugnayan ay direkta o troposperiko: hindi lumalabas sa console at hindi iniimbak. Kung kulang ang locator, nananatili ang spot.
+spot entro {0} km scartati: {1}	mga spot sa loob ng {0} km na itinapon: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	Ipinapakita ang mga spot ng lahat ng banda, pati ng mga bandang hindi pinili sa Pagkolekta ng data (hindi ito iniimbak). Hindi ipinapakita ang mga CW spot at ang mga spot sa pagitan ng mga istasyong masyadong malapit, kung itinatapon ang mga ito sa Pagkolekta ng data.
+Aggiorna da solo ogni 12 ore	Kusang mag-update tuwing 12 oras
+Aggiornamento di CALL3 già in corso.	Kasalukuyang nag-a-update ang CALL3.
+Aggiornamento di CALL3 non riuscito: {0}	Nabigo ang pag-update ng CALL3: {0}
+Aggiungi un file...	Magdagdag ng file...
+Annulla	Kanselahin
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	Na-update ang CALL3.TXT mula sa MMMonVHF ({0:dd/MM/yyyy HH:mm}). Nasa data/call3.bak ang nauna.
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Hindi wasto ang na-download na file ({0} magagamit na linya): hindi binago ang CALL3.
+Mercatore	Mercator
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Mga callsign at locator na isinulat nang mano-mano (data/CALL3-MANUALE.TXT): nangingibabaw sa lahat, pati sa locator na ipinapadala mismo ng istasyon.
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Ulap: bahagi ng magagamit na repleksiyon ng rutang iyon, sa oras na iyon, na pumapasok sa pinakamalamang na ulap na nakaguhit sa mapa (specular na repleksiyon sa mga bakas, kabuuan ng mga aktibong shower). Habang mas mataas, mas nakatipon ang mabubuting bakas sa iisang lugar na tututukan ng antena. "sporadiko" = walang aktibong shower na nagbibigay ng magagamit na repleksiyon: sporadikong meteor na lang ang natitira, kalat sa magkabilang panig ng ruta (putul-putol na ulap).
+Proiezione della mappa	Projection ng mapa
+Salva	I-save
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Dina-download ang pinakabagong CALL3.TXT mula sa MMMonVHF (www.mmmonvhf.de), sinusuri ito (hindi bababa sa 100,000 wastong linya, kung hindi ay walang nagbabago), sine-save ang nauna sa data/call3.bak at pinapalitan ito. Ang mga mano-manong entry, idinagdag na file, pagwawasto mula sa cluster at natutunang locator ay nananatili sa itaas at hindi ginagalaw.
+Scarico CALL3.TXT da mmmonvhf.de...	Dina-download ang CALL3.TXT mula sa mmmonvhf.de...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	I-type ang callsign ng kausap at pindutin ang Enter: kinukuha ang locator mula sa database ng CALL3 (kasama ang mano-manong entry, idinagdag na file at pagwawasto). Maaari ring i-type ang callsign sa kahon ng locator.
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	Ang file na nasa format ng CALL3.TXT (callsign,locator; puwede rin ang semicolon, tab at espasyo) ay kinokopya sa data/CALL3-AGGIUNTE at nangingibabaw sa CALL3.TXT; kapag maraming file, ang huli ayon sa alpabeto ang nananalo.
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Isang entry bawat linya: CALLSIGN,LOCATOR. Nangingibabaw sa lahat, pati sa locator na ipinapadala mismo ng istasyon.
+Voci a mano	Mano-manong entry
+Voci a mano...	Mano-manong entry...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	mano-mano {0} · idinagdag na file {1} · mula sa cluster {2} · natutunan {3}
+azimutale (centrata sulla mia stazione)	azimuthal (nakasentro sa aking istasyon)
+locator	locator
+{0} nel CALL3: {1}	{0} sa CALL3: {1}
+{0} non è nel CALL3: scrivi il locator a mano	Wala sa CALL3 ang {0}: i-type nang mano-mano ang locator
+Cerca su G7VRD i locator mancanti	Hanapin sa G7VRD ang mga nawawalang locator
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	Huling pinagmulan, gaya ng sa LIVETROPOVHF: para sa mga callsign na walang 6-character na locator sa anumang ibang pinagmulan, awtomatikong nagtatanong ang programa tuwing 30 minuto sa pampublikong API ng G7VRD (api.g7vrd.co.uk), nang tig-40 callsign; bawat callsign hanggang minsan sa isang araw. 6-character na locator lang ang tinatanggap, hindi ang gitna ng parisukat (LL o MM), sa parehong parisukat ng natanggap. Nasa data/CALL3-G7VRD.TXT ang mga resulta at, gaya ng lahat ng pagwawasto, isinusulat din sa data/call3.txt.
+Ascolta	Makinig
+Avvia	Simulan
+Avvia all'apertura	Simulan sa pagbukas
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	Gaya ng sa LIVETROPOVHF: nakikinig ang programa sa mga mensaheng UDP ng digital na programa (sa WSJT-X: Settings, Reporting, UDP Server 127.0.0.1 port 2237) at inuulit ang mga ito nang walang pagbabago sa forwarding port para sa ibang programa (GridTracker, JTAlert, log). Bawat na-decode na istasyon ay nagiging spot na narinig ng iyong istasyon; ang mga pansarang mensahe (RR73, 73, RRR) sa pagitan ng dalawang ibang istasyon ay nagiging ruta ng kanilang QSO. Dumaraan ang mga spot sa parehong mga filter gaya ng iba.
+Ferma	Ihinto
+Inoltra i pacchetti a	Ipasa ang mga packet sa
+WSJT-X / JTDX / MSHV via UDP	WSJT-X / JTDX / MSHV sa UDP
+fermo	nakahinto
+in ascolto su {0}:{1}	nakikinig sa {0}:{1}
+non in ascolto: {0}	hindi nakikinig: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	mga packet {0}, decode {1}, QSO {2}, MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Ang mga filter na ito mula sa YA-MS (CW, pinakamaliit na layo, mga window ng frequency, mga mode na MS, mga banda) ay para lang sa tab na METEOR SCATTER: sila ang nagpapasya kung aling mga spot ang papasok sa koleksiyon nito. Natatanggap ng ibang mga tab ang lahat ng spot at gumagamit sila ng sarili nilang mga filter.
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Pati ang mga aktibong monitor sa mapa ng PSKReporter, kahit walang natanggap na spot (mga hungkag na tatsulok, ina-update tuwing 5 minuto)
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	aktibong monitor sa mapa ng PSKReporter nang {0} UTC, walang natanggap na spot
+{0} solo monitor attivi	{0} aktibong monitor lamang
+mappa di PSKReporter non raggiungibile: {0}	hindi maabot ang mapa ng PSKReporter: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	FT8 na lampas 1100 km na walang kahilerang daan sa loob ng 3 minuto (mapusyaw na berde)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	FT8 na lampas 1100 km na walang kahilerang daan sa loob ng 3 minuto: hindi mukhang sporadic-E o tropo, maaaring meteor scatter
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: sumasagot sa akin ang isang kausap (mensaheng para sa aking istasyon)
+Impostazioni	Mga setting
+Aspetto	Hitsura
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	Nasa kanang itaas din ang tema at wika, katabi ng mga tab.
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Maghanap ng bagong bersyon sa GitHub (sa pagsisimula at tuwing 30 minuto)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Awtomatiko at tahimik na update: nagda-download, nag-i-install at nagre-restart nang hindi nagtatanong
+Controlla adesso	Suriin ngayon
+Aggiornamenti del programma	Mga update ng programa
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	Kung walang awtomatikong update, kapag may bagong bersyon lalabas ang window na may «I-update ngayon», «Mamaya» at «Laktawan ang bersyong ito».
+Fonti in diretta	Mga live na pinagmulan
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	Mga radar ng Collm at Sodankylä, Global Meteor Network, CMOR at, kung pinili, RMOB.
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	Ipakita ang mga hilera ng utos sa itaas ng mga tab (gaya ng button na «Mga kontrol»)
+Programma	Programa
+Cartella dei dati	Folder ng data
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	Narinig ni {0} (YA-MS): para sa aking istasyon ang mensahe
+% sciame	% ulan
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	sona ng ulan {0}: {1:F0} % ng mga repleksyon, {2:F0} × {3:F0} km, axis sa {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	hindi makalkula ang sona ng ulan para sa landas na ito (masyadong maikli o masyadong mahaba)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	I-click ang isang landas sa mapa o hilera sa talahanayan para sa detalye ng contact at ng sona ng ulan nito.
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	Mga spot mula sa tab na "Pangangalap ng data". Para sa bawat contact, ipinapakita ng sona ng ulan kung saan nagtitipon ang pinakamalamang na bakas para sa landas at oras na iyon (specular na repleksyon, kabuuan ng mga aktibong ulan); putol-putol na sona = sporadic na bulalakaw lamang. Hindi iginuguhit ang mga spot na may istasyong labas sa mapa. Kumikislap lamang ang mga decode ng aking WSJT-X (UDP) kung saan sumasagot sa akin ang isang kausap.
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% ulan: bahagi ng magagamit na repleksyon ng landas sa oras na iyon na bumabagsak sa sona ng ulan sa mapa (specular na repleksyon, kabuuan ng mga aktibong ulan). Kung mas mataas, mas nakatipon ang mabubuting bakas sa iisang lugar na tututukan ng antena. "sporadic" = walang aktibong ulan na nagbibigay ng magagamit na repleksyon: sporadic na bulalakaw lamang ang natitira sa magkabilang panig (putol-putol na sona).
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	Naililipat ang mapang Mercator sa pag-drag gamit ang mouse; double click: muling nakagitna sa aking istasyon. Nananatiling nakagitna sa aking istasyon ang azimuthal.
+Memorizza	I-save
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	Iba ang isinulat na locator sa nasa archive ng CALL3: pindutin para i-update at i-save ito (manwal na entry, isinusulat agad din sa call3.txt).
+{0} memorizzato nel CALL3: {1}	Na-save ang {0} sa CALL3: {1}
+TRA 1 ORA	SA LOOB NG 1 ORAS
+TRA {0} ORE	SA LOOB NG {0} ORAS
+lato {0} · {1}	panig {0} · {1}
+nessuno sciame utile	walang kapaki-pakinabang na shower
+{0:F0} rifl./ora previste	{0:F0} repl./oras inaasahan
+indice {0:F1}	index {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	Hula para sa napiling landas: average ng oras na nagsisimula sa horizon na iyon (apat na sample sa loob ng oras). Index ng landas = kabuuan ng ZHR × efficiency ng mga aktibong shower; saka ang nangingibabaw na panig ng landas at ang shower na pinakamalaki ang ambag. Ang mga repleksiyon kada oras ay galing sa eksperimental na hula (radar ng Collm, mga tuntunin ni SM6FHZ) kapag may datos ng radar.
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	Ang pangunahing pinagmulan: heometriya ng meteor scatter, Hot A at Hot B, elevasyon ng antena at pagkawala sa landas.
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	Ang konsepto ng kahusayan ng shower, na pinagmulan ng kalkulasyon ng YA-MS.
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	Ang unang calculator ng kahusayan ayon sa direksiyon at ang mga halaga nitong pansubok.
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	Ang mga tuntuning λ³ at λ² ng eksperimental na hula, ang gitna ng landas at ang pinakamahusay na direksiyon.
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	Ang pagkalat na hugis-kono, ang pagpili sa pagitan ng Hot A at Hot B at ang pagsubok na Hamburg - Barcelona para suriin ang modelo.
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	Ang pormula ng pinakamahusay na direksiyon sa hanay ng paghahambing ng Kalkulasyon ng kahusayan.
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	Ang gain ayon sa haba ng boom at ang lapad ng lobe ng antena.
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	Ang pagkawala sa manipis na bakas, ang anggulong beta sa pagitan ng bakas at landas at ang unang radius ng bakas.
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	Ang kalendaryo ng mga shower: panahon, rurok, radiant, bilis at ZHR.
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	Ang katalogo ng mga itinatag na shower, para ihambing ang radiant sa tab na Mga shower.
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	Sinukat na flux at ZHR ng mga shower at mga landas ng araw.
+Il flusso orario delle meteore, base della previsione sperimentale.	Ang flux ng meteor kada oras, batayan ng eksperimental na hula.
+Il conteggio delle meteore in diretta.	Ang live na bilang ng meteor.
+Le mappe dei radianti misurate dal radar canadese.	Ang mga mapa ng radiant na sinukat ng radar ng Canada.
+I conteggi radio orari degli osservatori amatoriali.	Ang bilang sa radyo kada oras ng mga amateur na tagamasid.
+Posizione del trasmettitore, settori e tempi del fascio.	Posisyon ng transmitter, mga sektor at oras ng sinag.
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Ang mga spot at nakikinig na istasyon ng Live na trapiko, at ang pagpapasa ng mga ulat.
+Gli spot della Raccolta dati.	Ang mga spot ng Pangangalap ng datos.
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Ang database ng mga callsign at locator, ina-update tuwing 12 oras.
+Il locator dei nominativi che mancano nel CALL3.	Ang locator ng mga callsign na wala sa CALL3.
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Ang file ng locator na grid_data.bin, bilang huling antas para sa nawawalang locator.
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Ang UDP protocol na dinadaanan ng mga decode papunta sa YA-MS, pati mula sa JTDX at MSHV.
+Il riferimento per la posizione degli hot spot ai lati della tratta.	Ang sanggunian para sa posisyon ng mga hot spot sa magkabilang panig ng landas.
+Un confronto per la previsione degli sciami.	Isang paghahambing para sa hula ng mga shower.
+Il riferimento per la grafica della volta celeste.	Ang sanggunian para sa grapiko ng simboryo ng langit.
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	Ang naka-encrypt na palitan ng mensahe sa pagitan ng mga gumagamit ng YA-MS.
+Le coste e i confini delle mappe.	Mga baybayin at hangganan ng mga mapa.
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	Ang cross-platform na interface (Windows, Linux, Mac) at ang runtime.
+Il carattere dell'interfaccia.	Ang font ng interface.
+fonte citata	binanggit na pinagmulan
+solo idee e formule, nessun codice	mga ideya at pormula lamang, walang code
+dati dell'ente, citati	datos ng institusyon, binanggit
+dati pubblici, citazione richiesta	pampublikong datos, kailangang banggitin
+servizio pubblico gratuito	libreng pampublikong serbisyo
+dominio pubblico	pampublikong domain
+Crediti	Pagkilala
+Crediti e ringraziamenti	Pagkilala at pasasalamat
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	Umiiral ang YA-MS dahil sa gawa ng mga kapwa radio amateur, mananaliksik at institusyong naglalathala ng kanilang datos at code. Taos-pusong pasasalamat sa bawat isa sa kanila.
+Autore	May-akda
+Licenza	Lisensiya
+licenza	lisensiya
+Contatti	Kontak
+Codice sorgente	Source code
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	Libre ang YA-MS para sa anumang hindi pangkomersyal na paggamit (personal, amateur radio, pag-aaral at pananaliksik, pati ng mga paaralan, samahan at pampublikong institusyon) sa ilalim ng PolyForm Noncommercial License 1.0.0 (file na LICENSE.md; ang tekstong Ingles ang may bisa). Hindi pinapayagan ang pangkomersyal na paggamit nang walang pahintulot ng may-akda. Ipinamamahagi ito nang walang anumang garantiya. Ang mga bersyon hanggang 1.8.27 ay nananatili sa ilalim ng GNU GPL-3.0.
+Modalità compatta	Siksik na mode
+automatica (finestra alta meno di 850 pixel)	awtomatiko (window na mas mababa sa 850 pixel)
+sempre	palagi
+mai	hindi kailanman
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	Itinutupi ng siksik na mode sa pagsisimula ang mga hanay ng utos, pinaiikli ang banda ng mga horizon at itinatago ang mahahabang paglalarawan (nananatili sa mga tooltip): kapaki-pakinabang sa mga laptop na 13-15 pulgada.
+un'altra copia di YA-MS sta già interrogando PSKReporter	may ibang kopya ng YA-MS na nagtatanong na sa PSKReporter
+troppe richieste (429): nuova prova alle {0} UTC	sobrang daming kahilingan (429): susunod na subok sa {0} UTC
+La lingua è anche in alto a destra, accanto alle linguette.	Nasa kanang itaas din ang wika, katabi ng mga tab.
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  paghahambing: kurba ng DL6WU (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - mga talaan ng gain ng Yagi para sa 50, 144 at 432 MHz (dxmaps.com): karaniwang linya bawat band,\n    50 MHz G(dBi) = 7.36 log(L/lambda) + 11.67; 144 MHz 8.27 log + 11.31; 432 MHz 8.68 log + 11.03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: kurba ng gain ayon sa haba ng boom,\n    2.35 dB bawat octave, G(dBi) = 7.81 log(L/lambda) + 11.35 (sinisipi ito ni W8IO, w8io.com, bilang 7.773 log + 11.43); para sa paghahambing
+(stima poco precisa: boom fuori dal campione VE7BQH)	(magaspang na tantiya: boom sa labas ng sample ng VE7BQH)
+Aggiorna da IPRMO	I-update mula sa IPRMO
+Collm, Germania (radar 36,2 MHz)	Collm, Germany (radar 36.2 MHz)
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	Manu-manong bilang ng mga Hapon na tagamasid (HROFFT) ng mga echo mula sa mga HAM beacon para sa pagmamasid ng meteor, inilalathala ng IPRMO buwan-buwan nang ilang linggong huli: para ito sa kalibrasyon at kasaysayan, hindi sa live na hula. Magkakaiba ang antena at receiver ng bawat tagamasid: ikumpara ang mga buwan ng iisang tagamasid, hindi ang magkakaibang tagamasid. Pagsasalin gamit ang mga tuntunin ni SM6FHZ (λ^k, factor K) na nakatakda sa tab na ito.
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	Mga panimulang bilang ng hula. Lumilitaw lamang ang mga entry ng Japan (awtomatikong bilang ng HROFFT sa Ogaki sa mga HAM beacon na 53 MHz, bawat 10 minuto) kung ang QTH ay nasa loob ng 3500 km mula sa Japan.
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	Mga bilang bawat oras ng mga Hapon na tagamasid sa mga HAM beacon na 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), mula sa buwanang file ng IPRMO: karaniwan bawat oras UTC na isinalin sa dating frequency, at mga kabuuan bawat araw.
+Fonte dei conteggi	Pinagmulan ng mga bilang
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	Pinagmulan: {0}. Awtomatikong bilang ng HROFFT bawat 10 minuto, bahagyang mas mataas kaysa manu-mano: relatibong halaga, na dapat i-calibrate gamit ang buwanang file ng RMOJ (button na Japan).
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	Hindi available ang GFS ({0}): ginagamit ang reference atmosphere ng ITU-R P.453
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	Japan live: {0} {1} {2:F3} MHz (Ogaki)
+Giappone: conteggi HRO mensili (IPRMO)	Japan: buwanang bilang ng HRO (IPRMO)
+Giappone: conteggi HRO mensili (IPRMO)...	Japan: buwanang bilang ng HRO (IPRMO)...
+Media del mese per ora UTC - {0}	Buwanang karaniwan bawat oras UTC - {0}
+Mese	Buwan
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	Walang data mula sa Ogaki: hinihintay ang mga larawan ng HROFFT (isa bawat 10 minuto).
+Nessun dato: premi Aggiorna da IPRMO.	Walang data: pindutin ang I-update mula sa IPRMO.
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	Balidong oras {0}, kung saan tinantiya (kulang sa 60 minuto) {1}; nawala o nagambalang oras {2}; oras na may sporadic E na hindi isinama {3}.
+Osservatore	Tagamasid
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	Tagamasid: {0} ({1}). Beacon: {2} {3} ({4:F3} MHz). Talaan sa {5}, isinalin sa UTC.
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	Repraksyon      +{0:F2}° patungo sa midpoint, abot sa taas ng bakas +{1:F0} km ({2})
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	Repraksyon      hindi inilapat (naka-off ang kahon): heometriya ng tuwid na sinag
+Rifrazione troposferica (GFS)	Troposperikong repraksyon (GFS)
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	Naka-off sa pagsisimula (maingat na halaga). Naka-on: dina-download ng programa mula sa modelong GFS ang profile ng temperatura at halumigmig sa itaas ng dalawang istasyon at sinusundan ang sinag hanggang sa taas ng bakas. Bahagyang mas mataas ang tingin sa mabababang punto at lumalapad ang karaniwang zona (mga 60-70 km sa abot-tanaw); sa itaas ng 10° bale-wala ang epekto. Hindi nito ginagamit ang k = 4/3, na para sa mga sinag na buong nasa loob ng troposphere.
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	Kabuuan bawat araw (mga araw na may hindi bababa sa 20 oras ng data, iniakma sa 24 oras)
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	Pagsasalin: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	Ruta beacon → tagamasid {0:F0} km, midpoint {1}.
+atmosfera di riferimento ITU-R P.453	reference atmosphere ng ITU-R P.453
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	awtomatikong bilang ng HROFFT sa Ogaki, beacon {0} {1}
+dati GFS incompleti	hindi kumpletong data ng GFS
+echi al giorno (UTC)	mga echo bawat araw (UTC)
+echi/giorno	echo/araw
+echi/ora	echo/oras
+ora fuori dalla previsione GFS	oras na labas sa hula ng GFS
+profili {0} su {1} e {2}	mga profile {0} sa itaas ng {1} at {2}
+scarico...	nagda-download...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	{0} larawan ang nabasa ngayon, huli noong {1} UTC
+{0} mesi disponibili, {1} scaricati ora	{0} buwan ang available, {1} na-download ngayon
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	Ang buwanang bilang ng HRO mula sa Japan (mga beacon na JA2SDA, JE3AKE, JJ1RLQ).
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	Ang awtomatikong live na bilang ng mga beacon ng Japan sa 53 MHz.
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	Ang mga profile ng temperatura at halumigmig para sa opsiyonal na troposperikong repraksyon.
+La formula della rifrattività e l'atmosfera di riferimento.	Ang pormula ng refractivity at ang reference atmosphere.
+L'ellissoide della Terra (semiasse e schiacciamento).	Ang ellipsoid ng Daigdig (semi-major axis at flattening).
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	Mga distansya, azimuth at punto ng landas sa geodesic ng WGS84 ellipsoid.
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	Ibinibigay na lang ngayon ng MMMonVHF ang CALL3.TXT sa mga naka-log in sa site: hindi binago ang CALL3. Mag-log in sa www.mmmonvhf.de gamit ang iyong account, i-download ang CALL3.TXT mula sa pahina ng mga download at i-load ito gamit ang «{0}».
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	Humihingi ang MMMonVHF na mag-log in sa site: ginamit ang pinakabagong CALL3.TXT na nakita sa computer ({0}).
+Il pacchetto scaricato non è completo: aggiornamento annullato	Hindi kumpleto ang na-download na package: kinansela ang update
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	Hindi tugma ang fingerprint ng na-download na package sa nasa GitHub: kinansela ang update
+chiave nuova di {0} accettata	tinanggap ang bagong key ng {0}
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	may ibang key sa broker sa ilalim ng iyong callsign: inilathala kong muli ang iyo
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	nagbago ang key ng {0}: ginagamit ko pa rin ang kilala hanggang tanggapin mo ang bago
+Accetta le chiavi nuove ({0})	Tanggapin ang mga bagong key ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	Palitan sa pagitan ng mga gumagamit ng YA-MS: may ibang key ang mga callsign na ito kaysa sa kilala. Tanggapin lamang kung alam mong muling nag-install ng programa ang istasyon.
+Contatti dell'autore e ringraziamenti	Kontak ng may-akda at pasasalamat
+Profilo QRZ.com	Profile sa QRZ.com
+Scheda del nominativo, QSL e recapiti aggiornati.	Pahina ng callsign, QSL at napapanahong contact.
+Apri nel browser	Buksan sa browser
+Posta elettronica	E-mail
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	Para sa mga ulat, pagwawasto, salin at bagong datos.
+Scrivi una mail	Sumulat ng e-mail
+Copia indirizzo	Kopyahin ang address
+Ringraziamenti	Pasasalamat
+per il confronto continuo sulla materia del meteor scatter	para sa tuloy-tuloy na palitan ng kuro-kuro tungkol sa meteor scatter
+per l'idea del software previsionale e per le richieste in itinere	para sa ideya ng software ng pagtataya at sa mga kahilingan habang ginagawa ito
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	Walang lagda ng mga package ang release: para sa kaligtasan, hindi ginagawa ang awtomatikong pag-update. I-download ang programa mula sa pahina ng release.
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Hindi wasto ang lagda ng mga package: hindi ginagawa ang pag-update.
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Hindi tugma sa lagda ang na-download na package: hindi ginagawa ang pag-update.
+Aggressiva	Mapangahas
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Sa pagpapahina ng landas (β = 90°, maingat): paunang radius ng bakas {0:F1} dB (r0 = {1:F2} m sa taas ng mga alingawngaw na {2:F1} km para sa {3:F0} MHz). Kapag nasa eroplano ng landas ang bakas (β = 0°, pinakamagandang kaso) bumababa ang pagpapahina sa {4:F1} dB ({5:F1} dB) at tumataas ang palugit sa {6:+0.0;-0.0} dB
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Mga opsyong pinili nang mano-mano. Kusa itong napipili kapag binago mo ang isa sa mga kahon ng dalawang istilo.
+Ping più lunghi nei punti radenti (sec²φ)	Mas mahahabang ping sa mga puntong padaplis (sec²φ)
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Mapangahas na hula: bawat pagpili ay papunta sa paborableng kaso, laging may nailathalang sanggunian.\nTaas ng mga bakas mula sa radar ng Collm, mahahabang bakas kapag mababa ang radiant (DJ5HG 2004), naka-on ang anggulong β, repraksiyon mula sa modelong GFS, radiant hanggang −20° sa ilalim ng abot-tanaw ng gitnang punto, naobserbahang tagal (HamSCI MSQP) at mas mahahabang ping sa mga puntong padaplis (McKinley), exponent k mula sa mga indeks ng populasyon ng mga aktibong ulan ng bulalakaw, paunang radius ayon sa ITU-R P.843.
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Maingat na hula, default: bawat pagpili ay nagpapanatiling mababa ang inaasahan.\nTaas ng mga bakas mula sa radar ng Collm, karaniwang bakas, naka-on ang anggulong β, naka-off ang repraksiyon, pinutol ang radiant sa abot-tanaw ng gitnang punto, teoretikong tagal λ² nang walang bonus sa mga puntong padaplis, exponent k = 3 (SM6FHZ), paunang radius na doble ng ITU (Stober 2021).
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	Taas ng mga alingawngaw: karaniwang ITU-R P.843 para sa {0:F0} MHz (124 − 17 log f), walang sukat ng radar ng Collm
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	Taas ng mga alingawngaw: radar ng Collm {0:F1} km sa {1:F1} MHz, inilipat sa {2:F0} MHz na may −17 km bawat dekada (ITU-R P.843): {3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	Radiant hanggang −20° sa ilalim ng abot-tanaw ng gitnang punto
+Soglia di decodifica con l'indice di massa	Hangganan ng pag-decode gamit ang indeks ng masa
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	Naka-off (maingat): zero ang husay kapag nasa ilalim ng abot-tanaw ng gitnang punto ang radiant.\nNaka-on: iba ang patayo ng mga puntong repleksiyon na malayo sa gitnang punto (mga 17° sa landas na 2000 km), kaya ang radiant na kalulubog lang sa gitnang punto ay mataas pa para sa kanila. Ginagamit ng bawat punto ang sarili nitong elebasyon, hanggang −20° sa gitnang punto.
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	Naka-off (maingat): tinitimbang ang bawat punto sa natanggap na lakas.\nNaka-on: tinitimbang sa enerhiya ng alingawngaw, lakas ulit tagal. Ayon kay McKinley (1961) at sa ITU-R P.843, lumalaki ang tagal kasabay ng sec²φ, kaya mas binibilang ang mga puntong padaplis na malayo sa gitnang punto.
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	Naka-off: tinitimbang ang bawat punto sa natanggap na lakas (gaya ng indeks ng masa s = 2).\nNaka-on (pagsubok): ang bilang ng mga bakas na lampas sa hangganan ng pag-decode ay lumalaki gaya ng lakas^(s−1), na may s = 1 + 2,5 log10 r mula sa ZHR-timbang na karaniwan ng mga indeks ng populasyon r ng mga aktibong ulan. Kapag mataas ang r (maraming malalabong bulalakaw) bahagyang mas kaunti ang bilang ng pinakamalalakas na punto.
+Stile di previsione:	Istilo ng hula:
+Applica	Ilapat
+Durata dei ping	Tagal ng mga ping
+Durata: teorica λ² o misure HamSCI MSQP	Tagal: teoretikong λ² o mga sukat ng HamSCI MSQP
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	Exponent k: 3 (SM6FHZ) o mula sa mga indeks r ng mga aktibong ulan
+Ho conteggi RMOB della mia stazione	May mga bilang ako ng RMOB mula sa aking istasyon
+Indice di popolazione r	Indeks ng populasyon r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	Iisang epekto ang inilalarawan ng naobserbahang tagal at ng bonus sa mga puntong padaplis: pumili ng iisang lohika.
+Lavoro a 432 MHz	Nagtatrabaho ako sa 432 MHz
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	Iisang sitwasyon ang inilalarawan ng tatlong pagpili: radiant malapit sa abot-tanaw at mga puntong repleksiyon na malayo sa gitnang punto.
+Misto coerente: ogni gruppo segue una sola logica.	Magkakaugnay na halo: bawat pangkat ay sumusunod sa iisang lohika.
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	Halong hindi gaanong magkakaugnay: {0} pangkat na may magkasalungat na pagpili sa iisang penomeno. Maaari mo itong ilapat, pero itatala ito ng ulat ng kalkulasyon.
+Misto…	Halo…
+Ogni scelta tiene bassa l'attesa	Bawat pagpili ay nagpapanatiling mababa ang inaasahan
+Ogni scelta va verso il caso favorevole	Bawat pagpili ay papunta sa paborableng kaso
+Perché vuoi un misto?	Bakit mo gusto ng halo?
+Radiante basso	Mababang radiant
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	Paunang radius: doble ng ITU (Stober 2021) o ITU-R P.843
+Scegli tu, per gruppi	Ikaw ang pipili, ayon sa pangkat
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	Hangganan ng pag-decode gamit ang indeks ng masa (pagsubok, labas sa pagsusuri)
+Stile di previsione	Istilo ng hula
+Stile di previsione: {0}	Istilo ng hula: {0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	Halong istilo: binubuksan ang bintanang tumutulong pumili ayon sa mga pangkat ng penomeno at sinusuri kung magkakaugnay ang mga pagpili. Kusa rin itong napipili kapag mano-mano mong binago ang isang kahon ng dalawang istilo.
+Stile puro: coerente.	Purong istilo: magkakaugnay.
+Tratta lunga, vicino al limite	Mahabang landas, malapit sa hangganan
+coerente	magkakaugnay
+poco congruente	hindi gaanong magkakaugnay
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	Ang mga di-tumpak na locator (4 na karakter lamang) ay kinukuha rin sa CALL3 kapag may 6-karakter na locator ang CALL3 sa parehong kuwadro; kung hindi, nananatili ang gitna ng kuwadro ng spot.
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	Kapaki-pakinabang na tagal ng ping mula sa margin: t = τ·ln(P/Pthreshold) = τ × margin / 4,34 dB, kung saan ang τ = λ² sec²φ / (32 π² D) ay ang time constant ng paghina ng lakas (McKinley) at D = {0:F1} m²/s sa {1:F1} km (Greenhow at Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Maingat na istilo (walang sec²φ, β = 90°): τ = {0:F1} ms, margin {1:+0.0;-0.0} dB -> {2:F0} ms.  Agresibong istilo (sec²φ na may φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margin {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	Pagsusuri sa mga spot
+Calcola sulle ultime 24 ore	Kalkulahin sa huling 24 na oras
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Mga spot mula sa pangongolekta ng datos sa bandang pinili sa itaas, mga daanang 500 (≥ 144 MHz: 650) hanggang 2300 km. Napagmasdan: mga daanang may spot na hinati sa mga istasyong nagpapadala sa oras na iyon (inaalis ang epekto ng aktibidad). Hula: index ng mga ulan ng bulalakaw sa 60 pinakaginagamit na daanan, gamit ang kasalukuyang setting. Ang mga kurba ay inihambing sa sarili nilang pinakamataas: ang hugis ang mahalaga. Wala sa hula ang mga sporadikong bulalakaw.
+Osservato e previsto, ora per ora (UTC)	Napagmasdan at hula, bawat oras (UTC)
+% del massimo	% ng pinakamataas
+Calcolo in corso...	Nagkakalkula...
+Osservato (tratte per stazione attiva)	Napagmasdan (mga daanan bawat aktibong istasyon)
+Previsto (indice degli sciami)	Hula (index ng mga ulan ng bulalakaw)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Walang spot sa {0} MHz sa huling 24 na oras: simulan ang pangongolekta ng datos (PSKReporter MQTT) at subukan muli mamaya.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} daanang nakalkula. Pinakamataas na napagmasdan {3} UTC, pinakamataas na hula {4} UTC. Korelasyon ng mga kurba: {5} (1 = parehong hugis, 0 = walang kaugnayan).

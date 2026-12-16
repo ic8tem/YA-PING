@@ -1,0 +1,1000 @@
+﻿# YA-MS - Urdu (ur) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+(confermato)	(تصدیق شدہ)
+(destra)  B →	(دائیں)  B →
+(lettura Collm: {0})	(Collm ریڈنگ: {0})
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> شہابی لکیروں کی اونچائی پر وسطی نقطہ افق سے نیچے: راستہ ایک ہاپ کی جیومیٹری حد سے آگے ہے (کم از کم {0:F0} km اونچی لکیریں درکار ہیں)
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	ہر قدم 0.8 s · سائیکل 4.8 s (PE1ITR 2021)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	پہلا معیار: meteor scatter اسپاٹس کی عام فریکوئنسیاں (kHz)
+2° criterio: modi digitali MS e <MS>	دوسرا معیار: MS ڈیجیٹل موڈ اور <MS>
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	ہر قدم 3.2 s · سائیکل 19.2 s (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- Collm ریڈار سے ناپا گیا موڈ (سب سے عام قدر)
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  لوب {2:F0}° افقی / {3:F0}° عمودی{4}
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	بائیں: Global Meteor Network سے فعال شہابی بارشوں کا ناپا گیا فلکس اور ZHR (کیمرے، روزانہ تازہ کاری؛ سرخ لکیر = آخری تازہ کاری)۔ دائیں: CMOR ریڈار (کینیڈا، 43° N) سے تقریباً حقیقی وقت میں معلوم کیے گئے ریڈیئنٹ، دن کی شہابی بارشوں سمیت؛ نیچے، وہی ریڈیئنٹ رفتار کے لحاظ سے رنگین۔
+A.R.	R.A.
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	"{0}" کے لیے قبول: {1} از {2}، {3} MHz
+ADESSO	ابھی
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} QSO مربعے)
+ALTRI RIFERIMENTI DELL'ARTICOLO	مضمون کے دیگر حوالے
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	راستے کا نقصان (کم کثافت لکیر، McKinley 1961 اور ITU-R P.843؛ اینٹینا گین شامل نہیں)
+ATTENZIONE: {0}	انتباہ: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	انتباہ: {0} اور {1} اینٹینا لوب کے اندر ہیں ({3}° کے گرد -3 dB پر {2}°): اس رخ سے وہ پہلے ہی شامل ہیں۔ نقشے پر سرمئی رنگ میں دکھائے گئے ہیں۔
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	انتباہ: {0} اینٹینا لوب کے اندر ہے ({2}° کے گرد -3 dB پر {1}°): اس رخ سے یہ پہلے ہی شامل ہے۔ نقشے پر سرمئی رنگ میں دکھایا گیا ہے۔
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	چالو (محتاط، ابتدائی ترتیب): ہر لکیر کی طاقت McKinley اور ITU-R P.843 کے مکمل فارمولے 1 / (1 − cos²β sin²φ) کے مطابق ہے: راستے کے مستوی کو کاٹنے والی لکیریں اس میں پڑی لکیروں سے 10-15 dB کم دیتی ہیں، اور کسی لکیر کا زیادہ اندازہ نہیں لگایا جاتا۔\nاثر: راستے کے ساتھ ہم سمت ریڈیئنٹس غالب رہتے ہیں، عمودی نہیں؛ DJ5HG کے منحنی خطوط گھنٹہ وار بہتر طور پر ملتے ہیں، اور ریڈیئنٹ نیچے ہونے پر گہری کم ترین قدریں آتی ہیں۔\nبند: ہر لکیر کو ایسے وزن دیا جاتا ہے جیسے وہ راستے کے مستوی میں ہو (β = 0)، جیسا کہ ورژن 1.6 تک تھا: راستے پر عمودی ریڈیئنٹس کے اصول پر چلتی ہے (SM6FHZ, DH9GCD)، لیکن مستوی کو کاٹنے والی لکیروں کا زیادہ اندازہ لگاتی ہے۔
+Adesso	ابھی
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	تمام ماخذ کی ہر 5 منٹ بعد خودکار تازہ کاری
+Aggiungi	شامل کریں
+Andromedidi	اینڈرومیڈڈز
+Angolo β tra scia e tratta (McKinley completo)	لکیر اور راستے کے درمیان زاویہ β (مکمل McKinley)
+Antenna	اینٹینا
+Antenna Yagi: boom m	Yagi اینٹینا: بوم m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	Yagi اینٹینا: بوم {0:F2} m = {1:F2} lambda بر {2:F0} MHz -> گین {3:F1} dBi (VE7BQH منحنی)،\n  -3 dB لوب {4:F0}° افقی / {5:F0}° عمودی (Kraus، W4RNL کی NEC سیمولیشنز سے درست کردہ)
+Antenna az: -	اینٹینا az: -
+Antenna az: {0}° (verso il DX)	اینٹینا az: {0}° (DX کی طرف)
+Apri in Word	Word میں کھولیں
+Apri la cartella degli spot	اسپاٹ فولڈر کھولیں
+Argomenti di partenza	پہلے سے طے شدہ ٹاپکس
+Arietidi di maggio Sud diurne	دن کے جنوبی مئی ایریئٹڈز
+Arietidi diurne	دن کے ایریئٹڈز
+Assi del flusso non trovati nella posizione attesa.	فلکس کے محور متوقع جگہ پر نہیں ملے۔
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	راستے کا نقصان {0:F1} dB -> اینٹینا پر سگنل {1:F1} dBm، کم از کم قابلِ وصول {2:F0} dBm، مارجن {3:+0.0;-0.0} dB
+Attività	سرگرمی
+Attuazione sperimentale previsioni	تجرباتی پیش گوئیاں
+Aurigidi	اوریگڈز
+Azimut	ایزیمتھ
+BILANCIO A {0:F0} MHz (punto medio)	{0:F0} MHz پر لنک بجٹ (وسطی نقطہ)
+Banda MHz	بینڈ MHz
+Bande (MHz)	بینڈ (MHz)
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki, "Graves" – صفیں، سیکٹر اور بیم کے اوقات
+Bootidi di giugno	جون بوٹیڈز
+CALCOLO E TEORIA DELL'EFFICIENZA	کارکردگی: حساب اور نظریہ
+CALL3: caricamento...	CALL3: لوڈ ہو رہا ہے...
+CALL3: nessun archivio (data/call3.txt)	CALL3: کوئی آرکائیو نہیں (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} کال سائن
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: ریڈیئنٹ کے نقشے
+COME ASCOLTARE I PING DI GRAVES	GRAVES کے پنگ کیسے سنیں
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	انٹرنیٹ کنکشن نہیں: بیرونی ڈیٹا تازہ نہیں ہوا (5 منٹ بعد دوبارہ کوشش)
+Calcola	حساب کریں
+Calcolo dell'efficienza	کارکردگی کا حساب
+Calcolo non riuscito: {0}	حساب ناکام: {0}
+Calcolo per {0} UTC	حساب برائے {0} UTC
+Calcolo per: adesso	حساب برائے: ابھی
+Calcolo per: {0} UTC	حساب برائے: {0} UTC
+Calcolo previsionale	پیش گوئی کا حساب
+Camelopardalidi di ottobre	اکتوبر کیمیلوپارڈالڈز
+Cancella memoria	میموری صاف کریں
+Cancellare tutti i quadrati caricati dal file ADIF?	ADIF فائل سے لوڈ کیے گئے تمام مربعے حذف کریں؟
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	ابواب: تعارف، E تہہ، جیومیٹری، ریڈیئنٹ، انعکاس، کارکردگی، نتائج کی تشریح، فریکوئنسی، حدود، ماخذ
+Carattere	فونٹ
+Carica file ADIF...	ADIF فائل لوڈ کریں...
+Carica file RMOB dal disco...	ڈسک سے RMOB فائل لوڈ کریں...
+Catalogo sciami	شہابی بارشوں کی فہرست
+Che cosa fare	کیا کرنا ہے
+Chiaro	روشن
+Chiuso	بند
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	رابطے اور اس کے بادل کی تفصیلات کے لیے نقشے پر کسی راستے یا جدول کی کسی قطار پر کلک کریں۔
+Cluster con PSKReporter	PSKReporter والا cluster
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	PSKReporter اسپاٹس کے ساتھ DM4X کا cluster (dm4x.ddns.net، پورٹ 8500): یہاں WSJT-X اور MSHV کی MSK144 ڈیکوڈز آتی ہیں۔ متبادل: HamAlert (hamalert.org 7300، triggers والا اکاؤنٹ درکار)۔
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	صارف کا منتخب کردہ cluster۔ ON0DXK پر VHF بینڈ فلٹر ہوتے ہیں: انہیں set/filter dxbm/pass 6 (پھر 4، 2...) سے فعال کریں۔ ایک اور مثال: hamqth.com 7300۔
+Collm stessa ora	Collm اسی گھنٹے
+Collm {0} MHz (validi)	Collm {0} MHz (درست)
+Comae Berenicidi	کومی بیرینیسڈز
+Comandi	کنٹرول
+Come DJ5HG	DJ5HG کی طرح
+Commento	تبصرہ
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	OH5IY کے اوسط راستے کے نقصان کے ساتھ (144 MHz پر 200 dB، λ³ کے ساتھ اسکیل: {1:F0} MHz پر {0:F1} dB) مارجن {2:+0.0;-0.0} dB ہوگا
+Connessione a {0}...	{0} سے جڑ رہا ہے...
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	انٹرنیٹ کنکشن نہیں۔\n\nریڈار اور RMOB کا ڈیٹا تازہ نہیں ہو سکتا: پروگرام آخری محفوظ ڈیٹا استعمال کرتا ہے اور ہر 5 منٹ بعد خود دوبارہ کوشش کرتا ہے۔
+Connessione ripristinata.	کنکشن بحال ہو گیا۔
+Connesso: {0} argomenti	منسلک: {0} ٹاپکس
+Connetti	جوڑیں
+Connetti all'avvio	آغاز پر جوڑیں
+Contatori	کاؤنٹر
+Conteggio	گنتی
+Controllo le fonti di dati esterne...	بیرونی ڈیٹا ماخذ کی جانچ ہو رہی ہے...
+Corrispondente	DX اسٹیشن
+Corrispondente  {0}   quota {1:F0} m	DX اسٹیشن      {0}   اونچائی {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (اطالوی زبان میں مضمون، ورژن 7)۔
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (کم کثافت لکیروں کی مساوات)
+DATI DEGLI SCIAMI	شہابی بارشوں کا ڈیٹا
+DATI RADAR IN DIRETTA	براہِ راست ریڈار ڈیٹا
+DENTRO il lobo	لوب کے اندر
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX cluster
+DX cluster a scelta	اپنی پسند کا DX cluster
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	یہاں سے: E تہہ میں تقریباً 90 km پر شہابی لکیریں (SKiYMET ریڈار)، بلندی کا فارمولا، Hot A / Hot B، side-scatter، راستے کا نقصان، IARU پنگ کا دورانیہ۔
+Data del calcolo (UTC)	حساب کی تاریخ (UTC)
+Decl.	میلان
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	لکیر کی کثافت q = {0:E1} الیکٹران/m۔ حوالے: 172-190 dB (G4BAO کے حسابات جن کا GM8JBJ نے حوالہ دیا)، 144 MHz پر اوسط 200 dB (OH5IY)
+Densita' scia q = 10^	لکیر کی کثافت q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	اگلے {0:F0} s کی تفصیل: مفید زون بیم کے کسی قدم میں نہیں
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	اگلے {0:F0} s کی تفصیل: سیکٹر {1} کے قدم (ہر ایک {2:F1} s) اور وہ قدم جو مفید زون کو روشن کرتا ہے
+Direzioni Hot A / Hot B	Hot A / Hot B سمتیں
+Disconnesso	منقطع
+Disconnetti	منقطع کریں
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	فاصلہ        {0:F0} km   ایزیمتھ {1:F1}°   (DX اسٹیشن سے {2:F1}°)
+Documenti tecnici	تکنیکی دستاویزات
+Documento Word	Word دستاویز
+Documento esportato: {0}	دستاویز ایکسپورٹ ہو گئی: {0}
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	براہِ راست ڈیٹا کے ماخذ کہاں ہیں۔ ڈیشڈ دائرے = ریڈار کو نظر آنے والا آسمان کا حصہ (اسٹیشن کے گرد تقریباً 300 km، شہابی لکیریں 90 km پر): کوئی ریڈار آپ کے راستے کے اوپر کا آسمان نہیں دیکھتا، ڈیٹا بتاتا ہے کہ شہابی بارش کتنی فعال ہے۔ نقطہ دار لکیریں = آپ کے اسٹیشن سے فاصلہ۔
+Draconidi di ottobre	اکتوبر ڈریکونڈز
+E	E
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	GRAVES → آپ، راستے کی موجودہ کارکردگی
+Effic. %	کارکردگی %
+Efficienza - spiegazione	کارکردگی - وضاحت
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	{0} کے لیے {1} کی گھنٹہ وار کارکردگی (UTC، ہر گھنٹے کے نصف پر قدریں)
+Efficienza tratta GRAVES → te	GRAVES → آپ راستے کی کارکردگی
+Elev.	بلندی
+Elevazione d'antenna in funzione della distanza dallo scatter point	scatter point سے فاصلے کے لحاظ سے اینٹینا کی بلندی
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	وسطی نقطے کی طرف اینٹینا کی بلندی: {0:F1}°   (مضمون کا فارمولا، تصویر 7)
+Elevazione lobo °	لوب کی بلندی °
+Errore all'avvio: {0}	آغاز پر خرابی: {0}
+Errore: {0}	خرابی: {0}
+Esponente	قوت نما
+Esponente dal confronto RMOB	RMOB موازنے سے قوت نما
+Esponente non calcolabile con questi dati.	اس ڈیٹا سے قوت نما کا حساب ممکن نہیں۔
+Esponente λ (SM6FHZ)	λ قوت نما (SM6FHZ)
+Esponente λ^k	λ^k قوت نما
+Esporta	ایکسپورٹ کریں
+Esporta il documento in Word	دستاویز Word میں ایکسپورٹ کریں
+Esporta in Word (.docx)...	Word میں ایکسپورٹ کریں (.docx)...
+Europa	یورپ
+FONTE PRINCIPALE	مرکزی ماخذ
+FONTI	ماخذ
+Fattore di stazione K	اسٹیشن فیکٹر K
+File ADIF	ADIF فائل
+File ADIF del log	لاگ کی ADIF فائل
+File RMOB	RMOB فائل
+File RMOB (conteggi orari del mese)	RMOB فائل (مہینے کی گھنٹہ وار گنتیاں)
+File mancante: {0}	فائل موجود نہیں: {0}
+Filtro	فلٹر
+Filtro degli spot meteor scatter	meteor scatter اسپاٹس کا فلٹر
+Finestra utile	قابلِ استعمال ونڈو
+Flusso radar	ریڈار فلکس
+Flusso radar: nessun dato. Premi "Scarica adesso".	ریڈار فلکس: کوئی ڈیٹا نہیں۔ "ابھی ڈاؤن لوڈ کریں" دبائیں۔
+Fonte	ماخذ
+Fonte del massimo	زیادہ سے زیادہ کا ماخذ
+Fonti	ماخذ
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	گراف کا فارمیٹ بدل گیا ({0}x{1}): پڑھنا ممکن نہیں۔
+Formato file mensile, {0}/{1}.	ماہانہ فائل فارمیٹ، {0}/{1}۔
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	بلیٹن ٹیبل فارمیٹ ({0}/{1}): اگر فائل میں کئی مشاہدین ہوں تو وہ یکے بعد دیگرے پڑھے جاتے ہیں؛ صرف ایک مشاہد والی فائل استعمال کریں۔
+Foto	تصویر
+Frequenza di arrivo MHz	ہدف فریکوئنسی MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk، WSJT-X مینوئل، WB2FKO (پنگ)، IU6GIR (143.050 MHz سرگرمی)، IARU Region 1 VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	راستے کی جیومیٹری (WGS84 بیضوی کرہ)
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN اور CMOR، {0} UTC پر: {1} خرابیاں ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN اور CMOR کی جانچ {0} UTC پر کی گئی ({1} نئی فائلیں)۔ GMN ڈیٹا: CC BY 4.0۔
+GRAVES in linea diretta: az {0:F0}°	GRAVES براہِ راست سمت: az {0:F0}°
+Geminidi	جیمینڈز
+Geometria e attenuazione	جیومیٹری اور راستے کا نقصان
+Giorno per la tabella 24 h (UTC)	24 h جدول کے لیے دن (UTC)
+Giudizio	درجہ بندی
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	قبول شدہ اسپاٹ data/spot_ms میں محفوظ ہوتے ہیں، ہر دن کی ایک CSV فائل۔ گمشدہ لوکیٹر CALL3 آرکائیو (data/call3.txt) سے لیے جاتے ہیں۔
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: شہابی بارشوں کا ناپا گیا فلکس اور ZHR۔ ڈیٹا CC BY 4.0؛ Vida et al. 2021, MNRAS 506(4)، اور Vida et al. 2022, MNRAS 515(2)
+Guadagno antenna dBi (tx = rx)	اینٹینا گین dBi (tx = rx)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (روایتی hot spot، اینٹینا کے رخ کے لیے)
+Host	ہوسٹ
+Hot A	Hot A
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: وسطی نقطے سے {0} km پر hot spot (ہاتھ سے درج کردہ قدر)۔
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: وسطی نقطے سے {0} km پر hot spot، انحراف {1}° (J. Richardson کا AMS جدول، DJ5HG)۔
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	تجویز کردہ Hot
+Hot fuori lobo	Hot لوب سے باہر
+Hot nel lobo	Hot لوب میں
+Hot spot dal punto medio km	وسطی نقطے سے hot spot km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	پنگ کیریئر کے قریب چھوٹی لکیریں ہیں؛ لمبی (زیادہ کثافت، overdense) شہابی لکیریں چوڑی ہوتی ہیں اور Doppler دکھاتی ہیں
+IL CIELO VISTO DA GRAVES	GRAVES سے دکھائی دینے والا آسمان
+IMO {0} (giorno)	IMO {0} (دن)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	DX اسٹیشن GRAVES بن جاتا ہے (JN27SI، اونچائی 200 m) اور مرکزی راستہ دوبارہ حساب ہوتا ہے
+Il file scelto non e' un file locale.	منتخب فائل مقامی فائل نہیں ہے۔
+Il mio locator	میرا لوکیٹر
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (شہابی بارش کی کارکردگی کا تصور)، www.kolumbus.fi/oh5iy (تاریخی سائٹ)
+Importa CALL3.TXT...	CALL3.TXT درآمد کریں...
+Impossibile leggere {0}: {1}	{0} پڑھا نہیں جا سکا: {1}
+Impostazione del calcolo:	حساب کی ترتیب:
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	forward scatter میں دورانیہ sec²φ کے ساتھ بھی بڑھتا ہے (راستے کے وسطی نقطے پر φ = {0:F0}°؛ Collm backscatter میں ناپتا ہے، φ = 0): x {1:F1}، لہٰذا Collm پر 1 s کی بازگشت راستے پر تقریباً {2:F0} ms رہتی ہے۔
+Indice della tratta Σ ZHR×η: {0}	راستے کا اشاریہ Σ ZHR×η: {0}
+Indice sciami tratta	راستے کا شہابی بارش اشاریہ
+Indice tratta (ZHR×eff.)	راستے کا اشاریہ (ZHR×کارکردگی)
+Indirizzo mancante	پتہ موجود نہیں
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF، مئی 2025 (lambda^3 اور lambda^2 کے اصول، وسطی نقطہ، بہترین سمت)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (بہترین سمت کے ساتھ قطبی گراف)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (جدول 5، 6 اور 7)
+Invia	بھیجیں
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: گین اور لوب کی چوڑائی، G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW"، DARC کانفرنس، جنوری 2018: DH9GCD کا بہترین سمت کا فارمولا\n    (Sin(El) x Cos(El) x Sin(P-Az))، DJ5HG کا مخروطی انتشار اور HOT-A / HOT-B کا انتخاب،\n    20 سے 70 درجے کے درمیان مفید ریڈیئنٹ، بہترین فاصلہ 1300-1500 km، KB0VUK کے اتفاقی (sporadic) شہابیے
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: VK3AUU, WA2PHW اور DJ9BV اقسام کے گین کے تخمینے
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (Kaiser & Closs 1952 سے؛ John Worsnop G4BAO کے حسابات کا حوالہ، 172-190 dB)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): dB میں مقررہ حوالہ، نیچے ریڈیئنٹ کے ساتھ لمبی لکیریں،\n    ہیمبرگ اور میونخ سے راستوں کے منحنی خطوط؛ hot spot کے فاصلے کے لیے J. Richardson کا AMS جدول
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (aurora، FAI اور meteor scatter) اور "QTFGUI Help" مینوئل 2007: مخروطی انتشار کا قانون،\n    Quadrantids کے دوران ہیمبرگ - بارسلونا کی آزمائشی مثال، ماڈل کی جانچ کے لیے استعمال
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (دونوں اصولوں کی جانچ)؛\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design اور 70-CM Yagi Stacks Part 2 (David Tanner کا VK3AUU Yagi):\n    NEC سیمولیشنز جن سے گین کا منحنی جانچا گیا اور افقی لوب درست کیا گیا (0.93 x Kraus)
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	مشترکہ زون کی حدود (منحنیوں کے تقاطع جہاں ہر اسٹیشن کا افق E تہہ سے ملتا ہے، مضمون)
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	لفظ "{0}" موجود ہے، لیکن قطار درست "DX de ..." اسپاٹ نہیں ہے۔
+La riga non è uno spot "DX de ..." valido.	قطار درست "DX de ..." اسپاٹ نہیں ہے۔
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	اونچائی کے گراف کا پیمانہ بدل گیا ہے: اونچائی کے اعداد و شمار (موڈ، اوسط، وسطانیہ) درست رہتے ہیں، مطلق گنتیاں نہیں۔
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	بیم کی ترتیب PC کی گھڑی سے حساب ہوتی ہے: اسے NTP سرور سے ہم وقت کریں (زیادہ سے زیادہ سیکنڈ کے چند دسویں حصے کی غلطی)۔
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	ترتیب UTC وقت سے منسلک ہے (PE1ITR): 2021 سے ہر قدم 0.8 s اور ایک سیکٹر کا سائیکل 4.8 s ہے؛ 2007 میں یہ 3.2 s اور 19.2 s تھے۔ کنٹرول اسٹیشن کبھی کبھی ترتیب کو چند قدم آگے پیچھے کر دیتا ہے: تفصیل ایک پیش گوئی ہے جس کی تصدیق سن کر کریں۔ شہابی لکیر صرف تب سنائی دیتی ہے جب اس کے رہنے کے دوران بیم اسے روشن کرے: امکان ≈ min(1, (قدم + لکیر) / سائیکل) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (143 MHz پر کم کثافت لکیر کا عام دورانیہ ≈ {1:F1} s)۔
+Lato	جانب
+Lato A = a sinistra della tratta, B = a destra	جانب A = راستے کے بائیں، B = دائیں
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	فیصد کے ساتھ والے حروف بتاتے ہیں کہ زیادہ تر انعکاس راستے کی کس جانب سے آتے ہیں۔ A = آپ کے اسٹیشن سے DX اسٹیشن کی طرف دیکھتے ہوئے بائیں (Hot A زون)؛ B = دائیں (Hot B زون)۔ اینٹینا کو اس جانب 10-30° گھمانا مفید ہے (side-scatter)۔ کوئی حرف نہیں = کارکردگی 1 % سے کم۔ Σ قطار: راستے کا اشاریہ = تمام فعال شہابی بارشوں کے ZHR x کارکردگی کا مجموعہ۔ ہلکی نیلی قطاریں: DH9GCD فارمولے سے موازنہ (DF5HC 2018)۔ ↑ = ریڈیئنٹ آپ کے اسٹیشن سے 70° سے اوپر (بہت بلند)۔
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	نمایاں قطاریں آج (UTC) فعال شہابی بارشیں ہیں
+Legenda	علامات
+Leonidi	لیونڈز
+Leonis Minoridi	لیونس مائنورڈز
+Limite A	حد A
+Limite B	حد B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	مشترکہ زون کی حدود: A {0:F0}° ({1:+0;-0}°)، B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	ستمبر لنکڈز
+Lingua dell'interfaccia	انٹرفیس کی زبان
+Liridi	لائرڈز
+Live e dati real-time	لائیو اور ریئل ٹائم ڈیٹا
+Loc DX	DX لوکیٹر
+Loc spotter	اسپاٹر لوکیٹر
+Locator del corrispondente non valido	DX اسٹیشن کا لوکیٹر غلط ہے
+Locator della stazione non valido	اسٹیشن کا لوکیٹر غلط ہے
+Manca il nominativo per il login	لاگ اِن کے لیے کال سائن موجود نہیں
+Mappa d'Europa	یورپ کا نقشہ
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	یورپ کا نقشہ دستیاب نہیں (پہلی بار چلانے پر نیٹ ورک درکار ہے)۔
+Mappa dei radar europei	یورپی ریڈاروں کا نقشہ
+Mappa quadrati	مربعوں کا نقشہ
+Mappa:	نقشہ:
+Mappa: bordo = {0} km dalla stazione. {1}	نقشہ: کنارہ = اسٹیشن سے {0} km۔ {1}
+Mese non indicato: uso il mese corrente.	مہینہ نہیں بتایا گیا: موجودہ مہینہ استعمال ہو رہا ہے۔
+Meteore/ora - ieri {0} e oggi {1} (UTC)	شہابیے/گھنٹہ - کل {0} اور آج {1} (UTC)
+Metti GRAVES come DX	GRAVES کو DX بنائیں
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	شہابی بارش کے لیے بہترین رخ: آمد کی سمت پر عمودی\n(ریڈیئنٹ ایزیمتھ +-90°، رواداری +-40-50°،\nSM6FHZ)۔ اوپر سے منظر: پیلی لکیر = شہابی بارش کی\nحرکت، نارنجی نقطے = رخ، PREV\nبیضوی = ابھی سب سے ممکنہ شہابی لکیریں۔\nریڈیئنٹ پر کلک کریں: UTC اوقات کے ساتھ راستہ
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	Collm پر ناپا گیا اور {0} MHz پر منتقل کیا گیا - کل {1} اور آج {2} (UTC)
+Mondo	دنیا
+Monocerotidi di dicembre	دسمبر مونوسیروٹڈز
+N	N
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  انعکاس کا دورانیہ x ({1:F1}/{0:F0})^2 = x {5:F4}: {1:F1} MHz پر 1 s کی بازگشت {0:F0} MHz پر تقریباً {6:F0} ms رہتی ہے ({0:F0} MHz پر IARU زیادہ سے زیادہ پنگ: {7:F0} ms)۔\nSM6FHZ کے تجرباتی اصول (VUSHF 2025)۔ فیکٹر K وصول کنندہ اسٹیشن (طاقت، اینٹینا) کو مدِنظر رکھتا ہے: یہ اسی بینڈ پر کسی RMOB مشاہد سے موازنے سے حاصل ہوتا ہے۔
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - 1:50 ملین ساحل اور سرحدیں، پبلک ڈومین، www.naturalearthdata.com (یورپ کا نقشہ)
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	نقصان میں (β = 90°، محتاط): لکیر کا ابتدائی رداس {0:F1} dB ({3:F0} MHz کے لیے ITU کی اوسط اونچائی {2:F1} km پر r0 = {1:F2} m)۔ جب لکیر راستے کے مستوی میں ہو (β = 0°، بہترین صورت) تو نقصان گھٹ کر {4:F1} dB ({5:F1} dB) ہو جاتا ہے اور مارجن بڑھ کر {6:+0.0;-0.0} dB ہو جاتا ہے
+Nero	سیاہ
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	کوئی تجویز کردہ Hot نہیں: اس وقت فعال شہابی بارشیں تقریباً نہیں ہیں
+Nessun dato GMN: premi "Scarica adesso".	GMN کا کوئی ڈیٹا نہیں: "ابھی ڈاؤن لوڈ کریں" دبائیں۔
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	ریڈار کا کوئی ڈیٹا نہیں: لائیو اور ریئل ٹائم ڈیٹا › ریڈار فلکس ذیلی ٹیب سے ڈاؤن لوڈ کریں۔
+Nessuna fonte Collm in fonti_radar.csv	fonti_radar.csv میں کوئی Collm ماخذ نہیں
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	کوئی شہابی لکیر متوقع نہیں: فعال شہابی بارشیں افق سے نیچے ہیں یا اس راستے کے لیے ان کی کارکردگی صفر ہے۔
+Nessuna zona comune dello strato E ({0})	E تہہ کا کوئی مشترکہ زون نہیں ({0})
+Nessuno sciame utile in questo momento	اس وقت کوئی مفید شہابی بارش نہیں
+No	نہیں
+No: fuori dai settori	نہیں: سیکٹروں سے باہر
+No: sopra il fascio (circa 25°)	نہیں: بیم سے اوپر (تقریباً 25°)
+No: sotto l'orizzonte di GRAVES	نہیں: GRAVES کے افق سے نیچے
+Nominativo per il login	لاگ اِن کے لیے کال سائن
+Non connesso	منسلک نہیں
+Non ho riconosciuto il formato del file.	فائل کا فارمیٹ پہچانا نہیں گیا۔
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	فلکس کا عمودی پیمانہ پڑھا نہیں جا سکا (اوپر کا لیبل: {0}): قدریں تصدیق طلب ہیں۔
+Non riesco ad aprire il documento: {0}	دستاویز کھولی نہیں جا سکی: {0}
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	یہ نقشے پر کوئی نقطہ نہیں: یہ کیمروں کا ایک عالمی نیٹ ورک ہے (زیادہ تر شوقیہ) جو تمام براعظموں کے بہت سے ممالک میں پھیلا ہوا ہے۔
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	نوٹ: ریڈار کا ڈیٹا متعلقہ اداروں کی ملکیت ہے۔ پروگرام تقسیم کرنے سے پہلے انہیں خودکار طور پر حاصل کرنے کی اجازت لینی ضروری ہے۔
+Notte	رات
+Nuovo locator del corrispondente dalla mappa: {0}	نقشے سے DX اسٹیشن کا نیا لوکیٹر: {0}
+Nuovo locator della stazione dalla mappa: {0}	نقشے سے اسٹیشن کا نیا لوکیٹر: {0}
+Nuovo tentativo tra 30 s	30 s بعد دوبارہ کوشش
+Nuvola	بادل
+O	W
+ORA MIGLIORE DEL GIORNO	دن کا بہترین وقت
+Ora	وقت
+Ora UTC	وقت UTC
+Ore (da −12 a +36 h)	گھنٹے (−12 سے +36 h تک)
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	مشترکہ گھنٹے: {0}۔ RMOB/Collm کا وسطانی تناسب = {1:F4}۔\nتجرباتی قوت نما (K = 1 کے ساتھ): k = {2:F2}  (SM6FHZ اصول: 3)۔\n\nکیا یہ قوت نما لاگو کریں؟ (متبادل: k = 3 رکھیں اور فیکٹر K = {3:F2} مقرر کریں۔)
+Orionidi	اورائیونڈز
+Orionidi di novembre	نومبر اورائیونڈز
+Osservatore RMOB	RMOB مشاہد
+PREVISIONE SPERIMENTALE	تجرباتی پیش گوئی
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	زون پر بیم کا اگلا گزر
+PSKReporter MQTT	PSKReporter MQTT
+Passo	قدم
+Pastello acquamarina	ایکوامرین پیسٹل
+Pastello arancione	نارنجی پیسٹل
+Pastello azzurro	ہلکا نیلا پیسٹل
+Pastello indaco	نیلی (indigo) پیسٹل
+Pastello lilla	بنفشی (lilac) پیسٹل
+Pastello marrone	بھورا پیسٹل
+Pastello rosa	گلابی پیسٹل
+Pastello verde	سبز پیسٹل
+Pegasidi di luglio	جولائی پیگاسڈز
+Perseidi	پرسیئڈز
+Personalizzata	حسبِ منشا
+Phoenicidi	فینیسڈز
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	اوپر سے منظر: پیلی لکیر = منتخب (یا سب سے سازگار) شہابی بارش کی حرکت، PREV بیضوی = جہاں ابھی سب سے ممکنہ شہابی لکیریں پڑتی ہیں۔ دائیں جانب آسمانی گنبد ({0} کو UTC میں طلوع/غروب): پیلا = کارکردگی >= 50 % اور ZHR >= 2، نارنجی >= 20 %، سرمئی = تقریباً غیر فعال۔
+Piscidi di aprile diurne	دن کے اپریل پسیڈز
+Porta	پورٹ
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	{0:F1}° لوب کے ساتھ لکیروں کی اونچائی پر رینج: {1:F0} km
+Potenza W	طاقت W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	طاقت {0:F0} W = {1:F1} dBm، EIRP = {2:F1} dBm (dBi میں گین)
+Previsione /ora	پیش گوئی /گھنٹہ
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	meteor scatter کے لیے شہابی بارشوں کی کارکردگی کی براہِ راست پیش گوئی اور حساب
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	{1} کے لیے {0} MHz پر اگلے 24 گھنٹوں کی تجرباتی پیش گوئی
+Previsione {0} /ora	پیش گوئی {0} /گھنٹہ
+Previsione {0} MHz (rifl./ora)	پیش گوئی {0} MHz (انعکاس/گھنٹہ)
+Pronto	تیار
+Prossimo massimo (UTC)	اگلا عروج (UTC)
+Prova del filtro	فلٹر کی جانچ
+Prudente	محتاط
+Punt. migliore	بہترین رخ
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	رخ {0:F0}°: Hot A {1}، Hot B {2}
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	وسطی نقطے کے دونوں طرف {0:F0} km پر نقاط، راستے پر عمودی (ہاتھ سے درج کردہ قدر؛ MSHV 150 km استعمال کرتا ہے)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	وسطی نقطے کے دونوں طرف {0:F0} km پر نقاط، راستے پر عمودی: J. Richardson کے AMS جدول سے انحراف {1:F1}° (1000 km پر 13°، 1250 پر 11°، 1500 اور 2000 پر 10°)، جسے DJ5HG نے نقل کیا
+Punto di riflessione	انعکاس کا نقطہ
+Punto medio     {0}  ({1:F2}N {2:F2}E)	وسطی نقطہ        {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	وسطی نقطہ (forward)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	وسطی نقطہ {0}، {1:F1} km کے لیے بلندی: {2:F1}°
+Puppidi-Velidi	پپڈ-ویلڈز
+Quadrantidi	کواڈرانٹڈز
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	چار فیزڈ صفیں جنوبی آسمان کو 90° سے 270° ایزیمتھ تک چار 45° سیکٹروں (D, C, B, A) میں ڈھانپتی ہیں؛ ہر سیکٹر 7.5° کے 6 قدموں میں تقسیم ہے، جو ایک کے بعد ایک روشن ہوتے ہیں، چاروں سیکٹروں میں ایک ہی وقت پر (قدم سب سے کم ایزیمتھ سے شروع ہو کر 1 سے 6 تک گنے جاتے ہیں)۔ بیم بلندی میں تقریباً 25° چوڑی ہے: شہابی لکیروں کی اونچائی پر یہ دو نقطہ دار دائروں کے درمیان رنگین حلقے کو ڈھانپتی ہے۔ نارنجی/گلابی نقطے = GRAVES → آپ راستے کے PREV زون، سبز لکیر = آپ کے اسٹیشن کی سمت، سرخ لکیر = آپ کے اسٹیشن سے تجویز کردہ hot spot تک (PE1ITR)۔
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	لکیروں کی اونچائی اور اختیارات ہاتھ سے منتخب۔ جب آپ اونچائی، "ریڈار سے" خانہ، لمبی لکیریں یا زاویہ β بدلتے ہیں تو یہ خود منتخب ہو جاتی ہے۔
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	102 km کی مقررہ اونچائی، نیچے ریڈیئنٹ کے ساتھ لمبی لکیریں اور زاویہ β، جیسا کہ DJ5HG کی "Die Geometrie von Meteorscatterverbindungen" (2004) میں۔\nان کے منحنی خطوط سے موازنہ: اوسطاً 2 dB نیچے، عام انحراف 5 dB؛ راستے کے ساتھ ہم سمت ریڈیئنٹس غالب رہتے ہیں۔
+Quota scie      {0:F1} km (strato E){1}	لکیروں کی اونچائی      {0:F1} km (E تہہ){1}
+Quota scie km	لکیروں کی اونچائی km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	شہابی لکیروں کی اونچائیاں (Collm): سب سے عام {0:F1} km، اوسط {1:F1}، وسطانیہ {2:F1}، معیاری انحراف {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	GRAVES ریڈار (Radar GRAVES ٹیب)
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	راستے کے ساتھ نیچا ریڈیئنٹ: {0}۔ حساب شدہ کارکردگی کم رہتی ہے، لیکن راستے کے ساتھ ہم سمت مماسی لکیروں سے DJ5HG نایاب اور مضبوط انعکاسات کی توقع کرتے ہیں: سننا مفید ہے۔
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	ریڈیئنٹ بہت بلند ({0}° سے اوپر): {1}۔ شہابی لکیریں تقریباً عمودی گرتی ہیں اور راستے کی طرف کم منعکس کرتی ہیں (DF5HC, DH9GCD)۔
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: پورٹ 7000 = CW اور RTTY، پورٹ 7001 = FT8۔ صرف کال سائن سے لاگ اِن۔ RBN اسکمرز شاذ و نادر ہی MS موڈ ڈیکوڈ کرتے ہیں: یہ زیادہ تر ان اسپاٹس کے لیے مفید ہے جن کے تبصرے میں <MS> ہو۔
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	بینڈوں کے درمیان تجرباتی اصول (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	زمانی ترتیب کی تشکیلِ نو · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	RMOB گھنٹہ وار شہابی گنتی کے لیے GRAVES استعمال کرتا ہے: اپنے پنگ کا موازنہ 143.050 MHz کے مشاہدین سے کریں
+RMOB {0} (scala a destra)	RMOB {0} (دائیں پیمانہ)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: {2} UTC پر {1} گھنٹے پڑھے گئے
+RMOB – osservatori su 143,050 MHz	RMOB – 143.050 MHz پر مشاہدین
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org؛ ماہانہ بلیٹن rmob.org/rmobtext (GRAVES 143.050 MHz مشاہدین: وینس پلانیٹیریم، Faenza، Rovereto اور دیگر)
+Raccolta dati	ڈیٹا جمع کرنا
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	سفارش ITU-R P.843-1 (1997): لکیر اور راستے کے مستوی کے درمیان زاویہ beta، لکیر کا ابتدائی رداس، فریکوئنسی کے لحاظ سے اوسط اونچائی
+Radar GRAVES	GRAVES ریڈار
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	Collm شہابی ریڈار، لائپزگ یونیورسٹی (LIM) اور IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	ریڈیئنٹ:
+Raggio della mappa	نقشے کا رداس
+Reverse Beacon Network	Reverse Beacon Network
+Ricava l'esponente dal file RMOB	RMOB فائل سے قوت نما اخذ کریں
+Ricevitore	ریسیور
+Riconnessione tra {0} s	{0} s میں دوبارہ جڑ رہا ہے
+Riconnetti	دوبارہ جوڑیں
+Riepilogo dell'anno (ZHR misurati, GMN)	سال کا خلاصہ (ناپے گئے ZHR، GMN)
+Riga {0} ignorata (colonne insufficienti)	قطار {0} نظرانداز (کالم ناکافی)
+Riga {0}: {1}	قطار {0}: {1}
+Riporta il momento del calcolo al tempo reale	حساب کا وقت حقیقی وقت پر واپس لائیں
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	144 MHz کے مقابلے میں: تعداد/شدت x {0:F3} ({1:+0.0;-0.0} dB)، دورانیہ x {2:F2}۔ {3:F0} MHz پر IARU زیادہ سے زیادہ پنگ: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) اور "Graves Radar Update April 2021" – pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	پہیہ = زوم، گھسیٹیں = منتقل کریں، مربع پر ماؤس = QSO
+S	S
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	رد: "{0}" ملا، لیکن فریکوئنسی {1:F1} kHz کسی منتخب بینڈ میں نہیں ہے۔
+SCARTATO: frequenza sotto 27990,0 kHz.	رد: فریکوئنسی 27990.0 kHz سے کم ہے۔
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	رد: MS ونڈوز سے باہر اور فلٹر کا کوئی لفظ نہیں۔
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	رد: تبصرہ کسی اور پھیلاؤ ({0}) کا ذکر کرتا ہے اور کوئی MS موڈ نہیں۔
+SCIAME PIÙ FAVOREVOLE	سب سے سازگار شہابی بارش
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	عمودی تراش - DX اسٹیشن کی طرف اینٹینا سے نظر آنے والی سب سے ممکنہ شہابی لکیریں (az. {0}°)
+SGO, Finlandia	SGO، فن لینڈ
+Scarica RMOB adesso	RMOB ابھی ڈاؤن لوڈ کریں
+Scarica adesso	ابھی ڈاؤن لوڈ کریں
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	27990.0 kHz سے نیچے کی cluster قطاریں فوراً رد کریں (نہ کنسول میں دکھائی دیتی ہیں نہ محفوظ ہوتی ہیں)
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	J. Richardson کے AMS جدول سے hot spot کا اینٹینا انحراف، جسے DJ5HG نے نقل کیا: 1000 km پر 13°، 1250 km پر 11°، 1500 اور 2000 km پر 10°۔ فاصلہ ہاتھ سے لکھنے کے لیے نشان ہٹائیں (MSHV 150 km استعمال کرتا ہے)۔
+Scia meteorica	شہابی لکیر
+Sciame	شہابی بارش
+Sciame più favorevole	سب سے سازگار شہابی بارش
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	سب سے مفید شہابی بارش: {0} (ZHR {1}، کارکردگی {2} %)
+Sciami	شہابی بارشیں
+Sciami in diretta	براہِ راست شہابی بارشیں
+Sciami sopra l'orizzonte: {0}	افق سے اوپر شہابی بارشیں: {0}
+Scie più lunghe con il radiante basso (DJ5HG)	نیچے ریڈیئنٹ کے ساتھ لمبی لکیریں (DJ5HG)
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	RMOB مشاہد کا نام اسی طرح لکھیں جیسے وہ اس کی فائل کے نام میں ہے (مثلاً NOME_112026rmob.TXT -> NOME)۔
+Scrivi il nominativo per il login prima di connettere.	جوڑنے سے پہلے لاگ اِن کے لیے کال سائن لکھیں۔
+Segnale minimo dBm	کم از کم سگنل dBm
+Sequenza del fascio	بیم کی ترتیب
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	Collm کا ڈیٹا اور انہی گھنٹوں کی RMOB فائل دونوں درکار ہیں۔
+Sextantidi diurne	دن کے سیکسٹانٹڈز
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (بہترین بلندی اور آفسیٹ)
+Sigla	کوڈ
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	یہ دونوں اسٹیشنوں سے نظر آنے والے آسمان کے سب سے دور کنارے ہیں، رخ کرنے کے نقاط نہیں۔
+Sorge	طلوع
+Sorgente Antielio	اینٹی ہیلیئن ماخذ
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	بند (محتاط): ہر لکیر کو ریڈیئنٹ کی بلندی کے سائن سے وزن دیا جاتا ہے، کیونکہ نیچے ریڈیئنٹ پر فی km² کم شہابیے گرتے ہیں۔\nچالو: DJ5HG (2004) کی طرح، نیچے ریڈیئنٹ پر لکیریں لمبی ہوتی ہیں (تہہ کی کارآمد موٹائی، 15 km، بلندی کے سائن سے تقسیم، 100 km تک) اور زیادہ کثرت سے انعکاس کے قانون کو پورا کرتی ہیں۔ دونوں اثرات تقریباً 9° بلندی سے اوپر ایک دوسرے کو برابر کر دیتے ہیں: نیچے ریڈیئنٹ پر کارکردگی بڑھتی ہے، بلند ریڈیئنٹ پر نہیں بدلتی۔
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	"ڈیٹا جمع کرنا" ٹیب کے MS اسپاٹ۔ ہر رابطے کے لیے بادل دکھاتا ہے کہ اس راستے اور اس گھنٹے کے لیے سب سے ممکنہ شہابی لکیریں کہاں مرکوز ہیں (آئینہ نما انعکاس، فعال شہابی بارشوں کا مجموعہ)۔ ڈیشڈ بادل = صرف منتشر شہابیے۔ جن اسپاٹ کا کوئی اسٹیشن نقشے سے باہر ہو وہ نہیں بنائے جاتے؛ ابھی آنے والے (3 منٹ سے کم) ایک منٹ تک جھلملاتے ہیں۔
+Spot MS raccolti	جمع شدہ MS اسپاٹ
+Spot da mostrare	دکھانے کے لیے اسپاٹ
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	MQTT کے ذریعے PSKReporter کے براہِ راست اسپاٹ (mqtt.pskreporter.info، M0LTE کی سروس): لاگ اِن نہیں، اسپاٹ پہلے ہی بھیجنے والے اور وصول کرنے والے کے لوکیٹر کے ساتھ آتے ہیں۔ ہر لائن میں ایک ٹاپک یا ; سے الگ  فارمیٹ pskr/filter/v2/band/mode/tx call/rx call/... (+ = کوئی بھی، # = باقی)۔
+Spot meteor scatter raccolti (i più recenti in alto)	جمع شدہ meteor scatter اسپاٹ (تازہ ترین اوپر)
+Stazione	اسٹیشن
+Stazione        {0}   quota {1:F0} m	اسٹیشن         {0}   اونچائی {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	تجرباتی تخمینہ (SM6FHZ اصول): {0:F0} MHz پر شہابیے/گھنٹہ = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}؛ پنگ کا دورانیہ x {4:F3}۔ {0:F0} MHz پر IARU زیادہ سے زیادہ پنگ: {5:F0} ms۔ اندازاً قدریں، بینڈ پر تجربے سے موازنہ کریں۔{6}
+Svuota la tabella	جدول خالی کریں
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	DL1DBC کا Swan Meteor Skyview - swan.ms (آسمانی گنبد کی گرافکس کا حوالہ)
+Sì	ہاں
+Sì · settore {0}	ہاں · سیکٹر {0}
+TRATTA	راستہ
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	راستہ لکیر کے افق سے آگے: {0:F1} km پر لکیروں کے ساتھ وسطی نقطہ افق سے {1:F1}° نیچے ہے۔ کم از کم {2:F0} km اونچی لکیریں درکار ہیں: رابطہ صرف سب سے اونچی لکیروں سے ممکن ہے، کارکردگی اور نقصان ماڈل کی حد پر ہیں۔
+Tauridi Nord	شمالی ٹورڈز
+Tauridi Sud	جنوبی ٹورڈز
+Tavistock, Ontario (Canada)	Tavistock، اونٹاریو (کینیڈا)
+Tema	تھیم
+Tempo reale	حقیقی وقت
+Tipo	قسم
+Traffico MS in diretta · {0}	براہِ راست MS ٹریفک · {0}
+Traffico in diretta	براہِ راست ٹریفک
+Traffico meteor scatter in diretta	براہِ راست meteor scatter ٹریفک
+Tramonta	غروب
+Traslato	منتقل شدہ
+Traslato {0}	منتقل شدہ {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	راستے کا حساب ہو گیا: {0:F0} km، {2:F1} s میں انعکاس کے {1} نقاط کا نمونہ لیا گیا۔ {3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	راستہ شہابی لکیروں کی اونچائی پر رینج کے دگنے سے لمبا ہے: دونوں اسٹیشن E تہہ کا کوئی مشترکہ زون نہیں دیکھتے۔
+Tratta troppo corta	راستہ بہت چھوٹا
+Tratta {0}: {1:F0} km, az. {2:F0}°	راستہ {0}: {1:F0} km، az. {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	Collm اور RMOB فائل کے درمیان مشترکہ گھنٹے بہت کم ({0})۔
+Tutti i file	تمام فائلیں
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	143.049 MHz پر USB (تقریباً 1 kHz کی ٹون) یا 143.050 MHz، سست یا بند AGC، کم از کم 2.4 kHz آڈیو بینڈ
+Univ. Lipsia / IAP Kühlungsborn	لائپزگ یونیورسٹی / IAP Kühlungsborn
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	ان ونڈوز میں آنے والا اسپاٹ موڈ کے نام کے بغیر بھی قبول کیا جاتا ہے، سوائے اس کے کہ تبصرہ ان میں سے کسی ٹیگ کے ذریعے کسی اور پھیلاؤ کا ذکر کرے:
+Ursidi	ارسڈز
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	یہ ونڈوز سے باہر کے اسپاٹس اور کسی اور پھیلاؤ کے ٹیگ والے اسپاٹس پر لاگو ہوتا ہے: انہیں رکھا جاتا ہے اگر ان میں فعال الفاظ میں سے کوئی ایک ہو، بڑے، چھوٹے یا ملے جلے حروف میں۔ MSK144، FSK441، PSK2K، JTMS اور JT6M ڈیجیٹل موڈ صرف meteor scatter کے لیے استعمال ہوتے ہیں: اسپاٹ یقیناً MS ہے۔ <MS> عمومی طور پر بتاتا ہے کہ رابطہ meteor scatter کے ذریعے ہوا۔
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	سب سے محتاط قدریں، ابتدائی ترتیب: Collm ریڈار سے ناپی گئی لکیروں کی اونچائی ("ریڈار سے" خانہ)، عام لکیریں، زاویہ β چالو۔\nDJ5HG کے منحنی خطوط سے موازنہ (Quadrantids، ہیمبرگ سے راستے): اوسطاً 7 dB نیچے، اسی گھنٹہ وار رجحان کے ساتھ (شکل کا انحراف تقریباً 3 dB)۔
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	محتاط قدریں: راستے کے مستوی کو کاٹنے والی لکیر (β = 90°، بدترین صورت)، ہر فریکوئنسی کے لیے بازگشت کی اوسط اونچائی پر لکیر کے ابتدائی رداس (ITU-R P.843) سمیت
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	GRAVES → آپ راستے کے تجویز کردہ hot spot کی طرف (راستہ کارڈ)، کم بلندی کے ساتھ
+Vista dall'alto (E a destra)	اوپر سے منظر (مشرق دائیں جانب)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – ٹرانسمیٹر Broye-lès-Pesmes میں (47.348° N 5.515° E)
+YA-MS - nessuna connessione	YA-MS - کوئی کنکشن نہیں
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	IC8TEM کا YAEC – GRAVES ریڈار ٹیب (وہ خاکہ جس سے یہ ماخوذ ہے)
+ZHR ora	ZHR ابھی
+ZONA UTILE NEL FASCIO DI GRAVES	GRAVES کی بیم میں مفید زون
+a DESTRA guardando verso il corrispondente	DX اسٹیشن کی طرف دیکھتے ہوئے دائیں
+a SINISTRA guardando verso il corrispondente	DX اسٹیشن کی طرف دیکھتے ہوئے بائیں
+a cura di	از
+a cura di Costantino IC8TEM	از Costantino IC8TEM
+accettati per finestra di frequenza: {0}	فریکوئنسی ونڈو کے ذریعے قبول: {0}
+adesso	ابھی
+adesso {0}	ابھی {0}
+adesso · ancora {0:F1} s	ابھی · باقی {0:F1} s
+aggiornamento una volta al giorno	دن میں ایک بار تازہ کاری
+alfa-Capricornidi	الفا-کیپریکورنڈز
+alfa-Centauridi	الفا-سینٹورڈز
+alfa-Monocerotidi	الفا-مونوسیروٹڈز
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: قطار نظرانداز: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	اینٹینا {0} کی طرف: az {1:F0}° · el {2:F1}°\nGRAVES براہِ راست سمت: az {3:F0}°
+antenna {0}°	اینٹینا {0}°
+auto (AMS)	خودکار (AMS)
+azimut rispetto al corrispondente	DX اسٹیشن کے لحاظ سے ایزیمتھ
+beta-Tauridi diurne	دن کے بیٹا-ٹورڈز
+buono	اچھا
+calcolato da λ	λ سے حساب شدہ
+calcolo della tratta GRAVES → te in corso...	GRAVES → آپ راستے کا حساب جاری ہے...
+circumpolare	دائمی (circumpolar)
+clic destro =	دایاں کلک =
+clic sinistro =	بایاں کلک =
+collegamento via meteor scatter	meteor scatter کے ذریعے رابطہ
+comandi dopo il login, separati da ;	لاگ اِن کے بعد کمانڈز، ; سے الگ
+comando da inviare (es. sh/dx 20)	بھیجنے کی کمانڈ (مثلاً sh/dx 20)
+confermato (QSL o LoTW)	تصدیق شدہ (QSL یا LoTW)
+copia locale del {0} UTC	{0} UTC کی مقامی نقل
+corrispondente	DX اسٹیشن
+dal radar	ریڈار سے
+dati CC BY 4.0 (Vida et al. 2021, 2022)	ڈیٹا CC BY 4.0 (Vida et al. 2021, 2022)
+delta-Aquaridi Sud	جنوبی ڈیلٹا-ایکواریڈز
+eco	بازگشت
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	متوقع بازگشت ≈ {0:F0}/گھنٹہ (تجرباتی: پیش گوئی × بیم {1:F0} %)
+eco possibile (+{0:F1} s di scia)	ایکو ممکن (لکیر کے +{0:F1} s)
+effic. %	کارکردگی %
+effic. < 20%	کارکردگی < 20%
+effic. >= 20%	کارکردگی >= 20%
+effic. >= 50%	کارکردگی >= 50%
+efficienza %	کارکردگی %
+efficienza {0}% alle {1}:30, lato {2}	کارکردگی {0}% بوقت {1}:30، جانب {2}
+elettroni/m	الیکٹران/m
+epsilon-Geminidi	ایپسیلون-جیمینڈز
+epsilon-Perseidi di settembre	ستمبر ایپسیلون-پرسیئڈز
+errore {0}	خرابی {0}
+errore: {0}	خرابی: {0}
+eta-Aquaridi	ایٹا-ایکواریڈز
+eta-Eridanidi	ایٹا-ایریڈانڈز
+eta-Liridi	ایٹا-لائرڈز
+finestra {0} kHz	ونڈو {0} kHz
+fuori dal lobo	لوب سے باہر
+gamma-Draconidi di luglio	جولائی گاما-ڈریکونڈز
+gamma-Ursae Minoridi	گاما-ارسی مائنورڈز
+gradi	درجے
+hot spot (solo sporadiche) {0}	hot spot (صرف منتشر) {0}
+il giorno scelto non è oggi	منتخب دن آج نہیں ہے
+indice	اشاریہ
+indice sciami tratta (scala a destra)	راستے کا شہابی بارش اشاریہ (دائیں پیمانہ)
+indice tratta	راستے کا اشاریہ
+invariato	غیر تبدیل شدہ
+invariato (controllato alle {0} UTC)	غیر تبدیل شدہ ({0} UTC پر جانچا گیا)
+kappa-Cygnidi	کاپا-سگنڈز
+kappa-Leonidi diurne	دن کے کاپا-لیونڈز
+la mia stazione	میرا اسٹیشن
+la tua stazione	آپ کا اسٹیشن
+lato prevalente {0} ({1:F0}%)	غالب جانب {0} ({1:F0}%)
+lavorato	رابطہ شدہ
+lim. A	حد A
+lim. B	حد B
+limiti zona comune	مشترکہ زون کی حدود
+linguetta "{0}"	"{0}" ٹیب
+lobo antenna	اینٹینا لوب
+lobo {0}°	لوب {0}°
+locale	مقامی
+mai scaricato	کبھی ڈاؤن لوڈ نہیں ہوا
+mappa: bordo = {0} km dalla stazione	نقشہ: کنارہ = اسٹیشن سے {0} km
+max Σ {0:F1} alle {1:00}:30	زیادہ سے زیادہ Σ {0:F1} بوقت {1:00}:30
+medio	درمیانہ
+meteore	شہابیے
+meteore per km di quota	اونچائی کے فی km شہابیے
+meteore/ora radar	ریڈار شہابیے/گھنٹہ
+meteore/ora stimate	تخمینی شہابیے/گھنٹہ
+miglior punt.	بہترین رخ
+misura il flusso e lo ZHR di ogni sciame attivo	ہر فعال شہابی بارش کا فلکس اور ZHR ناپتا ہے
+mobile	متحرک
+modo digitale MS	MS ڈیجیٹل موڈ
+nessun ADIF caricato	کوئی ADIF لوڈ نہیں
+nessun dato radar: vedi Live e dati real-time › Flusso radar	ریڈار کا کوئی ڈیٹا نہیں: لائیو اور ریئل ٹائم ڈیٹا › ریڈار فلکس دیکھیں
+nessun file RMOB caricato	کوئی RMOB فائل لوڈ نہیں
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	بیم کا کوئی قدم مفید زون کو روشن نہیں کرتا\nپکڑی گئی ہر لکیر ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	کوئی فعال نیٹ ورک نہیں
+nessuno sciame utile adesso: hot spot più adatto al fascio	ابھی کوئی مفید شہابی بارش نہیں: بیم کے لیے موزوں ترین hot spot
+nessuno sciame utile in questo giorno	اس دن کوئی مفید شہابی بارش نہیں
+nessuno sciame utile in questo momento	اس وقت کوئی مفید شہابی بارش نہیں
+nominativo	کال سائن
+nuova parola	نیا لفظ
+nuovo dato	نیا ڈیٹا
+nuovo dato alle {0} UTC	{0} UTC پر نیا ڈیٹا
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	اس راستے کے لیے بادل کا حساب ممکن نہیں (بہت چھوٹا یا بہت لمبا)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	بادل {0}: انعکاسات کا {1:F0} %، {2:F0} × {3:F0} km، محور {4:F0}° پر
+omega-Cetidi Nord diurne	دن کے شمالی اومیگا-سیٹڈز
+omega-Cetidi Sud diurne	دن کے جنوبی اومیگا-سیٹڈز
+orizzonte del fascio	بیم کا افق
+orologio del PC sincronizzato	PC کی گھڑی ہم وقت شدہ
+osservatori RMOB che ascoltano GRAVES	GRAVES سننے والے RMOB مبصرین
+parola aggiunta	شامل کیا گیا لفظ
+passi	قدم
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	قدم {0}{1} ہر {2:F1} s · بوقت {3} ...\nپکڑی گئی لکیر ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	ریڈیئنٹ کا راستہ
+pi-Puppidi	پائی-پپڈز
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	ہر 5 منٹ بعد خودکار ڈاؤن لوڈ (صرف RMOB کی اجازت سے فعال کریں)
+previsione {0} MHz /ora	پیش گوئی {0} MHz /گھنٹہ
+puntamento migliore {0}° / {1}°	بہترین رخ {0}° / {1}°
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	{0:F0}° کی طرف رخ کریں (DX اسٹیشن سے {1:+0;-0}°)، بلندی {2:F1}°، hot spot {3:F0} km پر
+quasi inattivo	تقریباً غیر فعال
+quota m	اونچائی m
+radar SKiYMET 36,2 MHz	SKiYMET ریڈار 36.2 MHz
+radar meteorico 17-38 MHz, orbite	شہابی ریڈار 17-38 MHz، مدار
+radar meteorico 36,9 MHz	شہابی ریڈار 36.9 MHz
+radio, diurno	ریڈیو، دن کا
+rete assente: {0}	نیٹ ورک نہیں: {0}
+riflessioni/ora	انعکاس/گھنٹہ
+riflessioni/ora a {0} MHz	{0} MHz پر انعکاس/گھنٹہ
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	موصولہ قطاریں      {0}\nپڑھے گئے اسپاٹ      {1}\nقبول شدہ MS اسپاٹ  {2}\nرد (لفظ)           {3}\nرد (بینڈ)           {4}\nآخری گھنٹے MS اسپاٹ {5}
+righe sotto 27990 kHz scartate: {0}	27990 kHz سے نیچے رد شدہ قطاریں: {0}
+righe {0}, spot letti {1}, MS {2}	قطاریں {0}، پڑھے گئے اسپاٹ {1}، MS {2}
+scala letta dal grafico: 0-{0} meteore/ora	گراف سے پڑھا گیا پیمانہ: 0-{0} شہابیے/گھنٹہ
+scala non letta	پیمانہ نہیں پڑھا گیا
+scala tarata 0-1200 meteore/ora	معیار بند پیمانہ 0-1200 شہابیے/گھنٹہ
+scarso	کمزور
+scartati	مسترد شدہ
+scartati per altra propagazione: {0}	کسی اور پھیلاؤ کی وجہ سے رد: {0}
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	بہترین شہابی بارش {0} {1}: ZHR {2:F0} × کارکردگی {3:F0} %
+scorrimento sciame	شہابی بارش کی حرکت
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	قطعات = شہابی لکیریں (اونچائی کے گرد ±10 km) ریڈیئنٹ کی طرف رخ کیے ہوئے؛ موٹی = زیادہ ممکنہ
+sempre sotto	ہمیشہ نیچے
+sigma-Hydridi	سگما-ہائیڈرڈز
+sporadiche	منتشر
+stima a {0} MHz (scala a destra)	{0} MHz پر تخمینہ (دائیں پیمانہ)
+tra {0:F1} s	{0:F1} s میں
+traslato a {0} MHz (scala a destra)	{0} MHz پر منتقل شدہ (دائیں پیمانہ)
+trasmettitore 143,050 MHz	ٹرانسمیٹر 143.050 MHz
+tratta / DX	راستہ / DX
+tratta GRAVES → te non calcolata	GRAVES → آپ راستے کا حساب نہیں ہوا
+tu {0}	آپ {0}
+ultima ora	آخری گھنٹہ
+ultime 24 ore	آخری 24 گھنٹے
+ultime {0} ore	آخری {0} گھنٹے
+ultimi {0} minuti	آخری {0} منٹ
+var.	متغیر
+varie (tab. 6 IMO)	مختلف (IMO جدول 6)
+versione	ورژن
+visuale	بصری
+zeta-Perseidi diurne	دن کے زیٹا-پرسیئڈز
+zona PREV	PREV زون
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nراستے کا اشاریہ {1:F1}\nغالب جانب {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - اشاریہ {2:F1}\nغالب جانب {3}\n{4}
+{0:F0} % delle riflessioni arriva da questo lato	{0:F0} % انعکاس اس جانب سے آتے ہیں
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz، متوقع انعکاس/گھنٹہ\nابھی {1:F0} - 1 h بعد {2} - 2 h بعد {3}\nتجرباتی (Collm، SM6FHZ اصول)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (ریڈیئنٹ سے، az. {1}°)
+{0} (in rosso sulla mappa)	{0} (نقشے پر سرخ)
+{0} (~{1} calc.)	{0} (~{1} حساب)
+{0} MHz: {1}	{0} MHz: {1}
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	{0} QSO پڑھے گئے، 50-432 MHz بینڈوں میں {1} QSO مربعے، {2} QSO مسترد (دیگر بینڈ یا بغیر مربع)۔
+{0} UTC (momento del calcolo)	{0} UTC (حساب کا وقت)
+{0} UTC (tempo reale)	{0} UTC (حقیقی وقت)
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} consigliato ora: az. {1}°	{0} ابھی تجویز کردہ: az. {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	{0} ابھی تجویز کردہ: az. {1}° (متوقع انعکاس کا {2}%)
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	نقشے پر {0} رابطے · نقشے سے باہر {1} · لوکیٹر کے بغیر {2}
+{0} dB rispetto al riferimento di DJ5HG	DJ5HG کے حوالے کے لحاظ سے {0} dB
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	GRAVES سے {0}: az {1:F1}° · el {2:F1}° (6 میں سے قدم {3})
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	GRAVES سے {0}: az {1:F1}° · el {2:F1}° (سیکٹر 90° سے 270° تک، بیم تقریباً 25° تک)
+{0} h	{0} h
+{0} h rispetto ad adesso	ابھی سے {0} h
+{0} km dalla tua stazione	آپ کے اسٹیشن سے {0} km
+{0} spot MS in memoria	میموری میں {0} MS اسپاٹ
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {2:F0} % بوقت {3} UTC ({4} مقامی وقت)
+{0} · zona	{0} · زون
+{0}: non lavorato	{0}: رابطہ نہیں ہوا
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  مجھ سے az. {2:F0}° (فرق {3:+0;-0}°)، DX اسٹیشن سے {4:F0}°، فاصلہ {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  مجھ سے az. {2:F1}° (براہِ راست سمت سے فرق {3:+0.0;-0.0}°)، DX اسٹیشن سے {4:F0}°، فاصلہ {5:F0} km، بلندی {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: {1} گھنٹے پڑھے گئے۔
+{0}: {1} quadrati lavorati, {2} confermati	{0}: {1} مربعوں سے رابطہ، {2} تصدیق شدہ
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143.050 MHz CW · JN27SI (Broye-lès-Pesmes, 47.348° N 5.515° E)
+Σ ZHR x effic.	Σ ZHR x کارکردگی
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (بائیں)
+FONTE	ماخذ
+RILIEVO	جانچ
+SCELTA	انتخاب
+(sopra 144 MHz nessuna misura: λ²)	(144 MHz سے اوپر کوئی پیمائش نہیں: λ²)
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	پنگ کا دورانیہ ایک بینڈ سے دوسرے میں کیسے بدلتا ہے۔\nنظریاتی (محتاط، طے شدہ): دورانیہ λ² کے متناسب (McKinley 1961؛ SM6FHZ کا قاعدہ): 50 سے 144 MHz تک پنگ 8 گنا چھوٹے ہو جاتے ہیں۔\nمشاہدہ شدہ: HamSCI کے MSQP میں 2026 کے پرسیئڈز کے دوران NN4SA (EM64) کے ناپے گئے میڈین (R. Suggs NN4NT): 28 MHz پر 148 ms، 50 MHz پر 78 ms، 144 MHz پر 53 ms؛ 50 سے 144 MHz تک پنگ صرف 1.5 گنا چھوٹے ہوتے ہیں۔ ایک ہی وصولی اسٹیشن، ابتدائی تجزیہ؛ 144 MHz سے اوپر کوئی پیمائش نہیں اور λ² استعمال ہوتا ہے۔
+Durata dei ping tra le bande	بینڈز کے درمیان پنگ کا دورانیہ
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	مشاہدہ شدہ دورانیہ (HamSCI MSQP، NN4SA، پرسیئڈز 2026؛ 28 / 50 / 144 MHz پر میڈین 148 / 78 / 53 ms): {1:F0} MHz پر تقریباً {0:F0} ms، 144 MHz کے مقابلے میں x {2:F2}{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	λ² کی جگہ HamSCI MSQP کی پیمائشوں کے مطابق دورانیہ (NN4SA، پرسیئڈز 2026): x {0:F3}، یعنی {1:F1} MHz پر 1 s کی بازگشت {3:F0} MHz پر تقریباً {2:F0} ms رہتی ہے۔
+Raggio iniziale della scia	لکیر کا ابتدائی رداس
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	لکیر کا ابتدائی رداس r0: جتنا بڑا ہو، اونچی فریکوئنسیوں پر اتنا زیادہ نقصان۔\nITU کا دگنا (محتاط، طے شدہ): CMOR ریڈار 17، 29 اور 38 MHz پر 85 اور 95 km کے درمیان r0 کو 0.5-2 m پاتا ہے، زیادہ تر 1-1.5 m، دو گنا پھیلاؤ کے ساتھ؛ پچھلی پیمائشوں کا تقریباً دگنا (Stober وغیرہ 2021)۔\nITU-R P.843: log10 r0 = 0.035 h − 3.45 (90 km پر 0.5 m)، اوسط قدر۔\nخارج: ابتدائی رداس کے عامل کے بغیر۔
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	ابتدائی رداس: ITU-R P.843 کی اوسط قدر (r0 = {0:F2} m) کے ساتھ عامل {1:F1} dB ہوتا؛ موجودہ انتخاب {2}۔ CMOR پیمائشیں: 85 اور 95 km کے درمیان r0 0.5-2 m، دو گنا پھیلاؤ (Stober وغیرہ 2021)
+doppio dell'ITU (Stober 2021, prudente)	ITU کا دگنا (Stober 2021، محتاط)
+escluso	خارج
+osservata (HamSCI MSQP, NN4SA 2026)	مشاہدہ شدہ (HamSCI MSQP، NN4SA 2026)
+teorica λ² (McKinley, SM6FHZ; prudente)	نظریاتی λ² (McKinley، SM6FHZ؛ محتاط)
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	ہر بارش کے نیچے "کلاسیکی" سطر شامل کرتا ہے: ریڈیو شوقینوں کے قاعدے کا فیصلہ، راستے کے درمیانی نقطے پر حساب کیا گیا۔\n✗ ریڈیئنٹ افق سے نیچے؛ ◐ سرحدی (ریڈیئنٹ 15° سے نیچے یا 70° سے اوپر، یا راستے کی سمت سے 30° سے کم)؛ ● اچھا؛ ★ بہترین (ریڈیئنٹ 15° اور 70° کے درمیان اور راستے کی سمت سے 60° سے زیادہ)۔\nحدیں meteor-mcp (qso-graph، 2026) جیسی؛ وہی خیال جو DH9GCD کے فارمولے اور SM6FHZ کے قواعد میں ہے۔ حساب نہیں بدلتا: زاویہ β پر دو آراء کا موازنہ کرنے کے لیے ہے۔
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	اس وقت فعال ہر بارش کے لیے k = 3.75·log10 r نکالتا ہے (r، GMN کے جدول سے، ورنہ IMO فہرست سے) اور ZHR سے وزنی اوسط لیتا ہے۔\nنظریہ: کمیت اشاریہ s = 1 + 2.5·log10 r کے ساتھ مقررہ حد سے اوپر لکیروں کی تعداد λ^(1.5·(s − 1)) کے مطابق بدلتی ہے (IZ5TEK، OH5IY)۔\nطے شدہ قدر k = 3 ہی رہتی ہے (SM6FHZ کا تجرباتی قاعدہ)، زیادہ محتاط: کم k اونچی فریکوئنسیوں پر زیادہ انعکاسات کی پیش گوئی کرتا ہے۔\nتوجہ: Collm کی گنتیاں زیادہ تر بکھرے شہابیے ہیں، جن کا r، GMN شائع نہیں کرتا۔
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	کیمروں کی گنتی، بہاؤ نہیں: اس پر منحصر ہے کہ کتنے اسٹیشنوں کا آسمان صاف اور تاریک ہے۔
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	پروگرام کے ریڈیئنٹ اور MDC کے ریڈیئنٹس کا فاصلہ: میڈین {0:F1}°، زیادہ سے زیادہ {1:F1}°۔
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	جیومیٹری پر دو آراء، مختلف ماخذوں کے ساتھ۔\nآن (محتاط، طے شدہ): McKinley (1961) اور ITU-R P.843 کا مکمل فارمولا 1 / (1 − cos²β sin²φ)، جہاں β لکیر اور راستے کے مستوی کے درمیان زاویہ ہے۔ مستوی کو کاٹنے والی لکیریں اس میں پڑی لکیروں سے 10-15 dB کم قیمتی ہیں اور کسی لکیر کا زیادہ اندازہ نہیں ہوتا: راستے کے ہم سمت ریڈیئنٹس غالب رہتے ہیں۔ اس انتخاب سے YA-MS، DJ5HG کے گھنٹہ وار منحنیات (2004) کی شکل کی بہتر پیروی کرتا ہے۔\nآف: ہر لکیر یوں گنی جاتی ہے جیسے راستے کے مستوی میں ہو (β = 0)، جیسا ورژن 1.6 تک تھا۔ ریڈیو شوقینوں کا کلاسیکی قاعدہ لاگو ہوتا ہے: بہترین ریڈیئنٹ 15-70° اونچا اور راستے کے آر پار ہوتا ہے، ہم سمت والا سرحدی ہے (SM6FHZ، DH9GCD، qso-graph کا meteor-mcp)۔\nدونوں آراء کا ابھی آزاد پیمائشوں سے موازنہ نہیں ہوا: "کلاسیکی فیصلہ" خانہ گھنٹہ بہ گھنٹہ کارکردگی کے نیچے کلاسیکی قاعدے کا فیصلہ دکھاتا ہے۔
+GMN oggi	GMN آج
+Giudizio classico	کلاسیکی فیصلہ
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: ‏{1} سے {2} UTC تک {0} تصدیق شدہ راستے، جن میں {3} بکھرے۔ کیمروں کی گنتی، بہاؤ نہیں۔ ڈیٹا CC BY 4.0۔
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC ‏({0}): ‏{1} حل۔ میڈین: λ {2:F1}°، مطلع مستقیم {3:F1}°، میلان {4:+0.0;-0.0}°، v {5:F1} km/s۔
+IAU MDC: soluzioni	IAU MDC: حل
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	ZHR سے وزنی اوسط: k = {0:F2} (SM6FHZ کا قاعدہ: 3، زیادہ محتاط)۔\n\nکیا یہ قوت نما لاگو کروں؟
+Nessuno sciame attivo con un indice di popolazione valido.	درست آبادی اشاریے والی کوئی فعال بارش نہیں۔
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	GMN کے تصدیق شدہ راستے {0} سے {1} UTC تک: {2} (بکھرے {3})
+classico	کلاسیکی
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3.75·log10 r = {0}، جہاں r = {1} ({2})۔ SM6FHZ کا تجرباتی قاعدہ k = 3 استعمال کرتا ہے، زیادہ محتاط۔
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = آبادی اشاریے r سے فریکوئنسی تبدیلی کا قوت نما (دستیاب ہو تو GMN، ورنہ IMO): k = 3.75·log10 r۔ IAU MDC: IAU Meteor Data Center کی فہرست میں شائع شدہ حل؛ Δ = پروگرام کی IMO فہرست منفی MDC حلوں کا میڈین (ریڈیئنٹ ایک ہی شمسی طول البلد پر موازنہ)۔ GMN آج: Global Meteor Network کی تازہ ترین روزانہ فائل میں تصدیق شدہ راستے (گنتی، بہاؤ نہیں)۔
+k dagli indici di popolazione	آبادی اشاریوں سے k
+Δ radiante	Δ ریڈیئنٹ
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	جیومیٹری پر دو آراء، مختلف ماخذوں کے ساتھ۔\nآن (محتاط، طے شدہ): McKinley (1961) اور ITU-R P.843 کا مکمل فارمولا 1 / (1 − cos²β sin²φ)، جہاں β لکیر اور راستے کے مستوی کے درمیان زاویہ ہے۔ مستوی کو کاٹنے والی لکیریں اس میں پڑی لکیروں سے 10-15 dB کم قیمتی ہیں اور کسی لکیر کا زیادہ اندازہ نہیں ہوتا: راستے کے ہم سمت ریڈیئنٹس غالب رہتے ہیں۔ اس انتخاب سے YA-MS، DJ5HG کے گھنٹہ وار منحنیات (2004) کی شکل کی بہتر پیروی کرتا ہے۔\nآف: ہر لکیر یوں گنی جاتی ہے جیسے راستے کے مستوی میں ہو (β = 0)، جیسا ورژن 1.6 تک تھا۔ ریڈیو شوقینوں کا کلاسیکی قاعدہ لاگو ہوتا ہے: بہترین ریڈیئنٹ 15-70° اونچا اور راستے کے آر پار ہوتا ہے، ہم سمت والا سرحدی ہے (SM6FHZ، DH9GCD، qso-graph کا meteor-mcp)۔\nSonneberg میں BRAMS گنتیوں سے پہلا موازنہ (پرسیئڈز 2026، 471 km) دونوں میں فرق نہیں کرتا: "کلاسیکی فیصلہ" خانہ گھنٹہ بہ گھنٹہ کارکردگی کے نیچے کلاسیکی قاعدے کا فیصلہ دکھاتا ہے۔
+... e altri {0}	... اور مزید {0}
+Aggiorna adesso	ابھی اپ ڈیٹ کریں
+Aggiornamenti	اپ ڈیٹس
+Aggiornamento disponibile	اپ ڈیٹ دستیاب ہے
+Aggiornamento installato	اپ ڈیٹ انسٹال ہو گئی
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	کچھ تبدیلیاں پروگرام دوبارہ شروع کرنے کے بعد ہی نظر آتی ہیں۔
+Apri la pagina delle release	ریلیز کا صفحہ کھولیں
+Chiudi	بند کریں
+Continua senza	ان کے بغیر جاری رکھیں
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	انٹرنیٹ کنکشن چیک کریں، یا ریلیز کے صفحے سے مکمل پیکیج دوبارہ ڈاؤن لوڈ کریں۔
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	GitHub پر دیکھتا ہے کہ YA-MS کا نیا ورژن موجود ہے یا نہیں اور اگر ہے تو اسے انسٹال کرتا ہے؛ یہ بھی دیکھتا ہے کہ پروگرام کی کوئی فائل غائب نہ ہو۔
+Controllo degli aggiornamenti su GitHub...	GitHub پر اپ ڈیٹس تلاش کی جا رہی ہیں...
+File mancanti	غائب فائلیں
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	پروگرام پیکیج {0} ڈاؤن لوڈ کرتا ہے، اپنی فائلیں بدلتا ہے، data فولڈر رکھتا ہے (پروگرام کی بدلی ہوئی فائلیں پہلے data/backup میں کاپی ہوتی ہیں) اور دوبارہ شروع ہوتا ہے۔
+Installazione dell'aggiornamento...	اپ ڈیٹ انسٹال ہو رہی ہے...
+L'aggiornamento non è riuscito: {0}	اپ ڈیٹ ناکام ہو گئی: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	پروگرام کی {0} فائلیں غائب ہیں:\n{1}\n\nکیا انہیں GitHub سے ڈاؤن لوڈ کروں (ورژن {2})؟
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	ریلیز میں اس سسٹم کے لیے پیکیج نہیں ہے ({0}): اسے ریلیز کے صفحے سے خود ڈاؤن لوڈ کریں۔
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	میں پروگرام کے فولڈر میں نہیں لکھ سکتا ({0}): نیا ورژن خود انسٹال کریں۔
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	GitHub پر شائع شدہ ورژن نہیں پڑھے جا سکے: {0}
+Più tardi	بعد میں
+Riavvia YA-MS a mano: {0}	YA-MS کو خود دوبارہ شروع کریں: {0}
+Salta questa versione	یہ ورژن چھوڑ دیں
+Scarica i file mancanti	غائب فائلیں ڈاؤن لوڈ کریں
+Scaricamento dei file mancanti: {0} di {1}	غائب فائلیں ڈاؤن لوڈ ہو رہی ہیں: {1} میں سے {0}
+Scaricamento dell'aggiornamento...	اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے...
+Scaricamento dell'aggiornamento: {0} %	اپ ڈیٹ ڈاؤن لوڈ ہو رہی ہے: {0} %
+Scaricati {0} file mancanti.	{0} غائب فائلیں ڈاؤن لوڈ ہو گئیں۔
+Scaricati {0} file su {1}.	{1} میں سے {0} فائلیں ڈاؤن لوڈ ہوئیں۔
+YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} انسٹال ہو گیا۔ پروگرام اب دوبارہ شروع ہوگا۔
+YA-MS è aggiornato (versione {0}).	YA-MS تازہ ترین ہے (ورژن {0})۔
+YA-MS.app non trovato nel pacchetto	پیکیج میں YA-MS.app نہیں ملا
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	data فولڈر کی {0} فائلیں بدل دی گئیں: پچھلی کاپیاں data/backup/v{1} میں ہیں۔
+{0} non trovato nel pacchetto	پیکیج میں {0} نہیں ملا
+È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} دستیاب ہے (یہ {1} ہے)۔
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	لوب 0° پر ہو تب بھی کافی نہیں: کم از کم {0:F0} کلومیٹر اونچی لکیریں درکار ہیں۔
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	موجودہ گھنٹے میں راستے کا اشاریہ، غالب سمت اور تجویز کردہ Hot spot۔ صرف اس وقت دکھائی دیتا ہے جب منتخب دن آج ہو۔
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	منتخب دن کا وہ گھنٹہ جس میں راستے کا اشاریہ سب سے زیادہ ہو (تمام فعال بارشوں کے ZHR × کارکردگی کا مجموعہ) اور راستے کی وہ سمت جہاں سے زیادہ تر انعکاس آتے ہیں۔
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD کا فارمولا (نیلی قطاریں) نہ افق کو مدِنظر رکھتا ہے نہ لوب کو، اسی لیے یہاں بھی قدریں دیتا ہے۔
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	منتخب دن سب سے زیادہ حصہ (ZHR × کارکردگی) ڈالنے والی بارش، گھنٹے، سمت اور اینٹینا کی دو بہترین سمتوں کے ساتھ۔
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	کوئی مشترکہ علاقہ نہیں: {0:F1} کلومیٹر پر لکیروں اور {1:F1}° پر اینٹینا لوب کے ساتھ ہر اسٹیشن تہہ کو {2:F0} کلومیٹر تک دیکھتا ہے، مگر راستے کا درمیانی نقطہ ({3:F0} کلومیٹر) {4:F0} کلومیٹر دور ہے۔ حساب میں صرف وہ نقاط رکھے جاتے ہیں جو دونوں اسٹیشن کم از کم اس بلندی پر دیکھیں: یہاں کوئی نہیں، اس لیے تمام کارکردگیاں 0 ہیں۔
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	کوئی Hot spot تجویز نہیں: دونوں اسٹیشن تہہ کا کوئی مشترکہ علاقہ نہیں دیکھتے (انتباہ دیکھیں)
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	حساب کے لیے: لوب کی بلندی {0:F1}° یا کم، یا کم از کم {1:F0} کلومیٹر اونچی لکیریں۔
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	حساب کے لیے: لوب کی بلندی {0:F1}° یا کم۔
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	منتخب بینڈ پر فی گھنٹہ متوقع انعکاس، جو Collm ریڈار کی گنتیوں کو SM6FHZ کے قواعد سے تبدیل کر کے حاصل ہوتے ہیں۔ ریڈار کا ڈیٹا درکار ہے (براہِ راست اور حقیقی وقت کا ڈیٹا › ریڈار کا بہاؤ)۔ راستے کی جیومیٹری پر منحصر نہیں۔
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	کوئی قدر نہیں: سارا دن {0} فعال بارشوں کا ریڈیئنٹ افق سے نیچے یا اس راستے کے لیے نامناسب حالت میں ہے (کارکردگی 1 % سے کم)
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	کوئی قدر نہیں: اس دن کوئی فعال بارش نہیں جس کا ZHR کم از کم 1 ہو (IMO فہرست)
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	کوئی قدر نہیں: دونوں اسٹیشن E تہہ کا کوئی مشترکہ علاقہ نہیں دیکھتے (نیچے انتباہ دیکھیں)
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	لوب کی بلندی کیسے شمار ہوتی ہے۔\nآن (پہلے سے طے شدہ): انعکاس کے نقاط کو ہر اسٹیشن کے اینٹینا کے عمودی پیٹرن سے وزن دیا جاتا ہے۔ لوب کی چوٹی ساتھ لکھی بلندی پر ہوتی ہے اور عمودی چوڑائی بوم سے حساب ہوتی ہے (VE7BQH کا خم، Kraus)؛ چوٹی سے نیچے زمین گین کو افق پر صفر تک گرا دیتی ہے۔ نیچا نقطہ کم شمار ہوتا ہے، مگر شمار ہوتا ہے: لمبے راستے پر کارکردگی غائب نہیں ہوتی۔\nآف: لوب کی بلندی ایک سخت حد ہے (جیسے ورژن 1.8.0 تک)۔ جو نقاط کوئی بھی اسٹیشن اس بلندی سے نیچے دیکھے وہ شمار نہیں ہوتے؛ لمبے راستے پر لوب چند درجے اوپر ہو تو تمام کارکردگیاں 0 ہو سکتی ہیں۔
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	اینٹینا کے عمودی لوب کی چوٹی کی بلندی۔ 0° پر جمے ہوئے سمتی اینٹینا کا مرکزی لوب زمین سے انعکاس کی وجہ سے پھر بھی افق سے چند درجے اوپر ہوتا ہے (عموماً 3-8°، طول موج میں اینٹینا کی اونچائی کے مطابق)۔\n"اینٹینا پیٹرن" آن ہو تو یہ قدر لوب کی چوٹی ہے: اس سے نیچے کے نقاط افق پر صفر تک کم سے کم وزن رکھتے ہیں، اوپر والے بوم سے حساب شدہ عمودی لوب کی پیروی کرتے ہیں۔ خانہ آف ہو تو یہ سخت حد ہے: نیچے کے نقاط شمار نہیں ہوتے۔
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	کوئی مشترکہ علاقہ نہیں: {0:F1} کلومیٹر پر لکیروں کے ساتھ ہر اسٹیشن تہہ کو صرف افق تک، {1:F0} کلومیٹر تک دیکھتا ہے، مگر راستے کا درمیانی نقطہ ({2:F0} کلومیٹر) {3:F0} کلومیٹر دور ہے۔ کوئی انعکاسی نقطہ دونوں اسٹیشنوں سے نظر نہیں آتا، اس لیے تمام کارکردگیاں 0 ہیں۔
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	لکیروں کی اونچائی پر افق تک پہنچ: {0:F0} کلومیٹر۔ اینٹینا لوب جس کی چوٹی {1:F1}° پر اور -3 dB پر عمودی چوڑائی {2:F0}° ہے: لوب سے باہر کے نقاط کم وزن رکھتے ہیں، چوٹی سے نیچے والے افق پر صفر تک گرتے ہیں
+Servono scie ad almeno {0:F0} km.	کم از کم {0:F0} کلومیٹر اونچی لکیریں درکار ہیں۔
+Spiegazione del calcolo dell'efficienza	کارکردگی کے حساب کی وضاحت
+diagramma d'antenna	اینٹینا پیٹرن
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	جیومیٹری پر دو آراء، مختلف ماخذوں کے ساتھ۔\nآن (محتاط، طے شدہ): McKinley (1961) اور ITU-R P.843 کا مکمل فارمولا 1 / (1 − cos²β sin²φ)، جہاں β لکیر اور راستے کے مستوی کے درمیان زاویہ ہے۔ مستوی کو کاٹنے والی لکیریں اس میں پڑی لکیروں سے 10-15 dB کم قیمتی ہیں اور کسی لکیر کا زیادہ اندازہ نہیں ہوتا: راستے کے ہم سمت ریڈیئنٹس غالب رہتے ہیں۔ اس انتخاب سے YA-MS، DJ5HG کے گھنٹہ وار منحنیات (2004) کی شکل کی بہتر پیروی کرتا ہے۔ لمبے راستوں پر یہ قدریں بہت کم کر دیتا ہے: JN70CN – JO76QP (1791 کلومیٹر)، 14/12/2026 کی جیمینڈز، خانہ آف ہو تو 98 % اور آن ہو تو 13 %۔\nآف: ہر لکیر یوں گنی جاتی ہے جیسے راستے کے مستوی میں ہو (β = 0)، جیسا ورژن 1.6 تک تھا۔ ریڈیو شوقینوں کا کلاسیکی قاعدہ لاگو ہوتا ہے: بہترین ریڈیئنٹ 15-70° اونچا اور راستے کے آر پار ہوتا ہے، ہم سمت والا سرحدی ہے (SM6FHZ، DH9GCD، qso-graph کا meteor-mcp)۔\nSonneberg میں BRAMS گنتیوں سے پہلا موازنہ (پرسیئڈز 2026، 471 km) دونوں میں فرق نہیں کرتا: "کلاسیکی فیصلہ" خانہ گھنٹہ بہ گھنٹہ کارکردگی کے نیچے کلاسیکی قاعدے کا فیصلہ دکھاتا ہے۔
+Manuale d'uso	استعمال کی ہدایات
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	ابواب: تنصیب، ونڈو، اسٹیشن اور راستہ، پیش گوئی کا حساب، جیومیٹری، کارکردگی، پیش گوئیاں، براہِ راست ڈیٹا، بارشیں، مربعوں کا نقشہ، دستاویزات، data فولڈر، طریقۂ کار، مسائل
+PROCEDURA	طریقۂ کار
+NOTA	نوٹ
+ATTENZIONE	احتیاط
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	لوب کی بلندی کیسے شمار ہوتی ہے۔\nآن (پہلے سے طے شدہ): انعکاس کے نقاط کو ہر اسٹیشن کے اینٹینا کے عمودی پیٹرن سے وزن دیا جاتا ہے۔ لوب کی چوٹی ساتھ لکھی بلندی پر ہوتی ہے اور عمودی چوڑائی بوم سے حساب ہوتی ہے (VE7BQH کا خم، Kraus)؛ چوٹی سے نیچے زمین گین کو افق پر صفر تک گرا دیتی ہے۔ نیچا نقطہ کم شمار ہوتا ہے، مگر شمار ہوتا ہے: لمبے راستے پر کارکردگی غائب نہیں ہوتی۔ یہ پہلے سے آن ہے کیونکہ یہ اصل اینٹینا کو بیان کرتا ہے: JN70CN – JO76QP (1791 کلومیٹر)، لوب 3° پر، لکیریں 88.5 کلومیٹر پر، 14/12/2026 کی جیمینڈز: خانہ آن ہو تو 7 %، آف ہو تو کوئی قدر نہیں۔\nآف: لوب کی بلندی ایک سخت حد ہے (جیسے ورژن 1.8.0 تک)۔ جو نقاط کوئی بھی اسٹیشن اس بلندی سے نیچے دیکھے وہ شمار نہیں ہوتے؛ لمبے راستے پر لوب چند درجے اوپر ہو تو تمام کارکردگیاں 0 ہو سکتی ہیں۔
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	جیومیٹری پر دو آراء، مختلف ماخذوں کے ساتھ۔\nآن (محتاط، طے شدہ): McKinley (1961) اور ITU-R P.843 کا مکمل فارمولا 1 / (1 − cos²β sin²φ)، جہاں β لکیر اور راستے کے مستوی کے درمیان زاویہ ہے۔ مستوی کو کاٹنے والی لکیریں اس میں پڑی لکیروں سے 10-15 dB کم قیمتی ہیں اور کسی لکیر کا زیادہ اندازہ نہیں ہوتا: راستے کے ہم سمت ریڈیئنٹس غالب رہتے ہیں۔ اس انتخاب سے YA-MS، DJ5HG کے گھنٹہ وار منحنیات (2004) کی شکل کی بہتر پیروی کرتا ہے۔\nآف: ہر لکیر یوں گنی جاتی ہے جیسے راستے کے مستوی میں ہو (β = 0)، جیسا ورژن 1.6 تک تھا۔ ریڈیو شوقینوں کا کلاسیکی قاعدہ لاگو ہوتا ہے: بہترین ریڈیئنٹ 15-70° اونچا اور راستے کے آر پار ہوتا ہے، ہم سمت والا سرحدی ہے (SM6FHZ، DH9GCD، qso-graph کا meteor-mcp)۔\nSonneberg میں BRAMS گنتیوں سے پہلا موازنہ (پرسیئڈز 2026، 471 km) دونوں میں فرق نہیں کرتا: "کلاسیکی فیصلہ" خانہ گھنٹہ بہ گھنٹہ کارکردگی کے نیچے کلاسیکی قاعدے کا فیصلہ دکھاتا ہے۔\nیہ کتنا اثر رکھتا ہے: یہی انتخاب نتائج کو سب سے زیادہ بدلتا ہے۔ JN70CN – JO76QP (1791 کلومیٹر)، 14/12/2026 کی جیمینڈز پر زیادہ سے زیادہ کارکردگی 98 % (آف) سے 13 % (آن) ہو جاتی ہے، 7 گنا۔ باقی بہتریاں بہت چھوٹی ہیں: ابتدائی رداس اور پنگ کا دورانیہ چند dB کے برابر ہیں اور صرف 144 MHz سے اوپر، اینٹینا پیٹرن افق کی حد کے قریب راستوں پر اہم ہے، لکیروں کی اونچائی گھنٹہ بہ گھنٹہ ±7 کلومیٹر بدلتی ہے۔ بہترین گھنٹے اور سمت البتہ دونوں انتخاب میں تقریباً وہی رہتے ہیں۔
+la scelta che pesa di più	سب سے زیادہ اثر والا انتخاب
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	CW اسپاٹس فوراً رد کریں (تبصرے میں CW یا WPM، یا 28000-28070 kHz): یہ کنسول میں نظر نہیں آتے اور محفوظ نہیں ہوتے۔ <MS> والے اسپاٹس باقی رہتے ہیں۔
+spot CW scartati: {0}	رد کیے گئے CW اسپاٹس: {0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	دکھائیں کہ MSK144، FSK441، PSK2K اور JTMS میں کون سن رہا ہے (PSKReporter MQTT، مثلث)
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} ‏{2} MHz پر سن رہا ہے ({3})
+ultimo spot ricevuto {0} UTC · {1} spot	آخری موصول اسپاٹ {0} UTC · {1} اسپاٹس
+{0:F0} km · azimut {1:F0}°	{0:F0} کلومیٹر · سمت {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	{0} سننے والے اسٹیشن (PSKReporter MQTT)
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	MQTT منسلک نہیں: "ڈیٹا جمع کرنا" ٹیب سے منسلک کریں
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	(کلومیٹر) سے قریب اسٹیشنوں کے درمیان اسپاٹ فوراً رد کریں، کیونکہ اس فاصلے پر رابطہ براہ راست یا ٹروپوسفیرک ہوتا ہے: یہ کنسول میں نظر نہیں آتے اور محفوظ نہیں ہوتے۔ اگر لوکیٹر موجود نہ ہو تو اسپاٹ باقی رہتا ہے۔
+spot entro {0} km scartati: {1}	{0} کلومیٹر کے اندر رد شدہ اسپاٹ: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	تمام بینڈز کے اسپاٹ دکھائے جاتے ہیں، ان بینڈز کے بھی جو ڈیٹا اکٹھا کرنے میں منتخب نہیں (یہ محفوظ نہیں ہوتے)۔ CW اسپاٹ اور بہت قریب اسٹیشنوں کے درمیان اسپاٹ نہیں دکھائے جاتے، اگر ڈیٹا اکٹھا کرنے میں رد کیے جاتے ہوں۔
+Aggiorna da solo ogni 12 ore	ہر 12 گھنٹے بعد خود اپ ڈیٹ کریں
+Aggiornamento di CALL3 già in corso.	CALL3 کی اپ ڈیٹ پہلے سے جاری ہے۔
+Aggiornamento di CALL3 non riuscito: {0}	CALL3 کی اپ ڈیٹ ناکام: {0}
+Aggiungi un file...	فائل شامل کریں...
+Annulla	منسوخ
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	CALL3.TXT کو MMMonVHF سے اپ ڈیٹ کیا گیا ({0:dd/MM/yyyy HH:mm})۔ پچھلی فائل data/call3.bak میں ہے۔
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	ڈاؤن لوڈ کی گئی فائل درست نہیں ({0} قابل استعمال سطریں): CALL3 تبدیل نہیں ہوا۔
+Mercatore	مرکیٹر
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	ہاتھ سے لکھے گئے کال سائن اور لوکیٹر (data/CALL3-MANUALE.TXT): یہ ہر چیز پر فوقیت رکھتے ہیں، اس لوکیٹر پر بھی جو اسٹیشن خود بھیجتا ہے۔
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	بادل: اس راستے کی اس گھنٹے میں مفید انعکاسات کا وہ حصہ جو نقشے پر بنے سب سے ممکنہ بادل میں آتا ہے (لکیروں پر آئینہ نما انعکاس، فعال بارشوں کا مجموعہ)۔ جتنا زیادہ ہو، اچھی لکیریں اتنی ہی ایک علاقے میں جمع ہیں جس طرف اینٹینا موڑنا ہے۔ "اتفاقی" = کوئی فعال بارش مفید انعکاس نہیں دیتی: صرف اتفاقی شہاب ثاقب رہ جاتے ہیں جو راستے کے دونوں طرف بکھرے ہوتے ہیں (نقطہ دار بادل)۔
+Proiezione della mappa	نقشے کا پروجیکشن
+Salva	محفوظ کریں
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	MMMonVHF (www.mmmonvhf.de) سے تازہ ترین CALL3.TXT ڈاؤن لوڈ کرتا ہے، اسے جانچتا ہے (کم از کم 100,000 درست سطریں، ورنہ کچھ نہیں بدلتا)، پچھلی کو data/call3.bak میں محفوظ کر کے بدل دیتا ہے۔ ہاتھ کے اندراجات، شامل کی گئی فائلیں، کلسٹر کی درستیاں اور سیکھے گئے لوکیٹر اوپر رہتے ہیں اور نہیں چھیڑے جاتے۔
+Scarico CALL3.TXT da mmmonvhf.de...	mmmonvhf.de سے CALL3.TXT ڈاؤن لوڈ ہو رہی ہے...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	دوسرے اسٹیشن کا کال سائن لکھیں اور Enter دبائیں: لوکیٹر CALL3 ڈیٹا بیس سے لیا جاتا ہے (ہاتھ کے اندراجات، شامل فائلوں اور درستیوں سمیت)۔ کال سائن لوکیٹر کے خانے میں بھی لکھا جا سکتا ہے۔
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	CALL3.TXT فارمیٹ کی فائل (کال سائن,لوکیٹر؛ سیمی کولن، ٹیب اور اسپیس بھی چلتے ہیں) data/CALL3-AGGIUNTE میں کاپی ہوتی ہے اور CALL3.TXT پر فوقیت رکھتی ہے؛ کئی فائلوں میں حروف تہجی کے لحاظ سے آخری جیتتی ہے۔
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	ہر سطر میں ایک اندراج: کال سائن,لوکیٹر۔ یہ ہر چیز پر فوقیت رکھتے ہیں، اس لوکیٹر پر بھی جو اسٹیشن خود بھیجتا ہے۔
+Voci a mano	ہاتھ کے اندراجات
+Voci a mano...	ہاتھ کے اندراجات...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	ہاتھ سے {0} · شامل فائلیں {1} · کلسٹر سے {2} · سیکھے گئے {3}
+azimutale (centrata sulla mia stazione)	سمتی (مرکز میں میرا اسٹیشن)
+locator	لوکیٹر
+{0} nel CALL3: {1}	CALL3 میں {0}: {1}
+{0} non è nel CALL3: scrivi il locator a mano	{0} CALL3 میں نہیں: لوکیٹر ہاتھ سے لکھیں
+Cerca su G7VRD i locator mancanti	غائب لوکیٹر G7VRD پر تلاش کریں
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	آخری ذریعہ، جیسے LIVETROPOVHF میں: جن کال سائنز کا کسی اور ذریعے میں 6 حرفی لوکیٹر نہ ہو، ان کے لیے پروگرام ہر 30 منٹ بعد خودکار طور پر G7VRD کی عوامی API (api.g7vrd.co.uk) سے 40 کال سائنز کے گروپوں میں پوچھتا ہے؛ ہر کال سائن زیادہ سے زیادہ دن میں ایک بار۔ صرف 6 حرفی لوکیٹر قبول ہوتا ہے، مربع کا مرکز (LL یا MM) نہیں، اسی مربع میں جس میں موصول شدہ ہے۔ نتائج data/CALL3-G7VRD.TXT میں رکھے جاتے ہیں اور تمام درستیوں کی طرح data/call3.txt میں بھی لکھے جاتے ہیں۔
+Ascolta	سنیں
+Avvia	شروع کریں
+Avvia all'apertura	کھلنے پر شروع کریں
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	جیسے LIVETROPOVHF میں: پروگرام ڈیجیٹل پروگرام کے UDP پیغامات سنتا ہے (WSJT-X میں: ترتیبات، Reporting، UDP Server 127.0.0.1 پورٹ 2237) اور انہیں دوسرے پروگراموں (GridTracker، JTAlert، لاگ) کے لیے فارورڈنگ پورٹ پر بغیر تبدیلی کے دہراتا ہے۔ ہر ڈی کوڈ شدہ اسٹیشن آپ کے اسٹیشن کا سنا ہوا اسپاٹ بن جاتا ہے؛ دو دوسرے اسٹیشنوں کے درمیان اختتامی پیغامات (RR73، 73، RRR) ان کے QSO کا راستہ بن جاتے ہیں۔ اسپاٹ انہی فلٹرز سے گزرتے ہیں جن سے دوسرے۔
+Ferma	روکیں
+Inoltra i pacchetti a	پیکٹ آگے بھیجیں
+WSJT-X / JTDX / MSHV via UDP	UDP کے ذریعے WSJT-X / JTDX / MSHV
+fermo	رکا ہوا
+in ascolto su {0}:{1}	{0}:{1} پر سن رہا ہے
+non in ascolto: {0}	نہیں سن رہا: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	پیکٹ {0}، ڈی کوڈ {1}، QSO {2}، MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	YA-MS سے آنے والے یہ فلٹر (CW، کم از کم فاصلہ، فریکوئنسی ونڈوز، MS موڈز، بینڈز) صرف METEOR SCATTER ٹیب پر لاگو ہوتے ہیں: یہ طے کرتے ہیں کہ کون سے اسپاٹ اس کے ذخیرے میں آئیں۔ باقی ٹیبز سارے اسپاٹ لیتے ہیں اور اپنے فلٹر استعمال کرتے ہیں۔
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	PSKReporter نقشے کے فعال مانیٹر بھی، چاہے کوئی اسپاٹ موصول نہ ہوا ہو (خالی مثلث، ہر 5 منٹ بعد تازہ)
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	PSKReporter نقشے پر {0} UTC پر فعال مانیٹر، کوئی اسپاٹ موصول نہیں
+{0} solo monitor attivi	{0} صرف فعال مانیٹر
+mappa di PSKReporter non raggiungibile: {0}	PSKReporter نقشے تک رسائی نہیں: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	3 منٹ میں متوازی راستوں کے بغیر 1100 کلومیٹر سے زیادہ FT8 (ہلکا سبز)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	3 منٹ میں متوازی راستوں کے بغیر 1100 کلومیٹر سے زیادہ FT8: اسپوریڈک E یا ٹروپو جیسا نہیں لگتا، میٹیئر اسکیٹر ہو سکتا ہے
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: کوئی ساتھی مجھے جواب دے رہا ہے (میرے اسٹیشن کے نام پیغام)
+Impostazioni	ترتیبات
+Aspetto	ظاہری شکل
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	تھیم اور زبان اوپر دائیں، ٹیبز کے ساتھ بھی ہیں۔
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	GitHub پر نیا ورژن تلاش کریں (شروع پر اور ہر 30 منٹ بعد)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	خودکار خاموش اپ ڈیٹس: پوچھے بغیر ڈاؤن لوڈ، انسٹال اور دوبارہ شروع
+Controlla adesso	ابھی جانچیں
+Aggiornamenti del programma	پروگرام کی اپ ڈیٹس
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	خودکار اپ ڈیٹس کے بغیر، نیا ورژن آنے پر «ابھی اپ ڈیٹ کریں»، «بعد میں» اور «یہ ورژن چھوڑ دیں» والی ونڈو ظاہر ہوتی ہے۔
+Fonti in diretta	براہِ راست ذرائع
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	Collm اور Sodankylä کے ریڈار، Global Meteor Network، CMOR اور اگر منتخب ہو تو RMOB۔
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	ٹیبز کے اوپر کمانڈ کی قطاریں دکھائیں («کنٹرول» بٹن جیسا)
+Programma	پروگرام
+Cartella dei dati	ڈیٹا فولڈر
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	{0} نے سنا (YA-MS): پیغام میرے اسٹیشن کے لیے ہے
+% sciame	% بارش
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	بارش کا علاقہ {0}: انعکاسات کا {1:F0} %، {2:F0} × {3:F0} km، محور {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	اس راستے کے لیے بارش کا علاقہ معلوم نہیں ہو سکتا (بہت چھوٹا یا بہت لمبا)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	رابطے اور اس کے بارش کے علاقے کی تفصیل کے لیے نقشے پر راستے یا جدول کی قطار پر کلک کریں۔
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	"ڈیٹا اکٹھا کرنا" ٹیب کے اسپاٹ۔ ہر رابطے کے لیے بارش کا علاقہ دکھاتا ہے کہ اس راستے اور وقت کے لیے سب سے ممکنہ لکیریں کہاں جمع ہیں (آئینہ نما انعکاس، فعال بارشوں کا مجموعہ)؛ ٹوٹی لکیروں والے علاقے = صرف بکھرے شہابیے۔ جن اسپاٹس کا اسٹیشن نقشے سے باہر ہو وہ نہیں بنتے۔ صرف میرے WSJT-X (UDP) کی وہ ڈی کوڈنگ ٹمٹماتی ہے جن میں کوئی ساتھی مجھے جواب دیتا ہے۔
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% بارش: اس وقت راستے کے مفید انعکاسات کا وہ حصہ جو نقشے پر بنے بارش کے علاقے میں آتا ہے (آئینہ نما انعکاس، فعال بارشوں کا مجموعہ)۔ یہ جتنا زیادہ ہو، اچھی لکیریں اتنی ہی ایک جگہ جمع ہوتی ہیں جس طرف انٹینا موڑنا ہے۔ "بکھرے" = کوئی فعال بارش مفید انعکاس نہیں دیتی: راستے کے دونوں طرف صرف بکھرے شہابیے رہ جاتے ہیں (ٹوٹی لکیروں والے علاقے)۔
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	مرکیٹر نقشہ ماؤس سے کھینچ کر ہلایا جاتا ہے؛ ڈبل کلک: دوبارہ میرے اسٹیشن پر مرکوز۔ سمتی نقشہ میرے اسٹیشن پر مرکوز رہتا ہے۔
+Memorizza	محفوظ کریں
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	لکھا گیا لوکیٹر CALL3 آرکائیو والے سے مختلف ہے: اسے اپ ڈیٹ اور محفوظ کرنے کے لیے دبائیں (دستی اندراج، فوراً call3.txt میں بھی لکھا جاتا ہے)۔
+{0} memorizzato nel CALL3: {1}	{0} CALL3 میں محفوظ: {1}
+TRA 1 ORA	1 گھنٹے بعد
+TRA {0} ORE	{0} گھنٹے بعد
+lato {0} · {1}	جانب {0} · {1}
+nessuno sciame utile	کوئی مفید بارش نہیں
+{0:F0} rifl./ora previste	{0:F0} انعکاس/گھنٹہ متوقع
+indice {0:F1}	اشاریہ {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	منتخب راستے کی پیش گوئی: اس افق پر شروع ہونے والے گھنٹے کا اوسط (گھنٹے میں چار نمونے)۔ راستے کا اشاریہ = فعال بارشوں کے ZHR × کارکردگی کا مجموعہ؛ پھر راستے کی غالب جانب اور سب سے زیادہ حصہ ڈالنے والی بارش۔ فی گھنٹہ انعکاس تجرباتی پیش گوئی (Collm ریڈار، SM6FHZ کے اصول) سے آتے ہیں جب ریڈار کا ڈیٹا موجود ہو۔
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	بنیادی ماخذ: میٹیور اسکیٹر کی جیومیٹری، Hot A اور Hot B، اینٹینا کی بلندی اور راستے کا نقصان۔
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	بارش کی کارکردگی کا تصور، جس سے YA-MS کا حساب پیدا ہوا۔
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	سمتوں کے لحاظ سے کارکردگی کا ابتدائی کیلکولیٹر اور اس کی آزمائشی قدریں۔
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	تجرباتی پیش گوئی کے λ³ اور λ² اصول، راستے کا درمیانی نقطہ اور بہترین سمت۔
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	مخروطی بکھراؤ، Hot A اور Hot B کے درمیان انتخاب اور ماڈل کی جانچ کے لیے ہیمبرگ - بارسلونا کی آزمائشی مثال۔
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	کارکردگی کے حساب کی موازنہ سطر میں بہترین سمت کا فارمولا۔
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	بوم کی لمبائی کے لحاظ سے گین اور اینٹینا لوب کی چوڑائی۔
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	کم کثافت لکیروں کا نقصان، لکیر اور راستے کے درمیان زاویہ بیٹا اور لکیر کا ابتدائی رداس۔
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	بارشوں کا کیلنڈر: ادوار، عروج، ریڈیئنٹ، رفتار اور ZHR۔
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	قائم شدہ بارشوں کا کیٹلاگ، بارشیں ٹیب میں ریڈیئنٹ کے موازنے کے لیے۔
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	بارشوں کا ناپا گیا بہاؤ اور ZHR اور دن کے راستے۔
+Il flusso orario delle meteore, base della previsione sperimentale.	شہابیوں کا فی گھنٹہ بہاؤ، تجرباتی پیش گوئی کی بنیاد۔
+Il conteggio delle meteore in diretta.	شہابیوں کی براہِ راست گنتی۔
+Le mappe dei radianti misurate dal radar canadese.	کینیڈا کے ریڈار سے ناپے گئے ریڈیئنٹ کے نقشے۔
+I conteggi radio orari degli osservatori amatoriali.	شوقیہ مشاہدین کی فی گھنٹہ ریڈیو گنتیاں۔
+Posizione del trasmettitore, settori e tempi del fascio.	ٹرانسمیٹر کا مقام، شعاع کے سیکٹر اور اوقات۔
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	براہِ راست ٹریفک کے اسپاٹ اور سننے والے اسٹیشن، اور رپورٹوں کی ترسیل۔
+Gli spot della Raccolta dati.	ڈیٹا اکٹھا کرنے کے اسپاٹ۔
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	کال سائن اور لوکیٹر کا ڈیٹا بیس، ہر 12 گھنٹے بعد تازہ۔
+Il locator dei nominativi che mancano nel CALL3.	ان کال سائن کا لوکیٹر جو CALL3 میں نہیں ہیں۔
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	لوکیٹر فائل grid_data.bin، غائب لوکیٹر کے لیے آخری سطح۔
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP پروٹوکول جس کے ذریعے YA-MS ڈی کوڈنگ وصول کرتا ہے، JTDX اور MSHV سے بھی۔
+Il riferimento per la posizione degli hot spot ai lati della tratta.	راستے کے دونوں طرف ہاٹ اسپاٹ کے مقام کا حوالہ۔
+Un confronto per la previsione degli sciami.	بارشوں کی پیش گوئی کے لیے ایک موازنہ۔
+Il riferimento per la grafica della volta celeste.	آسمانی گنبد کی گرافکس کا حوالہ۔
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	YA-MS صارفین کے درمیان پیغامات کا خفیہ تبادلہ۔
+Le coste e i confini delle mappe.	نقشوں کے ساحل اور سرحدیں۔
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	کثیر پلیٹ فارم انٹرفیس (Windows، Linux، Mac) اور رن ٹائم۔
+Il carattere dell'interfaccia.	انٹرفیس کا فونٹ۔
+fonte citata	حوالہ شدہ ماخذ
+solo idee e formule, nessun codice	صرف خیالات اور فارمولے، کوئی کوڈ نہیں
+dati dell'ente, citati	ادارے کا ڈیٹا، حوالے کے ساتھ
+dati pubblici, citazione richiesta	عوامی ڈیٹا، حوالہ ضروری
+servizio pubblico gratuito	مفت عوامی سروس
+dominio pubblico	عوامی ملکیت
+Crediti	اعترافات
+Crediti e ringraziamenti	اعترافات اور شکریہ
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	YA-MS ان ریڈیو شوقینوں، محققین اور اداروں کی محنت کی بدولت موجود ہے جو اپنا ڈیٹا اور کوڈ عام کرتے ہیں۔ ان میں سے ہر ایک کا دلی شکریہ۔
+Autore	مصنف
+Licenza	لائسنس
+licenza	لائسنس
+Contatti	رابطہ
+Codice sorgente	سورس کوڈ
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	YA-MS کسی بھی غیر تجارتی استعمال (ذاتی، شوقیہ ریڈیو، تعلیم اور تحقیق، بشمول اسکولوں، انجمنوں اور سرکاری اداروں کے) کے لیے PolyForm Noncommercial License 1.0.0 کے تحت مفت ہے (فائل LICENSE.md؛ انگریزی متن ہی مستند ہے)۔ مصنف کی اجازت کے بغیر تجارتی استعمال کی اجازت نہیں۔ یہ بغیر کسی ضمانت کے تقسیم کیا جاتا ہے۔ 1.8.27 تک کے ورژن GNU GPL-3.0 کے تحت ہی رہیں گے۔
+Modalità compatta	مختصر موڈ
+automatica (finestra alta meno di 850 pixel)	خودکار (850 پکسل سے کم اونچی ونڈو)
+sempre	ہمیشہ
+mai	کبھی نہیں
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	مختصر موڈ شروع میں کمانڈ کی سطریں سمیٹ دیتا ہے، افقوں کی پٹی چھوٹی کرتا ہے اور لمبی وضاحتیں چھپا دیتا ہے (وہ ٹول ٹپ میں رہتی ہیں): 13-15 انچ کے لیپ ٹاپ پر مفید۔
+un'altra copia di YA-MS sta già interrogando PSKReporter	YA-MS کی ایک اور کاپی پہلے ہی PSKReporter سے پوچھ رہی ہے
+troppe richieste (429): nuova prova alle {0} UTC	بہت زیادہ درخواستیں (429): اگلی کوشش {0} UTC پر
+La lingua è anche in alto a destra, accanto alle linguette.	زبان اوپر دائیں ٹیبز کے ساتھ بھی موجود ہے۔
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  موازنہ: DL6WU خم (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - 50، 144 اور 432 MHz کے لیے Yagi گین جدولیں (dxmaps.com): ہر بینڈ کی اوسط سیدھی لکیر،\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67؛ 144 MHz 8,27 log + 11,31؛ 432 MHz 8,68 log + 11,03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas"، VHF Communications 3/1982، ص 130-138: بوم کی لمبائی کے لحاظ سے گین کا خم،\n    فی آکٹیو 2,35 dB، G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO، w8io.com، اسے 7,773 log + 11,43 لکھتا ہے)؛ موازنے کے لیے
+(stima poco precisa: boom fuori dal campione VE7BQH)	(غیر دقیق تخمینہ: بوم VE7BQH نمونے سے باہر)
+Aggiorna da IPRMO	IPRMO سے تازہ کریں
+Collm, Germania (radar 36,2 MHz)	کولم، جرمنی (ریڈار 36,2 MHz)
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	شہابی مشاہدے کے HAM بیکنز کی بازگشت کی جاپانی مشاہدین کی ہاتھ سے گنتی (HROFFT)، جسے IPRMO ہر ماہ چند ہفتوں کی تاخیر سے شائع کرتا ہے: یہ پیمانہ بندی اور تاریخ کے لیے ہے، براہِ راست پیش گوئی کے لیے نہیں۔ ہر مشاہد کا اینٹینا اور ریسیور مختلف ہے: مختلف مشاہدین نہیں، ایک ہی مشاہد کے مہینوں کا موازنہ کریں۔ اس ٹیب میں مقرر SM6FHZ قواعد (λ^k، ضربی K) سے تبدیلی۔
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	پیش گوئی کی ابتدائی گنتیاں۔ جاپان کے اندراجات (اوگاکی میں 53 MHz HAM بیکنز پر HROFFT کی خودکار گنتی، ہر 10 منٹ) صرف تب ظاہر ہوتے ہیں جب QTH جاپان سے 3500 km کے اندر ہو۔
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	53 MHz HAM بیکنز (JA2SDA، JE3AKE، JJ1RLQ) پر جاپانی مشاہدین کی فی گھنٹہ گنتیاں، IPRMO کی ماہانہ فائلوں سے: آمد کی تعدد پر تبدیل شدہ فی UTC گھنٹہ اوسط اور روزانہ میزان۔
+Fonte dei conteggi	گنتیوں کا ماخذ
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	ماخذ: {0}۔ ہر 10 منٹ پر HROFFT کی خودکار گنتی، ہاتھ کی گنتی سے کچھ زیادہ: نسبتی قدر، جسے RMOJ ماہانہ فائلوں (جاپان بٹن) سے پیمانہ بند کرنا ہے۔
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	GFS دستیاب نہیں ({0}): ITU-R P.453 حوالہ فضا استعمال ہو رہی ہے
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	جاپان براہِ راست: {0} {1} {2:F3} MHz (اوگاکی)
+Giappone: conteggi HRO mensili (IPRMO)	جاپان: ماہانہ HRO گنتیاں (IPRMO)
+Giappone: conteggi HRO mensili (IPRMO)...	جاپان: ماہانہ HRO گنتیاں (IPRMO)...
+Media del mese per ora UTC - {0}	فی UTC گھنٹہ ماہانہ اوسط - {0}
+Mese	مہینہ
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	اوگاکی سے کوئی ڈیٹا نہیں: HROFFT تصاویر کا انتظار (ہر 10 منٹ میں ایک)۔
+Nessun dato: premi Aggiorna da IPRMO.	کوئی ڈیٹا نہیں: IPRMO سے تازہ کریں دبائیں۔
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	درست گھنٹے {0}، جن میں تخمینی (60 منٹ سے کم) {1}؛ گم یا متاثرہ گھنٹے {2}؛ اسپوراڈک E والے خارج گھنٹے {3}۔
+Osservatore	مشاہد
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	مشاہد: {0} ({1})۔ بیکن: {2} {3} ({4:F3} MHz)۔ جدول {5} میں، UTC میں تبدیل۔
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	انعطاف          وسطی نقطے کی طرف +{0:F2}°، نشانوں کی بلندی پر رسائی +{1:F0} km ({2})
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	انعطاف          لاگو نہیں (خانہ بند): سیدھی شعاعوں کی جیومیٹری
+Rifrazione troposferica (GFS)	ٹروپوسفیری انعطاف (GFS)
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	شروع میں بند (محتاط قدر)۔ چالو: پروگرام GFS ماڈل سے دونوں اسٹیشنوں کے اوپر درجۂ حرارت اور نمی کا پروفائل اتارتا ہے اور شعاع کو نشانوں کی بلندی تک ٹریس کرتا ہے۔ نچلے نقطے کچھ بلند دکھتے ہیں اور مشترکہ علاقہ چوڑا ہوتا ہے (افق پر تقریباً 60-70 km)؛ 10° سے اوپر اثر نہ ہونے کے برابر ہے۔ k = 4/3 استعمال نہیں ہوتا، جو مکمل طور پر ٹروپوسفیئر کے اندر چلنے والی شعاعوں پر لاگو ہوتا ہے۔
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	روزانہ میزان (کم از کم 20 گھنٹے ڈیٹا والے دن، 24 گھنٹوں پر تبدیل)
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	تبدیلی: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}۔
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	راستہ بیکن ← مشاہد {0:F0} km، وسطی نقطہ {1}۔
+atmosfera di riferimento ITU-R P.453	ITU-R P.453 حوالہ فضا
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	اوگاکی میں HROFFT کی خودکار گنتی، بیکن {0} {1}
+dati GFS incompleti	نامکمل GFS ڈیٹا
+echi al giorno (UTC)	روزانہ بازگشت (UTC)
+echi/giorno	بازگشت/دن
+echi/ora	بازگشت/گھنٹہ
+ora fuori dalla previsione GFS	GFS پیش گوئی سے باہر وقت
+profili {0} su {1} e {2}	{1} اور {2} کے اوپر {0} پروفائل
+scarico...	ڈاؤن لوڈ ہو رہا ہے...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	ابھی {0} تصاویر پڑھیں، آخری {1} UTC
+{0} mesi disponibili, {1} scaricati ora	{0} مہینے دستیاب، ابھی {1} ڈاؤن لوڈ
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	جاپان کی ماہانہ HRO گنتیاں (بیکنز JA2SDA، JE3AKE، JJ1RLQ)۔
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	53 MHz پر جاپانی بیکنز کی براہِ راست خودکار گنتی۔
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	اختیاری ٹروپوسفیری انعطاف کے لیے درجۂ حرارت اور نمی کے پروفائل۔
+La formula della rifrattività e l'atmosfera di riferimento.	انعطافیت کا فارمولا اور حوالہ فضا۔
+L'ellissoide della Terra (semiasse e schiacciamento).	زمین کا بیضوی کرہ (نیم بڑا محور اور چپٹا پن)۔
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	WGS84 بیضوی کرے کی جیوڈیسک پر فاصلے، سمتیں اور راستے کے نقاط۔
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	MMMonVHF اب CALL3.TXT صرف سائٹ پر لاگ اِن صارفین کو دیتا ہے: CALL3 تبدیل نہیں ہوا۔ اپنے اکاؤنٹ سے www.mmmonvhf.de پر لاگ اِن کریں، ڈاؤن لوڈ صفحے سے CALL3.TXT اتاریں اور اسے «{0}» سے لوڈ کریں۔
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	MMMonVHF سائٹ پر لاگ اِن مانگتا ہے: کمپیوٹر پر ملنے والی سب سے نئی CALL3.TXT استعمال کی گئی ({0})۔
+Il pacchetto scaricato non è completo: aggiornamento annullato	ڈاؤن لوڈ کیا گیا پیکج مکمل نہیں ہے: اپڈیٹ منسوخ
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	ڈاؤن لوڈ کیے گئے پیکج کا فنگر پرنٹ GitHub والے سے میل نہیں کھاتا: اپڈیٹ منسوخ
+chiave nuova di {0} accettata	{0} کی نئی کلید قبول کر لی گئی
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	بروکر پر آپ کے کال سائن کے نام سے دوسری کلید تھی: میں نے آپ کی کلید دوبارہ شائع کر دی
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	{0} کی کلید بدل گئی ہے: جب تک آپ نئی قبول نہیں کرتے، میں معلوم کلید ہی استعمال کر رہا ہوں
+Accetta le chiavi nuove ({0})	نئی کلیدیں قبول کریں ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	YA-MS صارفین کے درمیان تبادلہ: ان کال سائنز کی کلید معلوم کلید سے مختلف ہے۔ اسے صرف تب قبول کریں جب آپ کو معلوم ہو کہ اسٹیشن نے پروگرام دوبارہ انسٹال کیا ہے۔
+Contatti dell'autore e ringraziamenti	مصنف سے رابطہ اور اظہارِ تشکر
+Profilo QRZ.com	QRZ.com پروفائل
+Scheda del nominativo, QSL e recapiti aggiornati.	کال سائن صفحہ، QSL اور تازہ رابطہ معلومات۔
+Apri nel browser	براؤزر میں کھولیں
+Posta elettronica	ای میل
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	رپورٹوں، اصلاحات، تراجم اور نئے ڈیٹا کے لیے۔
+Scrivi una mail	ای میل لکھیں
+Copia indirizzo	پتہ کاپی کریں
+Ringraziamenti	اظہارِ تشکر
+per il confronto continuo sulla materia del meteor scatter	meteor scatter پر مسلسل تبادلۂ خیال کے لیے
+per l'idea del software previsionale e per le richieste in itinere	پیش گوئی سافٹ ویئر کے خیال اور کام کے دوران کی درخواستوں کے لیے
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	ریلیز میں پیکجوں کے دستخط نہیں ہیں: حفاظت کے لیے خودکار اپ ڈیٹ نہیں ہوتا۔ پروگرام ریلیز کے صفحے سے ڈاؤن لوڈ کریں۔
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	پیکجوں کے دستخط درست نہیں: اپ ڈیٹ نہیں ہوتا۔
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	ڈاؤن لوڈ کیا گیا پیکج دستخط سے مطابقت نہیں رکھتا: اپ ڈیٹ نہیں ہوتا۔
+Aggressiva	دلیرانہ
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	راستے کی کمی میں (β = 90°، محتاط): نشان کا ابتدائی رداس {0:F1} dB ({3:F0} MHz کے لیے {2:F1} km بازگشت کی بلندی پر r0 = {1:F2} m)۔ نشان راستے کے مستوی میں ہو (β = 0°، بہترین صورت) تو کمی {4:F1} dB ({5:F1} dB) تک گرتی ہے اور گنجائش {6:+0.0;-0.0} dB تک بڑھتی ہے
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	ہاتھ سے چنے گئے اختیارات۔ دونوں انداز کے کسی خانے کو بدلنے پر خود منتخب ہو جاتا ہے۔
+Ping più lunghi nei punti radenti (sec²φ)	مماسی نقاط پر لمبے پنگ (sec²φ)
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	دلیرانہ پیش گوئی: ہر انتخاب سازگار صورت کی طرف جاتا ہے، ہمیشہ شائع شدہ ماخذ کے ساتھ۔\nنشانوں کی بلندی Collm ریڈار سے، نیچے ریڈیئنٹ پر لمبے نشان (DJ5HG 2004)، زاویہ β چالو، GFS ماڈل سے انعطاف، ریڈیئنٹ درمیانی نقطے کے افق سے −20° نیچے تک، مشاہدہ شدہ دورانیہ (HamSCI MSQP) اور مماسی نقاط پر لمبے پنگ (McKinley)، فعال بارشوں کے آبادی اشاریوں سے قوت نما k، ITU-R P.843 کے مطابق ابتدائی رداس۔
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	محتاط پیش گوئی، طے شدہ: ہر انتخاب توقع کو کم رکھتا ہے۔\nنشانوں کی بلندی Collm ریڈار سے، عام نشان، زاویہ β چالو، انعطاف بند، ریڈیئنٹ درمیانی نقطے کے افق پر کاٹا گیا، مماسی نقاط کے انعام کے بغیر نظریاتی دورانیہ λ²، قوت نما k = 3 (SM6FHZ)، ابتدائی رداس ITU قدر کا دگنا (Stober 2021)۔
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	بازگشت کی بلندی: {0:F0} MHz کے لیے ITU-R P.843 اوسط (124 − 17 log f)، Collm ریڈار کی پیمائش کے بغیر
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	بازگشت کی بلندی: Collm ریڈار {1:F1} MHz پر {0:F1} km، فی دہائی −17 km کے ساتھ {2:F0} MHz پر لائی گئی (ITU-R P.843): {3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	ریڈیئنٹ درمیانی نقطے کے افق سے −20° نیچے تک
+Soglia di decodifica con l'indice di massa	کمیت اشاریے کے ساتھ ڈی کوڈنگ حد
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	بند (محتاط): ریڈیئنٹ درمیانی نقطے کے افق سے نیچے ہو تو کارکردگی صفر۔\nچالو: درمیانی نقطے سے دور انعکاسی نقاط کا عمود مختلف ہوتا ہے (2000 km راستے پر تقریباً 17°)، اس لیے درمیانی نقطے پر ابھی ڈوبا ریڈیئنٹ ان کے لیے ابھی اونچا ہے۔ ہر نقطہ اپنی بلندی کا زاویہ استعمال کرتا ہے، درمیانی نقطے پر −20° تک۔
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	بند (محتاط): ہر نقطے کو موصولہ طاقت سے وزن دیا جاتا ہے۔\nچالو: بازگشت کی توانائی، یعنی طاقت ضرب دورانیہ سے وزن دیا جاتا ہے۔ McKinley (1961) اور ITU-R P.843 کے مطابق دورانیہ sec²φ کے ساتھ بڑھتا ہے، اس لیے درمیانی نقطے سے دور مماسی نقاط زیادہ گنے جاتے ہیں۔
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	بند: ہر نقطے کو موصولہ طاقت سے وزن دیا جاتا ہے (کمیت اشاریہ s = 2 کی طرح)۔\nچالو (آزمائش): ڈی کوڈنگ حد سے اوپر نشانوں کی تعداد طاقت^(s−1) کی طرح بڑھتی ہے، جہاں s = 1 + 2,5 log10 r فعال بارشوں کے آبادی اشاریوں r کی ZHR سے وزنی اوسط سے۔ r زیادہ ہو (بہت سے مدھم شہاب) تو سب سے طاقتور نقاط کچھ کم گنے جاتے ہیں۔
+Stile di previsione:	پیش گوئی کا انداز:
+Applica	لاگو کریں
+Durata dei ping	پنگ کا دورانیہ
+Durata: teorica λ² o misure HamSCI MSQP	دورانیہ: نظریاتی λ² یا HamSCI MSQP کی پیمائشیں
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	قوت نما k: ‏3 (SM6FHZ) یا فعال بارشوں کے r اشاریوں سے
+Ho conteggi RMOB della mia stazione	میرے پاس اپنے اسٹیشن کی RMOB گنتیاں ہیں
+Indice di popolazione r	آبادی اشاریہ r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	مشاہدہ شدہ دورانیہ اور مماسی نقاط کا انعام ایک ہی اثر بیان کرتے ہیں: ایک ہی منطق چنیں۔
+Lavoro a 432 MHz	میں 432 MHz پر کام کرتا ہوں
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	تینوں انتخاب ایک ہی صورت بیان کرتے ہیں: ریڈیئنٹ افق کے قریب اور انعکاسی نقاط درمیانی نقطے سے دور۔
+Misto coerente: ogni gruppo segue una sola logica.	ہم آہنگ آمیزہ: ہر گروہ ایک ہی منطق پر چلتا ہے۔
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	کم ہم آہنگ آمیزہ: {0} گروہوں میں ایک ہی مظہر پر الٹے انتخاب۔ آپ اسے لاگو کر سکتے ہیں، مگر حساب کی رپورٹ اس کی نشاندہی کرے گی۔
+Misto…	مخلوط…
+Ogni scelta tiene bassa l'attesa	ہر انتخاب توقع کو کم رکھتا ہے
+Ogni scelta va verso il caso favorevole	ہر انتخاب سازگار صورت کی طرف جاتا ہے
+Perché vuoi un misto?	آپ آمیزہ کیوں چاہتے ہیں؟
+Radiante basso	نیچا ریڈیئنٹ
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	ابتدائی رداس: ITU قدر کا دگنا (Stober 2021) یا ITU-R P.843
+Scegli tu, per gruppi	آپ چنیں، گروہوں کے لحاظ سے
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	کمیت اشاریے کے ساتھ ڈی کوڈنگ حد (آزمائش، جانچ سے باہر)
+Stile di previsione	پیش گوئی کا انداز
+Stile di previsione: {0}	پیش گوئی کا انداز: {0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	مخلوط انداز: وہ ونڈو کھولتا ہے جو مظاہر کے گروہوں کے لحاظ سے چننے میں مدد دیتی ہے اور انتخاب کی ہم آہنگی جانچتی ہے۔ دونوں انداز کا کوئی خانہ ہاتھ سے بدلنے پر بھی خود منتخب ہو جاتا ہے۔
+Stile puro: coerente.	خالص انداز: ہم آہنگ۔
+Tratta lunga, vicino al limite	لمبا راستہ، حد کے قریب
+coerente	ہم آہنگ
+poco congruente	کم ہم آہنگ
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	غیر درست لوکیٹر (صرف 4 حروف) بھی CALL3 سے لیے جاتے ہیں جب CALL3 میں اسی مربع میں 6 حروف والا لوکیٹر ہو؛ ورنہ اسپاٹ کے مربع کا مرکز رہتا ہے۔
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	مارجن سے پنگ کا مفید دورانیہ: t = τ·ln(P/Pدہلیز) = τ × مارجن / 4,34 dB، جہاں τ = λ² sec²φ / (32 π² D) طاقت کے زوال کا وقتی مستقل ہے (McKinley) اور D = {0:F1} m²/s، {1:F1} km پر (Greenhow اور Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	محتاط انداز (sec²φ کے بغیر، β = 90°): τ = {0:F1} ms، مارجن {1:+0.0;-0.0} dB -> {2:F0} ms۔  جارحانہ انداز (sec²φ، φ = {3:F0}°، β = 0°): τ = {4:F0} ms، مارجن {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	اسپاٹس سے تصدیق
+Calcola sulle ultime 24 ore	پچھلے 24 گھنٹوں پر حساب کریں
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	اوپر منتخب بینڈ پر ڈیٹا اکٹھا کرنے کے اسپاٹس، 500 (≥ 144 MHz: 650) سے 2300 کلومیٹر کے راستے۔ مشاہدہ: اسپاٹس والے راستے اس گھنٹے میں نشر کرنے والے اسٹیشنوں سے تقسیم (سرگرمی کا اثر ہٹاتا ہے)۔ پیش گوئی: موجودہ ترتیبات کے ساتھ سب سے زیادہ استعمال ہونے والے 60 راستوں پر بارشوں کا اشاریہ۔ منحنی اپنی زیادہ سے زیادہ قدر پر لائے گئے ہیں: شکل اہم ہے۔ بے ترتیب شہابیے پیش گوئی میں شامل نہیں۔
+Osservato e previsto, ora per ora (UTC)	مشاہدہ اور پیش گوئی، گھنٹہ بہ گھنٹہ (UTC)
+% del massimo	زیادہ سے زیادہ کا %
+Calcolo in corso...	حساب جاری ہے...
+Osservato (tratte per stazione attiva)	مشاہدہ (فی فعال اسٹیشن راستے)
+Previsto (indice degli sciami)	پیش گوئی (بارشوں کا اشاریہ)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	پچھلے 24 گھنٹوں میں {0} MHz پر کوئی اسپاٹ نہیں: ڈیٹا اکٹھا کرنا شروع کریں (PSKReporter MQTT) اور بعد میں دوبارہ کوشش کریں۔
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} اسپاٹس، {2} راستوں کا حساب۔ مشاہدہ شدہ زیادہ سے زیادہ {3} UTC، پیش گوئی شدہ زیادہ سے زیادہ {4} UTC۔ منحنیوں کا ارتباط: {5} (1 = ایک ہی شکل، 0 = کوئی تعلق نہیں)۔

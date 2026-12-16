@@ -1,0 +1,179 @@
+// YA-PING - ricezione: periodi allineati all'orologio UTC, ZAP e NB2, spettro per il display dei ping, decodifica a fine periodo
+// in un thread a bassa priorita'. Licenza GNU GPL v3 o successiva.
+using System;
+using System.Collections.Generic;
+using System.Numerics;
+using System.Threading;
+using YAPING.Dsp;
+
+namespace YAPING
+{
+    /// <summary>Colonna dello spettro per il display: potenza (dB) dei bin 0..2800 Hz e livello del passa-banda.</summary>
+    public sealed class SpecColumn
+    {
+        public double T;          // secondi dall'inizio del periodo
+        public float[] Db;        // dB per bin (FFT 1024 a 12000 Hz: 11,7 Hz per bin), bin 0..SpecBins-1
+        public double PowerDb;    // potenza 300-2700 Hz sopra il rumore (dB)
+        public double RawDb;      // potenza 300-2700 Hz (dB assoluti)
+    }
+
+    public sealed class RxEngine
+    {
+        public const int Fs = 12000, Nfft = 1024, Hop = 512, SpecBins = 240;   // 240 bin = 2812 Hz
+        public MsMode Mode = MsMode.MSK144;
+        public int PeriodSec = 30;
+        public bool Zap, Nb2;
+        public MsDecodeOptions Options = new MsDecodeOptions();
+
+        public event Action<SpecColumn> Column;                                 // dal thread dell'audio
+        public event Action<DateTime> PeriodStart;                               // dal thread dell'audio
+        public event Action<DateTime, MsMode, List<MsDecode>, double> Decoded;   // dal thread di decodifica (ms impiegati)
+        public event Action<string> Status;
+
+        readonly MsCleaner cleaner = new MsCleaner();
+        short[] period = new short[Fs * 30];
+        int count;
+        DateTime periodStartUtc = DateTime.MinValue;
+        readonly short[] hopBuf = new short[Nfft];
+        int hopFill;
+        double noiseDb = double.NaN;
+        readonly double[] win = MakeHann();
+        readonly object decLock = new object();
+        readonly Dictionary<MsMode, IMsDecoder> decoders = new Dictionary<MsMode, IMsDecoder>();
+        public double Level { get; private set; }                                // livello audio in dB (rms)
+        public bool Busy { get; private set; }
+
+        static double[] MakeHann() { var w = new double[Nfft]; for (int i = 0; i < Nfft; i++) w[i] = 0.5 - 0.5 * Math.Cos(2 * Math.PI * i / Nfft); return w; }
+
+        public void ResetCleaner() { lock (cleaner) cleaner.Reset(); }
+
+        /// <summary>Campioni dal vivo a 12000 Hz.</summary>
+        public void Feed(short[] x)
+        {
+            DateTime now = DateTime.UtcNow;
+            DateTime ps = PeriodOf(now);
+            if (ps != periodStartUtc)
+            {
+                if (periodStartUtc != DateTime.MinValue && count > Fs * 2) StartDecode(periodStartUtc, Snapshot(), Mode);
+                periodStartUtc = ps;
+                count = (int)Math.Min(Fs * PeriodSec, Math.Max(0, (now - ps).TotalSeconds * Fs - x.Length));
+                if (period.Length < Fs * PeriodSec) period = new short[Fs * PeriodSec];
+                Array.Clear(period, 0, count);
+                hopFill = 0;
+                PeriodStart?.Invoke(ps);
+            }
+            var y = (short[])x.Clone();
+            if (Zap || Nb2) lock (cleaner) cleaner.Process(y, 0, y.Length, Zap, Nb2);
+            double sq = 0;
+            for (int i = 0; i < y.Length; i++) sq += (double)x[i] * x[i];
+            Level = 10 * Math.Log10(sq / Math.Max(1, y.Length) + 1e-3);
+            int n = Math.Min(y.Length, period.Length - count);
+            if (n > 0) { Array.Copy(y, 0, period, count, n); count += n; }
+            Spectrum(y, (double)(count - y.Length) / Fs);
+        }
+
+        public DateTime PeriodOf(DateTime utc)
+        {
+            long t = (long)Math.Floor((utc - DateTime.UnixEpoch).TotalSeconds);
+            return DateTime.UnixEpoch.AddSeconds(t - t % PeriodSec);
+        }
+
+        short[] Snapshot() { var s = new short[count]; Array.Copy(period, s, count); return s; }
+
+        void Spectrum(short[] y, double t0)
+        {
+            int i = 0;
+            while (i < y.Length)
+            {
+                int k = Math.Min(Hop, y.Length - i);
+                // finestra scorrevole: ultimi Nfft campioni
+                Array.Copy(hopBuf, k, hopBuf, 0, Nfft - k);
+                Array.Copy(y, i, hopBuf, Nfft - k, k);
+                i += k; hopFill += k;
+                if (hopFill >= Hop) { hopFill = 0; Column?.Invoke(MakeColumn(hopBuf, t0 + (double)i / Fs)); }
+            }
+        }
+
+        SpecColumn MakeColumn(short[] b, double t)
+        {
+            var c = new Complex[Nfft];
+            for (int i = 0; i < Nfft; i++) c[i] = b[i] * win[i];
+            FftPlan.Get(Nfft).Transform(c, -1);
+            var db = new float[SpecBins];
+            double band = 0; int lo = 26, hi = 230;   // 300-2700 Hz
+            for (int k = 0; k < SpecBins; k++)
+            {
+                double p = c[k].Real * c[k].Real + c[k].Imaginary * c[k].Imaginary;
+                db[k] = (float)(10 * Math.Log10(p + 1e-6));
+                if (k >= lo && k < hi) band += p;
+            }
+            double pdb = 10 * Math.Log10(band / (hi - lo) + 1e-6);
+            // rumore: media lenta che segue in fretta verso il basso
+            if (double.IsNaN(noiseDb)) noiseDb = pdb;
+            else noiseDb = pdb < noiseDb ? noiseDb + 0.2 * (pdb - noiseDb) : noiseDb + (pdb > noiseDb + 10 ? 0.1 : 0.005) * (pdb - noiseDb);
+            return new SpecColumn { T = t, Db = db, PowerDb = pdb - noiseDb, RawDb = pdb };
+        }
+
+        /// <summary>Spettro di un periodo intero (WAV aperto): colonne per il display.</summary>
+        public List<SpecColumn> SpectrumOf(short[] s)
+        {
+            var l = new List<SpecColumn>();
+            noiseDb = double.NaN;
+            var b = new short[Nfft];
+            for (int i = 0; i + Nfft <= s.Length; i += Hop)
+            {
+                Array.Copy(s, i, b, 0, Nfft);
+                l.Add(MakeColumn(b, (double)(i + Nfft) / Fs));
+            }
+            // periodo intero: rumore = mediana della potenza del periodo
+            var r = new List<double>(); foreach (var c in l) r.Add(c.RawDb); r.Sort();
+            if (r.Count > 0) foreach (var c in l) c.PowerDb = c.RawDb - r[r.Count / 2];
+            return l;
+        }
+
+        IMsDecoder DecoderFor(MsMode m)
+        {
+            lock (decoders)
+            {
+                if (!decoders.TryGetValue(m, out var d)) { d = MsDecoders.Create(m); decoders[m] = d; }
+                return d;
+            }
+        }
+
+        /// <summary>Decodifica in un thread a bassa priorita' (mai due insieme: un periodo in coda si salta se il precedente e' ancora in corso).</summary>
+        public void StartDecode(DateTime start, short[] s12k, MsMode mode, bool applyCleaning = false, short[] orig11025 = null)
+        {
+            if (Busy) { Status?.Invoke("decodifica precedente ancora in corso: periodo saltato"); return; }
+            Busy = true;
+            var opt = Options;
+            opt.Time = start.ToString("HHmmss");
+            opt.Period = PeriodSec;
+            bool zap = Zap, nb = Nb2;
+            var th = new Thread(() =>
+            {
+                var sw = System.Diagnostics.Stopwatch.StartNew();
+                List<MsDecode> res = new List<MsDecode>();
+                try
+                {
+                    short[] a = applyCleaning ? MsCleaner.ProcessOnce(s12k, zap, nb) : s12k;
+                    IMsDecoder d = DecoderFor(mode);
+                    if (d == null) Status?.Invoke("decoder " + mode + " non presente in questa compilazione");
+                    else
+                    {
+                        int[] raw;
+                        if (d.SampleRate == 11025 && orig11025 != null) { raw = new int[orig11025.Length]; for (int i = 0; i < raw.Length; i++) raw[i] = orig11025[i]; }
+                        else if (d.SampleRate == 11025) raw = Wav.Resample12kTo11025(a, a.Length);
+                        else { raw = new int[a.Length]; for (int i = 0; i < a.Length; i++) raw[i] = a[i]; }
+                        if (mode == MsMode.JT6M) YAPING.Dsp.IscatJt6m.Jt6mLevel.Normalize(raw); // come NBMODES: livello JT6M sempre normalizzato
+                        lock (decLock) res = d.Decode(raw, opt) ?? res;
+                    }
+                }
+                catch (Exception ex) { Status?.Invoke("errore del decoder " + mode + ": " + ex.Message); }
+                finally { Busy = false; }
+                Decoded?.Invoke(start, mode, res, sw.Elapsed.TotalMilliseconds);
+            })
+            { IsBackground = true, Priority = ThreadPriority.BelowNormal, Name = "decodifica" };
+            th.Start();
+        }
+    }
+}

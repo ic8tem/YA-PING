@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- prova a riga di comando dei decoder FSK441/JTMS (solo src/Dsp/MsOld), vedi Program.cs -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/Dsp/MsDecoder.cs" LinkBase="Dsp" />
+    <Compile Include="../../src/Dsp/Wav.cs" LinkBase="Dsp" />
+    <Compile Include="../../src/Dsp/Fft.cs" LinkBase="Dsp" />
+    <Compile Include="../../src/Dsp/MsOld/**/*.cs" LinkBase="Dsp/MsOld" />
+  </ItemGroup>
+</Project>

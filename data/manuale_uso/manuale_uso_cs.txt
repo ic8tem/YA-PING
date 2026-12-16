@@ -1,0 +1,273 @@
+TITLE|Uživatelská příručka YA-MS
+SUB|Verze 1.8.28 - připravil Costantino IC8TEM - listopad 2026
+H1|1. Úvod
+H2|1.1 K čemu slouží YA-MS
+P|YA-MS pomáhá předpovídat a živě sledovat podmínky pro meteor scatter mezi vaší stanicí a protistanicí, od 28 do 432 MHz. Pro každý aktivní meteorický roj udává, nakolik poloha jeho radiantu podporuje vaši trasu (účinnost), v kterých hodinách, z které strany trasy přicházejí odrazy a kam je vhodné nasměrovat anténu. Vedle předpovědi zobrazuje živě naměřená data: počty z meteorického radaru Collm, kamery sítě Global Meteor Network, radar CMOR, vysílač GRAVES a provoz meteor scatter sbíraný z clusterů a z PSKReporter.
+P|Program je zdarma, běží na Windows, Linuxu (i na Raspberry Pi) a macOS a je přeložen do 36 jazyků. Neovládá rádio ani rotátor: pro spojení se používá obvyklý program pro digitální druhy provozu (MSHV, WSJT-X).
+H2|1.2 Jak číst tuto příručku
+P|Příručka popisuje karty jednu po druhé, počínaje předpovědním výpočtem. Každá kapitola říká, co karta zobrazuje, co dělá každý ovládací prvek a jak číst výsledky. Kapitola 14 shrnuje nejběžnější postupy, kapitola 15 časté problémy. Jak se počítá účinnost, včetně zdrojů a ověření, vysvětluje dokument „Vysvětlení výpočtu účinnosti“; úplné rovnice jsou v Příručce výpočtů (složka doc).
+TAG|PROCEDURA|kroky, které je třeba provést v daném pořadí.
+TAG|NOTA|užitečná informace pro lepší pochopení nebo využití funkce.
+TAG|ATTENZIONE|častá chyba, omezení výpočtu nebo chování, které je dobré znát.
+P|Názvy ovládacích prvků jsou psány tak, jak se zobrazují v české verzi programu; v ostatních jazycích mají stejné umístění a stejné pořadí.
+H1|2. Instalace, spuštění a aktualizace
+H2|2.1 Který balíček stáhnout
+P|Všechny balíčky jsou na stránce vydání na GitHubu (github.com/ic8tem/YA-MS/releases). .NET není třeba instalovat: je již součástí balíčku.
+LI|Windows 64 bit: YA-MS-<versione>-windows-x64-setup.exe (instaluje do C:\YA-MS, bez administrátorských práv) nebo přenosný zip, který rozbalíte do libovolné složky. Pro 32bitová Windows stejné soubory s x86.
+LI|Linux (Debian, Ubuntu, Mint): balíček .deb, který nainstalujete příkazem sudo apt install ./ya-ms_<versione>_amd64.deb; při prvním spuštění se program zkopíruje do ~/YA-MS. Pro ostatní distribuce .tar.gz, který rozbalíte a spustíte pomocí ./YA-MS.
+LI|Raspberry Pi 3, 4, 5, 400 a 500: balíček raspberry-pi-64bit (Raspberry Pi OS 64 bit) nebo raspberry-pi-32bit, ve formátu .tar.gz nebo .deb.
+LI|Jiné systémy Linux ARM (například Slackware ARM64 nebo desky armv7l): balíček linux-arm64 nebo linux-armv7l, jako .tar.gz, stejně jako pro Linux.
+LI|Windows na ARM (PC se Snapdragonem): balíček windows-arm64. Fedora a openSUSE: balíček .rpm (x86_64 nebo aarch64), příkazem sudo dnf install nebo sudo zypper install.
+LI|Windows 7 SP1, 8 a 8.1: balíčky windows7-x64 a windows7-x86 (instalátor nebo přenosný zip), sestavené s .NET 6, posledním, který na těchto systémech běží. Windows 7 potřebují aktualizace KB2533623 a KB2999226. Ostatní balíčky pro Windows vyžadují Windows 10 nebo 11: na starších Windows to instalátor hned oznámí.
+LI|Arch, Manjaro a Arch Linux ARM: balíček .pkg.tar.zst, příkazem sudo pacman -U. Slackware64 a Slackware ARM64: balíček .txz, příkazem installpkg jako root. Libovolný Linux: AppImage (x86_64 nebo aarch64), stačí ho označit jako spustitelný a spustit. Alpine Linux: balíček alpine-x64 nebo alpine-arm64, jako .tar.gz.
+LI|macOS: .dmg pro Apple Silicon (M1 a novější) nebo pro Intel, případně app.zip. Přetáhněte YA-MS.app do vlastní složky (například ~/YA-MS): složka data se vytvoří vedle aplikace.
+TAG|ATTENZIONE|Windows může zobrazit „Systém Windows ochránil váš počítač“: zvolte „Další informace“ a potom „Přesto spustit“. Na macOS aplikaci poprvé otevřete pravým tlačítkem myši a volbou „Otevřít“. Program není podepsán placeným certifikátem.
+H2|2.2 První spuštění
+P|Při spuštění se na několik sekund zobrazí úvodní obrazovka s Perseidami nad dalekohledem VLT observatoře ESO. Při prvním spuštění YA-MS zvolí jazyk systému, pokud je jedním z 36, jinak italštinu; stáhne mapu Evropy (Natural Earth) do složky data/mappa a zobrazí ukázkovou trasu. Nastavení pro vaši stanici zabere jen pár minut (kapitola 4).
+P|YA-MS se otevře jen jednou: spustíte-li ho znovu, když už je otevřený, druhá kopie se nespustí a otevřené okno přejde do popředí, i když bylo minimalizované. Dvě kopie tak nikdy nezapisují současně do stejných souborů ve složce data. Po aktualizaci nová kopie počká, až se stará zavře.
+H2|2.3 Složka data
+P|Všechna nastavení a všechna data jsou v jediné složce data vedle programu: žádné AppData, žádné systémové složky. Chcete-li YA-MS přesunout na jiný počítač, stačí zkopírovat složku programu i s její složkou data. Obsah složky popisuje kapitola 13.
+H2|2.4 Automatické aktualizace
+P|Od verze 1.8.6 jsou aktualizace automatické a tiché: při spuštění a pak každých 30 minut YA-MS kontroluje GitHub a pokud je k dispozici nová verze, stáhne ji, nainstaluje a sám se restartuje, aniž by se na cokoli ptal (ukáže to jen stavový řádek). Chybějící soubory se také znovu stáhnou bez ptaní. Okno popsané níže se objeví jen po stisknutí "Aktualizace" nebo pokud do souboru data/config.ini zapíšete aggiornamenti_automatici=0.
+P|Od verze 1.8.0 YA-MS sám kontroluje na GitHubu, při spuštění a nejvýše jednou denně, zda vyšla nová verze. Pokud ano, zobrazí se okno „Je k dispozici aktualizace“ s novinkami a třemi tlačítky:
+LI|Aktualizovat nyní: stáhne balíček vhodný pro váš systém, nahradí soubory programu, ponechá složku data a restartuje YA-MS. Soubory programu ve složce data, které nová verze mění, se nejprve zkopírují do data/backup/v<versione vecchia>; vašich souborů (nastavení, archivy, spoty, ADIF) se aktualizace nedotkne.
+LI|Později: zavře okno; kontrola se zopakuje následující den.
+LI|Přeskočit tuto verzi: tuto verzi už při spuštění znovu nenabízí.
+P|Tlačítko „Aktualizace“ vpravo dole ve stavovém řádku provede stejnou kontrolu ručně, i pro přeskočenou verzi.
+TAG|ATTENZIONE|Automatická aktualizace musí mít možnost zapisovat do složky programu. Pokud ji nemá (například u programu zkopírovaného do systémové složky), YA-MS to oznámí a nabídne otevření stránky vydání pro ruční instalaci. Verze do 1.7.0 tuto funkci nemají: poprvé je třeba aktualizovat ručně, instalací přes předchozí verzi.
+TAG|NOTA|Chcete-li vypnout kontrolu nových verzí, zapište controlla_aggiornamenti=0 do souboru data/config.ini.
+H2|2.5 Chybějící soubory programu
+P|Při spuštění YA-MS kontroluje, zda má všechny své soubory (překlady, katalogy, dokumenty). Pokud některý chybí, například po neúplném zkopírování, okno „Chybějící soubory“ je vypíše a nabídne „Stáhnout chybějící soubory“ z GitHubu, ve stejné verzi programu, nebo „Pokračovat bez nich“. Stejná kontrola se provede po stisknutí tlačítka „Aktualizace“.
+H1|3. Hlavní okno
+H2|3.1 Části okna
+LI|Nahoře dva řádky ovládacích prvků platné pro všechny karty: vrstva E a anténa, čas výpočtu (kapitola 4). Vaše stanice (lokátor, výška, pásmo a Vypočítat) je vpravo nahoře na záložce Provoz živě.
+LI|Lišta hlavních záložek, vpravo tlačítko Příkazy a jazyk. Barevné schéma (Motiv) se volí v záložce Nastavení.
+LI|Podkarty, ve světlejším řádku, u karet, které je mají.
+LI|Dole stavový řádek: zprávy výpočtu, upozornění na připojení a tlačítko „Aktualizace“.
+H2|3.2 Karty
+LI|Živě a data v reálném čase: Provoz živě, Tok z radaru, Radar GRAVES, Sběr dat (kapitola 9).
+LI|Předpovědní výpočet: Předpovědní výpočet, Geometrie a útlum, Výpočet účinnosti, Experimentální předpovědi (kapitoly 5-8).
+LI|Roje živě, Roje, Mapa čtverců (kapitoly 10-11).
+LI|Technické dokumenty, poslední: Uživatelská příručka, Zdroje, Mapa evropských radarů, Vysvětlení výpočtu účinnosti, Poděkování (kapitola 12).
+H2|3.3 Jazyk, barvy, písmo
+LI|Jazyk: 36 jazyků. Při změně jazyka se okno znovu sestaví na stejném místě a na stejné kartě, bez restartu. Čísla a data se řídí zvoleným jazykem (desetinná čárka v češtině, tečka v angličtině).
+LI|Motiv: 12 barevných schémat; Světlý je výchozí, Noc a Černý slouží pro práci ve tmě, Meteorická stopa je původní styl YA-MS.
+LI|Písmo (Nastavení): zmenší nebo zvětší veškerý text od 85 do 140 %, po krocích 5 %. S velkým písmem se karty zalamují na více řádků.
+LI|Kompaktní režim: Kompaktní režim při spuštění sbalí řádky příkazů, zkrátí pás horizontů a skryje dlouhé popisy (zůstanou v bublinách): užitečné na noteboocích 13-15 palců.
+LI|Ovládání: sbalí a znovu rozbalí dva řádky ovládacích prvků, aby uvolnily místo mapám a grafům. Volba se pamatuje.
+TAG|NOTA|Téměř každý ovládací prvek má bublinovou nápovědu: podržte myš nad prvkem a přečtete si, k čemu slouží a z jakého zdroje pochází výchozí hodnota.
+H1|4. Nastavení stanice a trasy
+H2|4.1 Moje stanice (Provoz živě)
+LI|Můj lokátor a výška m: váš lokátor Maidenhead (4, 6 nebo 8 znaků; používá se střed čtverce) a nadmořská výška stanice.
+LI|Pásmo MHz: 28, 50, 70, 144, 222 nebo 432 MHz. Slouží pro zisk a lalok antény, pro útlum a bilanci spoje a pro odhad toku.
+LI|Vypočítat: přepočítá trasu (vzorkování vrstvy E, méně než sekunda).
+H2|4.2 Řádek 1: vrstva E a anténa
+LI|Výška stop km a z radaru: výška meteorických stop. Při zaškrtnutém „z radaru“ se použije nejčastější výška naměřená radarem Collm (obvykle 88-90 km); zrušte zaškrtnutí, chcete-li ji zadat ručně.
+LI|Elevace laloku °: elevace maxima svislého laloku vaší antény. Směrovka nastavená na 0° má hlavní lalok přesto několik stupňů nad horizontem, kvůli odrazu od země: obvykle 3-8°, podle výšky antény ve vlnových délkách.
+LI|diagram antény: zapnuto (výchozí) – body odrazu se započítávají se svislým ziskem obou antén: plně kolem maxima laloku, stále méně směrem k horizontu a nahoru. Vypnuto – elevace laloku je ostrá mez: body viděné níže se nezapočítávají.
+LI|Anténa Yagi: ráhno m: délka ráhna. Vedle program píše délku ve vlnových délkách, zisk (střední přímka tabulek VE7BQH pro pásmo) a lalok −3 dB vodorovně a svisle. Je-li ráhno mimo vzorek VE7BQH pro pásmo, odhad je hrubý.
+TAG|ATTENZIONE|Při vypnutém „diagram antény“ a laloku na několika stupních nemusí na dlouhé trase obě stanice vidět žádný společný bod vrstvy: všechny účinnosti jsou 0 a zobrazí se upozornění „ŽÁDNÁ SPOLEČNÁ ZÓNA“ s lalokem nebo výškou stop, které by byly potřeba. Příklad: JN70CN - JO76QP, 1791 km, lalok na 3°, stopy v 88,5 km.
+H2|4.3 Řádek 2: čas výpočtu
+LI|Čas: hodiny UTC.
+LI|Datum výpočtu (UTC): den výpočtu. Platí pro Předpovědní výpočet, pro tabulku 24 hodin ve Výpočtu účinnosti a pro časový průběh v kartě Radar GRAVES. Výchozí je dnešek a o půlnoci se přepne na nový den.
+LI|Troposférická refrakce (GFS): při spuštění vypnutá. Zapnutá, program stáhne z modelu GFS profil teploty a vlhkosti nad oběma stanicemi a zohlední zakřivení paprsku až do výšky stop: nízké body se jeví o něco výše a společná zóna se rozšíří. Pokud GFS neodpoví, použije průměrnou atmosféru. Zpráva záložky Geometrie a útlum to uvádí na řádku "Refrakce".
+LI|Hot spot od středu trasy km a auto (AMS): vzdálenost Hot A a Hot B od středu trasy. Při zaškrtnutém „auto (AMS)“ se řídí tabulkou J. Richardsona citovanou DJ5HG (odchylka 13° při 1000 km, 10° nad 1500 km); zrušte zaškrtnutí, chcete-li ručně zadat 30-400 km (MSHV používá 150 km).
+LI|Hodiny (od −12 do +36 h): posune okamžik výpočtu po krocích 15 minut. Vedle: „Výpočet pro: nyní“ nebo zvolené datum a čas.
+LI|Reálný čas: vrátí se k aktuálnímu okamžiku.
+LI|Časová osa («Hodiny (od −12 do +36 h)» a «Reálný čas») je nahoře v záložce Předpovědní výpočet, protože platí jen pro tento výpočet.
+H2|4.4 Nastavení vlastní stanice
+TAG|PROCEDURA|1) Zadejte Můj lokátor a výšku. 2) Zadejte lokátor a výšku protistanice, nebo klikněte do mapy v Předpovědním výpočtu: levé tlačítko = protistanice, pravé tlačítko = vaše stanice. 3) Zvolte pásmo. 4) Zadejte délku ráhna a elevaci laloku vaší antény. 5) Stiskněte Vypočítat: stavový řádek potvrdí „Trasa vypočtena: ... km, ... bodů odrazu vzorkováno“.
+TAG|NOTA|Nastavení se ukládají do data/config.ini při zavření a při každém výpočtu: při příštím spuštění najdete stejnou trasu.
+H1|5. Předpovědní výpočet
+P|První podkarta skupiny Předpovědní výpočet ukazuje na jedné obrazovce, kam právě dopadají užitečné stopy a kam mířit. Vše se vztahuje k okamžiku zvolenému datem a posuvníkem hodin.
+H2|5.1 Souhrnný pruh
+P|Nad mapou pruh shrnuje výpočet pro daný okamžik: datum a čas, index trasy (součet ZHR × účinnost aktivních rojů), nejužitečnější roj s jeho ZHR a účinností (i v dB vůči referenci DJ5HG), počet rojů nad horizontem a doporučený Hot s jeho azimutem.
+H2|5.2 Mapa v půdorysu
+P|Vedle mapy, vpravo, je jediný sloupec. Nahoře rámeček protistanice: nejprve směr antény (Azimut antény, vždy na protistanici), pak značka (napište ji a stiskněte Enter: lokátor se vezme z databáze CALL3, jako v YAEC a LIVETROPOVHF), lokátor a výška. Značku lze napsat i do pole lokátoru. Dole legenda symbolů mapy: klepnutí na nadpis ji sbalí.
+P|Pokud pro tuto značku zadáte jiný lokátor, než je v archivu, rozsvítí se vedle pole lokátoru tlačítko «Uložit»: jeho stisknutím se nový lokátor stane ručním záznamem (data/CALL3-MANUALE.TXT, který má přednost před všemi ostatními zdroji) a ihned se zapíše i do data/call3.txt.
+P|Vlevo mapa Evropy při pohledu shora (východ vpravo), se stupnicí ve stupních po obvodu:
+LI|zelená čára: skutečná trasa mezi oběma lokátory;
+LI|Hot A a Hot B: dva hot spoty po stranách středu trasy. Červená = doporučený, růžová = mimo lalok antény, šedá = již uvnitř laloku (s upozorněním);
+LI|lalok antény: výseč na -3 dB kolem azimutu antény;
+LI|Mez A a Mez B, slabě: nejvzdálenější okraje oblohy viditelné z obou stanic, nikoli body, na které mířit;
+LI|žlutá čára: směr, ve kterém vybraný (nebo nejpříznivější) roj přechází oblohou; oranžové body: dvě kolmá nasměrování (azimut radiantu ±90°);
+LI|zóny PREV, světlé elipsy: kam právě dopadají nejpravděpodobnější stopy, jedna na každé straně trasy.
+P|Levé tlačítko na mapě = lokátor protistanice, pravé tlačítko = lokátor vaší stanice; trasa se okamžitě přepočítá. Zaškrtávací políčka nad seznamem rojů zapínají a vypínají směry Hot, mapu Evropy a pohled shora.
+H2|5.3 Seznam rojů
+P|Pro každý roj: název a zkratka IMO, ZHR v tomto okamžiku, azimut a elevace radiantu z vaší stanice, účinnost pro trasu, převládající strana (A nebo B), nejlepší nasměrování, východ a západ radiantu. Kliknutím na řádek se roj vybere: žlutá čára a oranžové body jej sledují.
+H2|5.4 Malá nebeská klenba a text výpočtu
+P|Radianty viděné z vaší stanice, s kódem IMO a denní dráhou v azurové barvě. Žlutá = účinnost alespoň 50 % a ZHR alespoň 2; oranžová = alespoň 20 %; tmavě červená = méně; šedá = téměř neaktivní. Oranžová čára přes zenit udává správné směry antény, kolmé na pohyb roje. Vedle je text výpočtu: trasa, střed trasy, doporučený Hot s procentem předpokládaných odrazů, meze společné zóny.
+H2|5.5 Řez
+P|Vpravo dole nejpravděpodobnější stopy viděné od antény směrem k protistanici: vodorovně azimut vůči protistanici (A vlevo, B vpravo), svisle elevace. Každá stopa je úsečka orientovaná k radiantu, tím silnější, čím je pravděpodobnější. Zakreslen je také lalok antény, protistanice a hot spoty.
+H2|5.6 Upozornění
+LI|POZOR: Hot A (nebo Hot B) zasahuje do laloku antény: při tomto nasměrování je tento hot spot již pokryt.
+LI|RADIANT PŘÍLIŠ VYSOKO: užitečný radiant je nad 70°; stopy padají téměř svisle a k trase odrážejí málo.
+LI|NÍZKÝ RADIANT PODÉL TRASY: vypočtená účinnost zůstává nízká, ale s tečnými stopami rovnoběžnými s trasou DJ5HG předpokládá vzácné a silné odrazy: vyplatí se poslouchat.
+LI|TRASA ZA HORIZONTEM STOPY: ve výšce stop je střed trasy pod horizontem; upozornění uvádí, jaká výška by byla potřeba.
+LI|ŽÁDNÁ SPOLEČNÁ ZÓNA: žádný bod vrstvy není viditelný z obou stanic; upozornění uvádí, kolik chybí a co by bylo potřeba.
+H1|6. Geometrie a útlum
+P|Textový přehled trasy, který lze označit a zkopírovat, a vpravo graf elevace antény v závislosti na vzdálenosti od bodu odrazu, pro tři výšky stop.
+H2|6.1 Údaje na této kartě
+LI|Výkon W (400), Zisk antény dBi (14; stejná anténa na obou koncích), Minimální signál dBm (-130), Hustota stopy q = 10^14 elektronů/m: slouží pro bilanci spoje.
+LI|Počáteční poloměr stopy: dvojnásobek ITU (Stober 2021, opatrná volba, výchozí), ITU-R P.843, nebo vyloučeno. Čím větší poloměr, tím větší ztráty na vyšších kmitočtech.
+LI|Délka pingů mezi pásmy: teoretická λ² (McKinley, SM6FHZ; opatrná volba, výchozí) nebo pozorovaná (měření HamSCI MSQP od NN4SA, Perseidy 2026: z 50 na 144 MHz se pingy zkracují 1,5krát místo 8krát).
+H2|6.2 Přehled
+LI|GEOMETRIE TRASY: stanice a výšky, vzdálenost, azimut, střed trasy, výška stop, elevace antény ke středu trasy.
+LI|HOT A / HOT B: lokátor, azimut, odchylka od přímého směru, vzdálenost a elevace každého hot spotu.
+LI|MEZE SPOLEČNÉ ZÓNY: dosah ve výšce stop až k horizontu, lalok antény s jeho maximem a svislou šířkou, Mez A a Mez B; zisk a lalok antény Yagi.
+LI|ÚTLUM TRASY: pro střed trasy, Hot A a Hot B, na 28, 50, 70, 144, 222 a 432 MHz (stopa protínající rovinu trasy, nejnepříznivější případ).
+LI|BILANCE SPOJE: výkon a EIRP, útlum, signál na anténě, minimální signál a rezerva; nejlepší případ (stopa v rovině trasy) a rezerva s průměrným útlumem podle OH5IY.
+LI|EXPERIMENTÁLNÍ PRAVIDLA MEZI PÁSMY: počet, síla a délka odrazů vzhledem ke 144 MHz; maximální ping podle IARU; pozorovaná délka z měření MSQP.
+TAG|NOTA|Kladná rezerva znamená, že průměrná podhustá stopa stačí k uskutečnění spojení na trase s vaší stanicí; záporná rezerva znamená, že jsou potřeba hustší stopy nebo nadhusté meteory. Jde o odhad: měřítkem zůstává zkušenost z pásma.
+H1|7. Výpočet účinnosti
+P|Účinnost udává v procentech, nakolik poloha radiantu roje umožňuje odrazy na vaší trase: 100 % je nejpříznivější poloha pro danou trasu. Tato podkarta ji zobrazuje hodinu po hodině pro den nastavený v „Datum výpočtu“, s hodnotami v polovině každé hodiny.
+H2|7.1 Pás nad záložkami
+P|Tyto rámečky jsou v pásu pod řádkem času, nad záložkami, vždy viditelné i se sbalenými řádky příkazů: vlevo dva rámečky zvoleného dne, pak šest horizontů předpovědi, které začínají teď.
+LI|NEJLEPŠÍ DOBA DNE: hodina s nejvyšším indexem trasy a převládající strana.
+LI|NEJPŘÍZNIVĚJŠÍ ROJ: roj, který přispívá nejvíce, s hodinou, stranou a dvěma nejlepšími nasměrováními.
+LI|NYNÍ · ZA 1, 3, 6, 12 A 24 HOD.: pro každý horizont průměr hodiny, která tam začíná (čtyři vzorky): index trasy, převládající strana, roj s největším příspěvkem a, jsou-li radarová data, odrazy za hodinu z experimentální předpovědi. V NYNÍ se bez radarových dat zobrazí doporučený Hot. Aktualizuje se každou minutu.
+P|Když panel nemá hodnoty, uvádí proč: žádná společná zóna, žádný aktivní roj nebo nepříznivé radianty po celý den. Bublinová nápověda každého panelu vysvětluje, co zobrazuje. Pod panely je v případě potřeby upozornění ŽÁDNÁ SPOLEČNÁ ZÓNA a pruh s vysvětlením písmen A a B.
+H2|7.2 Styl předpovědi
+LI|Opatrný (výchozí): výška stop z radaru, normální stopy, úhel β zapnut, refrakce vypnuta, radiant oříznut na obzoru středního bodu, teoretická délka λ², k = 3, počáteční poloměr dvojnásobný oproti ITU.
+LI|Agresivní: výška z radaru, dlouhé stopy při nízkém radiantu, úhel β zapnut, refrakce GFS, radiant až −20° pod obzorem středního bodu, pozorovaná délka (MSQP) a delší pingy v tečných bodech (až φ = 80°), k z indexů r aktivních rojů, počáteční poloměr ITU.
+LI|Smíšený…: otevře okno se čtyřmi skupinami jevů (nízký radiant, populační index r, délka pingů, počáteční poloměr). V každé skupině by volby měly jít stejným směrem; jinak se vedle stylu objeví ⚠ a zpráva na to upozorní. Tlačítka nápovědy nastaví celou skupinu. Vybere se samo i tehdy, když ručně změníš políčko.
+LI|Práh dekódování s hmotnostním indexem (zkouška, vypnuto): počet stop nad prahem roste jako výkon^(s−1), s s z indexů r aktivních rojů.
+LI|Delší stopy při nízkém radiantu (DJ5HG): při nízkém radiantu dopadá méně meteorů, ale stopy jsou delší a odrážejí častěji; nad přibližně 9° se oba jevy vyrovnávají.
+LI|Úhel β mezi stopou a trasou (úplný McKinley), v oranžovém rámečku s nápisem „volba s největší váhou“: zapnuto – stopy protínající rovinu trasy mají o 10-15 dB méně než stopy, které v ní leží, a převládají radianty rovnoběžné s trasou. Vypnuto – platí klasické pravidlo: nejlepší radiant je 15-70° vysoko a napříč trasou.
+LI|Klasický verdikt: přidá pod každý roj řádek „klasický“ s verdiktem radioamatérského pravidla ve středu trasy: ✗ radiant pod horizontem, ◐ okrajový (příliš nízko, příliš vysoko nebo téměř rovnoběžný s trasou), ● dobrý, ★ výborný (napříč trasou). Výpočet nemění.
+TAG|ATTENZIONE|Úhel β velmi mění hodnoty na dlouhých trasách: JN70CN - JO76QP (1791 km), Geminidy 14. 12. 2026, 98 % s vypnutým β a 13 % se zapnutým β. Obě teze mají různé zdroje a první srovnání s počty BRAMS je nerozliší: porovnejte oba případy se zkušeností z pásma. Procenta jsou relativní vůči nejlepší poloze radiantu pro danou trasu; pro srovnání různých tras se používá účinnost v dB.
+TAG|NOTA|Procenta jsou vztažena k nejlepšímu směru trasy ve zvoleném stylu: agresivní styl má více dB, ale na své vlastní stupnici nižší procenta. Mezi různými styly porovnávej dB.
+H2|7.3 Nakolik věřit číslům
+P|Nejlepší hodiny a strana jsou nejspolehlivější informace: s nastavením výpočtu se mění málo. Procenta naopak silně závisejí na zvolených možnostech, především na úhlu β. Srovnání se 181 767 skutečnými spoty MSK144 na 50 MHz (HamSCI, Perseidy 11.-12. srpna 2025) potvrzuje hodinový průběh indexu trasy, ale ukazuje také, že která dvojice stanic se v danou hodinu slyší, závisí hlavně na sporadických meteorech a na aktivitě na pásmu, které model nezahrnuje.
+TAG|NOTA|Používejte program k výběru hodiny a strany, kam natočit anténu; nečtěte procenta jako pravděpodobnost úspěchu spojení.
+H2|7.4 Graf
+P|Pro nejvýše pět rojů: účinnost jako plná čára a vzorec DH9GCD jako tečkovaná čára stejné barvy; index trasy jako sloupce na pravé stupnici. Místní čas je uveden pod časem UTC.
+P|V grafu svislý červený pruh označuje čas výpočtu (datum a posuvník hodin v řádku 3).
+H2|7.5 Tabulka 24 hodin
+LI|Jeden řádek pro každý roj aktivní v daný den, 24 sloupců pro hodiny UTC.
+LI|63A: účinnost 63 %, většina odrazů ze strany A; 41B: strana B; prázdná buňka: pod 1 %; ↑: radiant nad 70° (příliš vysoko); teplejší barva = vyšší účinnost.
+LI|A = vlevo při pohledu z vaší stanice k protistanici (zóna Hot A); B = vpravo (zóna Hot B). Vyplatí se natočit anténu o 10-30° na tuto stranu (side-scatter).
+LI|Světle modré řádky DH9GCD %: vzorec nejlepšího směru podle DH9GCD, pro srovnání; nezohledňuje horizont ani lalok.
+LI|Řádek Σ: index trasy, součet ZHR × účinnost všech aktivních rojů.
+LI|Oranžový řádek: experimentální předpověď odrazů za hodinu, pro hodiny, pro které existuje.
+TAG|PROCEDURA|Výběr hodiny pro sked: nastavte datum, sledujte řádek Σ a panel NEJLEPŠÍ DOBA DNE; v řádku zvoleného roje přečtěte písmeno A nebo B a natočte anténu o 10-30° na tuto stranu. Podržte myš nad buňkou a přečtete si podrobnosti o hot spotu v dané hodině.
+H1|8. Experimentální předpovědi
+P|Převádí počty z radaru Collm (36,2 MHz) na odhad odrazů za hodinu na radioamatérském pásmu (výchozí 144 MHz, od 28 do 1300 MHz), vytváří předpověď na příštích 24 hodin pro vaši trasu a porovnává ji s pozorovatelem RMOB. Vše zde je experimentální: čísla slouží ke srovnání hodin a dnů.
+H2|8.1 Ovládací prvky
+LI|Cílový kmitočet MHz: kmitočet předpovědi.
+LI|Exponent λ^k (3, SM6FHZ) a Faktor stanice K (1): pravidlo pro kmitočet a korekce pro vaši stanici.
+LI|k z populačních indexů: navrhne k z populačních indexů r aktivních rojů (GMN, jinak IMO; k = 3,75 · log10 r, váženo ZHR) a před použitím požádá o potvrzení.
+LI|Zdroj počtů: výchozí je Collm (radar 36,2 MHz). Je-li vaše stanice do 3500 km od Japonska, objeví se i položky "Japonsko živě" (majáky JA2SDA v Tojokawě a JE3AKE v Ócu, 53 MHz) s automatickými počty HROFFT, které Ogaki zveřejňuje každých 10 minut; volba se uloží.
+LI|Japonsko: měsíční počty HRO (IPRMO)...: otevře okno s hodinovými ručními počty japonských pozorovatelů z měsíčních souborů RMOJ. Zvolte měsíc a pozorovatele; Aktualizovat z IPRMO stáhne nové měsíce. První graf je průměr měsíce za hodinu UTC přepočtený na vaši frekvenci, druhý denní součty.
+LI|Načíst soubor RMOB z disku a Odvodit exponent ze souboru RMOB: načtou měsíční soubor RMOB a odvodí k z hodin společných s Collm.
+LI|Pozorovatel RMOB, Stáhnout RMOB nyní a automatické stahování každých 5 minut: automatické stahování je vypnuté a zapínejte ho jen se svolením RMOB. Tyto příkazy jsou na záložce Nastavení.
+H2|8.2 Výsledky
+LI|Graf včerejška a dneška: meteory za hodinu v Collm, hodnoty převedené na váš kmitočet a, jsou-li načteny, počty RMOB.
+LI|Předpověď na příštích 24 hodin: stejná hodina předchozího dne, korigovaná o změnu indexu rojů pro trasu.
+LI|Tabulka s hodnocením: dobré, střední nebo slabé vzhledem k průměru 24 hodin.
+TAG|NOTA|Automatické počty z Ogaki jsou vyšší než ruční: jsou to relativní hodnoty. Pro kalibraci je porovnejte v okně Japonska s měsíčními soubory RMOJ téhož majáku.
+TAG|NOTA|Délka odrazů se řídí volbou „Délka pingů mezi pásmy“ v kartě Geometrie a útlum; při forward scatter roste délka také se sec²φ ve středu trasy.
+H1|9. Živě a data v reálném čase
+H2|9.1 Provoz živě
+P|Azimutální ekvidistantní mapa se středem ve vaší stanici se všemi zachycenými spojeními meteor scatter: pro každé spojení trasa v barvě pásma (28 hnědá, 50 zelená, 70 azurová, 144 oranžová, 222 růžová, 432 fialová), obě stanice a zóna roje nejpravděpodobnějších stop v danou hodinu. Blikají jen dekódování vašeho WSJT-X (UDP), v nichž vám protistanice odpovídá.
+LI|Poloměr mapy: 600-3500 km. Spoty k zobrazení: posledních 3, 15 nebo 30 minut, poslední hodina, poslední 3 nebo 24 hodiny.
+LI|Mapu v Mercatorově zobrazení lze posouvat tažením myší; dvojklik: znovu vystředěná na mou stanici. Azimutální mapa zůstává vystředěná na mou stanici.
+LI|Kliknutím na trasu nebo na řádek tabulky se spojení zvýrazní a zobrazí se střed zóna roje, jeho výška a rozměry.
+LI|Podrobnosti zvoleného spojení nebo poslouchající stanice se zobrazí ve vystouplém rámečku nad mapou vlevo nahoře, v azimutální i Mercatorově projekci.
+LI|Ukázat, kdo poslouchá: trojúhelníky v barvě pásma označují stanice, které podle PSKReporteru ve zvoleném časovém okně přijímají MSK144, FSK441, PSK2K nebo JTMS na 28, 50, 70, 144 a 432 MHz. Klepnutí na trojúhelník ukáže značku, lokátor, druhy provozu a poslední spot. Proud MQTT na kartě Sběr dat musí být připojen.
+LI|Také aktivní monitory z mapy PSKReporter: prázdné trojúhelníky pro stanice, které jsou na mapě pskreporter.info v MSK144, FSK441, PSK2K nebo JTMS, ale ještě nepřijaly žádný spot (MQTT posílá jen stanice, které něco přijímají). YA-MS se dotazuje vyhledávací služby PSKReporter jednou za 5 minut pro všechny druhy provozu, jak žádají pravidla služby; monitor zůstává na mapě nejméně 11 minut. Klepnutí na trojúhelník ukáže značku, lokátor, dekódovací program a čas, kdy byl monitor aktivní. Ve výchozím stavu zapnuto.
+LI|FT8 nad 1100 km bez souběžných tras: spot FT8 (z PSKReporter MQTT, z clusterů nebo z WSJT-X přes UDP) mezi stanicemi vzdálenými více než 1100 km, který 3 minuty před a po nemá souběžné trasy (stejné pásmo, střed do 300 km, směr do 15°, jiná dvojice stanic), se kreslí světle zeleně, stejně jako jeho řádek v tabulce vpravo dole (bez blikání). Sporadická E a tropo dávají mnoho blízkých souběžných tras; osamocený spot může být meteorická stopa. Proto YA-MS přijímá z MQTT i spoty FT8 z pásem 6 m, 4 m, 2 m, 1,25 m a 70 cm (nikdy 28 MHz, v žádném případě). Tyto spoty se neukládají do archivu MS. Ve výchozím stavu zapnuto. Další kontroly s PSKReporter MQTT: spot není osamocený, pokud přijímající stanice slyší v MQTT během 3 minut na stejném pásmu jiné stanice dál než 1100 km (otevřené pásmo); spoty z clusterů a RBN platí jen tehdy, když stejná dvojice přijde i z MQTT; skimmery RBN (značky s «-#») neplatí nikdy.
+LI|Dekódování vašeho WSJT-X přes UDP, v nichž vám protistanice odpovídá (první značka zprávy je vaše), se kreslí blikající přerušovanou čarou v jakémkoli druhu provozu a na jakoukoli vzdálenost a jejich řádek v tabulce bliká na žlutém podkladu. Je to jediný případ, kdy něco bliká.
+LI|Výměna mezi uživateli YA-MS: když jiný uživatel YA-MS dekóduje přes UDP zprávu určenou vaší stanici (v MSK144, FSK441, PSK2K nebo JTMS, nebo v FT8 nad 1100 km), jeho YA-MS vám ji pošle zašifrovanou přes tři veřejné MQTT brokery (HiveMQ, Mosquitto, EMQX); uvidíte ji jako stálou fialovou přerušovanou čáru a jako řádek v konzoli UDP. Přečíst ji můžete jen vy (klíče ECDH P-256, AES-256 a HMAC-SHA256). Spoty FT8 se ukazují, jen pokud během 3 minut nemají souběžné trasy. Ve výchozím stavu zapnuto; yams_scambio=0 v data/config.ini vypne.
+LI|Výměna se k brokerům připojuje šifrovaně (TLS: HiveMQ a EMQX port 8883, Mosquitto 8886) a na port 1883 se vrací, jen když broker TLS odmítne. První klíč viděný pro každou značku zůstává pevně uložen v data/yams_chiavi.txt: objeví-li se stanice s jiným klíčem, program dál používá známý a v rámečku UDP ve Sběru dat se objeví tlačítko «Přijmout nové klíče», které použij, jen pokud víš, že stanice YA-MS přeinstalovala.
+LI|Zobrazují se spoty všech pásem, i těch, která nejsou vybrána ve Sběru dat (ty se neukládají). Spoty CW a spoty mezi příliš blízkými stanicemi se nezobrazují, pokud se ve Sběru dat zahazují.
+LI|Na mapě se píší značky obou stanic každého spotu, jednou pro každou stanici. Projekci lze zvolit: azimutální (uprostřed tvoje stanice) nebo Mercatorova. Bublina na sloupci Mrak vysvětluje jeho význam.
+H2|9.2 Tok z radaru
+P|Hodinové počty meteorů a výšky stop z radaru SKiYMET v Collm (36,2 MHz) a poslední snímek z radaru v Sodankylä (36,9 MHz).
+LI|Stáhnout nyní a Automatická aktualizace všech zdrojů každých 5 minut: každý zdroj se znovu stáhne jen tehdy, když se změnil. Automatická aktualizace se nastavuje na záložce Nastavení.
+LI|Exponent λ (SM6FHZ): exponent odhadu pro vaše pásmo (oranžová čára na pravé stupnici).
+LI|Výšky stop: histogram s modem, průměrem, mediánem a směrodatnou odchylkou; se „z radaru“ se modus stane výškou pro všechny výpočty.
+TAG|ATTENZIONE|Pokud nelze přečíst stupnici grafu z Collm, zobrazí se oranžové upozornění a hodnoty je třeba ověřit. Bez připojení program používá naposledy uložená data, jednou to oznámí a sám to každých 5 minut zkouší znovu; stavový řádek zčervená, dokud se připojení neobnoví.
+H2|9.3 Radar GRAVES
+P|GRAVES vysílá CW na 143,050 MHz z Broye-lès-Pesmes (JN27SI). Podkarta zpracovává trasu GRAVES → vy jako samostatnou trasu meteor scatter: počítá účinnost, doporučený Hot a zóny PREV, ověřuje, zda je zóna uvnitř svazku a kdy ji svazek ozařuje.
+LI|Nyní: vrátí výpočet na reálný čas. Nastavit GRAVES jako DX: protistanicí se stane GRAVES. Sekvence svazku: 0,8 s na krok (PE1ITR 2021) nebo 3,2 s (2007).
+LI|Panely: UŽITEČNÁ ZÓNA VE SVAZKU, ÚČINNOST TRASY GRAVES → VY NYNÍ (s očekávanými ozvěnami, experimentální), TRASA (kam mířit), PŘÍŠTÍ PRŮCHOD SVAZKU.
+LI|Časová rekonstrukce dne a podrobnosti o příštích sekundách.
+TAG|PROCEDURA|Poslech GRAVES: USB na 143,049 MHz (tón asi 1 kHz), AGC pomalé nebo vypnuté, šířka audio pásma alespoň 2,4 kHz; anténa směrem k doporučenému hot spotu z panelu TRASA, s nízkou elevací; hodiny PC synchronizované. Pingy jsou krátké čárky u nosné ve waterfallu.
+H2|9.4 Sběr dat
+P|Sbírá spoty meteor scatter ze tří telnetových toků (DX cluster, RBN, DM4X se spoty z PSKReporter) a z toku MQTT od PSKReporter, každý ve své podkartě, a filtruje je.
+P|Jako v LIVETROPOVHF: program poslouchá UDP zprávy digitálního programu (ve WSJT-X: Nastavení, Reporting, UDP Server 127.0.0.1 port 2237) a opakuje je beze změny na přeposílacím portu pro ostatní programy (GridTracker, JTAlert, deník). Každá dekódovaná stanice se stane spotem slyšeným tvou stanicí; závěrečné zprávy (RR73, 73, RRR) mezi dvěma jinými stanicemi se stanou trasou jejich QSO. Spoty procházejí stejnými filtry jako ostatní.
+LI|Nahoře zadejte svou značku pro přihlášení. Každý tok má hostitele, port, příkazy po přihlášení, Znovu připojit, Připojit při spuštění a konzoli.
+LI|Filtr přijímá spoty na kmitočtech typických pro meteor scatter (50190-50300, 70100-70400, 144290-144399 kHz) nebo s druhem provozu MS (MSK144, FSK441, PSK2K, JTMS, JT6M, <MS>) a vyřazuje ty, které uvádějí jiný druh šíření. Okna i slova lze upravit; každé má vlastní počítadlo.
+LI|Spoty CW se hned zahazují (CW nebo WPM v komentáři, nebo 28000-28070 kHz): neobjeví se v konzoli a neukládají se, pokud nejsou označené <MS>. Políčko lze vypnout.
+LI|Spoty mezi stanicemi bližšími než 500 km (≥ 144 MHz: 650 km) se okamžitě zahazují, protože na tuto vzdálenost je spojení přímé nebo troposférické, nikoli meteor scatter: neobjeví se v konzoli a neukládají se. Chybí-li lokátor, spot zůstane. Vzdálenost se mění pod zaškrtávacím políčkem.
+LI|Chybějící lokátory se doplní z archivu CALL3; přijaté spoty se ukládají do data/spot_ms, jeden soubor za den, a do mapy v kartě Provoz živě.
+LI|Databáze CALL3 s pravidly LIVETROPOVHF. „Aktualizovat teď" stáhne CALL3.TXT z MMMonVHF (aspoň 100 000 platných řádků, předchozí zůstane v data/call3.bak); s volbou „Aktualizovat samo každých 12 hodin" se to děje při spuštění. Nad souborem platí v pořadí: ruční záznamy (data/CALL3-MANUALE.TXT), opravy z clusteru (6místný lokátor, který spotující uvádí o sobě), přidané soubory (data/CALL3-AGGIUNTE), pak CALL3.TXT a 6místné lokátory naučené naživo (data/LOC6.TXT). Přijatý 4místný lokátor nebo končící na LL či MM se nahradí 6místným z databáze; přenosné stanice (s lomítkem) jen přesným záznamem.
+LI|Poslední zdroj, jako v LIVETROPOVHF: pro značky, které v žádném jiném zdroji nemají 6místný lokátor, se program automaticky každých 30 minut ptá veřejného API G7VRD (api.g7vrd.co.uk), po skupinách 40 značek; každou značku nejvýš jednou denně. Přijme se jen 6místný lokátor, ne střed čtverce (LL nebo MM), ve stejném čtverci jako přijatý. Výsledky jsou v data/CALL3-G7VRD.TXT a jako všechny opravy se zapisují i do data/call3.txt.
+LI|Po G7VRD následuje vrstva JTDX (data/grid_data.bin, asi 365 000 značek): platí jen pro značky bez 6místného lokátoru ve všech ostatních zdrojích, jen ve stejném čtverci jako přijatý, a nikdy se nezapisuje do data/call3.txt.
+H2|9.5 Ověření na spotech
+P|Spoty ze sběru dat v pásmu zvoleném nahoře, trasy mezi 300 a 2300 km. Pozorováno: trasy se spoty dělené počtem stanic vysílajících v dané hodině (odstraní vliv aktivity). Předpověď: index rojů na 60 nejpoužívanějších trasách s aktuálním nastavením. Křivky jsou vztaženy k vlastnímu maximu: rozhoduje tvar. Sporadické meteory v předpovědi nejsou.
+H1|10. Roje živě a katalog rojů
+H2|10.1 Roje živě
+P|Vlevo tok a ZHR aktivních rojů naměřené sítí Global Meteor Network, s denními počty kamer GMN pro každý roj (počet, nikoli tok: závisí na tom, kolik stanic vidí jasnou oblohu); vpravo mapy radiantů z radaru CMOR, včetně map denních rojů. Soubory se znovu stahují jen při změně, nejvýše každých 30 minut, nebo tlačítkem Stáhnout nyní.
+H2|10.2 Roje
+P|Katalog používaný všemi výpočty: roje z kalendáře IMO 2026 a 2027 plus Antihelionový zdroj. Roje aktivní dnes jsou zvýrazněny.
+LI|Zkratka, název, období aktivity, sluneční délka maxima, příští maximum (UTC) a jeho zdroj (IMO nebo vypočteno), radiant, rychlost, populační index r, ZHR, typ (vizuální nebo denní rádiový).
+LI|k: exponent převodu kmitočtu z populačního indexu (GMN, je-li k dispozici, jinak IMO).
+LI|IAU MDC: řešení, Δ radiant, Δλ, Δv: srovnání s katalogem IAU Meteor Data Center (publikovaná řešení a odchylky katalogu programu od jejich mediánu).
+LI|Katalog IAU MDC je už součástí balíčků (data/cataloghi), takže srovnání funguje od prvního spuštění i bez živých zdrojů; se zapnutými živými zdroji se tiše stahuje znovu nejvýše jednou za měsíc.
+LI|GMN dnes: dráhy potvrzené v posledním denním souboru sítě Global Meteor Network.
+TAG|NOTA|Katalog je soubor data/sciami.csv a maxima IMO jsou v data/massimi_imo.csv: lze je upravit textovým editorem. Chybný řádek je při spuštění nahlášen a ignorován.
+H1|11. Mapa čtverců
+P|Pracované (oranžově) a potvrzené (zeleně, QSL nebo LoTW) čtverce Maidenhead načtené ze souboru ADIF vašeho deníku, na mapě Evropy, s podkartou pro každé pásmo: 50, 70, 144, 222 a 432 MHz.
+LI|Načíst soubor ADIF: načte soubor .adi nebo .adif; nový soubor nahradí předchozí. Vymazat paměť: vymaže načtené čtverce.
+LI|Kolečko = zoom, tažení = posun, myš nad čtvercem = spojení QSO v daném čtverci.
+TAG|NOTA|YA-MS se nepřipojuje k LoTW: exportujte ADIF ze svého deníkového programu nebo z LoTW a načtěte jej sem.
+H1|12. Technické dokumenty
+LI|Uživatelská příručka: tento dokument.
+LI|Zdroje: všechny zdroje programu s odkazy.
+LI|Mapa evropských radarů: kde se nacházejí Collm, Sodankylä, GRAVES a CMOR vzhledem k vaší stanici, s oblohou viděnou každým radarem.
+LI|Vysvětlení výpočtu účinnosti: jak se počítá účinnost, krok za krokem, se štítky ZDROJ, OVĚŘENÍ a VOLBA.
+LI|Poděkování: autor, kontakt, licence (PolyForm Noncommercial 1.0.0) a karty těch, kdo umožnili vznik YA-MS: články, programy, data, služby a knihovny, s jejich licencí.
+P|Dokumenty se řídí jazykem rozhraní, pokud překlad existuje, jinak jsou v italštině. „Exportovat do Wordu (.docx)“ uloží kopii, kam chcete; „Otevřít ve Wordu“ jej otevře ve výchozím programu. Příručka výpočtů se všemi rovnicemi je ve složce doc (italsky) a doc/manuali (ostatní jazyky).
+H1|13. Složka data a nastavení
+H2|13.1 Hlavní soubory
+LI|config.ini: všechna nastavení (text, klíč=hodnota).
+LI|lingue/: překlady rozhraní; mappa/: mapa Evropy.
+LI|sciami.csv, massimi_imo.csv, ant_radiante.csv: katalog rojů a poloha Antihelionového zdroje; regole_sperimentali.csv: pravidla mezi pásmy.
+LI|flusso_collm.csv, quote_collm.csv: archivy radaru Collm; radar/: poslední snímky, soubory RMOB a data živých zdrojů; fonti_radar.csv: adresy zdrojů, které lze povolit jednotlivě.
+LI|cataloghi/: katalog IAU MDC; radar/diretta/: data GMN a CMOR.
+LI|call3.txt: archiv lokátorů; spot_ms/: sesbírané spoty meteor scatter; adif_quadrati.csv: čtverce z ADIF.
+LI|radar/rmoj/: měsíční soubory RMOJ z Japonska; radar/hro_ogaki_*.csv: počty z Ogaki za poslední 3 dny; radar/gfs_*.json: profily GFS pro refrakci (platné 3 hodiny).
+LI|efficienza_spiegazione.*, spiegazione/, manuale_uso.*, manuale_uso/: technické dokumenty.
+LI|backup/: kopie souborů nahrazených aktualizací; aggiornamento/: stažený balíček (smaže se při restartu).
+H2|13.3 Záložka Nastavení
+P|Záložka Nastavení soustřeďuje obecný chod programu: Vzhled (písmo, motiv a jazyk), Aktualizace programu (kontrola na GitHubu při spuštění a každých 30 minut, automatické tiché aktualizace, Zkontrolovat teď), Živé zdroje (automatická aktualizace každých 5 minut), RMOB (pozorovatel, stáhnout teď a automatické stahování) a Program (řádky příkazů a složka dat). Parametry výpočtu zůstávají v řádcích příkazů nad záložkami.
+H2|13.2 Některé klíče v config.ini
+LI|controlla_aggiornamenti=0: nekontrolovat nové verze; aggiornamenti_salta: přeskočená verze.
+LI|lobo_diagramma, angolo_beta, lunghezza_scie, giudizio_classico: zaškrtávací políčka výpočtu.
+LI|raggio_iniziale (0 = dvojnásobek ITU, 1 = ITU, 2 = vyloučeno), durata_ping (0 = λ², 1 = pozorovaná).
+LI|rmob_osservatore, rmob_automatico, rmob_url: RMOB.
+LI|rifrazione_gfs (0 = vypnuto, 1 = zapnuto), prev_fonte (collm, toyokawa, otsu), rmoj_osservatore: refrakce a japonské zdroje.
+LI|psk_rimando=0: vypne přeposílání dekódování MS (MSK144, FSK441, PSK2K, JTMS) přijatých přes UDP do PSKReporter. Ve výchozím stavu je zapnuté a pracuje samo: pokud vaše značka chybí déle než 20 minut mezi stanicemi posílajícími hlášení do PSKReporter (digitální program neposílá), YA-MS každých 5 minut pošle stanice MS, které dekódujete, s vámi jako přijímačem; jakmile digitální program zase posílá, YA-MS přestane. Řádek v konzoli UDP oznámí začátek a konec. Pokud je ve WSJT-X.ini (nebo JTDX.ini) odesílání do PSKReporter vypnuté, YA-MS přeposílá hned, bez čekání 20 minut.
+TAG|ATTENZIONE|config.ini upravujte jen při zavřeném programu: při zavření jej YA-MS přepíše.
+H1|14. Typické postupy
+H2|14.1 Příprava skedu na roj
+TAG|PROCEDURA|1) Nastavte obě stanice a stiskněte Vypočítat. 2) V kartě Roje zkontrolujte příští maximum roje. 3) Zadejte toto datum do Datum výpočtu. 4) Ve Výpočtu účinnosti sledujte řádek roje a řádek Σ: zvolte hodiny s nejvyšší účinností. 5) Poznamenejte si stranu (A nebo B) a natočte anténu o 10-30° na tuto stranu. 6) V kartě Geometrie a útlum zkontrolujte rezervu bilance spoje.
+H2|14.2 Sledování relace živě
+TAG|PROCEDURA|1) Stiskněte Reálný čas. 2) V Předpovědním výpočtu sledujte doporučený Hot a zóny PREV, které se aktualizují každou minutu. 3) V kartě Tok z radaru zkontrolujte, že radar Collm počítá meteory. 4) V kartě Provoz živě sledujte, kdo právě vysílá a kam dopadají jeho stopy.
+H2|14.3 Vyzkoušení stanice pomocí GRAVES
+TAG|PROCEDURA|1) V kartě Radar GRAVES zkontrolujte panel UŽITEČNÁ ZÓNA VE SVAZKU. 2) Nasměrujte anténu podle panelu TRASA. 3) Poslouchejte v USB na 143,049 MHz v oknech příštího průchodu svazku. 4) Porovnejte pingy s očekávanými ozvěnami a s pozorovateli RMOB.
+H2|14.4 Kalibrace předpovědi pomocí RMOB
+TAG|PROCEDURA|1) V kartě Experimentální předpovědi načtěte měsíční soubor RMOB pozorovatele na vašem pásmu. 2) Stiskněte Odvodit exponent ze souboru RMOB a přijměte k, pokud je společných hodin dost. 3) Nastavte faktor stanice K na navrženou hodnotu.
+H1|15. Časté problémy
+LI|Všechny účinnosti jsou 0: přečtěte si upozornění ŽÁDNÁ SPOLEČNÁ ZÓNA. Při vypnutém „diagram antény“ snižte elevaci laloku; jinak je trasa ve výšce stop za horizontem.
+LI|Hodnoty jsou mnohem nižší než u DH9GCD nebo ve starší verzi: zkontrolujte zaškrtávací políčko úhlu β (kapitola 7.2).
+LI|„Neplatný lokátor stanice“: zadejte lokátor o 4, 6 nebo 8 znacích (například JN70CN nebo JN70CN83).
+LI|Hot A a Hot B jsou šedé: s anténou nasměrovanou k protistanici jsou již uvnitř laloku; anténu není třeba natáčet.
+LI|Chybí mapa Evropy: při prvním spuštění je potřeba připojení; program to sám zkusí znovu.
+LI|Text je příliš malý nebo grafy nemají místo: použijte Písmo a tlačítko Ovládání.
+LI|Průchod svazku GRAVES se zdá posunutý: synchronizujte hodiny PC se serverem NTP; sekvenci svazku občas posune řídicí stanice.
+LI|Linux, čínský nebo japonský text jako čtverečky: nainstalujte písma Noto CJK.
+H1|16. Kontakty
+P|YA-MS je bezplatný program pro radioamatéry, který připravil Costantino IC8TEM (Capri). Hlášení chyb, návrhy a srovnávací data jsou vítány: uveďte operační systém, verzi YA-MS a co jste dělali. Kód a vydání: github.com/ic8tem/YA-MS. Kontakty: ccerrotta@gmail.com, ic8tem@gmail.com, www.qrz.com/db/ic8tem. Kdo chce práci podpořit, může tak učinit na ko-fi.com/ic8tem.

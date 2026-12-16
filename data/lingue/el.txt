@@ -1,0 +1,1001 @@
+﻿# YA-MS - Greek (el) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+# Lines starting with # are comments. Missing entries are shown in Italian.
+(confermato)	(επιβεβαιωμένο)
+(destra)  B →	(δεξιά)  B →
+(lettura Collm: {0})	(ανάγνωση Collm: {0})
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> μέσο σημείο κάτω από τον ορίζοντα στο ύψος των ιχνών: διαδρομή πέρα από τη γεωμετρική εμβέλεια ενός μόνο άλματος (χρειάζονται ίχνη σε τουλάχιστον {0:F0} km)
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	0,8 s ανά βήμα · κύκλος 4,8 s (PE1ITR 2021)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	1ο κριτήριο: τυπικές συχνότητες των spot meteor scatter (kHz)
+2° criterio: modi digitali MS e <MS>	2ο κριτήριο: ψηφιακοί τρόποι MS και <MS>
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	3,2 s ανά βήμα · κύκλος 19,2 s (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- επικρατούσα τιμή μετρημένη από το ραντάρ Collm
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  λοβός {2:F0}° οριζ. / {3:F0}° κατακ.{4}
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	Αριστερά: μετρημένη ροή και ZHR των ενεργών βροχών από το Global Meteor Network (κάμερες, ημερήσια ενημέρωση· κόκκινη γραμμή = τελευταία ενημέρωση). Δεξιά: ακτινοβόλα σημεία που ανιχνεύει το ραντάρ CMOR (Καναδάς, 43° N) σχεδόν σε πραγματικό χρόνο, και οι ημερήσιες βροχές· από κάτω, τα ίδια ακτινοβόλα σημεία χρωματισμένα ανά ταχύτητα.
+A.R.	Ορθ. αναφ.
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	ΑΠΟΔΕΚΤΟ για "{0}": {1} από {2}, {3} MHz
+ADESSO	ΤΩΡΑ
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} τετράγωνα-QSO)
+ALTRI RIFERIMENTI DELL'ARTICOLO	ΑΛΛΕΣ ΑΝΑΦΟΡΕΣ ΤΟΥ ΑΡΘΡΟΥ
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	ΕΞΑΣΘΕΝΗΣΗ ΔΙΑΔΡΟΜΗΣ (υποπυκνό ίχνος, McKinley 1961 και ITU-R P.843· χωρίς τα κέρδη των κεραιών)
+ATTENZIONE: {0}	ΠΡΟΣΟΧΗ: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	ΠΡΟΣΟΧΗ: τα {0} και {1} εμπίπτουν στον λοβό της κεραίας ({2}° στα -3 dB γύρω από {3}°): με αυτή τη στόχευση καλύπτονται ήδη. Σημειώνονται με γκρι στον χάρτη.
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	ΠΡΟΣΟΧΗ: το {0} εμπίπτει στον λοβό της κεραίας ({1}° στα -3 dB γύρω από {2}°): με αυτή τη στόχευση καλύπτεται ήδη. Σημειώνεται με γκρι στον χάρτη.
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Ενεργοποιημένο (συντηρητικό, αρχική ρύθμιση): η ισχύς κάθε ίχνους ακολουθεί τον πλήρη τύπο του McKinley και της ITU-R P.843, 1 / (1 − cos²β sin²φ): τα ίχνη που διασχίζουν το επίπεδο της διαδρομής αξίζουν 10-15 dB λιγότερο από εκείνα που βρίσκονται σε αυτό, και κανένα ίχνος δεν υπερεκτιμάται.\nΑποτέλεσμα: επικρατούν τα ακτινοβόλα σημεία ευθυγραμμισμένα με τη διαδρομή, όχι τα κάθετα· οι καμπύλες του DJ5HG ακολουθούν καλύτερα την ωριαία πορεία, με βαθιά ελάχιστα όταν το ακτινοβόλο σημείο είναι χαμηλά.\nΑπενεργοποιημένο: κάθε ίχνος μετρά σαν να βρισκόταν στο επίπεδο της διαδρομής (β = 0), όπως έως την έκδοση 1.6: ακολουθεί τον κανόνα των ακτινοβόλων σημείων κάθετων στη διαδρομή (SM6FHZ, DH9GCD), αλλά υπερεκτιμά τα ίχνη που διασχίζουν το επίπεδο.
+Adesso	Τώρα
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	Αυτόματη ενημέρωση όλων των πηγών κάθε 5 λεπτά
+Aggiungi	Προσθήκη
+Andromedidi	Ανδρομεδίδες
+Angolo β tra scia e tratta (McKinley completo)	Γωνία β μεταξύ ίχνους και διαδρομής (πλήρης McKinley)
+Antenna	Κεραία
+Antenna Yagi: boom m	Κεραία Yagi: boom m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	Κεραία Yagi: boom {0:F2} m = {1:F2} lambda στα {2:F0} MHz -> κέρδος {3:F1} dBi (καμπύλη VE7BQH),\n  λοβός -3 dB {4:F0}° οριζόντια / {5:F0}° κατακόρυφα (Kraus διορθωμένο με τις προσομοιώσεις NEC του W4RNL)
+Antenna az: -	Κεραία az: -
+Antenna az: {0}° (verso il DX)	Κεραία az: {0}° (προς το DX)
+Apri in Word	Άνοιγμα στο Word
+Apri la cartella degli spot	Άνοιγμα φακέλου των spot
+Argomenti di partenza	Αρχικά θέματα
+Arietidi di maggio Sud diurne	Ημερήσιες Νότιες Κριίδες Μαΐου
+Arietidi diurne	Ημερήσιες Κριίδες
+Assi del flusso non trovati nella posizione attesa.	Οι άξονες της ροής δεν βρέθηκαν στην αναμενόμενη θέση.
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	Εξασθένηση {0:F1} dB -> σήμα στην κεραία {1:F1} dBm, ελάχιστο ανιχνεύσιμο {2:F0} dBm, περιθώριο {3:+0.0;-0.0} dB
+Attività	Δραστηριότητα
+Attuazione sperimentale previsioni	Πειραματικές προβλέψεις
+Aurigidi	Ηνιοχίδες
+Azimut	Αζιμούθιο
+BILANCIO A {0:F0} MHz (punto medio)	ΙΣΟΖΥΓΙΟ ΖΕΥΞΗΣ ΣΤΑ {0:F0} MHz (μέσο σημείο)
+Banda MHz	Μπάντα MHz
+Bande (MHz)	Μπάντες (MHz)
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki, "Graves" – συστοιχίες, τομείς και χρονισμός της δέσμης
+Bootidi di giugno	Βοωτίδες Ιουνίου
+CALCOLO E TEORIA DELL'EFFICIENZA	ΥΠΟΛΟΓΙΣΜΟΣ ΚΑΙ ΘΕΩΡΙΑ ΤΗΣ ΑΠΟΔΟΣΗΣ
+CALL3: caricamento...	CALL3: φόρτωση...
+CALL3: nessun archivio (data/call3.txt)	CALL3: δεν υπάρχει αρχείο (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} διακριτικά
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: χάρτες ακτινοβόλων σημείων
+COME ASCOLTARE I PING DI GRAVES	ΠΩΣ ΝΑ ΑΚΟΥΣΕΤΕ ΤΑ PING ΤΟΥ GRAVES
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	ΧΩΡΙΣ ΣΥΝΔΕΣΗ ΣΤΟ ΔΙΑΔΙΚΤΥΟ: εξωτερικά δεδομένα μη ενημερωμένα (νέα προσπάθεια σε 5 λεπτά)
+Calcola	Υπολογισμός
+Calcolo dell'efficienza	Υπολογισμός της απόδοσης
+Calcolo non riuscito: {0}	Ο υπολογισμός απέτυχε: {0}
+Calcolo per {0} UTC	Υπολογισμός για {0} UTC
+Calcolo per: adesso	Υπολογισμός για: τώρα
+Calcolo per: {0} UTC	Υπολογισμός για: {0} UTC
+Calcolo previsionale	Υπολογισμός πρόβλεψης
+Camelopardalidi di ottobre	Καμηλοπαρδαλίδες Οκτωβρίου
+Cancella memoria	Διαγραφή μνήμης
+Cancellare tutti i quadrati caricati dal file ADIF?	Διαγραφή όλων των τετραγώνων που φορτώθηκαν από το αρχείο ADIF;
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	Κεφάλαια: εισαγωγή, στρώμα E, γεωμετρία, ακτινοβόλο σημείο, ανάκλαση, απόδοση, ανάγνωση αποτελεσμάτων, συχνότητα, όρια, πηγές
+Carattere	Γραμματοσειρά
+Carica file ADIF...	Φόρτωση αρχείου ADIF...
+Carica file RMOB dal disco...	Φόρτωση αρχείου RMOB από τον δίσκο...
+Catalogo sciami	Κατάλογος βροχών
+Che cosa fare	Τι να κάνετε
+Chiaro	Φωτεινό
+Chiuso	Κλειστό
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Κλικ σε μια διαδρομή του χάρτη ή σε μια γραμμή του πίνακα για τις λεπτομέρειες της επαφής και του νέφους της.
+Cluster con PSKReporter	Cluster με PSKReporter
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	Cluster του DM4X με τα spot του PSKReporter (dm4x.ddns.net, θύρα 8500): εδώ φτάνουν οι αποκωδικοποιήσεις MSK144 του WSJT-X και του MSHV. Εναλλακτικά HamAlert (hamalert.org 7300, απαιτείται λογαριασμός με triggers).
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster επιλεγμένο από τον χρήστη. Στο ON0DXK οι μπάντες VHF φιλτράρονται: ενεργοποιούνται με set/filter dxbm/pass 6 (μετά 4, 2...). Άλλο παράδειγμα: hamqth.com 7300.
+Collm stessa ora	Collm την ίδια ώρα
+Collm {0} MHz (validi)	Collm {0} MHz (έγκυρα)
+Comae Berenicidi	Κομίδες Βερενίκης
+Comandi	Χειριστήρια
+Come DJ5HG	Όπως ο DJ5HG
+Commento	Σχόλιο
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Με τη μέση εξασθένηση του OH5IY (200 dB στα 144 MHz, κλιμακωμένη με λ³: {0:F1} dB στα {1:F0} MHz) το περιθώριο θα ήταν {2:+0.0;-0.0} dB
+Connessione a {0}...	Σύνδεση στο {0}...
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	Δεν υπάρχει σύνδεση στο διαδίκτυο.\n\nΤα δεδομένα των ραντάρ και του RMOB δεν μπορούν να ενημερωθούν: το πρόγραμμα χρησιμοποιεί τα τελευταία αποθηκευμένα δεδομένα και ξαναδοκιμάζει μόνο του κάθε 5 λεπτά.
+Connessione ripristinata.	Η σύνδεση αποκαταστάθηκε.
+Connesso: {0} argomenti	Συνδέθηκε: {0} θέματα
+Connetti	Σύνδεση
+Connetti all'avvio	Σύνδεση κατά την εκκίνηση
+Contatori	Μετρητές
+Conteggio	Καταμέτρηση
+Controllo le fonti di dati esterne...	Έλεγχος εξωτερικών πηγών δεδομένων...
+Corrispondente	Σταθμός DX
+Corrispondente  {0}   quota {1:F0} m	Σταθμός DX      {0}   υψόμετρο {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (εξίσωση των υποπυκνών ιχνών)
+DATI DEGLI SCIAMI	ΔΕΔΟΜΕΝΑ ΤΩΝ ΒΡΟΧΩΝ
+DATI RADAR IN DIRETTA	ΖΩΝΤΑΝΑ ΔΕΔΟΜΕΝΑ ΡΑΝΤΑΡ
+DENTRO il lobo	ΜΕΣΑ στον λοβό
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX cluster
+DX cluster a scelta	DX cluster της επιλογής σας
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	Από εδώ: ίχνη στο στρώμα E σε περίπου 90 km (ραντάρ SKiYMET), τύπος της ανύψωσης, Hot A / Hot B, side-scatter, εξασθένηση διαδρομής, διάρκεια των ping IARU.
+Data del calcolo (UTC)	Ημερομηνία υπολογισμού (UTC)
+Decl.	Απόκλ.
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	Πυκνότητα ίχνους q = {0:E1} ηλεκτρόνια/m. Αναφορές: 172-190 dB (υπολογισμοί του G4BAO που παραθέτει ο GM8JBJ), 200 dB κατά μέσο όρο στα 144 MHz (OH5IY)
+Densita' scia q = 10^	Πυκνότητα ίχνους q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	Λεπτομέρεια των επόμενων {0:F0} s: η χρήσιμη ζώνη δεν βρίσκεται σε κανένα βήμα της δέσμης
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	Λεπτομέρεια των επόμενων {0:F0} s: βήματα του τομέα {1} ({2:F1} s το καθένα) και το βήμα που φωτίζει τη χρήσιμη ζώνη
+Direzioni Hot A / Hot B	Κατευθύνσεις Hot A / Hot B
+Disconnesso	Αποσυνδέθηκε
+Disconnetti	Αποσύνδεση
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	Απόσταση        {0:F0} km   αζιμούθιο {1:F1}°   (από τον σταθμό DX {2:F1}°)
+Documenti tecnici	Τεχνικά έγγραφα
+Documento Word	Έγγραφο Word
+Documento esportato: {0}	Το έγγραφο εξήχθη: {0}
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	Πού βρίσκονται οι πηγές των ζωντανών δεδομένων. Διακεκομμένοι κύκλοι = περιοχή του ουρανού που βλέπει το ραντάρ (περίπου 300 km γύρω από τον σταθμό, ίχνη στα 90 km): κανένα ραντάρ δεν κοιτάζει τον ουρανό πάνω από τη διαδρομή σου, τα δεδομένα λένε πόσο ενεργή είναι η βροχή. Διάστικτες γραμμές = απόσταση από τον σταθμό σου.
+Draconidi di ottobre	Δρακοντίδες Οκτωβρίου
+E	Α
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	ΑΠΟΔΟΣΗ ΤΗΣ ΔΙΑΔΡΟΜΗΣ GRAVES → ΕΣΥ ΤΩΡΑ
+Effic. %	Αποδ. %
+Efficienza - spiegazione	Απόδοση - επεξήγηση
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Ωριαία απόδοση για {0} στις {1} (UTC, τιμές στη μισή ώρα)
+Efficienza tratta GRAVES → te	Απόδοση διαδρομής GRAVES → εσύ
+Elev.	Ανύψ.
+Elevazione d'antenna in funzione della distanza dallo scatter point	Γωνία ανύψωσης κεραίας συναρτήσει της απόστασης από το σημείο σκέδασης
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	Γωνία ανύψωσης κεραίας προς το μέσο σημείο: {0:F1}°   (τύπος του άρθρου, Εικόνα 7)
+Elevazione lobo °	Ανύψωση λοβού °
+Errore all'avvio: {0}	Σφάλμα κατά την εκκίνηση: {0}
+Errore: {0}	Σφάλμα: {0}
+Esponente	Εκθέτης
+Esponente dal confronto RMOB	Εκθέτης από τη σύγκριση με RMOB
+Esponente non calcolabile con questi dati.	Ο εκθέτης δεν μπορεί να υπολογιστεί με αυτά τα δεδομένα.
+Esponente λ (SM6FHZ)	Εκθέτης λ (SM6FHZ)
+Esponente λ^k	Εκθέτης λ^k
+Esporta	Εξαγωγή
+Esporta il documento in Word	Εξαγωγή του εγγράφου σε Word
+Esporta in Word (.docx)...	Εξαγωγή σε Word (.docx)...
+Europa	Ευρώπη
+FONTE PRINCIPALE	ΚΥΡΙΑ ΠΗΓΗ
+FONTI	ΠΗΓΕΣ
+Fattore di stazione K	Συντελεστής σταθμού K
+File ADIF	Αρχείο ADIF
+File ADIF del log	Αρχείο ADIF του ημερολογίου
+File RMOB	Αρχείο RMOB
+File RMOB (conteggi orari del mese)	Αρχείο RMOB (ωριαίες καταμετρήσεις του μήνα)
+File mancante: {0}	Λείπει το αρχείο: {0}
+Filtro	Φίλτρο
+Filtro degli spot meteor scatter	Φίλτρο spot meteor scatter
+Finestra utile	Χρήσιμο παράθυρο
+Flusso radar	Ροή ραντάρ
+Flusso radar: nessun dato. Premi "Scarica adesso".	Ροή ραντάρ: δεν υπάρχουν δεδομένα. Πατήστε "Λήψη τώρα".
+Fonte	Πηγή
+Fonte del massimo	Πηγή του μεγίστου
+Fonti	Πηγές
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	Η μορφή του γραφήματος άλλαξε ({0}x{1}): αδύνατη η ανάγνωση.
+Formato file mensile, {0}/{1}.	Μορφή μηνιαίου αρχείου, {0}/{1}.
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	Μορφή πίνακα δελτίου ({0}/{1}): αν το αρχείο περιέχει πολλούς παρατηρητές, διαβάζονται διαδοχικά· χρησιμοποιήστε αρχείο με έναν μόνο παρατηρητή.
+Foto	Φωτογραφία
+Frequenza di arrivo MHz	Συχνότητα προορισμού MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk, εγχειρίδιο WSJT-X, WB2FKO (ping), IU6GIR (δραστηριότητα 143,050 MHz), IARU Region 1 VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	ΓΕΩΜΕΤΡΙΑ ΤΗΣ ΔΙΑΔΡΟΜΗΣ (ελλειψοειδές WGS84)
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN και CMOR στις {0} UTC: {1} σφάλματα ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN και CMOR ελέγχθηκαν στις {0} UTC ({1} νέα αρχεία). Δεδομένα GMN: CC BY 4.0.
+GRAVES in linea diretta: az {0:F0}°	GRAVES σε ευθεία γραμμή: az {0:F0}°
+Geminidi	Διδυμίδες
+Geometria e attenuazione	Γεωμετρία και εξασθένηση
+Giorno per la tabella 24 h (UTC)	Ημέρα για τον πίνακα 24 h (UTC)
+Giudizio	Αξιολόγηση
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Τα αποδεκτά spot αποθηκεύονται στο data/spot_ms, ένα αρχείο CSV ανά ημέρα. Οι locator που λείπουν λαμβάνονται από το αρχείο CALL3 (data/call3.txt).
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: μετρημένη ροή και ZHR των βροχών. Δεδομένα CC BY 4.0· Vida et al. 2021, MNRAS 506(4), και Vida et al. 2022, MNRAS 515(2)
+Guadagno antenna dBi (tx = rx)	Κέρδος κεραίας dBi (tx = rx)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (κλασικά hot spot, για τη στόχευση της κεραίας)
+Host	Host
+Hot A	Hot A
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: hot spot στα {0} km από το μέσο σημείο (τιμή που δόθηκε χειροκίνητα).
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: hot spot στα {0} km από το μέσο σημείο, απόκλιση {1}° (πίνακας AMS του J. Richardson, DJ5HG).
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	Προτεινόμενο Hot
+Hot fuori lobo	Hot εκτός λοβού
+Hot nel lobo	Hot εντός λοβού
+Hot spot dal punto medio km	Hot spot από το μέσο σημείο km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	Τα ping είναι σύντομες γραμμές κοντά στον φορέα· τα μακριά (υπερπυκνά) ίχνη είναι φαρδύτερα και δείχνουν Doppler
+IL CIELO VISTO DA GRAVES	Ο ΟΥΡΑΝΟΣ ΟΠΩΣ ΤΟΝ ΒΛΕΠΕΙ ΤΟ GRAVES
+IMO {0} (giorno)	IMO {0} (ημέρα)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	Ο σταθμός DX γίνεται το GRAVES (JN27SI, υψόμετρο 200 m) και η κύρια διαδρομή υπολογίζεται εκ νέου
+Il file scelto non e' un file locale.	Το επιλεγμένο αρχείο δεν είναι τοπικό αρχείο.
+Il mio locator	Ο locator μου
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (έννοια της απόδοσης της βροχής), www.kolumbus.fi/oh5iy (ιστορικός ιστότοπος)
+Importa CALL3.TXT...	Εισαγωγή CALL3.TXT...
+Impossibile leggere {0}: {1}	Αδύνατη η ανάγνωση του {0}: {1}
+Impostazione del calcolo:	Ρύθμιση του υπολογισμού:
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	Στο forward scatter η διάρκεια αυξάνεται επίσης με sec²φ (φ = {0:F0}° στο μέσο σημείο της διαδρομής· το Collm μετρά σε backscatter, φ = 0): x {1:F1}, άρα μια ηχώ 1 s στο Collm διαρκεί περίπου {2:F0} ms στη διαδρομή.
+Indice della tratta Σ ZHR×η: {0}	Δείκτης διαδρομής Σ ZHR×η: {0}
+Indice sciami tratta	Δείκτης βροχών διαδρομής
+Indice tratta (ZHR×eff.)	Δείκτης διαδρομής (ZHR×αποδ.)
+Indirizzo mancante	Λείπει η διεύθυνση
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, Μάιος 2025 (κανόνες lambda^3 και lambda^2, μέσο σημείο, βέλτιστη κατεύθυνση)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (πολικό διάγραμμα με τη βέλτιστη κατεύθυνση)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (πίνακες 5, 6 και 7)
+Invia	Αποστολή
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: κέρδος και εύρος λοβού, G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW", συνέδριο DARC, Ιανουάριος 2018: τύπος της βέλτιστης κατεύθυνσης\n    του DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), κωνική σκέδαση και επιλογή HOT-A / HOT-B του DJ5HG,\n    χρήσιμο ακτινοβόλο σημείο μεταξύ 20 και 70 μοιρών, βέλτιστη απόσταση 1300-1500 km, σποραδικοί μετεωρίτες του KB0VUK
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: εκτιμήσεις κέρδους για τις παραλλαγές VK3AUU, WA2PHW και DJ9BV
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (από Kaiser & Closs 1952· παραθέτει τους υπολογισμούς του John Worsnop G4BAO, 172-190 dB)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): σταθερή αναφορά σε dB, μακριά ίχνη με χαμηλό ακτινοβόλο σημείο,\n    καμπύλες των διαδρομών από το Αμβούργο και από το Μόναχο· πίνακας AMS του J. Richardson για την απόσταση των hot spot
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (σέλας, FAI και meteor scatter) και εγχειρίδιο "QTFGUI Help" 2007: νόμος κωνικής σκέδασης,\n    δοκιμαστική περίπτωση Αμβούργο - Βαρκελώνη στις Τεταρτημορίδες, που χρησιμοποιήθηκε για την επαλήθευση του μοντέλου
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (επαλήθευση των δύο κανόνων);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design και 70-CM Yagi Stacks Part 2 (Yagi VK3AUU του David Tanner):\n    προσομοιώσεις NEC για την επαλήθευση της καμπύλης κέρδους και τη διόρθωση του οριζόντιου λοβού (0,93 x Kraus)
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	ΟΡΙΑ ΤΗΣ ΚΟΙΝΗΣ ΖΩΝΗΣ (τομές των καμπυλών όπου ο ορίζοντας κάθε σταθμού συναντά το στρώμα E, άρθρο)
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	Η λέξη "{0}" υπάρχει, αλλά η γραμμή δεν είναι έγκυρο spot "DX de ...".
+La riga non è uno spot "DX de ..." valido.	Η γραμμή δεν είναι έγκυρο spot "DX de ...".
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	Η κλίμακα του γραφήματος υψομέτρων άλλαξε: τα στατιστικά υψομέτρων (επικρατούσα τιμή, μέση τιμή, διάμεσος) παραμένουν έγκυρα, οι απόλυτες καταμετρήσεις όχι.
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	Η ακολουθία της δέσμης υπολογίζεται από το ρολόι του PC: συγχρονίστε το με διακομιστή NTP (σφάλμα το πολύ λίγων δεκάτων του δευτερολέπτου).
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	Η ακολουθία συνδέεται με την ώρα UTC (PE1ITR): από το 2021 κάθε βήμα διαρκεί 0,8 s και ο κύκλος ενός τομέα 4,8 s· το 2007 ήταν 3,2 s και 19,2 s. Ο σταθμός ελέγχου μερικές φορές μετατοπίζει την ακολουθία κατά μερικά βήματα: η λεπτομέρεια είναι πρόβλεψη που πρέπει να επιβεβαιωθεί με ακρόαση. Ένα ίχνος ακούγεται μόνο αν η δέσμη το φωτίσει όσο διαρκεί: πιθανότητα ≈ min(1, (βήμα + ίχνος) / κύκλος) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (τυπική διάρκεια υποπυκνού ίχνους στα 143 MHz ≈ {1:F1} s).
+Lato	Πλευρά
+Lato A = a sinistra della tratta, B = a destra	Πλευρά A = αριστερά της διαδρομής, B = δεξιά
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	Τα γράμματα δίπλα στο ποσοστό δείχνουν από ποια πλευρά της διαδρομής φτάνουν οι περισσότερες ανακλάσεις. A = ΑΡΙΣΤΕΡΑ κοιτάζοντας από τον σταθμό σου προς τον σταθμό DX (ζώνη Hot A)· B = ΔΕΞΙΑ (ζώνη Hot B). Αξίζει να στρέψετε την κεραία 10-30° προς εκείνη την πλευρά (side-scatter). Χωρίς γράμμα = απόδοση κάτω από 1 %. Γραμμή Σ: δείκτης διαδρομής = άθροισμα ZHR x απόδοση όλων των ενεργών βροχών. Γαλάζιες γραμμές: σύγκριση με τον τύπο του DH9GCD (DF5HC 2018). ↑ = ακτινοβόλο σημείο πάνω από 70° από τον σταθμό σου (πολύ ψηλά).
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	Οι επισημασμένες γραμμές είναι οι βροχές που είναι ενεργές σήμερα (UTC)
+Legenda	Υπόμνημα
+Leonidi	Λεοντίδες
+Leonis Minoridi	Λεοντίδες Μικρού Λέοντος
+Limite A	Όριο A
+Limite B	Όριο B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	Όρια κοινής ζώνης: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	Λυγκίδες Σεπτεμβρίου
+Lingua dell'interfaccia	Γλώσσα διεπαφής
+Liridi	Λυρίδες
+Live e dati real-time	Live και δεδομένα πραγματικού χρόνου
+Loc DX	Loc DX
+Loc spotter	Loc spotter
+Locator del corrispondente non valido	Μη έγκυρος locator του σταθμού DX
+Locator della stazione non valido	Μη έγκυρος locator του σταθμού
+Manca il nominativo per il login	Λείπει το διακριτικό για τη σύνδεση
+Mappa d'Europa	Χάρτης της Ευρώπης
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	Ο χάρτης της Ευρώπης δεν είναι διαθέσιμος (απαιτείται δίκτυο στην πρώτη εκκίνηση).
+Mappa dei radar europei	Χάρτης των ευρωπαϊκών ραντάρ
+Mappa quadrati	Χάρτης τετραγώνων
+Mappa:	Χάρτης:
+Mappa: bordo = {0} km dalla stazione. {1}	Χάρτης: άκρο = {0} km από τον σταθμό. {1}
+Mese non indicato: uso il mese corrente.	Δεν δόθηκε μήνας: χρησιμοποιώ τον τρέχοντα μήνα.
+Meteore/ora - ieri {0} e oggi {1} (UTC)	Μετεωρίτες/ώρα - χθες {0} και σήμερα {1} (UTC)
+Metti GRAVES come DX	Ορισμός του GRAVES ως DX
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	Βέλτιστη στόχευση για τη βροχή: ΚΑΘΕΤΑ στην κατεύθυνση\nάφιξης (αζιμούθιο ακτινοβόλου σημείου +-90°, ανοχή +-40-50°,\nSM6FHZ). Σε κάτοψη: κίτρινη γραμμή = μετατόπιση\nτης βροχής, πορτοκαλί σημεία = στοχεύσεις, ελλείψεις\nPREV = τα πιθανότερα ίχνη τώρα.\nΚλικ σε ακτινοβόλο σημείο: πορεία με τις ώρες UTC
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	Μετρημένο στο Collm και αναγμένο στα {0} MHz - χθες {1} και σήμερα {2} (UTC)
+Mondo	Κόσμος
+Monocerotidi di dicembre	Μονοκεροτίδες Δεκεμβρίου
+N	Β
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Διάρκεια ανακλάσεων x ({1:F1}/{0:F0})^2 = x {5:F4}: μια ηχώ 1 s στα {1:F1} MHz διαρκεί περίπου {6:F0} ms στα {0:F0} MHz (μέγιστο ping IARU στα {0:F0} MHz: {7:F0} ms).\nΠειραματικοί κανόνες του SM6FHZ (VUSHF 2025). Ο συντελεστής K λαμβάνει υπόψη τον σταθμό λήψης (ισχύς, κεραίες): προκύπτει από σύγκριση με έναν παρατηρητή RMOB στην ίδια μπάντα.
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - ακτογραμμές και σύνορα 1:50 εκατομμύρια, δημόσιος τομέας, www.naturalearthdata.com (χάρτης της Ευρώπης)
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Στην εξασθένηση (β = 90°, συντηρητικό): αρχική ακτίνα ίχνους {0:F1} dB (r0 = {1:F2} m στο μέσο ύψος ITU των {2:F1} km για {3:F0} MHz). Με το ίχνος στο επίπεδο της διαδρομής (β = 0°, καλύτερη περίπτωση) η εξασθένηση πέφτει στα {4:F1} dB ({5:F1} dB) και το περιθώριο ανεβαίνει στα {6:+0.0;-0.0} dB
+Nero	Μαύρο
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Κανένα προτεινόμενο Hot: σχεδόν καμία ενεργή βροχή αυτή τη στιγμή
+Nessun dato GMN: premi "Scarica adesso".	Δεν υπάρχουν δεδομένα GMN: πατήστε "Λήψη τώρα".
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	Δεν υπάρχουν δεδομένα ραντάρ: κατεβάστε τα από την υποκαρτέλα Live και δεδομένα πραγματικού χρόνου › Ροή ραντάρ.
+Nessuna fonte Collm in fonti_radar.csv	Καμία πηγή Collm στο fonti_radar.csv
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	Δεν αναμένονται ίχνη: οι ενεργές βροχές είναι κάτω από τον ορίζοντα ή έχουν μηδενική απόδοση για αυτή τη διαδρομή.
+Nessuna zona comune dello strato E ({0})	Καμία κοινή ζώνη του στρώματος E ({0})
+Nessuno sciame utile in questo momento	Καμία χρήσιμη βροχή αυτή τη στιγμή
+No	Όχι
+No: fuori dai settori	Όχι: εκτός τομέων
+No: sopra il fascio (circa 25°)	Όχι: πάνω από τη δέσμη (περίπου 25°)
+No: sotto l'orizzonte di GRAVES	Όχι: κάτω από τον ορίζοντα του GRAVES
+Nominativo per il login	Διακριτικό για τη σύνδεση
+Non connesso	Μη συνδεδεμένο
+Non ho riconosciuto il formato del file.	Η μορφή του αρχείου δεν αναγνωρίστηκε.
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	Αδύνατη η ανάγνωση της κατακόρυφης κλίμακας της ροής (ετικέτα στην κορυφή: {0}): οι τιμές χρειάζονται έλεγχο.
+Non riesco ad aprire il documento: {0}	Αδύνατο το άνοιγμα του εγγράφου: {0}
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	Δεν είναι σημείο στον χάρτη: είναι παγκόσμιο δίκτυο καμερών (κυρίως ερασιτεχνικών) σε πολλές χώρες σε όλες τις ηπείρους.
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	Σημείωση: τα δεδομένα των ραντάρ ανήκουν στους αντίστοιχους φορείς. Πριν από τη διανομή του προγράμματος πρέπει να ζητηθεί άδεια για την αυτόματη λήψη τους.
+Notte	Νύχτα
+Nuovo locator del corrispondente dalla mappa: {0}	Νέος locator του σταθμού DX από τον χάρτη: {0}
+Nuovo locator della stazione dalla mappa: {0}	Νέος locator του σταθμού από τον χάρτη: {0}
+Nuovo tentativo tra 30 s	Νέα προσπάθεια σε 30 s
+Nuvola	Νέφος
+O	Δ
+ORA MIGLIORE DEL GIORNO	ΚΑΛΥΤΕΡΗ ΩΡΑ ΤΗΣ ΗΜΕΡΑΣ
+Ora	Ώρα
+Ora UTC	Ώρα UTC
+Ore (da −12 a +36 h)	Ώρες (από −12 έως +36 h)
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Κοινές ώρες: {0}. Διάμεσος λόγος RMOB/Collm = {1:F4}.\nΕμπειρικός εκθέτης (με K = 1): k = {2:F2}  (κανόνας SM6FHZ: 3).\n\nΝα εφαρμοστεί αυτός ο εκθέτης; (Εναλλακτικά παραμένει k = 3 και ρυθμίζεται ο συντελεστής K = {3:F2}.)
+Orionidi	Ωριωνίδες
+Orionidi di novembre	Ωριωνίδες Νοεμβρίου
+Osservatore RMOB	Παρατηρητής RMOB
+PREVISIONE SPERIMENTALE	ΠΕΙΡΑΜΑΤΙΚΗ ΠΡΟΒΛΕΨΗ
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	ΕΠΟΜΕΝΗ ΔΙΕΛΕΥΣΗ ΤΗΣ ΔΕΣΜΗΣ ΠΑΝΩ ΑΠΟ ΤΗ ΖΩΝΗ
+PSKReporter MQTT	PSKReporter MQTT
+Passo	Βήμα
+Pastello acquamarina	Παστέλ ακουαμαρίνα
+Pastello arancione	Παστέλ πορτοκαλί
+Pastello azzurro	Παστέλ γαλάζιο
+Pastello indaco	Παστέλ λουλακί
+Pastello lilla	Παστέλ λιλά
+Pastello marrone	Παστέλ καφέ
+Pastello rosa	Παστέλ ροζ
+Pastello verde	Παστέλ πράσινο
+Pegasidi di luglio	Πηγασίδες Ιουλίου
+Perseidi	Περσείδες
+Personalizzata	Προσαρμοσμένη
+Phoenicidi	Φοινικίδες
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Κάτοψη: κίτρινη γραμμή = μετατόπιση της επιλεγμένης βροχής (ή της ευνοϊκότερης), ελλείψεις PREV = πού πέφτουν τώρα τα πιθανότερα ίχνη. Ουράνιος θόλος δεξιά (Ανατέλλει/Δύει σε UTC στις {0}): κίτρινο = απόδοση >= 50 % και ZHR >= 2, πορτοκαλί >= 20 %, γκρι = σχεδόν ανενεργή.
+Piscidi di aprile diurne	Ημερήσιες Ιχθυΐδες Απριλίου
+Porta	Θύρα
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	Εμβέλεια στο ύψος των ιχνών με λοβό στις {0:F1}°: {1:F0} km
+Potenza W	Ισχύς W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	Ισχύς {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (κέρδος σε dBi)
+Previsione /ora	Πρόβλεψη /ώρα
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	Πρόβλεψη και ζωντανός υπολογισμός της απόδοσης των βροχών μετεωριτών για meteor scatter
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	Πειραματική πρόβλεψη για τις επόμενες 24 ώρες στα {0} MHz για {1}
+Previsione {0} /ora	Πρόβλεψη {0} /ώρα
+Previsione {0} MHz (rifl./ora)	Πρόβλεψη {0} MHz (ανακλ./ώρα)
+Pronto	Έτοιμο
+Prossimo massimo (UTC)	Επόμενο μέγιστο (UTC)
+Prova del filtro	Δοκιμή φίλτρου
+Prudente	Συντηρητική
+Punt. migliore	Βέλτ. στόχευση
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	Στόχευση {0:F0}°: Hot A {1}, Hot B {2}
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	Σημεία στα {0:F0} km εκατέρωθεν του μέσου σημείου, κάθετα στη διαδρομή (τιμή που δόθηκε χειροκίνητα· το MSHV χρησιμοποιεί 150 km)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	Σημεία στα {0:F0} km εκατέρωθεν του μέσου σημείου, κάθετα στη διαδρομή: απόκλιση {1:F1}° από τον πίνακα AMS του J. Richardson (13° στα 1000 km, 11° στα 1250, 10° στα 1500 και 2000), όπως τον δίνει ο DJ5HG
+Punto di riflessione	Σημείο ανάκλασης
+Punto medio     {0}  ({1:F2}N {2:F2}E)	Μέσο σημείο    {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	Μέσο σημείο (forward)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Μέσο σημείο {0}, ανύψ. για {1:F1} km: {2:F1}°
+Puppidi-Velidi	Πρυμνίδες-Ιστιίδες
+Quadrantidi	Τεταρτημορίδες
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Τέσσερις συστοιχίες φάσης καλύπτουν τον νότιο ουρανό, από 90° έως 270° αζιμουθίου, σε τέσσερις τομείς των 45° (D, C, B, A)· κάθε τομέας χωρίζεται σε 6 βήματα των 7,5°, που φωτίζονται το ένα μετά το άλλο, την ίδια στιγμή και στους τέσσερις τομείς (βήματα αριθμημένα από 1 έως 6 ξεκινώντας από το χαμηλότερο αζιμούθιο). Η δέσμη έχει πλάτος περίπου 25° σε ανύψωση: στο ύψος των ιχνών καλύπτει τον χρωματιστό δακτύλιο ανάμεσα στους δύο διακεκομμένους κύκλους. Πορτοκαλί/ροζ σημεία = ζώνες PREV της διαδρομής GRAVES → εσύ, πράσινη γραμμή = κατεύθυνση του σταθμού σου, κόκκινη γραμμή = από τον σταθμό σου προς το προτεινόμενο hot spot (PE1ITR).
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Ύψος ιχνών και επιλογές που ορίστηκαν χειροκίνητα. Επιλέγεται αυτόματα όταν αλλάζετε το ύψος, το πλαίσιο "από το ραντάρ", τα μακριά ίχνη ή τη γωνία β.
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Σταθερό ύψος 102 km, μακρύτερα ίχνη με χαμηλό ακτινοβόλο σημείο και γωνία β, όπως στο "Die Geometrie von Meteorscatterverbindungen" του DJ5HG (2004).\nΣύγκριση με τις καμπύλες του: κατά μέσο όρο 2 dB χαμηλότερα, τυπική απόκλιση 5 dB· επικρατούν τα ακτινοβόλα σημεία ευθυγραμμισμένα με τη διαδρομή.
+Quota scie      {0:F1} km (strato E){1}	Ύψος ιχνών     {0:F1} km (στρώμα E){1}
+Quota scie km	Ύψος ιχνών km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Ύψη ιχνών (Collm): συχνότερο {0:F1} km, μέσο {1:F1}, διάμεσος {2:F1}, τυπ. απόκλ. {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	ΡΑΝΤΑΡ GRAVES (καρτέλα Ραντάρ GRAVES)
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	ΧΑΜΗΛΟ ΑΚΤΙΝΟΒΟΛΟ ΣΗΜΕΙΟ ΚΑΤΑ ΜΗΚΟΣ ΤΗΣ ΔΙΑΔΡΟΜΗΣ: {0}. Η υπολογισμένη απόδοση μένει χαμηλή, αλλά με εφαπτόμενα ίχνη ευθυγραμμισμένα με τη διαδρομή ο DJ5HG προβλέπει σπάνιες και ισχυρές ανακλάσεις: αξίζει να ακούσετε.
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	ΑΚΤΙΝΟΒΟΛΟ ΣΗΜΕΙΟ ΠΟΛΥ ΨΗΛΑ (πάνω από {0}°): {1}. Τα ίχνη πέφτουν σχεδόν κατακόρυφα και ανακλούν λίγο προς τη διαδρομή (DF5HC, DH9GCD).
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: θύρα 7000 = CW και RTTY, θύρα 7001 = FT8. Σύνδεση μόνο με το διακριτικό. Οι skimmer του RBN σπάνια αποκωδικοποιούν τους τρόπους MS: χρησιμεύει κυρίως για spot με <MS> στο σχόλιο.
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	ΠΕΙΡΑΜΑΤΙΚΟΙ ΚΑΝΟΝΕΣ ΜΕΤΑΞΥ ΜΠΑΝΤΩΝ (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	ΧΡΟΝΟΛΟΓΙΚΗ ΑΝΑΣΥΝΘΕΣΗ · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	Το RMOB χρησιμοποιεί το GRAVES για τις ωριαίες καταμετρήσεις μετεωριτών: συγκρίνετε τα ping σας με τους παρατηρητές στα 143,050 MHz
+RMOB {0} (scala a destra)	RMOB {0} (κλίμακα δεξιά)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: {1} ώρες διαβάστηκαν στις {2} UTC
+RMOB – osservatori su 143,050 MHz	RMOB – παρατηρητές στα 143,050 MHz
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org· μηνιαία δελτία rmob.org/rmobtext (παρατηρητές GRAVES 143,050 MHz: Πλανητάριο Βενετίας, Faenza, Rovereto και άλλοι)
+Raccolta dati	Συλλογή δεδομένων
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	Σύσταση ITU-R P.843-1 (1997): γωνία beta μεταξύ ίχνους και επιπέδου της διαδρομής, αρχική ακτίνα του ίχνους, μέσο ύψος συναρτήσει της συχνότητας
+Radar GRAVES	Ραντάρ GRAVES
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	Μετεωρικό ραντάρ Collm, Πανεπιστήμιο της Λειψίας (LIM) και IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	Ακτινοβόλο σημείο:
+Raggio della mappa	Ακτίνα του χάρτη
+Reverse Beacon Network	Reverse Beacon Network
+Ricava l'esponente dal file RMOB	Υπολογισμός του εκθέτη από το αρχείο RMOB
+Ricevitore	Δέκτης
+Riconnessione tra {0} s	Επανασύνδεση σε {0} s
+Riconnetti	Επανασύνδεση
+Riepilogo dell'anno (ZHR misurati, GMN)	Σύνοψη του έτους (μετρημένα ZHR, GMN)
+Riga {0} ignorata (colonne insufficienti)	Η γραμμή {0} αγνοήθηκε (ανεπαρκείς στήλες)
+Riga {0}: {1}	Γραμμή {0}: {1}
+Riporta il momento del calcolo al tempo reale	Επαναφέρει τη στιγμή υπολογισμού στον πραγματικό χρόνο
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	Σε σχέση με τα 144 MHz: αριθμός/ένταση x {0:F3} ({1:+0.0;-0.0} dB), διάρκεια x {2:F2}. Μέγιστο ping IARU στα {3:F0} MHz: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) και "Graves Radar Update April 2021" – pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	Ροδέλα = ζουμ, σύρσιμο = μετακίνηση, ποντίκι πάνω σε τετράγωνο = QSO
+S	Ν
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	ΑΠΟΡΡΙΦΘΗΚΕ: βρέθηκε "{0}", αλλά η συχνότητα {1:F1} kHz δεν είναι σε επιλεγμένη μπάντα.
+SCARTATO: frequenza sotto 27990,0 kHz.	ΑΠΟΡΡΙΦΘΗΚΕ: συχνότητα κάτω από 27990,0 kHz.
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	ΑΠΟΡΡΙΦΘΗΚΕ: εκτός των παραθύρων MS και καμία λέξη του φίλτρου.
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	ΑΠΟΡΡΙΦΘΗΚΕ: το σχόλιο δηλώνει άλλη διάδοση ({0}) και δεν υπάρχει τρόπος MS.
+SCIAME PIÙ FAVOREVOLE	Η ΠΙΟ ΕΥΝΟΪΚΗ ΒΡΟΧΗ
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	ΤΟΜΗ - τα πιθανότερα ίχνη όπως φαίνονται από την κεραία προς τον σταθμό DX (az. {0}°)
+SGO, Finlandia	SGO, Φινλανδία
+Scarica RMOB adesso	Λήψη RMOB τώρα
+Scarica adesso	Λήψη τώρα
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	Απόρριψη αμέσως των γραμμών του cluster κάτω από 27990,0 kHz (δεν εμφανίζονται στην κονσόλα και δεν αποθηκεύονται)
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	Απόκλιση κεραίας των hot spot από τον πίνακα AMS του J. Richardson όπως τον δίνει ο DJ5HG: 13° στα 1000 km, 11° στα 1250 km, 10° στα 1500 και 2000 km. Αποεπιλέξτε για να δώσετε την απόσταση χειροκίνητα (το MSHV χρησιμοποιεί 150 km).
+Scia meteorica	Μετεωρικό ίχνος
+Sciame	Βροχή
+Sciame più favorevole	Πιο ευνοϊκή βροχή
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	Πιο χρήσιμη βροχή: {0} (ZHR {1}, απόδοση {2} %)
+Sciami	Βροχές
+Sciami in diretta	Ζωντανές βροχές
+Sciami sopra l'orizzonte: {0}	Βροχές πάνω από τον ορίζοντα: {0}
+Scie più lunghe con il radiante basso (DJ5HG)	Μακρύτερα ίχνη με χαμηλό ακτινοβόλο σημείο (DJ5HG)
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	Γράψτε το όνομα του παρατηρητή RMOB όπως εμφανίζεται στο όνομα του αρχείου του (π.χ. ΟΝΟΜΑ_112026rmob.TXT -> ΟΝΟΜΑ).
+Scrivi il nominativo per il login prima di connettere.	Γράψτε το διακριτικό για τη σύνδεση πριν συνδεθείτε.
+Segnale minimo dBm	Ελάχιστο σήμα dBm
+Sequenza del fascio	Ακολουθία της δέσμης
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	Χρειάζονται τόσο τα δεδομένα του Collm όσο και ένα αρχείο RMOB για τις ίδιες ώρες.
+Sextantidi diurne	Ημερήσιες Εξαντίδες
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (βέλτιστη ανύψωση και offset)
+Sigla	Κωδικός
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	Είναι τα πιο απομακρυσμένα άκρα του ουρανού που βλέπουν και οι δύο σταθμοί, όχι σημεία στόχευσης.
+Sorge	Ανατέλλει
+Sorgente Antielio	Πηγή Αντηλίου
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Απενεργοποιημένο (συντηρητικό): κάθε ίχνος σταθμίζεται με το ημίτονο της ανύψωσης του ακτινοβόλου σημείου, επειδή με χαμηλό ακτινοβόλο σημείο πέφτουν λιγότεροι μετεωρίτες ανά km².\nΕνεργοποιημένο: όπως ο DJ5HG (2004), με χαμηλό ακτινοβόλο σημείο τα ίχνη είναι μακρύτερα (λαμβάνεται το χρήσιμο πάχος του στρώματος, 15 km, διαιρεμένο με το ημίτονο της ανύψωσης, έως 100 km) και ικανοποιούν συχνότερα τον νόμο ανάκλασης. Τα δύο φαινόμενα αλληλοαναιρούνται πάνω από περίπου 9° ανύψωσης: η απόδοση με χαμηλό ακτινοβόλο σημείο αυξάνεται, με υψηλό δεν αλλάζει.
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	Spot MS από την καρτέλα "Συλλογή δεδομένων". Για κάθε επαφή το νέφος δείχνει πού συγκεντρώνονται τα πιθανότερα ίχνη για εκείνη τη διαδρομή και εκείνη την ώρα (κατοπτρική ανάκλαση, άθροισμα των ενεργών βροχών). Διακεκομμένα νέφη = μόνο σποραδικοί μετεωρίτες. Τα spot με σταθμό εκτός χάρτη δεν σχεδιάζονται· όσα μόλις έφτασαν (λιγότερο από 3 λεπτά) αναβοσβήνουν για ένα λεπτό.
+Spot MS raccolti	Spot MS που συλλέχθηκαν
+Spot da mostrare	Spot προς εμφάνιση
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	Ζωντανά spot του PSKReporter μέσω MQTT (mqtt.pskreporter.info, υπηρεσία του M0LTE): χωρίς σύνδεση, φτάνουν ήδη με τους locator του σταθμού εκπομπής και του σταθμού λήψης. Ένα θέμα ανά γραμμή ή χωρισμένα με ;  μορφή pskr/filter/v2/μπάντα/τρόπος/call tx/call rx/... (+ = οποιοδήποτε, # = το υπόλοιπο).
+Spot meteor scatter raccolti (i più recenti in alto)	Spot meteor scatter που συλλέχθηκαν (τα πιο πρόσφατα επάνω)
+Stazione	Σταθμός
+Stazione        {0}   quota {1:F0} m	Σταθμός        {0}   υψόμετρο {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	Πειραματική εκτίμηση (κανόνες SM6FHZ): μετεωρίτες/ώρα στα {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}· διάρκεια των ping x {4:F3}. Μέγιστο ping IARU στα {0:F0} MHz: {5:F0} ms. Ενδεικτικές τιμές, προς σύγκριση με την εμπειρία στη μπάντα.{6}
+Svuota la tabella	Άδειασμα του πίνακα
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	Swan Meteor Skyview του DL1DBC - swan.ms (πρότυπο για τα γραφικά του ουράνιου θόλου)
+Sì	Ναι
+Sì · settore {0}	Ναι · τομέας {0}
+TRATTA	ΔΙΑΔΡΟΜΗ
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	ΔΙΑΔΡΟΜΗ ΠΕΡΑ ΑΠΟ ΤΟΝ ΟΡΙΖΟΝΤΑ ΤΟΥ ΙΧΝΟΥΣ: με τα ίχνη στα {0:F1} km το μέσο σημείο είναι {1:F1}° κάτω από τον ορίζοντα. Χρειάζονται ίχνη σε ύψος τουλάχιστον {2:F0} km: επαφή δυνατή μόνο με τα υψηλότερα ίχνη, οι αποδόσεις και οι εξασθενήσεις είναι στο όριο του μοντέλου.
+Tauridi Nord	Βόρειες Ταυρίδες
+Tauridi Sud	Νότιες Ταυρίδες
+Tavistock, Ontario (Canada)	Tavistock, Οντάριο (Καναδάς)
+Tema	Θέμα
+Tempo reale	Πραγματικός χρόνος
+Tipo	Τύπος
+Traffico MS in diretta · {0}	Ζωντανή κίνηση MS · {0}
+Traffico in diretta	Ζωντανή κίνηση
+Traffico meteor scatter in diretta	Ζωντανή κίνηση meteor scatter
+Tramonta	Δύει
+Traslato	Αναγμένο
+Traslato {0}	Αναγμένο {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	Η διαδρομή υπολογίστηκε: {0:F0} km, {1} σημεία ανάκλασης δειγματοληπτήθηκαν σε {2:F1} s. {3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	Διαδρομή μεγαλύτερη από το διπλάσιο της εμβέλειας στο ύψος των ιχνών: οι δύο σταθμοί δεν βλέπουν κοινή ζώνη του στρώματος E.
+Tratta troppo corta	Πολύ σύντομη διαδρομή
+Tratta {0}: {1:F0} km, az. {2:F0}°	Διαδρομή {0}: {1:F0} km, az. {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	Πολύ λίγες κοινές ώρες ({0}) μεταξύ Collm και αρχείου RMOB.
+Tutti i file	Όλα τα αρχεία
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	USB στα 143,049 MHz (τόνος περίπου 1 kHz) ή 143,050 MHz, AGC αργό ή απενεργοποιημένο, εύρος ήχου τουλάχιστον 2,4 kHz
+Univ. Lipsia / IAP Kühlungsborn	Παν. Λειψίας / IAP Kühlungsborn
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Ένα spot σε αυτά τα παράθυρα γίνεται δεκτό και χωρίς το όνομα του τρόπου, εκτός αν το σχόλιο δηλώνει άλλη διάδοση με μία από αυτές τις ενδείξεις:
+Ursidi	Αρκτίδες
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Ισχύει για τα spot εκτός παραθύρων και για εκείνα με ένδειξη άλλης διάδοσης: διατηρούνται αν περιέχουν μία από τις ενεργές λέξεις, με κεφαλαία, πεζά ή μικτά. Οι MSK144, FSK441, PSK2K, JTMS και JT6M είναι ψηφιακοί τρόποι που χρησιμοποιούνται μόνο για meteor scatter: το spot είναι σίγουρα MS. Το <MS> δηλώνει γενικά ότι η επαφή έγινε μέσω meteor scatter.
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Οι πιο συντηρητικές τιμές, αρχική ρύθμιση: ύψος ιχνών μετρημένο από το ραντάρ Collm (πλαίσιο "από το ραντάρ"), κανονικά ίχνη, γωνία β ενεργή.\nΣύγκριση με τις καμπύλες του DJ5HG (Τεταρτημορίδες, διαδρομές από το Αμβούργο): κατά μέσο όρο 7 dB χαμηλότερα, με την ίδια ωριαία πορεία (απόκλιση μορφής περίπου 3 dB).
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Συντηρητικές τιμές: ίχνος που διασχίζει το επίπεδο της διαδρομής (β = 90°, δυσμενέστερη περίπτωση), συμπεριλαμβανομένης της αρχικής ακτίνας του ίχνους (ITU-R P.843) στο μέσο ύψος των ηχών για κάθε συχνότητα
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Προς το προτεινόμενο hot spot της διαδρομής GRAVES → εσύ (πλαίσιο Διαδρομή), με χαμηλή ανύψωση
+Vista dall'alto (E a destra)	Κάτοψη (Α δεξιά)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – πομπός στο Broye-lès-Pesmes (47,348° N 5,515° E)
+YA-MS - nessuna connessione	YA-MS - χωρίς σύνδεση
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC του IC8TEM – καρτέλα Ραντάρ GRAVES (το σχέδιο από το οποίο προέρχεται)
+ZHR ora	ZHR τώρα
+ZONA UTILE NEL FASCIO DI GRAVES	ΧΡΗΣΙΜΗ ΖΩΝΗ ΣΤΗ ΔΕΣΜΗ ΤΟΥ GRAVES
+a DESTRA guardando verso il corrispondente	ΔΕΞΙΑ κοιτάζοντας προς τον σταθμό DX
+a SINISTRA guardando verso il corrispondente	ΑΡΙΣΤΕΡΑ κοιτάζοντας προς τον σταθμό DX
+a cura di	επιμέλεια
+a cura di Costantino IC8TEM	επιμέλεια Costantino IC8TEM
+accettati per finestra di frequenza: {0}	αποδεκτά βάσει παραθύρου συχνότητας: {0}
+adesso	τώρα
+adesso {0}	τώρα {0}
+adesso · ancora {0:F1} s	τώρα · απομένουν {0:F1} s
+aggiornamento una volta al giorno	ενημέρωση μία φορά την ημέρα
+alfa-Capricornidi	άλφα Αιγοκερωτίδες
+alfa-Centauridi	άλφα Κενταυρίδες
+alfa-Monocerotidi	άλφα Μονοκεροτίδες
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: γραμμή αγνοήθηκε: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	κεραία προς {0}: az {1:F0}° · el {2:F1}°\nGRAVES σε ευθεία γραμμή: az {3:F0}°
+antenna {0}°	κεραία {0}°
+auto (AMS)	auto (AMS)
+azimut rispetto al corrispondente	αζιμούθιο σε σχέση με τον σταθμό DX
+beta-Tauridi diurne	Ημερήσιες βήτα Ταυρίδες
+buono	καλή
+calcolato da λ	υπολογισμένο από λ
+calcolo della tratta GRAVES → te in corso...	υπολογισμός της διαδρομής GRAVES → εσύ σε εξέλιξη...
+circumpolare	αειφανής
+clic destro =	δεξί κλικ =
+clic sinistro =	αριστερό κλικ =
+collegamento via meteor scatter	επαφή μέσω meteor scatter
+comandi dopo il login, separati da ;	εντολές μετά τη σύνδεση, χωρισμένες με ;
+comando da inviare (es. sh/dx 20)	εντολή προς αποστολή (π.χ. sh/dx 20)
+confermato (QSL o LoTW)	επιβεβαιωμένο (QSL ή LoTW)
+copia locale del {0} UTC	τοπικό αντίγραφο της {0} UTC
+corrispondente	σταθμός DX
+dal radar	από το ραντάρ
+dati CC BY 4.0 (Vida et al. 2021, 2022)	δεδομένα CC BY 4.0 (Vida et al. 2021, 2022)
+delta-Aquaridi Sud	Νότιες δέλτα Υδροχοΐδες
+eco	ηχώ
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	αναμενόμενες ηχώ ≈ {0:F0}/ώρα (πειραματικό: πρόβλεψη × δέσμη {1:F0} %)
+eco possibile (+{0:F1} s di scia)	πιθανή ηχώ (+{0:F1} s ίχνους)
+effic. %	αποδ. %
+effic. < 20%	αποδ. < 20%
+effic. >= 20%	αποδ. >= 20%
+effic. >= 50%	αποδ. >= 50%
+efficienza %	απόδοση %
+efficienza {0}% alle {1}:30, lato {2}	απόδοση {0}% στις {1}:30, πλευρά {2}
+elettroni/m	ηλεκτρόνια/m
+epsilon-Geminidi	έψιλον Διδυμίδες
+epsilon-Perseidi di settembre	έψιλον Περσείδες Σεπτεμβρίου
+errore {0}	σφάλμα {0}
+errore: {0}	σφάλμα: {0}
+eta-Aquaridi	ήτα Υδροχοΐδες
+eta-Eridanidi	ήτα Ηριδανίδες
+eta-Liridi	ήτα Λυρίδες
+finestra {0} kHz	παράθυρο {0} kHz
+fuori dal lobo	εκτός λοβού
+gamma-Draconidi di luglio	γάμμα Δρακοντίδες Ιουλίου
+gamma-Ursae Minoridi	γάμμα Αρκτίδες Μικρής Άρκτου
+gradi	μοίρες
+hot spot (solo sporadiche) {0}	hot spot (μόνο σποραδικοί) {0}
+il giorno scelto non è oggi	η επιλεγμένη ημέρα δεν είναι σήμερα
+indice	δείκτης
+indice sciami tratta (scala a destra)	δείκτης βροχών διαδρομής (κλίμακα δεξιά)
+indice tratta	δείκτης διαδρομής
+invariato	αμετάβλητο
+invariato (controllato alle {0} UTC)	αμετάβλητο (έλεγχος στις {0} UTC)
+kappa-Cygnidi	κάππα Κυκνίδες
+kappa-Leonidi diurne	Ημερήσιες κάππα Λεοντίδες
+la mia stazione	ο σταθμός μου
+la tua stazione	ο σταθμός σου
+lato prevalente {0} ({1:F0}%)	επικρατούσα πλευρά {0} ({1:F0}%)
+lavorato	δουλεμένο
+lim. A	όρ. A
+lim. B	όρ. B
+limiti zona comune	όρια κοινής ζώνης
+linguetta "{0}"	καρτέλα "{0}"
+lobo antenna	λοβός κεραίας
+lobo {0}°	λοβός {0}°
+locale	τοπική
+mai scaricato	δεν έχει γίνει ποτέ λήψη
+mappa: bordo = {0} km dalla stazione	χάρτης: άκρο = {0} km από τον σταθμό
+max Σ {0:F1} alle {1:00}:30	μέγ. Σ {0:F1} στις {1:00}:30
+medio	μέτρια
+meteore	μετεωρίτες
+meteore per km di quota	μετεωρίτες ανά km ύψους
+meteore/ora radar	μετεωρίτες/ώρα ραντάρ
+meteore/ora stimate	εκτιμώμενοι μετεωρίτες/ώρα
+miglior punt.	βέλτ. στόχευση
+misura il flusso e lo ZHR di ogni sciame attivo	μετρά τη ροή και το ZHR κάθε ενεργής βροχής
+mobile	κινούμενο
+modo digitale MS	ψηφιακός τρόπος MS
+nessun ADIF caricato	δεν φορτώθηκε ADIF
+nessun dato radar: vedi Live e dati real-time › Flusso radar	δεν υπάρχουν δεδομένα ραντάρ: δείτε Live και δεδομένα πραγματικού χρόνου › Ροή ραντάρ
+nessun file RMOB caricato	δεν φορτώθηκε αρχείο RMOB
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	κανένα βήμα της δέσμης δεν φωτίζει τη χρήσιμη ζώνη\nίχνος που πιάνεται ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	κανένα ενεργό δίκτυο
+nessuno sciame utile adesso: hot spot più adatto al fascio	καμία χρήσιμη βροχή τώρα: το hot spot που ταιριάζει καλύτερα στη δέσμη
+nessuno sciame utile in questo giorno	καμία χρήσιμη βροχή αυτή την ημέρα
+nessuno sciame utile in questo momento	καμία χρήσιμη βροχή αυτή τη στιγμή
+nominativo	διακριτικό
+nuova parola	νέα λέξη
+nuovo dato	νέο δεδομένο
+nuovo dato alle {0} UTC	νέο δεδομένο στις {0} UTC
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	το νέφος δεν μπορεί να υπολογιστεί για αυτή τη διαδρομή (πολύ σύντομη ή πολύ μακριά)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	νέφος {0}: {1:F0} % των ανακλάσεων, {2:F0} × {3:F0} km, άξονας στις {4:F0}°
+omega-Cetidi Nord diurne	Ημερήσιες Βόρειες ωμέγα Κητίδες
+omega-Cetidi Sud diurne	Ημερήσιες Νότιες ωμέγα Κητίδες
+orizzonte del fascio	ορίζοντας της δέσμης
+orologio del PC sincronizzato	ρολόι PC συγχρονισμένο
+osservatori RMOB che ascoltano GRAVES	παρατηρητές RMOB που ακούν το GRAVES
+parola aggiunta	λέξη προστέθηκε
+passi	βήματα
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	βήμα {0}{1} κάθε {2:F1} s · στις {3} ...\nίχνος που πιάνεται ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	πορεία ακτ.
+pi-Puppidi	πι Πρυμνίδες
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	αυτόματη λήψη κάθε 5 λεπτά (ενεργοποιήστε μόνο με την άδεια του RMOB)
+previsione {0} MHz /ora	πρόβλεψη {0} MHz /ώρα
+puntamento migliore {0}° / {1}°	βέλτιστη στόχευση {0}° / {1}°
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	στόχευση στις {0:F0}° ({1:+0;-0}° από τον σταθμό DX), ανύψωση {2:F1}°, hot spot στα {3:F0} km
+quasi inattivo	σχεδόν ανενεργή
+quota m	υψόμετρο m
+radar SKiYMET 36,2 MHz	ραντάρ SKiYMET 36,2 MHz
+radar meteorico 17-38 MHz, orbite	μετεωρικό ραντάρ 17-38 MHz, τροχιές
+radar meteorico 36,9 MHz	μετεωρικό ραντάρ 36,9 MHz
+radio, diurno	ραδιοφωνική, ημερήσια
+rete assente: {0}	χωρίς δίκτυο: {0}
+riflessioni/ora	ανακλάσεις/ώρα
+riflessioni/ora a {0} MHz	ανακλάσεις/ώρα στα {0} MHz
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	γραμμές ελήφθησαν    {0}\nspot διαβάστηκαν     {1}\nspot MS αποδεκτά     {2}\nαπορρίφθηκαν (λέξη)  {3}\nαπορρίφθηκαν (μπάντα) {4}\nspot MS τελευταία ώρα {5}
+righe sotto 27990 kHz scartate: {0}	γραμμές κάτω από 27990 kHz απορρίφθηκαν: {0}
+righe {0}, spot letti {1}, MS {2}	γραμμές {0}, spot διαβάστηκαν {1}, MS {2}
+scala letta dal grafico: 0-{0} meteore/ora	κλίμακα από το γράφημα: 0-{0} μετεωρίτες/ώρα
+scala non letta	η κλίμακα δεν διαβάστηκε
+scala tarata 0-1200 meteore/ora	βαθμονομημένη κλίμακα 0-1200 μετεωρίτες/ώρα
+scarso	φτωχή
+scartati	απορρίφθηκαν
+scartati per altra propagazione: {0}	απορρίφθηκαν λόγω άλλης διάδοσης: {0}
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	καλύτερη βροχή {0} {1}: ZHR {2:F0} × αποδ. {3:F0} %
+scorrimento sciame	μετατόπιση βροχής
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	τμήματα = ίχνη (±10 km γύρω από το ύψος) προσανατολισμένα προς το ακτινοβόλο σημείο· παχύτερα = πιθανότερα
+sempre sotto	πάντα κάτω
+sigma-Hydridi	σίγμα Υδρίδες
+sporadiche	σποραδικοί
+stima a {0} MHz (scala a destra)	εκτίμηση στα {0} MHz (κλίμακα δεξιά)
+tra {0:F1} s	σε {0:F1} s
+traslato a {0} MHz (scala a destra)	αναγμένο στα {0} MHz (κλίμακα δεξιά)
+trasmettitore 143,050 MHz	πομπός 143,050 MHz
+tratta / DX	διαδρομή / DX
+tratta GRAVES → te non calcolata	η διαδρομή GRAVES → εσύ δεν υπολογίστηκε
+tu {0}	εσύ {0}
+ultima ora	τελευταία ώρα
+ultime 24 ore	τελευταίες 24 ώρες
+ultime {0} ore	τελευταίες {0} ώρες
+ultimi {0} minuti	τελευταία {0} λεπτά
+var.	μεταβλ.
+varie (tab. 6 IMO)	διάφορα (πίν. 6 IMO)
+versione	έκδοση
+visuale	οπτική
+zeta-Perseidi diurne	Ημερήσιες ζήτα Περσείδες
+zona PREV	ζώνη PREV
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nδείκτης διαδρομής {1:F1}\nεπικρατούσα πλευρά {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - δείκτης {2:F1}\nεπικρατούσα πλευρά {3}\n{4}
+{0:F0} % delle riflessioni arriva da questo lato	το {0:F0} % των ανακλάσεων φτάνει από αυτή την πλευρά
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, αναμενόμενες ανακλάσεις/ώρα\nτώρα {1:F0} - σε 1 h {2} - σε 2 h {3}\nπειραματικό (Collm, κανόνες SM6FHZ)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (από το ακτινοβόλο σημείο, az. {1}°)
+{0} (in rosso sulla mappa)	{0} (με κόκκινο στον χάρτη)
+{0} (~{1} calc.)	{0} (~{1} υπολ.)
+{0} MHz: {1}	{0} MHz: {1}
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	{0} QSO διαβάστηκαν, {1} τετράγωνα-QSO στις μπάντες 50-432 MHz, {2} QSO απορρίφθηκαν (άλλες μπάντες ή χωρίς τετράγωνο).
+{0} UTC (momento del calcolo)	{0} UTC (στιγμή υπολογισμού)
+{0} UTC (tempo reale)	{0} UTC (πραγματικός χρόνος)
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} consigliato ora: az. {1}°	{0} προτείνεται τώρα: az. {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	{0} προτείνεται τώρα: az. {1}° ({2}% των αναμενόμενων ανακλάσεων)
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	{0} επαφές στον χάρτη · {1} εκτός χάρτη · {2} χωρίς locator
+{0} dB rispetto al riferimento di DJ5HG	{0} dB σε σχέση με την αναφορά του DJ5HG
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	{0} από το GRAVES: az {1:F1}° · el {2:F1}° (βήμα {3} από 6)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	{0} από το GRAVES: az {1:F1}° · el {2:F1}° (τομείς από 90° έως 270°, δέσμη έως περίπου 25°)
+{0} h	{0} h
+{0} h rispetto ad adesso	{0} h σε σχέση με τώρα
+{0} km dalla tua stazione	{0} km από τον σταθμό σου
+{0} spot MS in memoria	{0} spot MS στη μνήμη
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {2:F0} % στις {3} UTC ({4} τοπική ώρα)
+{0} · zona	{0} · ζώνη
+{0}: non lavorato	{0}: δεν έχει δουλευτεί
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  az. από εμένα {2:F0}° (απόκλιση {3:+0;-0}°), από τον σταθμό DX {4:F0}°, απόσταση {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  az. από εμένα {2:F1}° (απόκλιση {3:+0.0;-0.0}° από την ευθεία κατεύθυνση), από τον σταθμό DX {4:F0}°, απόσταση {5:F0} km, ανύψωση {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: {1} ώρες διαβάστηκαν.
+{0}: {1} quadrati lavorati, {2} confermati	{0}: {1} τετράγωνα δουλεμένα, {2} επιβεβαιωμένα
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)
+Σ ZHR x effic.	Σ ZHR x αποδ.
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (αριστερά)
+FONTE	ΠΗΓΗ
+RILIEVO	ΕΛΕΓΧΟΣ
+SCELTA	ΕΠΙΛΟΓΗ
+(sopra 144 MHz nessuna misura: λ²)	(πάνω από 144 MHz δεν υπάρχουν μετρήσεις: λ²)
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	Πώς αλλάζει η διάρκεια των ping από τη μία ζώνη στην άλλη.\nΘεωρητική (συντηρητική, προεπιλογή): διάρκεια ανάλογη του λ² (McKinley 1961· κανόνας του SM6FHZ): από τα 50 στα 144 MHz τα ping γίνονται 8 φορές πιο σύντομα.\nΠαρατηρούμενη: διάμεσοι που μέτρησε ο NN4SA (EM64) κατά τις Περσείδες 2026 στο MSQP της HamSCI (R. Suggs NN4NT): 148 ms στα 28 MHz, 78 ms στα 50 MHz, 53 ms στα 144 MHz· από τα 50 στα 144 MHz τα ping γίνονται μόνο 1,5 φορές πιο σύντομα. Ένας μόνο σταθμός λήψης, προκαταρκτική ανάλυση· πάνω από 144 MHz δεν υπάρχουν μετρήσεις και χρησιμοποιείται το λ².
+Durata dei ping tra le bande	Διάρκεια των ping μεταξύ ζωνών
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	Παρατηρούμενη διάρκεια (HamSCI MSQP, NN4SA, Περσείδες 2026· διάμεσοι 148 / 78 / 53 ms στα 28 / 50 / 144 MHz): περίπου {0:F0} ms στα {1:F0} MHz, x {2:F2} σε σχέση με τα 144 MHz{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	Διάρκεια σύμφωνα με τις μετρήσεις του HamSCI MSQP (NN4SA, Περσείδες 2026) αντί για λ²: x {0:F3}, άρα μια ηχώ 1 s στα {1:F1} MHz διαρκεί περίπου {2:F0} ms στα {3:F0} MHz.
+Raggio iniziale della scia	Αρχική ακτίνα του ίχνους
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	Αρχική ακτίνα του ίχνους r0: όσο μεγαλύτερη είναι, τόσο περισσότερα χάνονται στις υψηλές συχνότητες.\nΔιπλάσια της ITU (συντηρητική, προεπιλογή): το ραντάρ CMOR στα 17, 29 και 38 MHz βρίσκει r0 0,5-2 m μεταξύ 85 και 95 km, κυρίως 1-1,5 m, με διασπορά ενός παράγοντα δύο· περίπου το διπλάσιο των προηγούμενων μετρήσεων (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m στα 90 km), μέση τιμή.\nΕξαιρείται: χωρίς τον παράγοντα της αρχικής ακτίνας.
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	Αρχική ακτίνα: με τη μέση τιμή της ITU-R P.843 (r0 = {0:F2} m) ο παράγοντας θα ήταν {1:F1} dB· τρέχουσα επιλογή {2}. Μετρήσεις CMOR: r0 0,5-2 m μεταξύ 85 και 95 km, διασπορά ενός παράγοντα δύο (Stober et al. 2021)
+doppio dell'ITU (Stober 2021, prudente)	διπλάσια της ITU (Stober 2021, συντηρητική)
+escluso	εξαιρείται
+osservata (HamSCI MSQP, NN4SA 2026)	παρατηρούμενη (HamSCI MSQP, NN4SA 2026)
+teorica λ² (McKinley, SM6FHZ; prudente)	θεωρητική λ² (McKinley, SM6FHZ· συντηρητική)
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	Προσθέτει κάτω από κάθε βροχή τη γραμμή «κλασικό»: την κρίση του κανόνα των ραδιοερασιτεχνών, υπολογισμένη στο μέσο της διαδρομής.\n✗ ακτινοβόλο κάτω από τον ορίζοντα· ◐ οριακό (ακτινοβόλο κάτω από 15° ή πάνω από 70°, ή λιγότερο από 30° από την κατεύθυνση της διαδρομής)· ● καλό· ★ άριστο (ακτινοβόλο μεταξύ 15° και 70° και πάνω από 60° από την κατεύθυνση της διαδρομής).\nΚατώφλια όπως στο meteor-mcp (qso-graph, 2026)· η ίδια ιδέα με τον τύπο του DH9GCD και τους κανόνες του SM6FHZ. Δεν αλλάζει τον υπολογισμό: χρησιμεύει για τη σύγκριση των δύο απόψεων για τη γωνία β.
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Υπολογίζει k = 3,75·log10 r για κάθε βροχή ενεργή τώρα (r από τον πίνακα του GMN, αλλιώς από τον κατάλογο IMO) και παίρνει τον μέσο όρο σταθμισμένο με το ZHR.\nΘεωρία: με δείκτη μάζας s = 1 + 2,5·log10 r, ο αριθμός ιχνών πάνω από σταθερό κατώφλι μεταβάλλεται ως λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nΗ προεπιλογή μένει k = 3 (εμπειρικός κανόνας του SM6FHZ), πιο συντηρητική: μικρότερο k προβλέπει περισσότερες ανακλάσεις στις υψηλές συχνότητες.\nΠροσοχή: οι μετρήσεις του Collm είναι κυρίως σποραδικοί μετεωρίτες, για τους οποίους το GMN δεν δημοσιεύει r.
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Καταμέτρηση καμερών, όχι ροή: εξαρτάται από το πόσοι σταθμοί έχουν καθαρό και σκοτεινό ουρανό.
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Απόσταση μεταξύ του ακτινοβόλου του προγράμματος και εκείνων του MDC: διάμεσος {0:F1}°, μέγιστη {1:F1}°.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Δύο απόψεις για τη γεωμετρία, με διαφορετικές πηγές.\nΕνεργή (συντηρητική, προεπιλογή): πλήρης τύπος του McKinley (1961) και της ITU-R P.843, 1 / (1 − cos²β sin²φ), όπου β η γωνία μεταξύ ίχνους και επιπέδου της διαδρομής. Τα ίχνη που διασχίζουν το επίπεδο αξίζουν 10-15 dB λιγότερο από όσα βρίσκονται σε αυτό και κανένα ίχνος δεν υπερεκτιμάται: επικρατούν τα ακτινοβόλα ευθυγραμμισμένα με τη διαδρομή. Με αυτή την επιλογή το YA-MS ακολουθεί καλύτερα τη μορφή των ωριαίων καμπυλών του DJ5HG (2004).\nΑνενεργή: κάθε ίχνος μετρά σαν να βρισκόταν στο επίπεδο της διαδρομής (β = 0), όπως ως την έκδοση 1.6. Ισχύει ο κλασικός κανόνας των ραδιοερασιτεχνών: το καλύτερο ακτινοβόλο είναι σε ύψος 15-70° και εγκάρσιο στη διαδρομή, ένα ευθυγραμμισμένο είναι οριακό (SM6FHZ, DH9GCD, meteor-mcp του qso-graph).\nΟι δύο απόψεις δεν έχουν ακόμη συγκριθεί με ανεξάρτητες μετρήσεις: το πλαίσιο «Κλασική κρίση» δείχνει ώρα προς ώρα την κρίση του κλασικού κανόνα κάτω από την απόδοση.
+GMN oggi	GMN σήμερα
+Giudizio classico	Κλασική κρίση
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} επιβεβαιωμένες τροχιές από {1} έως {2} UTC, από τις οποίες {3} σποραδικές. Καταμέτρηση καμερών, όχι ροή. Δεδομένα CC BY 4.0.
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC ({0}): {1} λύσεις. Διάμεσοι: λ {2:F1}°, ορθή αναφ. {3:F1}°, απόκλ. {4:+0.0;-0.0}°, v {5:F1} km/s.
+IAU MDC: soluzioni	IAU MDC: λύσεις
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	Μέσος όρος σταθμισμένος με το ZHR: k = {0:F2} (κανόνας SM6FHZ: 3, πιο συντηρητικός).\n\nΝα εφαρμοστεί αυτός ο εκθέτης;
+Nessuno sciame attivo con un indice di popolazione valido.	Καμία ενεργή βροχή με έγκυρο δείκτη πληθυσμού.
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	Τροχιές επιβεβαιωμένες από το GMN από {0} έως {1} UTC: {2} (σποραδικές {3})
+classico	κλασικό
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3,75·log10 r = {0}, με r = {1} ({2}). Ο εμπειρικός κανόνας του SM6FHZ χρησιμοποιεί k = 3, πιο συντηρητικό.
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = εκθέτης της μετατροπής συχνότητας από τον δείκτη πληθυσμού r (GMN αν υπάρχει, αλλιώς IMO): k = 3,75·log10 r. IAU MDC: λύσεις δημοσιευμένες στον κατάλογο του IAU Meteor Data Center· Δ = κατάλογος IMO του προγράμματος μείον τη διάμεσο των λύσεων MDC (ακτινοβόλο συγκρινόμενο στο ίδιο ηλιακό μήκος). GMN σήμερα: τροχιές επιβεβαιωμένες στο τελευταίο ημερήσιο αρχείο του Global Meteor Network (καταμέτρηση, όχι ροή).
+k dagli indici di popolazione	k από τους δείκτες πληθυσμού
+Δ radiante	Δ ακτινοβόλου
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Δύο απόψεις για τη γεωμετρία, με διαφορετικές πηγές.\nΕνεργή (συντηρητική, προεπιλογή): πλήρης τύπος του McKinley (1961) και της ITU-R P.843, 1 / (1 − cos²β sin²φ), όπου β η γωνία μεταξύ ίχνους και επιπέδου της διαδρομής. Τα ίχνη που διασχίζουν το επίπεδο αξίζουν 10-15 dB λιγότερο από όσα βρίσκονται σε αυτό και κανένα ίχνος δεν υπερεκτιμάται: επικρατούν τα ακτινοβόλα ευθυγραμμισμένα με τη διαδρομή. Με αυτή την επιλογή το YA-MS ακολουθεί καλύτερα τη μορφή των ωριαίων καμπυλών του DJ5HG (2004).\nΑνενεργή: κάθε ίχνος μετρά σαν να βρισκόταν στο επίπεδο της διαδρομής (β = 0), όπως ως την έκδοση 1.6. Ισχύει ο κλασικός κανόνας των ραδιοερασιτεχνών: το καλύτερο ακτινοβόλο είναι σε ύψος 15-70° και εγκάρσιο στη διαδρομή, ένα ευθυγραμμισμένο είναι οριακό (SM6FHZ, DH9GCD, meteor-mcp του qso-graph).\nΜια πρώτη σύγκριση με τις καταμετρήσεις BRAMS στο Sonneberg (Περσείδες 2026, 471 km) δεν τις ξεχωρίζει: το πλαίσιο «Κλασική κρίση» δείχνει ώρα προς ώρα την κρίση του κλασικού κανόνα κάτω από την απόδοση.
+... e altri {0}	... και άλλα {0}
+Aggiorna adesso	Ενημέρωση τώρα
+Aggiornamenti	Ενημερώσεις
+Aggiornamento disponibile	Υπάρχει διαθέσιμη ενημέρωση
+Aggiornamento installato	Η ενημέρωση εγκαταστάθηκε
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	Ορισμένες αλλαγές φαίνονται μόνο μετά την επανεκκίνηση του προγράμματος.
+Apri la pagina delle release	Άνοιγμα της σελίδας εκδόσεων
+Chiudi	Κλείσιμο
+Continua senza	Συνέχεια χωρίς αυτά
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Ελέγξτε τη σύνδεση στο Διαδίκτυο ή κατεβάστε ξανά ολόκληρο το πακέτο από τη σελίδα εκδόσεων.
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Ελέγχει στο GitHub αν υπάρχει νεότερη έκδοση του YA-MS και, αν υπάρχει, την εγκαθιστά· ελέγχει επίσης ότι δεν λείπουν αρχεία του προγράμματος.
+Controllo degli aggiornamenti su GitHub...	Έλεγχος για ενημερώσεις στο GitHub...
+File mancanti	Αρχεία που λείπουν
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Το πρόγραμμα κατεβάζει το πακέτο {0}, αντικαθιστά τα αρχεία του, κρατά τον φάκελο data (τα αρχεία του προγράμματος που άλλαξαν αντιγράφονται πρώτα στο data/backup) και επανεκκινείται.
+Installazione dell'aggiornamento...	Εγκατάσταση της ενημέρωσης...
+L'aggiornamento non è riuscito: {0}	Η ενημέρωση απέτυχε: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	Λείπουν {0} αρχεία του προγράμματος:\n{1}\n\nΝα τα κατεβάσω από το GitHub (έκδοση {2});
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	Η έκδοση δεν έχει πακέτο για αυτό το σύστημα ({0}): κατεβάστε το χειροκίνητα από τη σελίδα εκδόσεων.
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	Δεν μπορώ να γράψω στον φάκελο του προγράμματος ({0}): εγκαταστήστε τη νέα έκδοση χειροκίνητα.
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	Δεν είναι δυνατή η ανάγνωση των εκδόσεων που δημοσιεύτηκαν στο GitHub: {0}
+Più tardi	Αργότερα
+Riavvia YA-MS a mano: {0}	Επανεκκινήστε το YA-MS χειροκίνητα: {0}
+Salta questa versione	Παράλειψη αυτής της έκδοσης
+Scarica i file mancanti	Λήψη των αρχείων που λείπουν
+Scaricamento dei file mancanti: {0} di {1}	Λήψη αρχείων που λείπουν: {0} από {1}
+Scaricamento dell'aggiornamento...	Λήψη της ενημέρωσης...
+Scaricamento dell'aggiornamento: {0} %	Λήψη της ενημέρωσης: {0} %
+Scaricati {0} file mancanti.	Λήφθηκαν {0} αρχεία που έλειπαν.
+Scaricati {0} file su {1}.	Λήφθηκαν {0} αρχεία από {1}.
+YA-MS {0} è installato. Il programma ora si riavvia.	Το YA-MS {0} εγκαταστάθηκε. Το πρόγραμμα επανεκκινείται τώρα.
+YA-MS è aggiornato (versione {0}).	Το YA-MS είναι ενημερωμένο (έκδοση {0}).
+YA-MS.app non trovato nel pacchetto	Το YA-MS.app δεν βρέθηκε στο πακέτο
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	Αντικαταστάθηκαν {0} αρχεία στον φάκελο data: τα προηγούμενα αντίγραφα βρίσκονται στο data/backup/v{1}.
+{0} non trovato nel pacchetto	Το {0} δεν βρέθηκε στο πακέτο
+È disponibile YA-MS {0} (questa è la {1}).	Είναι διαθέσιμο το YA-MS {0} (αυτή είναι η {1}).
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Ακόμη και με τον λοβό στις 0° δεν αρκεί: χρειάζονται ίχνη σε ύψος τουλάχιστον {0:F0} km.
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Ο δείκτης της διαδρομής την τρέχουσα ώρα, η επικρατούσα πλευρά και το προτεινόμενο Hot spot. Εμφανίζεται μόνο αν η επιλεγμένη ημέρα είναι σήμερα.
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Η ώρα της επιλεγμένης ημέρας με τον υψηλότερο δείκτη διαδρομής (άθροισμα ZHR × απόδοση όλων των ενεργών βροχών) και η πλευρά της διαδρομής από την οποία φτάνουν οι περισσότερες ανακλάσεις.
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	Ο τύπος του DH9GCD (μπλε γραμμές) δεν λαμβάνει υπόψη ούτε τον ορίζοντα ούτε τον λοβό, γι' αυτό δίνει τιμές και εδώ.
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Η βροχή με τη μεγαλύτερη συνεισφορά (ZHR × απόδοση) την επιλεγμένη ημέρα, με την ώρα, την πλευρά και τις δύο καλύτερες κατευθύνσεις κεραίας.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	ΚΑΜΙΑ ΚΟΙΝΗ ΖΩΝΗ: με ίχνη στα {0:F1} km και τον λοβό της κεραίας στις {1:F1}° κάθε σταθμός βλέπει το στρώμα έως {2:F0} km, αλλά το μέσο της διαδρομής ({3:F0} km) απέχει {4:F0} km. Ο υπολογισμός κρατά μόνο τα σημεία που βλέπουν και οι δύο σταθμοί τουλάχιστον σε αυτή την ανύψωση: εδώ δεν υπάρχει κανένα, άρα όλες οι αποδόσεις είναι 0.
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Κανένα προτεινόμενο Hot spot: οι δύο σταθμοί δεν βλέπουν κοινή ζώνη του στρώματος (δείτε την προειδοποίηση)
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Για να υπάρξει υπολογισμός: ανύψωση λοβού {0:F1}° ή λιγότερο, ή ίχνη σε ύψος τουλάχιστον {1:F0} km.
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Για να υπάρξει υπολογισμός: ανύψωση λοβού {0:F1}° ή λιγότερο.
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Αναμενόμενες ανακλάσεις ανά ώρα στη ζώνη που επιλέξατε, από τη μετατροπή των μετρήσεων του ραντάρ Collm με τους κανόνες του SM6FHZ. Χρειάζονται τα δεδομένα του ραντάρ (Ζωντανά δεδομένα και πραγματικού χρόνου › Ροή ραντάρ). Δεν εξαρτάται από τη γεωμετρία της διαδρομής.
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	καμία τιμή: όλη την ημέρα οι {0} ενεργές βροχές έχουν τον ακτινοβόλο κάτω από τον ορίζοντα ή σε δυσμενή θέση για αυτή τη διαδρομή (απόδοση κάτω από 1 %)
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	καμία τιμή: αυτή την ημέρα δεν υπάρχει καμία ενεργή βροχή με ZHR τουλάχιστον 1 (κατάλογος IMO)
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	καμία τιμή: οι δύο σταθμοί δεν βλέπουν κοινή ζώνη του στρώματος E (δείτε την προειδοποίηση παρακάτω)
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Πώς μετράει η ανύψωση του λοβού.\nΕνεργό (προεπιλογή): τα σημεία ανάκλασης σταθμίζονται με το κατακόρυφο διάγραμμα της κεραίας κάθε σταθμού. Ο λοβός έχει το μέγιστο στην ανύψωση που γράφεται δίπλα και κατακόρυφο εύρος που υπολογίζεται από το μήκος του boom (καμπύλη VE7BQH, Kraus)· κάτω από το μέγιστο το έδαφος ρίχνει το κέρδος στο μηδέν στον ορίζοντα. Ένα χαμηλό σημείο μετράει λιγότερο, αλλά μετράει: σε μεγάλη διαδρομή η απόδοση δεν εξαφανίζεται.\nΑνενεργό: η ανύψωση του λοβού είναι αυστηρό όριο (όπως μέχρι την έκδοση 1.8.0). Τα σημεία που βλέπει κάτω από αυτή την ανύψωση οποιοσδήποτε σταθμός δεν μετρούν· σε μεγάλη διαδρομή με τον λοβό λίγες μοίρες ψηλά όλες οι αποδόσεις μπορεί να είναι 0.
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Ανύψωση του μεγίστου του κατακόρυφου λοβού της κεραίας. Μια κατευθυντική σταθεροποιημένη στις 0° έχει ούτως ή άλλως τον κύριο λοβό λίγες μοίρες πάνω από τον ορίζοντα, λόγω της ανάκλασης στο έδαφος (συνήθως 3-8°, ανάλογα με το ύψος της κεραίας σε μήκη κύματος).\nΜε το «διάγραμμα κεραίας» ενεργό, η τιμή αυτή είναι το μέγιστο του λοβού: τα σημεία από κάτω μετρούν όλο και λιγότερο μέχρι μηδέν στον ορίζοντα, όσα είναι από πάνω ακολουθούν τον κατακόρυφο λοβό που υπολογίζεται από το boom. Με το πλαίσιο ανενεργό είναι αυστηρό όριο: τα σημεία από κάτω δεν μετρούν.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	ΚΑΜΙΑ ΚΟΙΝΗ ΖΩΝΗ: με ίχνη στα {0:F1} km κάθε σταθμός βλέπει το στρώμα μόνο μέχρι τον ορίζοντα, στα {1:F0} km, αλλά το μέσο της διαδρομής ({2:F0} km) απέχει {3:F0} km. Κανένα σημείο ανάκλασης δεν είναι ορατό και από τους δύο σταθμούς, άρα όλες οι αποδόσεις είναι 0.
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Εμβέλεια στο ύψος των ιχνών μέχρι τον ορίζοντα: {0:F0} km. Λοβός κεραίας με μέγιστο στις {1:F1}° και κατακόρυφο εύρος {2:F0}° στα -3 dB: τα σημεία έξω από τον λοβό μετρούν λιγότερο, όσα είναι κάτω από το μέγιστο πέφτουν στο μηδέν στον ορίζοντα
+Servono scie ad almeno {0:F0} km.	Χρειάζονται ίχνη σε ύψος τουλάχιστον {0:F0} km.
+Spiegazione del calcolo dell'efficienza	Εξήγηση του υπολογισμού της απόδοσης
+diagramma d'antenna	διάγραμμα κεραίας
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Δύο απόψεις για τη γεωμετρία, με διαφορετικές πηγές.\nΕνεργή (συντηρητική, προεπιλογή): πλήρης τύπος του McKinley (1961) και της ITU-R P.843, 1 / (1 − cos²β sin²φ), όπου β η γωνία μεταξύ ίχνους και επιπέδου της διαδρομής. Τα ίχνη που διασχίζουν το επίπεδο αξίζουν 10-15 dB λιγότερο από όσα βρίσκονται σε αυτό και κανένα ίχνος δεν υπερεκτιμάται: επικρατούν τα ακτινοβόλα ευθυγραμμισμένα με τη διαδρομή. Με αυτή την επιλογή το YA-MS ακολουθεί καλύτερα τη μορφή των ωριαίων καμπυλών του DJ5HG (2004). Σε μεγάλες διαδρομές μειώνει πολύ τις τιμές: JN70CN – JO76QP (1791 km), Διδυμίδες της 14/12/2026, 98 % με το πλαίσιο ανενεργό και 13 % ενεργό.\nΑνενεργή: κάθε ίχνος μετρά σαν να βρισκόταν στο επίπεδο της διαδρομής (β = 0), όπως ως την έκδοση 1.6. Ισχύει ο κλασικός κανόνας των ραδιοερασιτεχνών: το καλύτερο ακτινοβόλο είναι σε ύψος 15-70° και εγκάρσιο στη διαδρομή, ένα ευθυγραμμισμένο είναι οριακό (SM6FHZ, DH9GCD, meteor-mcp του qso-graph).\nΜια πρώτη σύγκριση με τις καταμετρήσεις BRAMS στο Sonneberg (Περσείδες 2026, 471 km) δεν τις ξεχωρίζει: το πλαίσιο «Κλασική κρίση» δείχνει ώρα προς ώρα την κρίση του κλασικού κανόνα κάτω από την απόδοση.
+Manuale d'uso	Εγχειρίδιο χρήσης
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Κεφάλαια: εγκατάσταση, παράθυρο, σταθμός και διαδρομή, υπολογισμός πρόβλεψης, γεωμετρία, απόδοση, προβλέψεις, ζωντανά δεδομένα, βροχές, χάρτης τετραγώνων, έγγραφα, φάκελος data, διαδικασίες, προβλήματα
+PROCEDURA	ΔΙΑΔΙΚΑΣΙΑ
+NOTA	ΣΗΜΕΙΩΣΗ
+ATTENZIONE	ΠΡΟΣΟΧΗ
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Πώς μετράει η ανύψωση του λοβού.\nΕνεργό (προεπιλογή): τα σημεία ανάκλασης σταθμίζονται με το κατακόρυφο διάγραμμα της κεραίας κάθε σταθμού. Ο λοβός έχει το μέγιστο στην ανύψωση που γράφεται δίπλα και κατακόρυφο εύρος που υπολογίζεται από το μήκος του boom (καμπύλη VE7BQH, Kraus)· κάτω από το μέγιστο το έδαφος ρίχνει το κέρδος στο μηδέν στον ορίζοντα. Ένα χαμηλό σημείο μετράει λιγότερο, αλλά μετράει: σε μεγάλη διαδρομή η απόδοση δεν εξαφανίζεται. Είναι ενεργό από προεπιλογή επειδή περιγράφει την πραγματική κεραία: JN70CN – JO76QP (1791 km), λοβός στις 3°, ίχνη στα 88,5 km, Διδυμίδες της 14/12/2026: 7 % με το πλαίσιο ενεργό, καμία τιμή με το πλαίσιο ανενεργό.\nΑνενεργό: η ανύψωση του λοβού είναι αυστηρό όριο (όπως μέχρι την έκδοση 1.8.0). Τα σημεία που βλέπει κάτω από αυτή την ανύψωση οποιοσδήποτε σταθμός δεν μετρούν· σε μεγάλη διαδρομή με τον λοβό λίγες μοίρες ψηλά όλες οι αποδόσεις μπορεί να είναι 0.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	Δύο απόψεις για τη γεωμετρία, με διαφορετικές πηγές.\nΕνεργή (συντηρητική, προεπιλογή): πλήρης τύπος του McKinley (1961) και της ITU-R P.843, 1 / (1 − cos²β sin²φ), όπου β η γωνία μεταξύ ίχνους και επιπέδου της διαδρομής. Τα ίχνη που διασχίζουν το επίπεδο αξίζουν 10-15 dB λιγότερο από όσα βρίσκονται σε αυτό και κανένα ίχνος δεν υπερεκτιμάται: επικρατούν τα ακτινοβόλα ευθυγραμμισμένα με τη διαδρομή. Με αυτή την επιλογή το YA-MS ακολουθεί καλύτερα τη μορφή των ωριαίων καμπυλών του DJ5HG (2004).\nΑνενεργή: κάθε ίχνος μετρά σαν να βρισκόταν στο επίπεδο της διαδρομής (β = 0), όπως ως την έκδοση 1.6. Ισχύει ο κλασικός κανόνας των ραδιοερασιτεχνών: το καλύτερο ακτινοβόλο είναι σε ύψος 15-70° και εγκάρσιο στη διαδρομή, ένα ευθυγραμμισμένο είναι οριακό (SM6FHZ, DH9GCD, meteor-mcp του qso-graph).\nΜια πρώτη σύγκριση με τις καταμετρήσεις BRAMS στο Sonneberg (Περσείδες 2026, 471 km) δεν τις ξεχωρίζει: το πλαίσιο «Κλασική κρίση» δείχνει ώρα προς ώρα την κρίση του κλασικού κανόνα κάτω από την απόδοση.\nΠόσο βαραίνει: είναι η επιλογή που αλλάζει περισσότερο τα αποτελέσματα. Στη JN70CN – JO76QP (1791 km), Διδυμίδες της 14/12/2026, η μέγιστη απόδοση πέφτει από 98 % (ανενεργό) σε 13 % (ενεργό), συντελεστής 7. Οι άλλες βελτιώσεις είναι πολύ μικρότερες: η αρχική ακτίνα και η διάρκεια των ping μετράνε λίγα dB και μόνο πάνω από 144 MHz, το διάγραμμα κεραίας μετράει σε διαδρομές κοντά στο όριο του ορίζοντα, το ύψος των ιχνών αλλάζει ±7 km από ώρα σε ώρα. Οι καλύτερες ώρες και η πλευρά μένουν αντίθετα σχεδόν ίδιες και με τις δύο επιλογές.
+la scelta che pesa di più	η επιλογή που βαραίνει περισσότερο
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	Απόρριψη αμέσως των spots CW (CW ή WPM στο σχόλιο, ή 28000-28070 kHz): δεν εμφανίζονται στην κονσόλα και δεν αποθηκεύονται. Τα spots με <MS> διατηρούνται.
+spot CW scartati: {0}	spots CW που απορρίφθηκαν: {0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	Εμφάνιση ποιος ακούει σε MSK144, FSK441, PSK2K και JTMS (PSKReporter MQTT, τρίγωνα)
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} ακούει στα {2} MHz ({3})
+ultimo spot ricevuto {0} UTC · {1} spot	τελευταίο spot που λήφθηκε {0} UTC · {1} spots
+{0:F0} km · azimut {1:F0}°	{0:F0} km · αζιμούθιο {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	{0} σταθμοί σε ακρόαση (PSKReporter MQTT)
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	Το MQTT δεν είναι συνδεδεμένο: συνδεθείτε από την καρτέλα "Συλλογή δεδομένων"
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	Άμεση απόρριψη των spot μεταξύ σταθμών πλησιέστερων από (km), επειδή σε αυτή την απόσταση η ζεύξη είναι απευθείας ή τροποσφαιρική: δεν εμφανίζονται στην κονσόλα και δεν αποθηκεύονται. Αν λείπει ένας locator, το spot διατηρείται.
+spot entro {0} km scartati: {1}	spot εντός {0} km που απορρίφθηκαν: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	Εμφανίζονται τα spot όλων των ζωνών, και αυτών που δεν έχουν επιλεγεί στη Συλλογή δεδομένων (αυτά δεν αποθηκεύονται). Τα spot CW και όσα είναι μεταξύ πολύ κοντινών σταθμών δεν εμφανίζονται, αν απορρίπτονται στη Συλλογή δεδομένων.
+Aggiorna da solo ogni 12 ore	Αυτόματη ενημέρωση κάθε 12 ώρες
+Aggiornamento di CALL3 già in corso.	Η ενημέρωση του CALL3 βρίσκεται ήδη σε εξέλιξη.
+Aggiornamento di CALL3 non riuscito: {0}	Η ενημέρωση του CALL3 απέτυχε: {0}
+Aggiungi un file...	Προσθήκη αρχείου...
+Annulla	Άκυρο
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	Το CALL3.TXT ενημερώθηκε από το MMMonVHF ({0:dd/MM/yyyy HH:mm}). Το προηγούμενο είναι στο data/call3.bak.
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Μη έγκυρο αρχείο ({0} χρήσιμες γραμμές): το CALL3 δεν άλλαξε.
+Mercatore	Mercator
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Διακριτικά και locator γραμμένα με το χέρι (data/CALL3-MANUALE.TXT): υπερισχύουν όλων, ακόμη και του locator που στέλνει ο ίδιος ο σταθμός.
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Νέφος: μερίδιο των χρήσιμων ανακλάσεων αυτής της διαδρομής, εκείνη την ώρα, που πέφτει στο πιθανότερο νέφος του χάρτη (κατοπτρική ανάκλαση στα ίχνη, άθροισμα των ενεργών βροχών). Όσο μεγαλύτερο, τόσο περισσότερο τα καλά ίχνη συγκεντρώνονται σε μία περιοχή προς την οποία στρέφεται η κεραία. «σποραδικά» = καμία ενεργή βροχή δεν δίνει χρήσιμες ανακλάσεις: μένουν μόνο οι σποραδικοί μετεωρίτες, σκορπισμένοι και στις δύο πλευρές της διαδρομής (διακεκομμένα νέφη).
+Proiezione della mappa	Προβολή χάρτη
+Salva	Αποθήκευση
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Κατεβάζει το νεότερο CALL3.TXT από το MMMonVHF (www.mmmonvhf.de), το ελέγχει (τουλάχιστον 100.000 έγκυρες γραμμές, αλλιώς τίποτα δεν αλλάζει), αποθηκεύει το προηγούμενο στο data/call3.bak και το αντικαθιστά. Οι χειροκίνητες καταχωρίσεις, τα πρόσθετα αρχεία, οι διορθώσεις από το cluster και οι locator που μάθαμε μένουν από πάνω και δεν αλλάζουν.
+Scarico CALL3.TXT da mmmonvhf.de...	Λήψη CALL3.TXT από το mmmonvhf.de...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	Γράψε το διακριτικό του ανταποκριτή και πάτησε Enter: ο locator λαμβάνεται από τη βάση CALL3 (με τις χειροκίνητες καταχωρίσεις, τα πρόσθετα αρχεία και τις διορθώσεις). Το διακριτικό μπορεί να γραφτεί και στο πλαίσιο του locator.
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	Ένα αρχείο σε μορφή CALL3.TXT (διακριτικό,locator· δεκτά και ερωτηματικό, στηλοθέτης και κενό) αντιγράφεται στο data/CALL3-AGGIUNTE και υπερισχύει του CALL3.TXT· με πολλά αρχεία κερδίζει το τελευταίο αλφαβητικά.
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Μία καταχώριση ανά γραμμή: ΔΙΑΚΡΙΤΙΚΟ,LOCATOR. Υπερισχύουν όλων, ακόμη και του locator που στέλνει ο ίδιος ο σταθμός.
+Voci a mano	Χειροκίνητες καταχωρίσεις
+Voci a mano...	Χειροκίνητες καταχωρίσεις...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	με το χέρι {0} · πρόσθετα αρχεία {1} · από cluster {2} · μαθημένα {3}
+azimutale (centrata sulla mia stazione)	αζιμουθιακή (κέντρο ο σταθμός μου)
+locator	locator
+{0} nel CALL3: {1}	{0} στο CALL3: {1}
+{0} non è nel CALL3: scrivi il locator a mano	{0} δεν είναι στο CALL3: γράψε τον locator με το χέρι
+Cerca su G7VRD i locator mancanti	Αναζήτηση locator που λείπουν στο G7VRD
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	Τελευταία πηγή, όπως στο LIVETROPOVHF: για διακριτικά χωρίς 6ψήφιο locator σε καμία άλλη πηγή, το πρόγραμμα ρωτά αυτόματα κάθε 30 λεπτά το δημόσιο API του G7VRD (api.g7vrd.co.uk), σε ομάδες των 40 διακριτικών· κάθε διακριτικό το πολύ μία φορά την ημέρα. Γίνεται δεκτός μόνο 6ψήφιος locator, όχι το κέντρο του τετραγώνου (LL ή MM), στο ίδιο τετράγωνο με τον ληφθέντα. Τα αποτελέσματα βρίσκονται στο data/CALL3-G7VRD.TXT και, όπως όλες οι διορθώσεις, γράφονται και μέσα στο data/call3.txt.
+Ascolta	Ακρόαση
+Avvia	Έναρξη
+Avvia all'apertura	Έναρξη στο άνοιγμα
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	Όπως στο LIVETROPOVHF: το πρόγραμμα ακούει τα μηνύματα UDP του ψηφιακού προγράμματος (στο WSJT-X: Ρυθμίσεις, Reporting, UDP Server 127.0.0.1 θύρα 2237) και τα επαναλαμβάνει αυτούσια στη θύρα προώθησης για τα άλλα προγράμματα (GridTracker, JTAlert, ημερολόγιο). Κάθε σταθμός που αποκωδικοποιείται γίνεται spot που άκουσε ο σταθμός σου· τα μηνύματα κλεισίματος (RR73, 73, RRR) μεταξύ δύο άλλων σταθμών γίνονται η διαδρομή του QSO τους. Τα spot περνούν από τα ίδια φίλτρα με τα άλλα.
+Ferma	Διακοπή
+Inoltra i pacchetti a	Προώθηση πακέτων σε
+WSJT-X / JTDX / MSHV via UDP	WSJT-X / JTDX / MSHV μέσω UDP
+fermo	σταματημένο
+in ascolto su {0}:{1}	ακούει στο {0}:{1}
+non in ascolto: {0}	δεν ακούει: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	πακέτα {0}, αποκωδικοποιήσεις {1}, QSO {2}, MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Αυτά τα φίλτρα από το YA-MS (CW, ελάχιστη απόσταση, παράθυρα συχνοτήτων, τρόποι MS, ζώνες) ισχύουν μόνο για την καρτέλα METEOR SCATTER: αποφασίζουν ποια spot μπαίνουν στη συλλογή της. Οι άλλες καρτέλες λαμβάνουν όλα τα spot και χρησιμοποιούν τα δικά τους φίλτρα.
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Και οι ενεργοί σταθμοί παρακολούθησης του χάρτη PSKReporter, ακόμη και χωρίς ληφθέντα spot (κενά τρίγωνα, ανανέωση κάθε 5 λεπτά)
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	ενεργός σταθμός παρακολούθησης στον χάρτη PSKReporter στις {0} UTC, κανένα spot
+{0} solo monitor attivi	{0} μόνο ενεργοί σταθμοί παρακολούθησης
+mappa di PSKReporter non raggiungibile: {0}	ο χάρτης PSKReporter δεν είναι προσβάσιμος: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	FT8 πάνω από 1100 km χωρίς παράλληλες διαδρομές μέσα σε 3 λεπτά (ανοιχτό πράσινο)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	FT8 πάνω από 1100 km χωρίς παράλληλες διαδρομές μέσα σε 3 λεπτά: δεν μοιάζει με σποραδικό E ή τροπο, μπορεί να είναι meteor scatter
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: ένας ανταποκριτής μού απαντά (μήνυμα προς τον σταθμό μου)
+Impostazioni	Ρυθμίσεις
+Aspetto	Εμφάνιση
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	Το θέμα και η γλώσσα υπάρχουν και πάνω δεξιά, δίπλα στις καρτέλες.
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Έλεγχος στο GitHub για νέα έκδοση (κατά την εκκίνηση και κάθε 30 λεπτά)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Αυτόματες σιωπηλές ενημερώσεις: λήψη, εγκατάσταση και επανεκκίνηση χωρίς ερώτηση
+Controlla adesso	Έλεγχος τώρα
+Aggiornamenti del programma	Ενημερώσεις του προγράμματος
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	Χωρίς αυτόματες ενημερώσεις, όταν βγει νέα έκδοση εμφανίζεται παράθυρο με «Ενημέρωση τώρα», «Αργότερα» και «Παράλειψη αυτής της έκδοσης».
+Fonti in diretta	Ζωντανές πηγές
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	Ραντάρ Collm και Sodankylä, Global Meteor Network, CMOR και, αν επιλεγεί, RMOB.
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	Εμφάνιση των γραμμών εντολών πάνω από τις καρτέλες (όπως το κουμπί «Χειριστήρια»)
+Programma	Πρόγραμμα
+Cartella dei dati	Φάκελος δεδομένων
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	Ακούστηκε από {0} (YA-MS): το μήνυμα απευθύνεται στον σταθμό μου
+% sciame	% σμήνους
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	ζώνη σμήνους {0}: {1:F0} % των ανακλάσεων, {2:F0} × {3:F0} km, άξονας στις {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	η ζώνη σμήνους δεν υπολογίζεται για αυτή τη διαδρομή (πολύ μικρή ή πολύ μεγάλη)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	Κάντε κλικ σε μια διαδρομή του χάρτη ή σε μια γραμμή του πίνακα για τις λεπτομέρειες της επαφής και της ζώνης σμήνους της.
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	Spot από την καρτέλα "Συλλογή δεδομένων". Για κάθε επαφή η ζώνη σμήνους δείχνει πού συγκεντρώνονται τα πιθανότερα ίχνη για εκείνη τη διαδρομή και ώρα (κατοπτρική ανάκλαση, άθροισμα ενεργών σμηνών)· διακεκομμένες ζώνες = μόνο σποραδικοί μετεωρίτες. Τα spot με σταθμό εκτός χάρτη δεν σχεδιάζονται. Αναβοσβήνουν μόνο οι αποκωδικοποιήσεις του WSJT-X μου (UDP) στις οποίες μου απαντά ένας ανταποκριτής.
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% σμήνους: μερίδιο των χρήσιμων ανακλάσεων της διαδρομής, εκείνη την ώρα, που πέφτει στη ζώνη σμήνους του χάρτη (κατοπτρική ανάκλαση, άθροισμα ενεργών σμηνών). Όσο υψηλότερο, τόσο περισσότερο τα καλά ίχνη συγκεντρώνονται σε μία περιοχή προς την οποία στρέφεται η κεραία. "σποραδικοί" = κανένα ενεργό σμήνος δεν δίνει χρήσιμες ανακλάσεις: μένουν μόνο σποραδικοί μετεωρίτες και στις δύο πλευρές (διακεκομμένες ζώνες).
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	Ο χάρτης Mercator μετακινείται σύροντάς τον με το ποντίκι· διπλό κλικ: ξανά κεντραρισμένος στον σταθμό μου. Ο αζιμουθιακός μένει κεντραρισμένος στον σταθμό μου.
+Memorizza	Αποθήκευση
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	Ο locator που γράψατε διαφέρει από αυτόν του αρχείου CALL3: πατήστε για να τον ενημερώσετε και να τον αποθηκεύσετε (χειροκίνητη καταχώριση, γράφεται αμέσως και στο call3.txt).
+{0} memorizzato nel CALL3: {1}	{0} αποθηκεύτηκε στο CALL3: {1}
+TRA 1 ORA	ΣΕ 1 ΩΡΑ
+TRA {0} ORE	ΣΕ {0} ΩΡΕΣ
+lato {0} · {1}	πλευρά {0} · {1}
+nessuno sciame utile	κανένα χρήσιμο σμήνος
+{0:F0} rifl./ora previste	{0:F0} ανακλ./ώρα αναμένονται
+indice {0:F1}	δείκτης {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	Πρόγνωση για τη διαδρομή που επιλέχθηκε: μέσος όρος της ώρας που ξεκινά σε εκείνον τον ορίζοντα (τέσσερα δείγματα στην ώρα). Δείκτης διαδρομής = άθροισμα ZHR × απόδοση των ενεργών σμηνών· έπειτα η επικρατούσα πλευρά της διαδρομής και το σμήνος με τη μεγαλύτερη συμβολή. Οι ανακλάσεις ανά ώρα προέρχονται από την πειραματική πρόγνωση (ραντάρ Collm, κανόνες SM6FHZ), όταν υπάρχουν δεδομένα ραντάρ.
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	Η κύρια πηγή: γεωμετρία του meteor scatter, Hot A και Hot B, ανύψωση κεραίας και εξασθένηση διαδρομής.
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	Η έννοια της απόδοσης του σμήνους, από την οποία γεννήθηκε ο υπολογισμός του YA-MS.
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	Ο αρχικός υπολογιστής απόδοσης ανά κατεύθυνση και οι τιμές δοκιμής του.
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	Οι κανόνες λ³ και λ² της πειραματικής πρόγνωσης, το μέσο της διαδρομής και η καλύτερη κατεύθυνση.
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	Η κωνική σκέδαση, η επιλογή μεταξύ Hot A και Hot B και η περίπτωση δοκιμής Αμβούργο - Βαρκελώνη για τον έλεγχο του μοντέλου.
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	Ο τύπος της καλύτερης κατεύθυνσης στη γραμμή σύγκρισης του Υπολογισμού απόδοσης.
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	Το κέρδος σε σχέση με το μήκος του boom και το εύρος του λοβού της κεραίας.
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	Η απώλεια των υποπυκνών ιχνών, η γωνία βήτα μεταξύ ίχνους και διαδρομής και η αρχική ακτίνα του ίχνους.
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	Το ημερολόγιο των σμηνών: περίοδοι, μέγιστα, ακτινοβολούντα σημεία, ταχύτητες και ZHR.
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	Ο κατάλογος των καθιερωμένων σμηνών, για τη σύγκριση των ακτινοβολούντων στην καρτέλα Σμήνη.
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	Μετρημένη ροή και ZHR των σμηνών και οι τροχιές της ημέρας.
+Il flusso orario delle meteore, base della previsione sperimentale.	Η ωριαία ροή μετεώρων, βάση της πειραματικής πρόγνωσης.
+Il conteggio delle meteore in diretta.	Η μέτρηση μετεώρων σε πραγματικό χρόνο.
+Le mappe dei radianti misurate dal radar canadese.	Οι χάρτες ακτινοβολούντων που μέτρησε το καναδικό ραντάρ.
+I conteggi radio orari degli osservatori amatoriali.	Οι ωριαίες ραδιομετρήσεις των ερασιτεχνών παρατηρητών.
+Posizione del trasmettitore, settori e tempi del fascio.	Θέση του πομπού, τομείς και χρόνοι της δέσμης.
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Τα spots και οι σταθμοί ακρόασης της Ζωντανής κίνησης, και η προώθηση των αναφορών.
+Gli spot della Raccolta dati.	Τα spots της Συλλογής δεδομένων.
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Η βάση διακριτικών και locators, ενημερωμένη κάθε 12 ώρες.
+Il locator dei nominativi che mancano nel CALL3.	Ο locator των διακριτικών που λείπουν από το CALL3.
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Το αρχείο locators grid_data.bin, ως τελευταίο επίπεδο για τους locators που λείπουν.
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Το πρωτόκολλο UDP μέσω του οποίου το YA-MS λαμβάνει τις αποκωδικοποιήσεις, και από JTDX και MSHV.
+Il riferimento per la posizione degli hot spot ai lati della tratta.	Η αναφορά για τη θέση των hot spots εκατέρωθεν της διαδρομής.
+Un confronto per la previsione degli sciami.	Μια σύγκριση για την πρόγνωση των σμηνών.
+Il riferimento per la grafica della volta celeste.	Η αναφορά για τα γραφικά του ουράνιου θόλου.
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	Η κρυπτογραφημένη ανταλλαγή μηνυμάτων μεταξύ χρηστών του YA-MS.
+Le coste e i confini delle mappe.	Ακτογραμμές και σύνορα των χαρτών.
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	Η διεπαφή πολλαπλών πλατφορμών (Windows, Linux, Mac) και το περιβάλλον εκτέλεσης.
+Il carattere dell'interfaccia.	Η γραμματοσειρά της διεπαφής.
+fonte citata	παρατιθέμενη πηγή
+solo idee e formule, nessun codice	μόνο ιδέες και τύποι, χωρίς κώδικα
+dati dell'ente, citati	δεδομένα του φορέα, με παραπομπή
+dati pubblici, citazione richiesta	δημόσια δεδομένα, απαιτείται παραπομπή
+servizio pubblico gratuito	δωρεάν δημόσια υπηρεσία
+dominio pubblico	κοινό κτήμα
+Crediti	Ευχαριστίες
+Crediti e ringraziamenti	Ευχαριστίες και αναγνώριση
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	Το YA-MS υπάρχει χάρη στη δουλειά ραδιοερασιτεχνών, ερευνητών και φορέων που δημοσιοποιούν τα δεδομένα και τον κώδικά τους. Θερμές ευχαριστίες σε καθέναν από αυτούς.
+Autore	Συγγραφέας
+Licenza	Άδεια
+licenza	άδεια
+Contatti	Επικοινωνία
+Codice sorgente	Πηγαίος κώδικας
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	Το YA-MS διατίθεται δωρεάν για κάθε μη εμπορική χρήση (προσωπική, ραδιοερασιτεχνική, μελέτη και έρευνα, και από σχολεία, συλλόγους και δημόσιους φορείς) σύμφωνα με την PolyForm Noncommercial License 1.0.0 (αρχείο LICENSE.md· υπερισχύει το αγγλικό κείμενο). Η εμπορική χρήση δεν επιτρέπεται χωρίς την άδεια του συγγραφέα. Διανέμεται χωρίς καμία εγγύηση. Οι εκδόσεις έως και την 1.8.27 παραμένουν υπό την GNU GPL-3.0.
+Modalità compatta	Συμπαγής λειτουργία
+automatica (finestra alta meno di 850 pixel)	αυτόματη (παράθυρο χαμηλότερο από 850 εικονοστοιχεία)
+sempre	πάντα
+mai	ποτέ
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	Η συμπαγής λειτουργία διπλώνει στην εκκίνηση τις γραμμές εντολών, συντομεύει τη λωρίδα των οριζόντων και κρύβει τις μεγάλες περιγραφές (μένουν στις συμβουλές): χρήσιμη σε φορητούς 13-15 ιντσών.
+un'altra copia di YA-MS sta già interrogando PSKReporter	άλλο αντίγραφο του YA-MS ήδη ρωτά το PSKReporter
+troppe richieste (429): nuova prova alle {0} UTC	πάρα πολλά αιτήματα (429): νέα προσπάθεια στις {0} UTC
+La lingua è anche in alto a destra, accanto alle linguette.	Η γλώσσα βρίσκεται και πάνω δεξιά, δίπλα στις καρτέλες.
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  σύγκριση: καμπύλη DL6WU (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - πίνακες κέρδους κεραιών Yagi για 50, 144 και 432 MHz (dxmaps.com): μέση ευθεία ανά μπάντα,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67· 144 MHz 8,27 log + 11,31· 432 MHz 8,68 log + 11,03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, σ. 130-138: καμπύλη κέρδους ως προς το μήκος του boom,\n    2,35 dB ανά οκτάβα, G(dBi) = 7,81 log(L/lambda) + 11,35 (ο W8IO, w8io.com, τη δίνει ως 7,773 log + 11,43)· για σύγκριση
+(stima poco precisa: boom fuori dal campione VE7BQH)	(πρόχειρη εκτίμηση: boom εκτός του δείγματος VE7BQH)
+Aggiorna da IPRMO	Ενημέρωση από το IPRMO
+Collm, Germania (radar 36,2 MHz)	Collm, Γερμανία (ραντάρ 36,2 MHz)
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	Χειροκίνητες μετρήσεις Ιαπώνων παρατηρητών (HROFFT) των ηχών από τους ραδιοερασιτεχνικούς φάρους για την παρατήρηση μετεώρων, που δημοσιεύει μηνιαία το IPRMO με καθυστέρηση λίγων εβδομάδων: χρησιμεύουν για βαθμονόμηση και ιστορικό, όχι για την πρόβλεψη σε πραγματικό χρόνο. Κάθε παρατηρητής έχει διαφορετική κεραία και δέκτη: συγκρίνετε μήνες του ίδιου παρατηρητή, όχι διαφορετικούς παρατηρητές. Μετατροπή με τους κανόνες του SM6FHZ (λ^k, συντελεστής K) που ορίζονται σε αυτή την καρτέλα.
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	Αρχικές μετρήσεις της πρόβλεψης. Οι επιλογές της Ιαπωνίας (αυτόματη μέτρηση HROFFT στο Ogaki στους φάρους HAM των 53 MHz, κάθε 10 λεπτά) εμφανίζονται μόνο αν το QTH απέχει έως 3500 km από την Ιαπωνία.
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	Ωριαίες μετρήσεις Ιαπώνων παρατηρητών στους φάρους HAM των 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), από τα μηνιαία αρχεία του IPRMO: μέσος όρος ανά ώρα UTC μετατραπείς στη συχνότητα άφιξης και ημερήσια σύνολα.
+Fonte dei conteggi	Πηγή των μετρήσεων
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	Πηγή: {0}. Αυτόματη μέτρηση HROFFT κάθε 10 λεπτά, λίγο υψηλότερη από τη χειροκίνητη: σχετική τιμή, προς βαθμονόμηση με τα μηνιαία αρχεία RMOJ (κουμπί Ιαπωνία).
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	Το GFS δεν είναι διαθέσιμο ({0}): χρησιμοποιώ την ατμόσφαιρα αναφοράς ITU-R P.453
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	Ιαπωνία σε πραγματικό χρόνο: {0} {1} {2:F3} MHz (Ogaki)
+Giappone: conteggi HRO mensili (IPRMO)	Ιαπωνία: μηνιαίες μετρήσεις HRO (IPRMO)
+Giappone: conteggi HRO mensili (IPRMO)...	Ιαπωνία: μηνιαίες μετρήσεις HRO (IPRMO)...
+Media del mese per ora UTC - {0}	Μηνιαίος μέσος όρος ανά ώρα UTC - {0}
+Mese	Μήνας
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	Κανένα δεδομένο από το Ogaki: περιμένω τις εικόνες HROFFT (μία κάθε 10 λεπτά).
+Nessun dato: premi Aggiorna da IPRMO.	Κανένα δεδομένο: πατήστε Ενημέρωση από το IPRMO.
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	Έγκυρες ώρες {0}, από τις οποίες εκτιμημένες (κάτω από 60 λεπτά) {1}· χαμένες ή διαταραγμένες ώρες {2}· ώρες με σποραδικό E αποκλείστηκαν {3}.
+Osservatore	Παρατηρητής
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	Παρατηρητής: {0} ({1}). Φάρος: {2} {3} ({4:F3} MHz). Πίνακας σε {5}, μετατραπείς σε UTC.
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	Διάθλαση        +{0:F2}° προς το μέσο σημείο, εμβέλεια στο ύψος των ιχνών +{1:F0} km ({2})
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	Διάθλαση        δεν εφαρμόζεται (πλαίσιο ανενεργό): γεωμετρία ευθειών ακτίνων
+Rifrazione troposferica (GFS)	Τροποσφαιρική διάθλαση (GFS)
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	Ανενεργό κατά την εκκίνηση (συντηρητική τιμή). Ενεργό: το πρόγραμμα κατεβάζει από το μοντέλο GFS το προφίλ θερμοκρασίας και υγρασίας πάνω από τους δύο σταθμούς και ακολουθεί την ακτίνα έως το ύψος των ιχνών. Τα χαμηλά σημεία φαίνονται λίγο ψηλότερα και η κοινή ζώνη διευρύνεται (περίπου 60-70 km στον ορίζοντα)· πάνω από 10° η επίδραση είναι αμελητέα. Δεν χρησιμοποιεί k = 4/3, που ισχύει για ακτίνες εξ ολοκλήρου μέσα στην τροπόσφαιρα.
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	Ημερήσιο σύνολο (ημέρες με τουλάχιστον 20 ώρες δεδομένων, αναγόμενο σε 24 ώρες)
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	Μετατροπή: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	Διαδρομή φάρος → παρατηρητής {0:F0} km, μέσο σημείο {1}.
+atmosfera di riferimento ITU-R P.453	ατμόσφαιρα αναφοράς ITU-R P.453
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	αυτόματη μέτρηση HROFFT στο Ogaki, φάρος {0} {1}
+dati GFS incompleti	ελλιπή δεδομένα GFS
+echi al giorno (UTC)	ηχώ ανά ημέρα (UTC)
+echi/giorno	ηχώ/ημέρα
+echi/ora	ηχώ/ώρα
+ora fuori dalla previsione GFS	ώρα εκτός πρόβλεψης GFS
+profili {0} su {1} e {2}	προφίλ {0} πάνω από {1} και {2}
+scarico...	λήψη...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	{0} εικόνες διαβάστηκαν τώρα, τελευταία στις {1} UTC
+{0} mesi disponibili, {1} scaricati ora	{0} μήνες διαθέσιμοι, {1} κατέβηκαν τώρα
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	Οι μηνιαίες μετρήσεις HRO από την Ιαπωνία (φάροι JA2SDA, JE3AKE, JJ1RLQ).
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	Η αυτόματη μέτρηση σε πραγματικό χρόνο των ιαπωνικών φάρων στα 53 MHz.
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	Τα προφίλ θερμοκρασίας και υγρασίας για την προαιρετική τροποσφαιρική διάθλαση.
+La formula della rifrattività e l'atmosfera di riferimento.	Ο τύπος της διαθλαστικότητας και η ατμόσφαιρα αναφοράς.
+L'ellissoide della Terra (semiasse e schiacciamento).	Το ελλειψοειδές της Γης (μεγάλος ημιάξονας και επιπλάτυνση).
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	Αποστάσεις, αζιμούθια και σημεία της διαδρομής πάνω στη γεωδαισιακή του ελλειψοειδούς WGS84.
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	Το MMMonVHF δίνει πλέον το CALL3.TXT μόνο σε όσους έχουν συνδεθεί στον ιστότοπο: το CALL3 δεν άλλαξε. Συνδέσου στο www.mmmonvhf.de με τον λογαριασμό σου, κατέβασε το CALL3.TXT από τη σελίδα λήψεων και φόρτωσέ το με «{0}».
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	Το MMMonVHF ζητά σύνδεση στον ιστότοπο: χρησιμοποιήθηκε το πιο πρόσφατο CALL3.TXT που βρέθηκε στον υπολογιστή ({0}).
+Il pacchetto scaricato non è completo: aggiornamento annullato	Το πακέτο που λήφθηκε δεν είναι πλήρες: η ενημέρωση ακυρώθηκε
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	Το αποτύπωμα του πακέτου που λήφθηκε δεν ταιριάζει με αυτό του GitHub: η ενημέρωση ακυρώθηκε
+chiave nuova di {0} accettata	το νέο κλειδί του {0} έγινε δεκτό
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	στον broker υπήρχε άλλο κλειδί με το διακριτικό σου: δημοσίευσα ξανά το δικό σου
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	το κλειδί του {0} άλλαξε: χρησιμοποιώ ακόμα το γνωστό μέχρι να αποδεχτείς το νέο
+Accetta le chiavi nuove ({0})	Αποδοχή των νέων κλειδιών ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	Ανταλλαγή μεταξύ χρηστών του YA-MS: αυτά τα διακριτικά έχουν κλειδί διαφορετικό από το γνωστό. Αποδέξου το μόνο αν ξέρεις ότι ο σταθμός επανεγκατέστησε το πρόγραμμα.
+Contatti dell'autore e ringraziamenti	Επικοινωνία με τον συγγραφέα και ευχαριστίες
+Profilo QRZ.com	Προφίλ QRZ.com
+Scheda del nominativo, QSL e recapiti aggiornati.	Σελίδα διακριτικού, QSL και ενημερωμένα στοιχεία επικοινωνίας.
+Apri nel browser	Άνοιγμα στο πρόγραμμα περιήγησης
+Posta elettronica	Ηλεκτρονικό ταχυδρομείο
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	Για αναφορές, διορθώσεις, μεταφράσεις και νέα δεδομένα.
+Scrivi una mail	Αποστολή email
+Copia indirizzo	Αντιγραφή διεύθυνσης
+Ringraziamenti	Ευχαριστίες
+per il confronto continuo sulla materia del meteor scatter	για τη συνεχή ανταλλαγή απόψεων σχετικά με το meteor scatter
+per l'idea del software previsionale e per le richieste in itinere	για την ιδέα του λογισμικού πρόγνωσης και για τα αιτήματα στην πορεία
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	Η έκδοση δεν περιέχει την υπογραφή των πακέτων: για λόγους ασφαλείας η αυτόματη ενημέρωση δεν γίνεται. Κατέβασε το πρόγραμμα από τη σελίδα της έκδοσης.
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Η υπογραφή των πακέτων δεν είναι έγκυρη: η ενημέρωση δεν γίνεται.
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Το πακέτο που κατέβηκε δεν αντιστοιχεί στην υπογραφή: η ενημέρωση δεν γίνεται.
+Aggressiva	Τολμηρή
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Στην εξασθένηση της διαδρομής (β = 90°, συντηρητικά): αρχική ακτίνα του ίχνους {0:F1} dB (r0 = {1:F2} m στο ύψος των ηχών {2:F1} km για {3:F0} MHz). Με το ίχνος στο επίπεδο της διαδρομής (β = 0°, καλύτερη περίπτωση) η εξασθένηση πέφτει στα {4:F1} dB ({5:F1} dB) και το περιθώριο ανεβαίνει στα {6:+0.0;-0.0} dB
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Επιλογές με το χέρι. Επιλέγεται μόνη της όταν αλλάζεις ένα από τα κουτάκια των δύο στυλ.
+Ping più lunghi nei punti radenti (sec²φ)	Μακρύτερα ping στα εφαπτόμενα σημεία (sec²φ)
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Τολμηρή πρόγνωση: κάθε επιλογή πάει προς την ευνοϊκή περίπτωση, πάντα με δημοσιευμένες πηγές.\nΎψος ιχνών από το ραντάρ του Collm, μακριά ίχνη με χαμηλό ακτινοβόλο σημείο (DJ5HG 2004), γωνία β ενεργή, διάθλαση από το μοντέλο GFS, ακτινοβόλο σημείο έως −20° κάτω από τον ορίζοντα του μέσου σημείου, παρατηρημένη διάρκεια (HamSCI MSQP) και μακρύτερα ping στα εφαπτόμενα σημεία (McKinley), εκθέτης k από τους δείκτες πληθυσμού των ενεργών βροχών, αρχική ακτίνα κατά ITU-R P.843.
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Συντηρητική πρόγνωση, προεπιλογή: κάθε επιλογή κρατά χαμηλά την προσδοκία.\nΎψος ιχνών από το ραντάρ του Collm, κανονικά ίχνη, γωνία β ενεργή, διάθλαση ανενεργή, ακτινοβόλο σημείο κομμένο στον ορίζοντα του μέσου σημείου, θεωρητική διάρκεια λ² χωρίς μπόνους για τα εφαπτόμενα σημεία, εκθέτης k = 3 (SM6FHZ), αρχική ακτίνα διπλάσια της ITU (Stober 2021).
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	Ύψος ηχών: μέσος όρος ITU-R P.843 για {0:F0} MHz (124 − 17 log f), χωρίς τη μέτρηση του ραντάρ του Collm
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	Ύψος ηχών: ραντάρ του Collm {0:F1} km στα {1:F1} MHz, αναγμένο στα {2:F0} MHz με −17 km ανά δεκάδα (ITU-R P.843): {3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	Ακτινοβόλο σημείο έως −20° κάτω από τον ορίζοντα του μέσου σημείου
+Soglia di decodifica con l'indice di massa	Κατώφλι αποκωδικοποίησης με τον δείκτη μάζας
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	Ανενεργή (συντηρητικά): μηδενική απόδοση όταν το ακτινοβόλο σημείο είναι κάτω από τον ορίζοντα του μέσου σημείου.\nΕνεργή: τα σημεία ανάκλασης μακριά από το μέσο σημείο έχουν άλλη κατακόρυφο (περίπου 17° σε διαδρομή 2000 km), οπότε ένα ακτινοβόλο σημείο που μόλις έδυσε στο μέσο σημείο είναι ακόμη ψηλά γι' αυτά. Κάθε σημείο χρησιμοποιεί το δικό του ύψος, έως −20° στο μέσο σημείο.
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	Ανενεργή (συντηρητικά): κάθε σημείο σταθμίζεται με τη λαμβανόμενη ισχύ.\nΕνεργή: σταθμίζεται με την ενέργεια της ηχούς, ισχύς επί διάρκεια. Κατά τον McKinley (1961) και την ITU-R P.843 η διάρκεια αυξάνεται με sec²φ, οπότε τα εφαπτόμενα σημεία, μακριά από το μέσο σημείο, μετρούν περισσότερο.
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	Ανενεργή: κάθε σημείο σταθμίζεται με τη λαμβανόμενη ισχύ (σαν δείκτης μάζας s = 2).\nΕνεργή (δοκιμή): ο αριθμός των ιχνών πάνω από το κατώφλι αποκωδικοποίησης αυξάνεται ως ισχύς^(s−1), με s = 1 + 2,5 log10 r από τον σταθμισμένο με το ZHR μέσο όρο των δεικτών πληθυσμού r των ενεργών βροχών. Με υψηλό r (πολλοί αμυδροί μετεωρίτες) τα ισχυρότερα σημεία μετρούν λίγο λιγότερο.
+Stile di previsione:	Στυλ πρόγνωσης:
+Applica	Εφαρμογή
+Durata dei ping	Διάρκεια των ping
+Durata: teorica λ² o misure HamSCI MSQP	Διάρκεια: θεωρητική λ² ή μετρήσεις HamSCI MSQP
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	Εκθέτης k: 3 (SM6FHZ) ή από τους δείκτες r των ενεργών βροχών
+Ho conteggi RMOB della mia stazione	Έχω μετρήσεις RMOB από τον σταθμό μου
+Indice di popolazione r	Δείκτης πληθυσμού r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	Η παρατηρημένη διάρκεια και το μπόνους στα εφαπτόμενα σημεία περιγράφουν το ίδιο φαινόμενο: διάλεξε μία λογική.
+Lavoro a 432 MHz	Δουλεύω στα 432 MHz
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	Οι τρεις επιλογές περιγράφουν την ίδια κατάσταση: ακτινοβόλο σημείο κοντά στον ορίζοντα και σημεία ανάκλασης μακριά από το μέσο σημείο.
+Misto coerente: ogni gruppo segue una sola logica.	Συνεπές μείγμα: κάθε ομάδα ακολουθεί μία λογική.
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	Λίγο συνεπές μείγμα: {0} ομάδες με αντίθετες επιλογές για το ίδιο φαινόμενο. Μπορείς να το εφαρμόσεις, αλλά η αναφορά του υπολογισμού θα το επισημάνει.
+Misto…	Μεικτό…
+Ogni scelta tiene bassa l'attesa	Κάθε επιλογή κρατά χαμηλά την προσδοκία
+Ogni scelta va verso il caso favorevole	Κάθε επιλογή πάει προς την ευνοϊκή περίπτωση
+Perché vuoi un misto?	Γιατί θέλεις μείγμα;
+Radiante basso	Χαμηλό ακτινοβόλο σημείο
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	Αρχική ακτίνα: διπλάσια της ITU (Stober 2021) ή ITU-R P.843
+Scegli tu, per gruppi	Διαλέγεις εσύ, ανά ομάδα
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	Κατώφλι αποκωδικοποίησης με τον δείκτη μάζας (δοκιμή, εκτός ελέγχου)
+Stile di previsione	Στυλ πρόγνωσης
+Stile di previsione: {0}	Στυλ πρόγνωσης: {0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	Μεικτό στυλ: ανοίγει το παράθυρο που βοηθά στην επιλογή ανά ομάδες φαινομένων και ελέγχει τη συνέπεια των επιλογών. Επιλέγεται και μόνο του όταν αλλάζεις με το χέρι ένα κουτάκι των δύο στυλ.
+Stile puro: coerente.	Καθαρό στυλ: συνεπές.
+Tratta lunga, vicino al limite	Μεγάλη διαδρομή, κοντά στο όριο
+coerente	συνεπές
+poco congruente	λίγο συνεπές
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	Και οι ανακριβείς locator (μόνο 4 χαρακτήρες) λαμβάνονται από το CALL3, όταν το CALL3 έχει τον locator 6 χαρακτήρων στο ίδιο τετράγωνο· διαφορετικά μένει το κέντρο του τετραγώνου του spot.
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	Ωφέλιμη διάρκεια των ping από το περιθώριο: t = τ·ln(P/Pκατωφλίου) = τ × περιθώριο / 4,34 dB, με τ = λ² sec²φ / (32 π² D) τη σταθερά χρόνου εξασθένησης της ισχύος (McKinley) και D = {0:F1} m²/s στα {1:F1} km (Greenhow και Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Συντηρητικό στυλ (χωρίς sec²φ, β = 90°): τ = {0:F1} ms, περιθώριο {1:+0.0;-0.0} dB -> {2:F0} ms.  Επιθετικό στυλ (sec²φ με φ = {3:F0}°, β = 0°): τ = {4:F0} ms, περιθώριο {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	Επαλήθευση με τα spot
+Calcola sulle ultime 24 ore	Υπολογισμός για τις τελευταίες 24 ώρες
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spot από τη συλλογή δεδομένων στη ζώνη που επιλέχθηκε επάνω, διαδρομές από 500 (≥ 144 MHz: 650) έως 2300 km. Παρατηρούμενο: διαδρομές με spot διαιρεμένες με τους σταθμούς που εκπέμπουν εκείνη την ώρα (αφαιρεί την επίδραση της δραστηριότητας). Προβλεπόμενο: δείκτης βροχών στις 60 πιο χρησιμοποιούμενες διαδρομές, με τις τρέχουσες ρυθμίσεις. Οι καμπύλες αναφέρονται στο δικό τους μέγιστο: μετράει το σχήμα. Οι σποραδικοί μετεωρίτες δεν περιλαμβάνονται στην πρόβλεψη.
+Osservato e previsto, ora per ora (UTC)	Παρατηρούμενο και προβλεπόμενο, ώρα προς ώρα (UTC)
+% del massimo	% του μεγίστου
+Calcolo in corso...	Υπολογισμός...
+Osservato (tratte per stazione attiva)	Παρατηρούμενο (διαδρομές ανά ενεργό σταθμό)
+Previsto (indice degli sciami)	Προβλεπόμενο (δείκτης βροχών)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Κανένα spot στα {0} MHz τις τελευταίες 24 ώρες: ξεκινήστε τη συλλογή δεδομένων (PSKReporter MQTT) και δοκιμάστε αργότερα.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} διαδρομές υπολογίστηκαν. Παρατηρούμενο μέγιστο {3} UTC, προβλεπόμενο μέγιστο {4} UTC. Συσχέτιση των καμπυλών: {5} (1 = ίδιο σχήμα, 0 = καμία σχέση).

@@ -1,0 +1,1002 @@
+﻿# YA-MS - Thai (th) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+# Lines starting with # are comments. Missing entries are shown in Italian.
+# schemi di colori (nomi dei pastelli come in YAEC)
+(confermato)	(ยืนยันแล้ว)
+(destra)  B →	(ขวา)  B →
+(lettura Collm: {0})	(ค่าที่อ่านจาก Collm: {0})
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> จุดกึ่งกลางอยู่ใต้ขอบฟ้าที่ความสูงของรอยดาวตก: เส้นทางเกินระยะทางเรขาคณิตของการสะท้อนครั้งเดียว (ต้องใช้รอยดาวตกที่สูงอย่างน้อย {0:F0} km)
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	0.8 s ต่อขั้น · รอบ 4.8 s (PE1ITR 2021)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	เกณฑ์ที่ 1: ความถี่ทั่วไปของสปอต meteor scatter (kHz)
+2° criterio: modi digitali MS e <MS>	เกณฑ์ที่ 2: โหมดดิจิทัล MS และ <MS>
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	3.2 s ต่อขั้น · รอบ 19.2 s (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- ฐานนิยมที่วัดโดยเรดาร์ Collm
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  โลบ {2:F0}° แนวนอน / {3:F0}° แนวตั้ง{4}
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	ซ้าย: ฟลักซ์และ ZHR ที่วัดได้ของฝนดาวตกที่กำลังเกิด จาก Global Meteor Network (กล้อง, อัปเดตรายวัน; เส้นสีแดง = อัปเดตล่าสุด) ขวา: จุดเรเดียนต์ที่ตรวจพบโดยเรดาร์ CMOR (แคนาดา, 43° N) แบบเกือบเรียลไทม์ รวมถึงฝนดาวตกกลางวัน; ด้านล่างคือจุดเรเดียนต์เดียวกันที่ระบายสีตามความเร็ว
+A.R.	ไรต์แอสเซนชัน
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	ยอมรับสำหรับ "{0}": {1} จาก {2}, {3} MHz
+ADESSO	ตอนนี้
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} ช่องกริด-QSO)
+ALTRI RIFERIMENTI DELL'ARTICOLO	เอกสารอ้างอิงอื่นในบทความ
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	การลดทอนของเส้นทาง (รอยดาวตกความหนาแน่นต่ำ, McKinley 1961 และ ITU-R P.843; ไม่รวมอัตราขยายสายอากาศ)
+ATTENZIONE: {0}	คำเตือน: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	คำเตือน: {0} และ {1} อยู่ในโลบของสายอากาศ ({2}° ที่ -3 dB รอบ {3}°): ด้วยการชี้นี้ครอบคลุมอยู่แล้ว แสดงเป็นสีเทาบนแผนที่
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	คำเตือน: {0} อยู่ในโลบของสายอากาศ ({1}° ที่ -3 dB รอบ {2}°): ด้วยการชี้นี้ครอบคลุมอยู่แล้ว แสดงเป็นสีเทาบนแผนที่
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	เปิด (ระมัดระวัง, ค่าเริ่มต้น): กำลังของรอยดาวตกแต่ละรอยเป็นไปตามสูตรเต็มของ McKinley และ ITU-R P.843, 1 / (1 − cos²β sin²φ): รอยที่ตัดผ่านระนาบเส้นทางมีค่าน้อยกว่ารอยที่อยู่ในระนาบ 10-15 dB และไม่มีรอยใดถูกประเมินสูงเกินจริง\nผล: จุดเรเดียนต์ที่อยู่แนวเดียวกับเส้นทางมีบทบาทมากกว่าจุดที่ตั้งฉาก; เส้นโค้งของ DJ5HG สอดคล้องกับแนวโน้มรายชั่วโมงได้ดีขึ้น โดยมีค่าต่ำสุดที่ลึกเมื่อจุดเรเดียนต์อยู่ต่ำ\nปิด: รอยดาวตกแต่ละรอยถ่วงน้ำหนักเหมือนอยู่ในระนาบเส้นทาง (β = 0) เช่นเดียวกับจนถึงเวอร์ชัน 1.6: เป็นไปตามกฎจุดเรเดียนต์ตั้งฉากกับเส้นทาง (SM6FHZ, DH9GCD) แต่ประเมินรอยที่ตัดผ่านระนาบสูงเกินจริง
+Adesso	ตอนนี้
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	อัปเดตแหล่งข้อมูลทั้งหมดอัตโนมัติทุก 5 นาที
+Aggiungi	เพิ่ม
+Andromedidi	แอนโดรเมดิดส์
+Angolo β tra scia e tratta (McKinley completo)	มุม β ระหว่างรอยดาวตกกับเส้นทาง (McKinley แบบเต็ม)
+Antenna	สายอากาศ
+Antenna Yagi: boom m	สายอากาศยากิ: boom m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	สายอากาศยากิ: boom {0:F2} m = {1:F2} lambda ที่ {2:F0} MHz -> อัตราขยาย {3:F1} dBi (เส้นโค้ง VE7BQH),\n  โลบ -3 dB แนวนอน {4:F0}° / แนวตั้ง {5:F0}° (Kraus ปรับแก้ด้วยการจำลอง NEC ของ W4RNL)
+Antenna az: -	ทิศสายอากาศ az: -
+Antenna az: {0}° (verso il DX)	ทิศสายอากาศ az: {0}° (ไปทาง DX)
+Apri in Word	เปิดใน Word
+Apri la cartella degli spot	เปิดโฟลเดอร์สปอต
+Argomenti di partenza	หัวข้อเริ่มต้น
+Arietidi di maggio Sud diurne	เอริเอทิดส์ใต้เดือนพฤษภาคม (กลางวัน)
+Arietidi diurne	เอริเอทิดส์ (กลางวัน)
+Assi del flusso non trovati nella posizione attesa.	ไม่พบแกนของฟลักซ์ในตำแหน่งที่คาดไว้
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	การลดทอน {0:F1} dB -> สัญญาณที่สายอากาศ {1:F1} dBm, ต่ำสุดที่รับได้ {2:F0} dBm, ส่วนเผื่อ {3:+0.0;-0.0} dB
+Attività	กิจกรรม
+Attuazione sperimentale previsioni	การพยากรณ์ทดลอง
+Aurigidi	ออริจิดส์
+Azimut	มุมแอซิมัท
+BILANCIO A {0:F0} MHz (punto medio)	งบประมาณลิงก์ที่ {0:F0} MHz (จุดกึ่งกลาง)
+Banda MHz	ย่านความถี่ MHz
+Bande (MHz)	ย่านความถี่ (MHz)
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki, "Graves" – แถวสายอากาศ, เซกเตอร์ และจังหวะเวลาของลำคลื่น
+Bootidi di giugno	บูทิดส์เดือนมิถุนายน
+CALCOLO E TEORIA DELL'EFFICIENZA	การคำนวณและทฤษฎีของประสิทธิภาพ
+CALL3: caricamento...	CALL3: กำลังโหลด...
+CALL3: nessun archivio (data/call3.txt)	CALL3: ไม่มีฐานข้อมูล (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} นามเรียกขาน
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: แผนที่จุดเรเดียนต์
+COME ASCOLTARE I PING DI GRAVES	วิธีฟังเสียง ping ของ GRAVES
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	ไม่มีการเชื่อมต่ออินเทอร์เน็ต: ข้อมูลภายนอกไม่ได้อัปเดต (ลองใหม่ใน 5 นาที)
+Calcola	คำนวณ
+Calcolo dell'efficienza	การคำนวณประสิทธิภาพ
+Calcolo non riuscito: {0}	คำนวณไม่สำเร็จ: {0}
+Calcolo per {0} UTC	คำนวณสำหรับ {0} UTC
+Calcolo per: adesso	คำนวณสำหรับ: ตอนนี้
+Calcolo per: {0} UTC	คำนวณสำหรับ: {0} UTC
+Calcolo previsionale	การคำนวณพยากรณ์
+Camelopardalidi di ottobre	คาเมโลพาร์ดาลิดส์เดือนตุลาคม
+Cancella memoria	ล้างหน่วยความจำ
+Cancellare tutti i quadrati caricati dal file ADIF?	ลบช่องกริดทั้งหมดที่โหลดจากไฟล์ ADIF หรือไม่?
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	บท: บทนำ, ชั้น E, เรขาคณิต, จุดเรเดียนต์, การสะท้อน, ประสิทธิภาพ, การอ่านผลลัพธ์, ความถี่, ข้อจำกัด, แหล่งอ้างอิง
+Carattere	แบบอักษร
+Carica file ADIF...	โหลดไฟล์ ADIF...
+Carica file RMOB dal disco...	โหลดไฟล์ RMOB จากดิสก์...
+Catalogo sciami	แคตตาล็อกฝนดาวตก
+Che cosa fare	สิ่งที่ควรทำ
+Chiaro	สว่าง
+Chiuso	ปิดแล้ว
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	คลิกเส้นทางบนแผนที่หรือแถวในตารางเพื่อดูรายละเอียดของการติดต่อและกลุ่มเมฆของมัน
+Cluster con PSKReporter	Cluster พร้อม PSKReporter
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	Cluster ของ DM4X พร้อมสปอตจาก PSKReporter (dm4x.ddns.net, พอร์ต 8500): ผลถอดรหัส MSK144 ของ WSJT-X และ MSHV จะมาที่นี่ อีกทางเลือกคือ HamAlert (hamalert.org 7300, ต้องมีบัญชีที่ตั้งค่า trigger)
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster ที่ผู้ใช้เลือกเอง บน ON0DXK ย่าน VHF ถูกกรองไว้: เปิดใช้ด้วย set/filter dxbm/pass 6 (แล้ว 4, 2...) ตัวอย่างอื่น: hamqth.com 7300
+Collm stessa ora	Collm ชั่วโมงเดียวกัน
+Collm {0} MHz (validi)	Collm {0} MHz (ใช้ได้)
+Comae Berenicidi	โคมาเบเรนิซิดส์
+Comandi	การควบคุม
+Come DJ5HG	แบบ DJ5HG
+Commento	ความคิดเห็น
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	ด้วยการลดทอนเฉลี่ยของ OH5IY (200 dB ที่ 144 MHz, ปรับตาม λ³: {0:F1} dB ที่ {1:F0} MHz) ส่วนเผื่อจะเป็น {2:+0.0;-0.0} dB
+Connessione a {0}...	กำลังเชื่อมต่อกับ {0}...
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	ไม่มีการเชื่อมต่ออินเทอร์เน็ต\n\nไม่สามารถอัปเดตข้อมูลเรดาร์และ RMOB ได้: โปรแกรมจะใช้ข้อมูลที่บันทึกไว้ล่าสุดและลองใหม่เองทุก 5 นาที
+Connessione ripristinata.	กลับมาเชื่อมต่อได้แล้ว
+Connesso: {0} argomenti	เชื่อมต่อแล้ว: {0} หัวข้อ
+Connetti	เชื่อมต่อ
+Connetti all'avvio	เชื่อมต่อเมื่อเริ่มโปรแกรม
+Contatori	ตัวนับ
+Conteggio	การนับ
+Controllo le fonti di dati esterne...	กำลังตรวจสอบแหล่งข้อมูลภายนอก...
+Corrispondente	สถานีคู่ติดต่อ
+Corrispondente  {0}   quota {1:F0} m	สถานีคู่ติดต่อ  {0}   ความสูง {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026)
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (สมการรอยดาวตกความหนาแน่นต่ำ)
+DATI DEGLI SCIAMI	ข้อมูลฝนดาวตก
+DATI RADAR IN DIRETTA	ข้อมูลเรดาร์สด
+DENTRO il lobo	อยู่ในโลบ
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX cluster
+DX cluster a scelta	DX cluster ตามที่เลือก
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	จากที่นี่: รอยดาวตกในชั้น E ที่ประมาณ 90 km (เรดาร์ SKiYMET), สูตรมุมเงย, Hot A / Hot B, side-scatter, การลดทอนของเส้นทาง, ระยะเวลา ping ของ IARU
+Data del calcolo (UTC)	วันที่คำนวณ (UTC)
+Decl.	เดคลิเนชัน
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	ความหนาแน่นของรอยดาวตก q = {0:E1} อิเล็กตรอน/m อ้างอิง: 172-190 dB (การคำนวณของ G4BAO ที่ GM8JBJ อ้างถึง), เฉลี่ย 200 dB ที่ 144 MHz (OH5IY)
+Densita' scia q = 10^	ความหนาแน่นรอยดาวตก q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	รายละเอียด {0:F0} s ถัดไป: โซนที่ใช้ได้ไม่อยู่ในขั้นใดของลำคลื่น
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	รายละเอียด {0:F0} s ถัดไป: ขั้นของเซกเตอร์ {1} (ขั้นละ {2:F1} s) และขั้นที่ส่องโซนที่ใช้ได้
+Direzioni Hot A / Hot B	ทิศทาง Hot A / Hot B
+Disconnesso	ตัดการเชื่อมต่อแล้ว
+Disconnetti	ตัดการเชื่อมต่อ
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	ระยะทาง        {0:F0} km   แอซิมัท {1:F1}°   (จากสถานีคู่ติดต่อ {2:F1}°)
+Documenti tecnici	เอกสารทางเทคนิค
+Documento Word	เอกสาร Word
+Documento esportato: {0}	ส่งออกเอกสารแล้ว: {0}
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	ตำแหน่งของแหล่งข้อมูลสด วงกลมเส้นประ = บริเวณท้องฟ้าที่เรดาร์มองเห็น (ประมาณ 300 km รอบสถานี, รอยดาวตกที่ 90 km): ไม่มีเรดาร์ใดมองท้องฟ้าเหนือเส้นทางของคุณ ข้อมูลบอกว่าฝนดาวตกมีกิจกรรมมากเพียงใด เส้นจุด = ระยะทางจากสถานีของคุณ
+Draconidi di ottobre	ดราโคนิดส์เดือนตุลาคม
+E	ออก
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	ประสิทธิภาพของเส้นทาง GRAVES → คุณ ตอนนี้
+Effic. %	ประสิทธิภาพ %
+Efficienza - spiegazione	ประสิทธิภาพ - คำอธิบาย
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	ประสิทธิภาพรายชั่วโมงสำหรับ {0} วันที่ {1} (UTC, ค่าที่ครึ่งชั่วโมง)
+Efficienza tratta GRAVES → te	ประสิทธิภาพเส้นทาง GRAVES → คุณ
+Elev.	มุมเงย
+Elevazione d'antenna in funzione della distanza dallo scatter point	มุมเงยของสายอากาศตามระยะทางจากจุดกระเจิง
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	มุมเงยของสายอากาศไปยังจุดกึ่งกลาง: {0:F1}°   (สูตรในบทความ, ภาพที่ 7)
+Elevazione lobo °	มุมเงยของโลบ °
+Errore all'avvio: {0}	ข้อผิดพลาดตอนเริ่มโปรแกรม: {0}
+Errore: {0}	ข้อผิดพลาด: {0}
+Esponente	เลขชี้กำลัง
+Esponente dal confronto RMOB	เลขชี้กำลังจากการเทียบกับ RMOB
+Esponente non calcolabile con questi dati.	ไม่สามารถคำนวณเลขชี้กำลังจากข้อมูลนี้ได้
+Esponente λ (SM6FHZ)	เลขชี้กำลัง λ (SM6FHZ)
+Esponente λ^k	เลขชี้กำลัง λ^k
+Esporta	ส่งออก
+Esporta il documento in Word	ส่งออกเอกสารเป็น Word
+Esporta in Word (.docx)...	ส่งออกเป็น Word (.docx)...
+Europa	ยุโรป
+FONTE PRINCIPALE	แหล่งข้อมูลหลัก
+FONTI	แหล่งอ้างอิง
+Fattore di stazione K	ตัวประกอบสถานี K
+File ADIF	ไฟล์ ADIF
+File ADIF del log	ไฟล์ ADIF ของ log
+File RMOB	ไฟล์ RMOB
+File RMOB (conteggi orari del mese)	ไฟล์ RMOB (จำนวนนับรายชั่วโมงของเดือน)
+File mancante: {0}	ไม่พบไฟล์: {0}
+Filtro	ตัวกรอง
+Filtro degli spot meteor scatter	ตัวกรองสปอต meteor scatter
+Finestra utile	หน้าต่างที่ใช้ได้
+Flusso radar	ฟลักซ์เรดาร์
+Flusso radar: nessun dato. Premi "Scarica adesso".	ฟลักซ์เรดาร์: ไม่มีข้อมูล กด "ดาวน์โหลดตอนนี้"
+Fonte	แหล่งข้อมูล
+Fonte del massimo	แหล่งข้อมูลของค่าสูงสุด
+Fonti	แหล่งอ้างอิง
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	รูปแบบกราฟเปลี่ยนไป ({0}x{1}): อ่านไม่ได้
+Formato file mensile, {0}/{1}.	รูปแบบไฟล์รายเดือน, {0}/{1}
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	รูปแบบตารางของวารสาร ({0}/{1}): หากไฟล์มีผู้สังเกตหลายคนจะถูกอ่านต่อกัน ควรใช้ไฟล์ที่มีผู้สังเกตเพียงคนเดียว
+Foto	ภาพถ่าย
+Frequenza di arrivo MHz	ความถี่ปลายทาง MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk, คู่มือ WSJT-X, WB2FKO (pings), IU6GIR (กิจกรรมที่ 143.050 MHz), IARU Region 1 VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	เรขาคณิตของเส้นทาง (ทรงรี WGS84)
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN และ CMOR เวลา {0} UTC: ข้อผิดพลาด {1} รายการ ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	ตรวจสอบ GMN และ CMOR เมื่อ {0} UTC (ไฟล์ใหม่ {1} ไฟล์) ข้อมูล GMN: CC BY 4.0
+GRAVES in linea diretta: az {0:F0}°	GRAVES แนวตรง: az {0:F0}°
+Geminidi	เจมินิดส์
+Geometria e attenuazione	เรขาคณิตและการลดทอน
+Giorno per la tabella 24 h (UTC)	วันสำหรับตาราง 24 ชม. (UTC)
+Giudizio	การประเมิน
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	สปอตที่ยอมรับจะบันทึกไว้ใน data/spot_ms เป็นไฟล์ CSV วันละหนึ่งไฟล์ locator ที่ขาดหายจะนำมาจากฐานข้อมูล CALL3 (data/call3.txt)
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: ฟลักซ์และ ZHR ที่วัดได้ของฝนดาวตก ข้อมูล CC BY 4.0; Vida et al. 2021, MNRAS 506(4) และ Vida et al. 2022, MNRAS 515(2)
+Guadagno antenna dBi (tx = rx)	อัตราขยายสายอากาศ dBi (tx = rx)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (hot spot แบบดั้งเดิม สำหรับการชี้สายอากาศ)
+Host	โฮสต์
+Hot A	Hot A
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: hot spot ห่างจากจุดกึ่งกลาง {0} km (ค่าที่ป้อนเอง)
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: hot spot ห่างจากจุดกึ่งกลาง {0} km, ค่าเบี่ยง {1}° (ตาราง AMS ของ J. Richardson, DJ5HG)
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	Hot ที่แนะนำ
+Hot fuori lobo	Hot นอกโลบ
+Hot nel lobo	Hot ในโลบ
+Hot spot dal punto medio km	Hot spot จากจุดกึ่งกลาง km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	Ping เป็นเส้นสั้นใกล้คลื่นพาห์; รอยดาวตกยาว (overdense) จะกว้างกว่าและแสดงดอปเพลอร์
+IL CIELO VISTO DA GRAVES	ท้องฟ้าที่มองจาก GRAVES
+IMO {0} (giorno)	IMO {0} (วัน)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	สถานีคู่ติดต่อจะเปลี่ยนเป็น GRAVES (JN27SI, ความสูง 200 m) และคำนวณเส้นทางหลักใหม่
+Il file scelto non e' un file locale.	ไฟล์ที่เลือกไม่ใช่ไฟล์ในเครื่อง
+Il mio locator	locator ของฉัน
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (แนวคิดประสิทธิภาพของฝนดาวตก), www.kolumbus.fi/oh5iy (เว็บไซต์เก่า)
+Importa CALL3.TXT...	นำเข้า CALL3.TXT...
+Impossibile leggere {0}: {1}	อ่าน {0} ไม่ได้: {1}
+Impostazione del calcolo:	การตั้งค่าการคำนวณ:
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	ใน forward scatter ระยะเวลาจะเพิ่มขึ้นตาม sec²φ ด้วย (φ = {0:F0}° ที่จุดกึ่งกลางเส้นทาง; Collm วัดแบบ backscatter, φ = 0): x {1:F1} ดังนั้นเสียงสะท้อน 1 s ที่ Collm จะยาวประมาณ {2:F0} ms บนเส้นทาง
+Indice della tratta Σ ZHR×η: {0}	ดัชนีเส้นทาง Σ ZHR×η: {0}
+Indice sciami tratta	ดัชนีฝนดาวตกของเส้นทาง
+Indice tratta (ZHR×eff.)	ดัชนีเส้นทาง (ZHR×ประสิทธิภาพ)
+Indirizzo mancante	ไม่มีที่อยู่
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, พฤษภาคม 2025 (กฎ lambda^3 และ lambda^2, จุดกึ่งกลาง, ทิศทางที่ดีที่สุด)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (กราฟเชิงขั้วพร้อมทิศทางที่ดีที่สุด)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (ตาราง 5, 6 และ 7)
+Invia	ส่ง
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: อัตราขยายและความกว้างของโลบ, G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW", การประชุม DARC, มกราคม 2018: สูตรทิศทางที่ดีที่สุด\n    ของ DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), การกระเจิงรูปกรวย และการเลือก HOT-A / HOT-B ของ DJ5HG,\n    จุดเรเดียนต์ที่ใช้ได้ระหว่าง 20 ถึง 70 องศา, ระยะทางดีที่สุด 1300-1500 km, ดาวตกประปรายของ KB0VUK
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: ค่าประมาณอัตราขยายของแบบ VK3AUU, WA2PHW และ DJ9BV
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (จาก Kaiser & Closs 1952; อ้างถึงการคำนวณของ John Worsnop G4BAO, 172-190 dB)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): ค่าอ้างอิงคงที่เป็น dB, รอยดาวตกยาวเมื่อจุดเรเดียนต์ต่ำ,\n    เส้นโค้งของเส้นทางจากฮัมบวร์กและมิวนิก; ตาราง AMS ของ J. Richardson สำหรับระยะทางของ hot spot
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI และ meteor scatter) และคู่มือ "QTFGUI Help" 2007: กฎการกระเจิงรูปกรวย,\n    กรณีทดสอบฮัมบวร์ก - บาร์เซโลนาในช่วงควอดรานติดส์ ใช้เพื่อตรวจสอบแบบจำลอง
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (ตรวจสอบกฎทั้งสอง);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design และ 70-CM Yagi Stacks Part 2 (ยากิ VK3AUU ของ David Tanner):\n    การจำลอง NEC ที่ใช้ตรวจสอบเส้นโค้งอัตราขยายและปรับแก้โลบแนวนอน (0.93 x Kraus)
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	ขอบเขตโซนร่วม (จุดตัดของเส้นโค้งที่ขอบฟ้าของแต่ละสถานีพบกับชั้น E, ดูบทความ)
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	มีคำว่า "{0}" แต่บรรทัดนี้ไม่ใช่สปอต "DX de ..." ที่ถูกต้อง
+La riga non è uno spot "DX de ..." valido.	บรรทัดนี้ไม่ใช่สปอต "DX de ..." ที่ถูกต้อง
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	สเกลของกราฟความสูงเปลี่ยนไป: สถิติความสูง (ฐานนิยม, ค่าเฉลี่ย, มัธยฐาน) ยังใช้ได้ แต่จำนวนนับสัมบูรณ์ใช้ไม่ได้
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	ลำดับของลำคลื่นคำนวณจากนาฬิกาของคอมพิวเตอร์: ให้ซิงโครไนซ์กับเซิร์ฟเวอร์ NTP (คลาดเคลื่อนไม่เกินไม่กี่ส่วนสิบวินาที)
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	ลำดับผูกกับเวลา UTC (PE1ITR): ตั้งแต่ปี 2021 แต่ละขั้นนาน 0.8 s และรอบของหนึ่งเซกเตอร์ 4.8 s; ในปี 2007 เป็น 3.2 s และ 19.2 s สถานีควบคุมบางครั้งเลื่อนลำดับไปสองสามขั้น: รายละเอียดนี้เป็นการพยากรณ์ที่ต้องยืนยันด้วยการฟัง รอยดาวตกจะได้ยินก็ต่อเมื่อลำคลื่นส่องถึงขณะที่รอยยังคงอยู่: ความน่าจะเป็น ≈ min(1, (ขั้น + รอย) / รอบ) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (ระยะเวลาทั่วไปของรอยความหนาแน่นต่ำที่ 143 MHz ≈ {1:F1} s)
+Lato	ด้าน
+Lato A = a sinistra della tratta, B = a destra	ด้าน A = ซ้ายของเส้นทาง, B = ขวา
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	ตัวอักษรข้างเปอร์เซ็นต์บอกว่าการสะท้อนส่วนใหญ่มาจากด้านใดของเส้นทาง A = ด้านซ้ายเมื่อมองจากสถานีของคุณไปยังสถานีคู่ติดต่อ (โซน Hot A); B = ด้านขวา (โซน Hot B) ควรหันสายอากาศไปทางด้านนั้น 10-30° (side-scatter) ไม่มีตัวอักษร = ประสิทธิภาพต่ำกว่า 1 % แถว Σ: ดัชนีเส้นทาง = ผลรวมของ ZHR x ประสิทธิภาพของฝนดาวตกที่กำลังเกิดทั้งหมด แถวสีฟ้าอ่อน: เทียบกับสูตรของ DH9GCD (DF5HC 2018) ↑ = จุดเรเดียนต์สูงกว่า 70° จากสถานีของคุณ (สูงเกินไป)
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	แถวที่ไฮไลต์คือฝนดาวตกที่เกิดขึ้นวันนี้ (UTC)
+Legenda	คำอธิบายสัญลักษณ์
+Leonidi	ลีโอนิดส์
+Leonis Minoridi	ลีโอนิสไมนอริดส์
+Limite A	ขอบเขต A
+Limite B	ขอบเขต B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	ขอบเขตโซนร่วม: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	ลินซิดส์เดือนกันยายน
+Lingua dell'interfaccia	ภาษาของส่วนติดต่อผู้ใช้
+Liridi	ไลริดส์
+Live e dati real-time	สดและข้อมูลเรียลไทม์
+Loc DX	Loc DX
+Loc spotter	Loc spotter
+Locator del corrispondente non valido	locator ของสถานีคู่ติดต่อไม่ถูกต้อง
+Locator della stazione non valido	locator ของสถานีไม่ถูกต้อง
+Manca il nominativo per il login	ไม่มีนามเรียกขานสำหรับล็อกอิน
+Mappa d'Europa	แผนที่ยุโรป
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	แผนที่ยุโรปไม่พร้อมใช้งาน (ต้องใช้เครือข่ายในการเปิดครั้งแรก)
+Mappa dei radar europei	แผนที่เรดาร์ในยุโรป
+Mappa quadrati	แผนที่ช่องกริด
+Mappa:	แผนที่:
+Mappa: bordo = {0} km dalla stazione. {1}	แผนที่: ขอบ = {0} km จากสถานี {1}
+Mese non indicato: uso il mese corrente.	ไม่ได้ระบุเดือน: ใช้เดือนปัจจุบัน
+Meteore/ora - ieri {0} e oggi {1} (UTC)	ดาวตก/ชั่วโมง - เมื่อวาน {0} และวันนี้ {1} (UTC)
+Metti GRAVES come DX	ตั้ง GRAVES เป็น DX
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	การชี้ที่ดีที่สุดสำหรับฝนดาวตก: ตั้งฉากกับทิศทาง\nที่มา (แอซิมัทของจุดเรเดียนต์ +-90°, ค่าคลาดเคลื่อน +-40-50°,\nSM6FHZ) มุมมองแผนผัง: เส้นสีเหลือง = การเคลื่อน\nของฝนดาวตก, จุดสีส้ม = ทิศการชี้, วงรี\nPREV = รอยดาวตกที่น่าจะเกิดมากที่สุดตอนนี้\nคลิกที่จุดเรเดียนต์: ดูเส้นทางพร้อมเวลา UTC
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	วัดที่ Collm และแปลงไปที่ {0} MHz - เมื่อวาน {1} และวันนี้ {2} (UTC)
+Mondo	โลก
+Monocerotidi di dicembre	โมโนเซโรทิดส์เดือนธันวาคม
+N	เหนือ
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  ระยะเวลาการสะท้อน x ({1:F1}/{0:F0})^2 = x {5:F4}: เสียงสะท้อน 1 s ที่ {1:F1} MHz จะยาวประมาณ {6:F0} ms ที่ {0:F0} MHz (ping สูงสุดตาม IARU ที่ {0:F0} MHz: {7:F0} ms)\nกฎเชิงทดลองของ SM6FHZ (VUSHF 2025) ตัวประกอบ K คำนึงถึงสถานีรับ (กำลังส่ง, สายอากาศ): หาได้จากการเทียบกับผู้สังเกต RMOB บนย่านเดียวกัน
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - แนวชายฝั่งและพรมแดน 1:50 ล้าน, สาธารณสมบัติ, www.naturalearthdata.com (แผนที่ยุโรป)
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	ในการลดทอน (β = 90°, ระมัดระวัง): รัศมีเริ่มต้นของรอยดาวตก {0:F1} dB (r0 = {1:F2} m ที่ความสูงเฉลี่ย ITU {2:F1} km สำหรับ {3:F0} MHz) เมื่อรอยอยู่ในระนาบเส้นทาง (β = 0°, กรณีดีที่สุด) การลดทอนลดลงเป็น {4:F1} dB ({5:F1} dB) และส่วนเผื่อเพิ่มเป็น {6:+0.0;-0.0} dB
+Nero	ดำ
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	ไม่มี Hot ที่แนะนำ: ขณะนี้แทบไม่มีฝนดาวตกที่กำลังเกิด
+Nessun dato GMN: premi "Scarica adesso".	ไม่มีข้อมูล GMN: กด "ดาวน์โหลดตอนนี้"
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	ไม่มีข้อมูลเรดาร์: ดาวน์โหลดได้จากแท็บย่อย สดและข้อมูลเรียลไทม์ › ฟลักซ์เรดาร์
+Nessuna fonte Collm in fonti_radar.csv	ไม่มีแหล่งข้อมูล Collm ใน fonti_radar.csv
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	ไม่คาดว่าจะมีรอยดาวตก: ฝนดาวตกที่กำลังเกิดอยู่ใต้ขอบฟ้าหรือมีประสิทธิภาพเป็นศูนย์สำหรับเส้นทางนี้
+Nessuna zona comune dello strato E ({0})	ไม่มีโซนร่วมของชั้น E ({0})
+Nessuno sciame utile in questo momento	ขณะนี้ไม่มีฝนดาวตกที่ใช้ได้
+No	ไม่
+No: fuori dai settori	ไม่: อยู่นอกเซกเตอร์
+No: sopra il fascio (circa 25°)	ไม่: อยู่เหนือลำคลื่น (ประมาณ 25°)
+No: sotto l'orizzonte di GRAVES	ไม่: อยู่ใต้ขอบฟ้าของ GRAVES
+Nominativo per il login	นามเรียกขานสำหรับล็อกอิน
+Non connesso	ไม่ได้เชื่อมต่อ
+Non ho riconosciuto il formato del file.	ไม่รู้จักรูปแบบไฟล์
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	อ่านสเกลแนวตั้งของฟลักซ์ไม่ได้ (ป้ายด้านบน: {0}): ค่าต่างๆ ต้องตรวจสอบ
+Non riesco ad aprire il documento: {0}	เปิดเอกสารไม่ได้: {0}
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	ไม่ใช่จุดบนแผนที่: เป็นเครือข่ายกล้องทั่วโลก (ส่วนใหญ่เป็นของมือสมัครเล่น) กระจายอยู่ในหลายประเทศทุกทวีป
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	หมายเหตุ: ข้อมูลเรดาร์เป็นของหน่วยงานที่เกี่ยวข้อง ก่อนแจกจ่ายโปรแกรมต้องขออนุญาตดึงข้อมูลโดยอัตโนมัติ
+Notte	กลางคืน
+Nuovo locator del corrispondente dalla mappa: {0}	locator ใหม่ของสถานีคู่ติดต่อจากแผนที่: {0}
+Nuovo locator della stazione dalla mappa: {0}	locator ใหม่ของสถานีจากแผนที่: {0}
+Nuovo tentativo tra 30 s	ลองใหม่ใน 30 s
+Nuvola	กลุ่มเมฆ
+O	ตก
+ORA MIGLIORE DEL GIORNO	เวลาที่ดีที่สุดของวัน
+Ora	เวลา
+Ora UTC	เวลา UTC
+Ore (da −12 a +36 h)	ชั่วโมง (−12 ถึง +36 h)
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	ชั่วโมงร่วมกัน: {0} อัตราส่วนมัธยฐาน RMOB/Collm = {1:F4}\nเลขชี้กำลังเชิงประจักษ์ (K = 1): k = {2:F2}  (กฎ SM6FHZ: 3)\n\nใช้เลขชี้กำลังนี้หรือไม่? (หรือคง k = 3 และปรับตัวประกอบ K = {3:F2})
+Orionidi	โอไรโอนิดส์
+Orionidi di novembre	โอไรโอนิดส์เดือนพฤศจิกายน
+Osservatore RMOB	ผู้สังเกต RMOB
+PREVISIONE SPERIMENTALE	การพยากรณ์ทดลอง
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	ลำคลื่นผ่านโซนครั้งถัดไป
+PSKReporter MQTT	PSKReporter MQTT
+Passo	ขั้น
+Pastello acquamarina	พาสเทลอะความารีน
+Pastello arancione	พาสเทลส้ม
+Pastello azzurro	พาสเทลฟ้า
+Pastello indaco	พาสเทลคราม
+Pastello lilla	พาสเทลม่วงอ่อน
+Pastello marrone	พาสเทลน้ำตาล
+Pastello rosa	พาสเทลชมพู
+Pastello verde	พาสเทลเขียว
+Pegasidi di luglio	เพกาซิดส์เดือนกรกฎาคม
+Perseidi	เพอร์เซอิดส์
+Personalizzata	กำหนดเอง
+Phoenicidi	ฟีนิซิดส์
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	แผนผัง: เส้นสีเหลือง = การเคลื่อนของฝนดาวตกที่เลือก (หรือที่เอื้ออำนวยที่สุด), วงรี PREV = ตำแหน่งที่รอยดาวตกที่น่าจะเกิดมากที่สุดตกอยู่ตอนนี้ ทรงกลมฟ้าทางขวา (ขึ้น/ตก เป็น UTC ของ {0}): เหลือง = ประสิทธิภาพ >= 50 % และ ZHR >= 2, ส้ม >= 20 %, เทา = แทบไม่มีกิจกรรม
+Piscidi di aprile diurne	พิสซิดส์เดือนเมษายน (กลางวัน)
+Porta	พอร์ต
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	ระยะที่ความสูงของรอยดาวตกเมื่อโลบอยู่ที่ {0:F1}°: {1:F0} km
+Potenza W	กำลังส่ง W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	กำลังส่ง {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (อัตราขยายเป็น dBi)
+Previsione /ora	พยากรณ์ /ชั่วโมง
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	การพยากรณ์และคำนวณสดของประสิทธิภาพฝนดาวตกสำหรับ meteor scatter
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	การพยากรณ์ทดลอง 24 ชั่วโมงข้างหน้าที่ {0} MHz สำหรับ {1}
+Previsione {0} /ora	พยากรณ์ {0} /ชั่วโมง
+Previsione {0} MHz (rifl./ora)	พยากรณ์ {0} MHz (การสะท้อน/ชั่วโมง)
+Pronto	พร้อม
+Prossimo massimo (UTC)	ค่าสูงสุดครั้งถัดไป (UTC)
+Prova del filtro	ทดสอบตัวกรอง
+Prudente	ระมัดระวัง
+Punt. migliore	ทิศชี้ดีที่สุด
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	ทิศชี้ {0:F0}°: Hot A {1}, Hot B {2}
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	จุดที่ห่าง {0:F0} km สองข้างของจุดกึ่งกลาง ตั้งฉากกับเส้นทาง (ค่าที่ป้อนเอง; MSHV ใช้ 150 km)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	จุดที่ห่าง {0:F0} km สองข้างของจุดกึ่งกลาง ตั้งฉากกับเส้นทาง: ค่าเบี่ยง {1:F1}° จากตาราง AMS ของ J. Richardson (13° ที่ 1000 km, 11° ที่ 1250, 10° ที่ 1500 และ 2000) ตามที่ DJ5HG อ้างถึง
+Punto di riflessione	จุดสะท้อน
+Punto medio     {0}  ({1:F2}N {2:F2}E)	จุดกึ่งกลาง     {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	จุดกึ่งกลาง (forward)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	จุดกึ่งกลาง {0}, มุมเงยสำหรับ {1:F1} km: {2:F1}°
+Puppidi-Velidi	พัปปิดส์-เวลิดส์
+Quadrantidi	ควอดรานติดส์
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	แถวสายอากาศเฟสสี่ชุดครอบคลุมท้องฟ้าด้านใต้ จากแอซิมัท 90° ถึง 270° แบ่งเป็นสี่เซกเตอร์ เซกเตอร์ละ 45° (D, C, B, A); แต่ละเซกเตอร์แบ่งเป็น 6 ขั้น ขั้นละ 7.5° ส่องทีละขั้น พร้อมกันทั้งสี่เซกเตอร์ (ขั้นมีหมายเลข 1 ถึง 6 เริ่มจากแอซิมัทต่ำสุด) ลำคลื่นกว้างประมาณ 25° ในแนวมุมเงย: ที่ความสูงของรอยดาวตกจะครอบคลุมวงแหวนสีระหว่างวงกลมเส้นประสองวง จุดสีส้ม/ชมพู = โซน PREV ของเส้นทาง GRAVES → คุณ, เส้นสีเขียว = ทิศทางของสถานีคุณ, เส้นสีแดง = จากสถานีของคุณไปยัง hot spot ที่แนะนำ (PE1ITR)
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	ความสูงของรอยดาวตกและตัวเลือกที่เลือกเอง จะถูกเลือกอัตโนมัติเมื่อคุณเปลี่ยนความสูง ช่อง "จากเรดาร์" รอยดาวตกยาว หรือมุม β
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	ความสูงคงที่ 102 km, รอยดาวตกยาวขึ้นเมื่อจุดเรเดียนต์ต่ำ และมุม β เหมือนใน "Die Geometrie von Meteorscatterverbindungen" ของ DJ5HG (2004)\nเทียบกับเส้นโค้งของเขา: ต่ำกว่าเฉลี่ย 2 dB, ค่าเบี่ยงทั่วไป 5 dB; จุดเรเดียนต์ที่อยู่แนวเดียวกับเส้นทางมีบทบาทมากกว่า
+Quota scie      {0:F1} km (strato E){1}	ความสูงรอยดาวตก {0:F1} km (ชั้น E){1}
+Quota scie km	ความสูงรอยดาวตก km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	ความสูงของรอยดาวตก (Collm): พบบ่อยที่สุด {0:F1} km, เฉลี่ย {1:F1}, มัธยฐาน {2:F1}, ส่วนเบี่ยงเบนมาตรฐาน {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	เรดาร์ GRAVES (แท็บ เรดาร์ GRAVES)
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	จุดเรเดียนต์ต่ำตามแนวเส้นทาง: {0} ประสิทธิภาพที่คำนวณได้ยังคงต่ำ แต่ด้วยรอยดาวตกที่เฉียดและอยู่แนวเดียวกับเส้นทาง DJ5HG คาดว่าจะมีการสะท้อนที่นานๆ ครั้งแต่แรง: น่าลองฟัง
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	จุดเรเดียนต์สูงเกินไป (สูงกว่า {0}°): {1} รอยดาวตกตกลงมาเกือบแนวดิ่งและสะท้อนไปทางเส้นทางได้น้อย (DF5HC, DH9GCD)
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: พอร์ต 7000 = CW และ RTTY, พอร์ต 7001 = FT8 ล็อกอินด้วยนามเรียกขานเท่านั้น skimmer ของ RBN แทบไม่ถอดรหัสโหมด MS: ใช้ได้ดีเป็นหลักกับสปอตที่มี <MS> ในความคิดเห็น
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	กฎเชิงทดลองระหว่างย่านความถี่ (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	การจำลองลำดับเวลาย้อนหลัง · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	RMOB ใช้ GRAVES ในการนับดาวตกรายชั่วโมง: เทียบ ping ของคุณกับผู้สังเกตที่ 143.050 MHz
+RMOB {0} (scala a destra)	RMOB {0} (สเกลขวา)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: อ่านได้ {1} ชั่วโมง เมื่อ {2} UTC
+RMOB – osservatori su 143,050 MHz	RMOB – ผู้สังเกตที่ 143.050 MHz
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; วารสารรายเดือน rmob.org/rmobtext (ผู้สังเกต GRAVES 143.050 MHz: ท้องฟ้าจำลองเวนิส, Faenza, Rovereto และอื่นๆ)
+Raccolta dati	การเก็บข้อมูล
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	ข้อเสนอแนะ ITU-R P.843-1 (1997): มุม beta ระหว่างรอยดาวตกกับระนาบเส้นทาง, รัศมีเริ่มต้นของรอย, ความสูงเฉลี่ยตามความถี่
+Radar GRAVES	เรดาร์ GRAVES
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	เรดาร์ดาวตก Collm, มหาวิทยาลัยไลพ์ซิก (LIM) และ IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	จุดเรเดียนต์:
+Raggio della mappa	รัศมีแผนที่
+Reverse Beacon Network	Reverse Beacon Network
+Ricava l'esponente dal file RMOB	หาเลขชี้กำลังจากไฟล์ RMOB
+Ricevitore	เครื่องรับ
+Riconnessione tra {0} s	เชื่อมต่อใหม่ใน {0} s
+Riconnetti	เชื่อมต่อใหม่
+Riepilogo dell'anno (ZHR misurati, GMN)	สรุปทั้งปี (ZHR ที่วัดได้, GMN)
+Riga {0} ignorata (colonne insufficienti)	ข้ามบรรทัด {0} (คอลัมน์ไม่พอ)
+Riga {0}: {1}	บรรทัด {0}: {1}
+Riporta il momento del calcolo al tempo reale	นำเวลาการคำนวณกลับมาเป็นเวลาจริง
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	เทียบกับ 144 MHz: จำนวน/ความแรง x {0:F3} ({1:+0.0;-0.0} dB), ระยะเวลา x {2:F2} ping สูงสุดตาม IARU ที่ {3:F0} MHz: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) และ "Graves Radar Update April 2021" – pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	ล้อเมาส์ = ซูม, ลาก = เลื่อน, เมาส์เหนือช่องกริด = QSO
+S	ใต้
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	ปฏิเสธ: พบ "{0}" แต่ความถี่ {1:F1} kHz ไม่อยู่ในย่านที่เลือก
+SCARTATO: frequenza sotto 27990,0 kHz.	ปฏิเสธ: ความถี่ต่ำกว่า 27990.0 kHz
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	ปฏิเสธ: อยู่นอกหน้าต่าง MS และไม่มีคำในตัวกรอง
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	ปฏิเสธ: ความคิดเห็นระบุการแพร่กระจายแบบอื่น ({0}) และไม่มีโหมด MS
+SCIAME PIÙ FAVOREVOLE	ฝนดาวตกที่เอื้ออำนวยที่สุด
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	ภาพตัดขวาง - รอยดาวตกที่น่าจะเกิดมากที่สุดเมื่อมองจากสายอากาศไปยังสถานีคู่ติดต่อ (az. {0}°)
+SGO, Finlandia	SGO, ฟินแลนด์
+Scarica RMOB adesso	ดาวน์โหลด RMOB ตอนนี้
+Scarica adesso	ดาวน์โหลดตอนนี้
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	ทิ้งบรรทัดของ cluster ที่ต่ำกว่า 27990.0 kHz ทันที (ไม่แสดงในคอนโซลและไม่ถูกเก็บไว้)
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	ค่าเบี่ยงของสายอากาศสำหรับ hot spot จากตาราง AMS ของ J. Richardson ตามที่ DJ5HG อ้างถึง: 13° ที่ 1000 km, 11° ที่ 1250 km, 10° ที่ 1500 และ 2000 km เอาเครื่องหมายออกเพื่อป้อนระยะทางเอง (MSHV ใช้ 150 km)
+Scia meteorica	รอยดาวตก
+Sciame	ฝนดาวตก
+Sciame più favorevole	ฝนดาวตกที่เอื้ออำนวยที่สุด
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	ฝนดาวตกที่มีประโยชน์ที่สุด: {0} (ZHR {1}, ประสิทธิภาพ {2} %)
+Sciami	ฝนดาวตก
+Sciami in diretta	ฝนดาวตกสด
+Sciami sopra l'orizzonte: {0}	ฝนดาวตกเหนือขอบฟ้า: {0}
+Scie più lunghe con il radiante basso (DJ5HG)	รอยดาวตกยาวขึ้นเมื่อจุดเรเดียนต์ต่ำ (DJ5HG)
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	พิมพ์ชื่อผู้สังเกต RMOB ตามที่ปรากฏในชื่อไฟล์ (เช่น NAME_112026rmob.TXT -> NAME)
+Scrivi il nominativo per il login prima di connettere.	พิมพ์นามเรียกขานสำหรับล็อกอินก่อนเชื่อมต่อ
+Segnale minimo dBm	สัญญาณต่ำสุด dBm
+Sequenza del fascio	ลำดับของลำคลื่น
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	ต้องมีทั้งข้อมูลของ Collm และไฟล์ RMOB ของชั่วโมงเดียวกัน
+Sextantidi diurne	เซกซ์แทนติดส์ (กลางวัน)
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (มุมเงยและค่าเยื้องที่เหมาะสม)
+Sigla	รหัส
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	นี่คือขอบที่ไกลที่สุดของท้องฟ้าที่ทั้งสองสถานีมองเห็น ไม่ใช่จุดที่ต้องชี้ไป
+Sorge	ขึ้น
+Sorgente Antielio	แหล่งแอนติฮีเลียน
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	ปิด (ระมัดระวัง): รอยดาวตกแต่ละรอยถ่วงน้ำหนักด้วยไซน์ของมุมเงยจุดเรเดียนต์ เพราะเมื่อจุดเรเดียนต์ต่ำ ดาวตกตกต่อ km² น้อยลง\nเปิด: แบบ DJ5HG (2004) เมื่อจุดเรเดียนต์ต่ำรอยดาวตกจะยาวขึ้น (ใช้ความหนาที่ใช้ได้ของชั้น 15 km หารด้วยไซน์ของมุมเงย สูงสุด 100 km) และเป็นไปตามกฎการสะท้อนบ่อยขึ้น ทั้งสองผลหักล้างกันเหนือมุมเงยประมาณ 9°: ประสิทธิภาพเมื่อจุดเรเดียนต์ต่ำจะเพิ่มขึ้น เมื่อจุดเรเดียนต์สูงจะไม่เปลี่ยน
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	สปอต MS จากแท็บ "การเก็บข้อมูล" สำหรับการติดต่อแต่ละครั้ง กลุ่มเมฆแสดงตำแหน่งที่รอยดาวตกที่น่าจะเกิดมากที่สุดรวมตัวกันสำหรับเส้นทางและเวลานั้น (การสะท้อนแบบกระจกเงา, ผลรวมของฝนดาวตกที่กำลังเกิด) กลุ่มเมฆเส้นประ = ดาวตกประปรายเท่านั้น สปอตที่มีสถานีอยู่นอกแผนที่จะไม่ถูกวาด; สปอตที่เพิ่งมาถึง (น้อยกว่า 3 นาที) จะกะพริบหนึ่งนาที
+Spot MS raccolti	สปอต MS ที่เก็บได้
+Spot da mostrare	สปอตที่จะแสดง
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	สปอต PSKReporter สดผ่าน MQTT (mqtt.pskreporter.info, บริการของ M0LTE): ไม่ต้องล็อกอิน สปอตมาพร้อม locator ของสถานีส่งและสถานีรับ หนึ่งหัวข้อต่อบรรทัดหรือคั่นด้วย ;  รูปแบบ pskr/filter/v2/ย่าน/โหมด/call tx/call rx/... (+ = ใดก็ได้, # = ที่เหลือทั้งหมด)
+Spot meteor scatter raccolti (i più recenti in alto)	สปอต meteor scatter ที่เก็บได้ (ล่าสุดอยู่บนสุด)
+Stazione	สถานี
+Stazione        {0}   quota {1:F0} m	สถานี          {0}   ความสูง {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	ค่าประมาณเชิงทดลอง (กฎ SM6FHZ): ดาวตก/ชั่วโมงที่ {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; ระยะเวลา ping x {4:F3} ping สูงสุดตาม IARU ที่ {0:F0} MHz: {5:F0} ms ค่าโดยประมาณ ควรเทียบกับประสบการณ์จริงบนย่านความถี่{6}
+Svuota la tabella	ล้างตาราง
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	Swan Meteor Skyview ของ DL1DBC - swan.ms (ต้นแบบกราฟิกทรงกลมฟ้า)
+Sì	ใช่
+Sì · settore {0}	ใช่ · เซกเตอร์ {0}
+TRATTA	เส้นทาง
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	เส้นทางเกินขอบฟ้าของรอยดาวตก: เมื่อรอยดาวตกอยู่ที่ {0:F1} km จุดกึ่งกลางอยู่ใต้ขอบฟ้า {1:F1}° ต้องใช้รอยดาวตกที่สูงอย่างน้อย {2:F0} km: ติดต่อได้เฉพาะกับรอยที่สูงที่สุด ประสิทธิภาพและการลดทอนอยู่ที่ขีดจำกัดของแบบจำลอง
+Tauridi Nord	ทอริดส์เหนือ
+Tauridi Sud	ทอริดส์ใต้
+Tavistock, Ontario (Canada)	Tavistock, ออนแทรีโอ (แคนาดา)
+Tema	ธีม
+Tempo reale	เวลาจริง
+Tipo	ประเภท
+Traffico MS in diretta · {0}	ทราฟฟิก MS สด · {0}
+Traffico in diretta	ทราฟฟิกสด
+Traffico meteor scatter in diretta	ทราฟฟิก meteor scatter สด
+Tramonta	ตก
+Traslato	แปลงแล้ว
+Traslato {0}	แปลงแล้ว {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	คำนวณเส้นทางแล้ว: {0:F0} km, สุ่มจุดสะท้อน {1} จุดใน {2:F1} s {3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	เส้นทางยาวเกินสองเท่าของระยะที่ความสูงของรอยดาวตก: ทั้งสองสถานีไม่เห็นโซนร่วมของชั้น E
+Tratta troppo corta	เส้นทางสั้นเกินไป
+Tratta {0}: {1:F0} km, az. {2:F0}°	เส้นทาง {0}: {1:F0} km, az. {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	ชั่วโมงร่วมกันระหว่าง Collm และไฟล์ RMOB น้อยเกินไป ({0})
+Tutti i file	ไฟล์ทั้งหมด
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	USB ที่ 143.049 MHz (เสียงโทนประมาณ 1 kHz) หรือ 143.050 MHz, AGC ช้าหรือปิด, แบนด์วิดท์เสียงอย่างน้อย 2.4 kHz
+Univ. Lipsia / IAP Kühlungsborn	มหาวิทยาลัยไลพ์ซิก / IAP Kühlungsborn
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	สปอตในหน้าต่างเหล่านี้จะได้รับการยอมรับแม้ไม่มีชื่อโหมด ยกเว้นเมื่อความคิดเห็นระบุการแพร่กระจายแบบอื่นด้วยคำใดคำหนึ่งต่อไปนี้:
+Ursidi	เออร์ซิดส์
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	ใช้กับสปอตที่อยู่นอกหน้าต่าง และสปอตที่มีคำระบุการแพร่กระจายแบบอื่น: จะเก็บไว้หากมีคำใดคำหนึ่งที่เปิดใช้ ไม่ว่าจะเป็นตัวพิมพ์ใหญ่ เล็ก หรือผสม MSK144, FSK441, PSK2K, JTMS และ JT6M เป็นโหมดดิจิทัลที่ใช้เฉพาะกับ meteor scatter: สปอตนั้นเป็น MS แน่นอน <MS> ระบุโดยทั่วไปว่าการติดต่อทำผ่าน meteor scatter
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	ค่าที่ระมัดระวังที่สุด เป็นค่าเริ่มต้น: ความสูงของรอยดาวตกที่วัดโดยเรดาร์ Collm (ช่อง "จากเรดาร์"), รอยดาวตกปกติ, เปิดมุม β\nเทียบกับเส้นโค้งของ DJ5HG (ควอดรานติดส์, เส้นทางจากฮัมบวร์ก): ต่ำกว่าเฉลี่ย 7 dB โดยมีแนวโน้มรายชั่วโมงเหมือนกัน (ค่าเบี่ยงของรูปร่างประมาณ 3 dB)
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	ค่าระมัดระวัง: รอยดาวตกที่ตัดผ่านระนาบเส้นทาง (β = 90°, กรณีแย่ที่สุด) รวมรัศมีเริ่มต้นของรอย (ITU-R P.843) ที่ความสูงเฉลี่ยของเสียงสะท้อนสำหรับแต่ละความถี่
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	ไปทาง hot spot ที่แนะนำของเส้นทาง GRAVES → คุณ (กรอบ เส้นทาง) ด้วยมุมเงยต่ำ
+Vista dall'alto (E a destra)	มุมมองจากด้านบน (ทิศตะวันออกอยู่ขวา)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – เครื่องส่งที่ Broye-lès-Pesmes (47.348° N 5.515° E)
+YA-MS - nessuna connessione	YA-MS - ไม่มีการเชื่อมต่อ
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC ของ IC8TEM – แท็บ เรดาร์ GRAVES (ภาพร่างต้นแบบของส่วนนี้)
+ZHR ora	ZHR ตอนนี้
+ZONA UTILE NEL FASCIO DI GRAVES	โซนที่ใช้ได้ในลำคลื่น GRAVES
+a DESTRA guardando verso il corrispondente	ด้านขวาเมื่อมองไปยังสถานีคู่ติดต่อ
+a SINISTRA guardando verso il corrispondente	ด้านซ้ายเมื่อมองไปยังสถานีคู่ติดต่อ
+a cura di	โดย
+a cura di Costantino IC8TEM	โดย Costantino IC8TEM
+accettati per finestra di frequenza: {0}	ยอมรับตามหน้าต่างความถี่: {0}
+adesso	ตอนนี้
+adesso {0}	ตอนนี้ {0}
+adesso · ancora {0:F1} s	ตอนนี้ · เหลือ {0:F1} s
+aggiornamento una volta al giorno	อัปเดตวันละครั้ง
+alfa-Capricornidi	แอลฟาแคปริคอร์นิดส์
+alfa-Centauridi	แอลฟาเซนทอริดส์
+alfa-Monocerotidi	แอลฟาโมโนเซโรทิดส์
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: ข้ามบรรทัด: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	สายอากาศไปทาง {0}: az {1:F0}° · el {2:F1}°\nGRAVES แนวตรง: az {3:F0}°
+antenna {0}°	สายอากาศ {0}°
+auto (AMS)	อัตโนมัติ (AMS)
+azimut rispetto al corrispondente	แอซิมัทเทียบกับสถานีคู่ติดต่อ
+beta-Tauridi diurne	บีตาทอริดส์ (กลางวัน)
+buono	ดี
+calcolato da λ	คำนวณจาก λ
+calcolo della tratta GRAVES → te in corso...	กำลังคำนวณเส้นทาง GRAVES → คุณ...
+circumpolare	ไม่ตกขอบฟ้า
+clic destro =	คลิกขวา =
+clic sinistro =	คลิกซ้าย =
+collegamento via meteor scatter	การติดต่อผ่าน meteor scatter
+comandi dopo il login, separati da ;	คำสั่งหลังล็อกอิน คั่นด้วย ;
+comando da inviare (es. sh/dx 20)	คำสั่งที่จะส่ง (เช่น sh/dx 20)
+confermato (QSL o LoTW)	ยืนยันแล้ว (QSL หรือ LoTW)
+copia locale del {0} UTC	สำเนาในเครื่อง ณ {0} UTC
+corrispondente	สถานีคู่ติดต่อ
+dal radar	จากเรดาร์
+dati CC BY 4.0 (Vida et al. 2021, 2022)	ข้อมูล CC BY 4.0 (Vida et al. 2021, 2022)
+delta-Aquaridi Sud	เดลตาอควอริดส์ใต้
+eco	เสียงสะท้อน
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	เสียงสะท้อนที่คาด ≈ {0:F0}/ชั่วโมง (ทดลอง: พยากรณ์ × ลำคลื่น {1:F0} %)
+eco possibile (+{0:F1} s di scia)	อาจมีเสียงสะท้อน (+{0:F1} s ของรอยดาวตก)
+effic. %	ประสิทธิภาพ %
+effic. < 20%	ประสิทธิภาพ < 20%
+effic. >= 20%	ประสิทธิภาพ >= 20%
+effic. >= 50%	ประสิทธิภาพ >= 50%
+efficienza %	ประสิทธิภาพ %
+efficienza {0}% alle {1}:30, lato {2}	ประสิทธิภาพ {0}% เวลา {1}:30, ด้าน {2}
+elettroni/m	อิเล็กตรอน/m
+epsilon-Geminidi	เอปไซลอนเจมินิดส์
+epsilon-Perseidi di settembre	เอปไซลอนเพอร์เซอิดส์เดือนกันยายน
+errore {0}	ข้อผิดพลาด {0}
+errore: {0}	ข้อผิดพลาด: {0}
+eta-Aquaridi	อีตาอควอริดส์
+eta-Eridanidi	อีตาเอริดานิดส์
+eta-Liridi	อีตาไลริดส์
+finestra {0} kHz	หน้าต่าง {0} kHz
+fuori dal lobo	นอกโลบ
+gamma-Draconidi di luglio	แกมมาดราโคนิดส์เดือนกรกฎาคม
+gamma-Ursae Minoridi	แกมมาเออร์ซาไมนอริดส์
+gradi	องศา
+hot spot (solo sporadiche) {0}	hot spot (ดาวตกประปรายเท่านั้น) {0}
+il giorno scelto non è oggi	วันที่เลือกไม่ใช่วันนี้
+indice	ดัชนี
+indice sciami tratta (scala a destra)	ดัชนีฝนดาวตกของเส้นทาง (สเกลขวา)
+indice tratta	ดัชนีเส้นทาง
+invariato	ไม่เปลี่ยนแปลง
+invariato (controllato alle {0} UTC)	ไม่เปลี่ยนแปลง (ตรวจสอบเมื่อ {0} UTC)
+kappa-Cygnidi	แคปปาซิกนิดส์
+kappa-Leonidi diurne	แคปปาลีโอนิดส์ (กลางวัน)
+la mia stazione	สถานีของฉัน
+la tua stazione	สถานีของคุณ
+lato prevalente {0} ({1:F0}%)	ด้านที่เด่น {0} ({1:F0}%)
+lavorato	ติดต่อแล้ว
+lim. A	ขอบ A
+lim. B	ขอบ B
+limiti zona comune	ขอบเขตโซนร่วม
+linguetta "{0}"	แท็บ "{0}"
+lobo antenna	โลบสายอากาศ
+lobo {0}°	โลบ {0}°
+locale	ในเครื่อง
+mai scaricato	ไม่เคยดาวน์โหลด
+mappa: bordo = {0} km dalla stazione	แผนที่: ขอบ = {0} km จากสถานี
+max Σ {0:F1} alle {1:00}:30	สูงสุด Σ {0:F1} เวลา {1:00}:30
+medio	ปานกลาง
+meteore	ดาวตก
+meteore per km di quota	ดาวตกต่อความสูง 1 km
+meteore/ora radar	ดาวตก/ชั่วโมง เรดาร์
+meteore/ora stimate	ดาวตก/ชั่วโมง โดยประมาณ
+miglior punt.	ทิศชี้ดีที่สุด
+misura il flusso e lo ZHR di ogni sciame attivo	วัดฟลักซ์และ ZHR ของฝนดาวตกที่กำลังเกิดแต่ละกลุ่ม
+mobile	เคลื่อนที่
+modo digitale MS	โหมดดิจิทัล MS
+nessun ADIF caricato	ยังไม่ได้โหลด ADIF
+nessun dato radar: vedi Live e dati real-time › Flusso radar	ไม่มีข้อมูลเรดาร์: ดู สดและข้อมูลเรียลไทม์ › ฟลักซ์เรดาร์
+nessun file RMOB caricato	ยังไม่ได้โหลดไฟล์ RMOB
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	ไม่มีขั้นใดของลำคลื่นส่องโซนที่ใช้ได้\nรอยดาวตกที่จับได้แต่ละรอย ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	ไม่มีเครือข่ายที่ใช้งาน
+nessuno sciame utile adesso: hot spot più adatto al fascio	ขณะนี้ไม่มีฝนดาวตกที่ใช้ได้: hot spot ที่เหมาะกับลำคลื่นที่สุด
+nessuno sciame utile in questo giorno	ไม่มีฝนดาวตกที่ใช้ได้ในวันนี้
+nessuno sciame utile in questo momento	ขณะนี้ไม่มีฝนดาวตกที่ใช้ได้
+nominativo	นามเรียกขาน
+nuova parola	คำใหม่
+nuovo dato	ข้อมูลใหม่
+nuovo dato alle {0} UTC	ข้อมูลใหม่เมื่อ {0} UTC
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	คำนวณกลุ่มเมฆสำหรับเส้นทางนี้ไม่ได้ (สั้นหรือยาวเกินไป)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	กลุ่มเมฆ {0}: {1:F0} % ของการสะท้อน, {2:F0} × {3:F0} km, แกนที่ {4:F0}°
+omega-Cetidi Nord diurne	โอเมกาซีทิดส์เหนือ (กลางวัน)
+omega-Cetidi Sud diurne	โอเมกาซีทิดส์ใต้ (กลางวัน)
+orizzonte del fascio	ขอบฟ้าของลำคลื่น
+orologio del PC sincronizzato	นาฬิกาคอมพิวเตอร์ซิงโครไนซ์แล้ว
+osservatori RMOB che ascoltano GRAVES	ผู้สังเกต RMOB ที่ฟัง GRAVES
+parola aggiunta	เพิ่มคำแล้ว
+passi	ขั้น
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	ขั้น {0}{1} ทุก {2:F1} s · เวลา {3} ...\nรอยดาวตกที่จับได้ ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	เส้นทางเรเดียนต์
+pi-Puppidi	พายพัปปิดส์
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	ดาวน์โหลดอัตโนมัติทุก 5 นาที (เปิดใช้เฉพาะเมื่อได้รับอนุญาตจาก RMOB)
+previsione {0} MHz /ora	พยากรณ์ {0} MHz /ชั่วโมง
+puntamento migliore {0}° / {1}°	ทิศชี้ดีที่สุด {0}° / {1}°
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	ชี้ไปที่ {0:F0}° ({1:+0;-0}° จากสถานีคู่ติดต่อ), มุมเงย {2:F1}°, hot spot ที่ {3:F0} km
+quasi inattivo	แทบไม่มีกิจกรรม
+quota m	ความสูง m
+radar SKiYMET 36,2 MHz	เรดาร์ SKiYMET 36.2 MHz
+radar meteorico 17-38 MHz, orbite	เรดาร์ดาวตก 17-38 MHz, วงโคจร
+radar meteorico 36,9 MHz	เรดาร์ดาวตก 36.9 MHz
+radio, diurno	วิทยุ, กลางวัน
+rete assente: {0}	ไม่มีเครือข่าย: {0}
+riflessioni/ora	การสะท้อน/ชั่วโมง
+riflessioni/ora a {0} MHz	การสะท้อน/ชั่วโมง ที่ {0} MHz
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	บรรทัดที่รับ        {0}\nสปอตที่อ่าน        {1}\nสปอต MS ที่ยอมรับ   {2}\nปฏิเสธ (คำ)         {3}\nปฏิเสธ (ย่าน)       {4}\nสปอต MS ชั่วโมงล่าสุด {5}
+righe sotto 27990 kHz scartate: {0}	บรรทัดที่ต่ำกว่า 27990 kHz ที่ทิ้ง: {0}
+righe {0}, spot letti {1}, MS {2}	บรรทัด {0}, สปอตที่อ่าน {1}, MS {2}
+scala letta dal grafico: 0-{0} meteore/ora	สเกลที่อ่านจากกราฟ: 0-{0} ดาวตก/ชั่วโมง
+scala non letta	อ่านสเกลไม่ได้
+scala tarata 0-1200 meteore/ora	สเกลที่ปรับเทียบ 0-1200 ดาวตก/ชั่วโมง
+scarso	น้อย
+scartati	ทิ้งแล้ว
+scartati per altra propagazione: {0}	ปฏิเสธเพราะการแพร่กระจายแบบอื่น: {0}
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	ฝนดาวตกที่ดีที่สุด {0} {1}: ZHR {2:F0} × ประสิทธิภาพ {3:F0} %
+scorrimento sciame	การเคลื่อนของฝนดาวตก
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	ส่วนของเส้น = รอยดาวตก (±10 km รอบความสูง) ที่วางตัวไปทางจุดเรเดียนต์; หนากว่า = น่าจะเกิดมากกว่า
+sempre sotto	อยู่ใต้ขอบฟ้าตลอด
+sigma-Hydridi	ซิกมาไฮดริดส์
+sporadiche	ดาวตกประปราย
+stima a {0} MHz (scala a destra)	ค่าประมาณที่ {0} MHz (สเกลขวา)
+tra {0:F1} s	ใน {0:F1} s
+traslato a {0} MHz (scala a destra)	แปลงไปที่ {0} MHz (สเกลขวา)
+trasmettitore 143,050 MHz	เครื่องส่ง 143.050 MHz
+tratta / DX	เส้นทาง / DX
+tratta GRAVES → te non calcolata	ยังไม่ได้คำนวณเส้นทาง GRAVES → คุณ
+tu {0}	คุณ {0}
+ultima ora	ชั่วโมงล่าสุด
+ultime 24 ore	24 ชั่วโมงล่าสุด
+ultime {0} ore	{0} ชั่วโมงล่าสุด
+ultimi {0} minuti	{0} นาทีล่าสุด
+var.	แปรผัน
+varie (tab. 6 IMO)	หลายกลุ่ม (ตาราง 6 IMO)
+versione	เวอร์ชัน
+visuale	ด้วยตาเปล่า
+zeta-Perseidi diurne	ซีตาเพอร์เซอิดส์ (กลางวัน)
+zona PREV	โซน PREV
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nดัชนีเส้นทาง {1:F1}\nด้านที่เด่น {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - ดัชนี {2:F1}\nด้านที่เด่น {3}\n{4}
+{0:F0} % delle riflessioni arriva da questo lato	{0:F0} % ของการสะท้อนมาจากด้านนี้
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, การสะท้อน/ชั่วโมงที่คาด\nตอนนี้ {1:F0} - ใน 1 h {2} - ใน 2 h {3}\nทดลอง (Collm, กฎ SM6FHZ)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (จากจุดเรเดียนต์, az. {1}°)
+{0} (in rosso sulla mappa)	{0} (สีแดงบนแผนที่)
+{0} (~{1} calc.)	{0} (~{1} คำนวณ)
+{0} MHz: {1}	{0} MHz: {1}
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	อ่าน QSO ได้ {0} รายการ, {1} ช่องกริด-QSO ในย่าน 50-432 MHz, ทิ้ง QSO {2} รายการ (ย่านอื่นหรือไม่มีช่องกริด)
+{0} UTC (momento del calcolo)	{0} UTC (เวลาการคำนวณ)
+{0} UTC (tempo reale)	{0} UTC (เวลาจริง)
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} consigliato ora: az. {1}°	แนะนำ {0} ตอนนี้: az. {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	แนะนำ {0} ตอนนี้: az. {1}° ({2}% ของการสะท้อนที่คาด)
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	การติดต่อบนแผนที่ {0} · นอกแผนที่ {1} · ไม่มี locator {2}
+{0} dB rispetto al riferimento di DJ5HG	{0} dB เทียบกับค่าอ้างอิงของ DJ5HG
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	{0} จาก GRAVES: az {1:F1}° · el {2:F1}° (ขั้น {3} จาก 6)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	{0} จาก GRAVES: az {1:F1}° · el {2:F1}° (เซกเตอร์ 90° ถึง 270°, ลำคลื่นสูงถึงประมาณ 25°)
+{0} h	{0} h
+{0} h rispetto ad adesso	{0} h จากตอนนี้
+{0} km dalla tua stazione	{0} km จากสถานีของคุณ
+{0} spot MS in memoria	สปอต MS ในหน่วยความจำ {0} รายการ
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {2:F0} % เวลา {3} UTC ({4} เวลาท้องถิ่น)
+{0} · zona	{0} · โซน
+{0}: non lavorato	{0}: ยังไม่ได้ติดต่อ
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  az. จากฉัน {2:F0}° (ค่าเบี่ยง {3:+0;-0}°), จากสถานีคู่ติดต่อ {4:F0}°, ระยะทาง {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  az. จากฉัน {2:F1}° (ค่าเบี่ยง {3:+0.0;-0.0}° จากทิศทางตรง), จากสถานีคู่ติดต่อ {4:F0}°, ระยะทาง {5:F0} km, มุมเงย {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: อ่านได้ {1} ชั่วโมง
+{0}: {1} quadrati lavorati, {2} confermati	{0}: ติดต่อแล้ว {1} ช่องกริด, ยืนยันแล้ว {2}
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143.050 MHz CW · JN27SI (Broye-lès-Pesmes, 47.348° N 5.515° E)
+Σ ZHR x effic.	Σ ZHR x ประสิทธิภาพ
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (ซ้าย)
+FONTE	แหล่งที่มา
+RILIEVO	ตรวจสอบ
+SCELTA	ทางเลือก
+(sopra 144 MHz nessuna misura: λ²)	(เหนือ 144 MHz ไม่มีการวัด: λ²)
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	ระยะเวลาของ ping เปลี่ยนไปอย่างไรจากย่านหนึ่งไปอีกย่านหนึ่ง\nเชิงทฤษฎี (ระมัดระวัง ค่าเริ่มต้น): ระยะเวลาแปรผันตาม λ² (McKinley 1961; กฎของ SM6FHZ): จาก 50 ไป 144 MHz ping สั้นลง 8 เท่า\nที่สังเกตได้: ค่ามัธยฐานที่ NN4SA (EM64) วัดระหว่างฝนดาวตกเพอร์เซอิดส์ 2026 ใน MSQP ของ HamSCI (R. Suggs NN4NT): 148 ms ที่ 28 MHz, 78 ms ที่ 50 MHz, 53 ms ที่ 144 MHz; จาก 50 ไป 144 MHz ping สั้นลงเพียง 1.5 เท่า สถานีรับเพียงสถานีเดียว การวิเคราะห์เบื้องต้น; เหนือ 144 MHz ไม่มีการวัดและใช้ λ²
+Durata dei ping tra le bande	ระยะเวลาของ ping ระหว่างย่าน
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	ระยะเวลาที่สังเกตได้ (HamSCI MSQP, NN4SA, เพอร์เซอิดส์ 2026; ค่ามัธยฐาน 148 / 78 / 53 ms ที่ 28 / 50 / 144 MHz): ประมาณ {0:F0} ms ที่ {1:F0} MHz, x {2:F2} เทียบกับ 144 MHz{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	ระยะเวลาตามการวัดของ HamSCI MSQP (NN4SA, เพอร์เซอิดส์ 2026) แทน λ²: x {0:F3} ดังนั้นเสียงสะท้อน 1 s ที่ {1:F1} MHz จะยาวประมาณ {2:F0} ms ที่ {3:F0} MHz
+Raggio iniziale della scia	รัศมีเริ่มต้นของรอยดาวตก
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	รัศมีเริ่มต้นของรอยดาวตก r0: ยิ่งใหญ่ ยิ่งสูญเสียมากที่ความถี่สูง\nสองเท่าของ ITU (ระมัดระวัง ค่าเริ่มต้น): เรดาร์ CMOR ที่ 17, 29 และ 38 MHz พบ r0 0.5-2 m ระหว่าง 85 ถึง 95 km ส่วนใหญ่ 1-1.5 m โดยกระจายตัวราวสองเท่า; ประมาณสองเท่าของการวัดก่อนหน้า (Stober และคณะ 2021)\nITU-R P.843: log10 r0 = 0.035 h − 3.45 (0.5 m ที่ 90 km) ค่าเฉลี่ย\nไม่รวม: ไม่ใช้ตัวคูณรัศมีเริ่มต้น
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	รัศมีเริ่มต้น: ด้วยค่าเฉลี่ยของ ITU-R P.843 (r0 = {0:F2} m) ตัวคูณจะเป็น {1:F1} dB; ตัวเลือกปัจจุบัน {2} การวัดของ CMOR: r0 0.5-2 m ระหว่าง 85 ถึง 95 km กระจายตัวราวสองเท่า (Stober และคณะ 2021)
+doppio dell'ITU (Stober 2021, prudente)	สองเท่าของ ITU (Stober 2021, ระมัดระวัง)
+escluso	ไม่รวม
+osservata (HamSCI MSQP, NN4SA 2026)	ที่สังเกตได้ (HamSCI MSQP, NN4SA 2026)
+teorica λ² (McKinley, SM6FHZ; prudente)	เชิงทฤษฎี λ² (McKinley, SM6FHZ; ระมัดระวัง)
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	เพิ่มแถว "แบบดั้งเดิม" ใต้ฝนดาวตกแต่ละกลุ่ม: คำตัดสินตามกฎของนักวิทยุสมัครเล่น คำนวณที่จุดกึ่งกลางเส้นทาง\n✗ จุดกระจายอยู่ใต้ขอบฟ้า; ◐ ก้ำกึ่ง (จุดกระจายต่ำกว่า 15° หรือสูงกว่า 70° หรือห่างจากทิศเส้นทางไม่ถึง 30°); ● ดี; ★ ดีที่สุด (จุดกระจายอยู่ระหว่าง 15° ถึง 70° และห่างจากทิศเส้นทางเกิน 60°)\nเกณฑ์เหมือนใน meteor-mcp (qso-graph, 2026); แนวคิดเดียวกับสูตรของ DH9GCD และกฎของ SM6FHZ ไม่เปลี่ยนการคำนวณ: ใช้เปรียบเทียบสองแนวคิดเรื่องมุม β
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	คำนวณ k = 3.75·log10 r ของฝนดาวตกแต่ละกลุ่มที่กำลังมีกิจกรรม (r จากตารางของ GMN หากไม่มีจากแคตตาล็อก IMO) แล้วหาค่าเฉลี่ยถ่วงน้ำหนักด้วย ZHR\nทฤษฎี: เมื่อดัชนีมวล s = 1 + 2.5·log10 r จำนวนรอยที่เกินเกณฑ์คงที่จะเปลี่ยนตาม λ^(1.5·(s − 1)) (IZ5TEK, OH5IY)\nค่าเริ่มต้นยังคงเป็น k = 3 (กฎเชิงประสบการณ์ของ SM6FHZ) ซึ่งระมัดระวังกว่า: k ที่ต่ำกว่าจะทำนายการสะท้อนที่ความถี่สูงได้มากกว่า\nข้อควรระวัง: การนับของ Collm ส่วนใหญ่เป็นดาวตกกระจัดกระจาย ซึ่ง GMN ไม่เผยแพร่ค่า r
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	การนับของกล้อง ไม่ใช่ฟลักซ์: ขึ้นกับว่ามีกี่สถานีที่ฟ้าโปร่งและมืด
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	ระยะห่างระหว่างจุดกระจายของโปรแกรมกับของ MDC: มัธยฐาน {0:F1}° สูงสุด {1:F1}°
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	สองแนวคิดเรื่องเรขาคณิต ซึ่งมาจากแหล่งต่างกัน\nเปิด (ระมัดระวัง ค่าเริ่มต้น): สูตรเต็มของ McKinley (1961) และ ITU-R P.843, 1 / (1 − cos²β sin²φ) โดย β คือมุมระหว่างรอยกับระนาบของเส้นทาง รอยที่ตัดผ่านระนาบมีค่าน้อยกว่ารอยที่อยู่ในระนาบ 10-15 dB และไม่มีรอยใดถูกประเมินสูงเกิน: จุดกระจายที่อยู่แนวเดียวกับเส้นทางมีน้ำหนักมากกว่า ตัวเลือกนี้ทำให้ YA-MS ตามรูปทรงของเส้นโค้งรายชั่วโมงของ DJ5HG (2004) ได้ดีกว่า\nปิด: รอยทุกรอยนับเสมือนอยู่ในระนาบของเส้นทาง (β = 0) เหมือนจนถึงรุ่น 1.6 ใช้กฎดั้งเดิมของนักวิทยุสมัครเล่น: จุดกระจายที่ดีที่สุดสูง 15-70° และตั้งขวางเส้นทาง ส่วนที่อยู่แนวเดียวกันถือว่าก้ำกึ่ง (SM6FHZ, DH9GCD, meteor-mcp ของ qso-graph)\nทั้งสองแนวคิดยังไม่ได้เปรียบเทียบกับการวัดอิสระ: ช่อง "คำตัดสินแบบดั้งเดิม" แสดงคำตัดสินของกฎดั้งเดิมใต้ประสิทธิภาพเป็นรายชั่วโมง
+GMN oggi	GMN วันนี้
+Giudizio classico	คำตัดสินแบบดั้งเดิม
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: วิถีที่ยืนยันแล้ว {0} เส้น ตั้งแต่ {1} ถึง {2} UTC เป็นแบบกระจัดกระจาย {3} เส้น การนับของกล้อง ไม่ใช่ฟลักซ์ ข้อมูล CC BY 4.0
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC ({0}): {1} คำตอบ มัธยฐาน: λ {2:F1}° ไรต์แอสเซนชัน {3:F1}° เดคลิเนชัน {4:+0.0;-0.0}° v {5:F1} km/s
+IAU MDC: soluzioni	IAU MDC: คำตอบ
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	ค่าเฉลี่ยถ่วงน้ำหนักด้วย ZHR: k = {0:F2} (กฎ SM6FHZ: 3 ระมัดระวังกว่า)\n\nใช้เลขชี้กำลังนี้หรือไม่?
+Nessuno sciame attivo con un indice di popolazione valido.	ไม่มีฝนดาวตกที่มีกิจกรรมพร้อมดัชนีประชากรที่ใช้ได้
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	วิถีที่ GMN ยืนยันตั้งแต่ {0} ถึง {1} UTC: {2} (กระจัดกระจาย {3})
+classico	ดั้งเดิม
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3.75·log10 r = {0} โดย r = {1} ({2}) กฎเชิงประสบการณ์ของ SM6FHZ ใช้ k = 3 ซึ่งระมัดระวังกว่า
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = เลขชี้กำลังของการแปลงความถี่จากดัชนีประชากร r (ใช้ GMN หากมี มิฉะนั้นใช้ IMO): k = 3.75·log10 r IAU MDC: คำตอบที่เผยแพร่ในแคตตาล็อกของ IAU Meteor Data Center; Δ = แคตตาล็อก IMO ของโปรแกรมลบมัธยฐานของคำตอบ MDC (เปรียบเทียบจุดกระจายที่ลองจิจูดดวงอาทิตย์เดียวกัน) GMN วันนี้: วิถีที่ยืนยันในไฟล์รายวันล่าสุดของ Global Meteor Network (การนับ ไม่ใช่ฟลักซ์)
+k dagli indici di popolazione	k จากดัชนีประชากร
+Δ radiante	Δ จุดกระจาย
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	สองแนวคิดเรื่องเรขาคณิต ซึ่งมาจากแหล่งต่างกัน\nเปิด (ระมัดระวัง ค่าเริ่มต้น): สูตรเต็มของ McKinley (1961) และ ITU-R P.843, 1 / (1 − cos²β sin²φ) โดย β คือมุมระหว่างรอยกับระนาบของเส้นทาง รอยที่ตัดผ่านระนาบมีค่าน้อยกว่ารอยที่อยู่ในระนาบ 10-15 dB และไม่มีรอยใดถูกประเมินสูงเกิน: จุดกระจายที่อยู่แนวเดียวกับเส้นทางมีน้ำหนักมากกว่า ตัวเลือกนี้ทำให้ YA-MS ตามรูปทรงของเส้นโค้งรายชั่วโมงของ DJ5HG (2004) ได้ดีกว่า\nปิด: รอยทุกรอยนับเสมือนอยู่ในระนาบของเส้นทาง (β = 0) เหมือนจนถึงรุ่น 1.6 ใช้กฎดั้งเดิมของนักวิทยุสมัครเล่น: จุดกระจายที่ดีที่สุดสูง 15-70° และตั้งขวางเส้นทาง ส่วนที่อยู่แนวเดียวกันถือว่าก้ำกึ่ง (SM6FHZ, DH9GCD, meteor-mcp ของ qso-graph)\nการเปรียบเทียบครั้งแรกกับการนับของ BRAMS ที่ Sonneberg (เพอร์เซอิดส์ 2026, 471 km) แยกสองแนวคิดไม่ออก: ช่อง "คำตัดสินแบบดั้งเดิม" แสดงคำตัดสินของกฎดั้งเดิมใต้ประสิทธิภาพเป็นรายชั่วโมง
+... e altri {0}	... และอีก {0} รายการ
+Aggiorna adesso	อัปเดตเดี๋ยวนี้
+Aggiornamenti	การอัปเดต
+Aggiornamento disponibile	มีการอัปเดต
+Aggiornamento installato	ติดตั้งการอัปเดตแล้ว
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	การเปลี่ยนแปลงบางอย่างจะเห็นได้หลังจากเริ่มโปรแกรมใหม่เท่านั้น
+Apri la pagina delle release	เปิดหน้ารุ่นที่เผยแพร่
+Chiudi	ปิด
+Continua senza	ทำต่อโดยไม่มีไฟล์เหล่านี้
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต หรือดาวน์โหลดแพ็กเกจฉบับเต็มใหม่จากหน้ารุ่นที่เผยแพร่
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	ตรวจสอบบน GitHub ว่ามี YA-MS รุ่นใหม่กว่าหรือไม่ ถ้ามีจะติดตั้งให้ และตรวจสอบด้วยว่าไม่มีไฟล์ของโปรแกรมหายไป
+Controllo degli aggiornamenti su GitHub...	กำลังตรวจหาการอัปเดตบน GitHub...
+File mancanti	ไฟล์ที่หายไป
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	โปรแกรมจะดาวน์โหลดแพ็กเกจ {0} แทนที่ไฟล์ของตัวเอง เก็บโฟลเดอร์ data ไว้ (ไฟล์ของโปรแกรมที่เปลี่ยนจะถูกคัดลอกไปที่ data/backup ก่อน) แล้วเริ่มใหม่
+Installazione dell'aggiornamento...	กำลังติดตั้งการอัปเดต...
+L'aggiornamento non è riuscito: {0}	การอัปเดตล้มเหลว: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	ไฟล์ของโปรแกรมหายไป {0} ไฟล์:\n{1}\n\nดาวน์โหลดจาก GitHub (รุ่น {2}) หรือไม่?
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	รุ่นที่เผยแพร่ไม่มีแพ็กเกจสำหรับระบบนี้ ({0}): ดาวน์โหลดเองจากหน้ารุ่นที่เผยแพร่
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	เขียนลงโฟลเดอร์ของโปรแกรมไม่ได้ ({0}): ติดตั้งรุ่นใหม่ด้วยตนเอง
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	อ่านรุ่นที่เผยแพร่บน GitHub ไม่ได้: {0}
+Più tardi	ภายหลัง
+Riavvia YA-MS a mano: {0}	เริ่ม YA-MS ใหม่ด้วยตนเอง: {0}
+Salta questa versione	ข้ามรุ่นนี้
+Scarica i file mancanti	ดาวน์โหลดไฟล์ที่หายไป
+Scaricamento dei file mancanti: {0} di {1}	กำลังดาวน์โหลดไฟล์ที่หายไป: {0} จาก {1}
+Scaricamento dell'aggiornamento...	กำลังดาวน์โหลดการอัปเดต...
+Scaricamento dell'aggiornamento: {0} %	กำลังดาวน์โหลดการอัปเดต: {0} %
+Scaricati {0} file mancanti.	ดาวน์โหลดไฟล์ที่หายไปแล้ว {0} ไฟล์
+Scaricati {0} file su {1}.	ดาวน์โหลดแล้ว {0} จาก {1} ไฟล์
+YA-MS {0} è installato. Il programma ora si riavvia.	ติดตั้ง YA-MS {0} แล้ว โปรแกรมจะเริ่มใหม่เดี๋ยวนี้
+YA-MS è aggiornato (versione {0}).	YA-MS เป็นรุ่นล่าสุดแล้ว (รุ่น {0})
+YA-MS.app non trovato nel pacchetto	ไม่พบ YA-MS.app ในแพ็กเกจ
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	แทนที่ไฟล์ในโฟลเดอร์ data แล้ว {0} ไฟล์: สำเนาก่อนหน้าอยู่ใน data/backup/v{1}
+{0} non trovato nel pacchetto	ไม่พบ {0} ในแพ็กเกจ
+È disponibile YA-MS {0} (questa è la {1}).	มี YA-MS {0} แล้ว (รุ่นนี้คือ {1})
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	แม้ลำคลื่นอยู่ที่ 0° ก็ยังไม่พอ: ต้องมีรอยดาวตกที่ความสูงอย่างน้อย {0:F0} km
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	ดัชนีของเส้นทางในชั่วโมงปัจจุบัน ด้านที่เด่นกว่า และ Hot spot ที่แนะนำ แสดงเฉพาะเมื่อวันที่เลือกเป็นวันนี้
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	ชั่วโมงของวันที่เลือกที่มีดัชนีเส้นทางสูงสุด (ผลรวม ZHR × ประสิทธิภาพของฝนดาวตกที่ยังทำงานทั้งหมด) และด้านของเส้นทางที่การสะท้อนส่วนใหญ่มาจาก
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	สูตรของ DH9GCD (แถวสีน้ำเงิน) ไม่คำนึงถึงขอบฟ้าหรือลำคลื่น จึงยังให้ค่าที่นี่ด้วย
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	ฝนดาวตกที่ให้ส่วนร่วมสูงสุด (ZHR × ประสิทธิภาพ) ในวันที่เลือก พร้อมชั่วโมง ด้าน และทิศทางสายอากาศที่ดีที่สุดสองทิศ
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	ไม่มีพื้นที่ร่วม: เมื่อรอยดาวตกอยู่ที่ {0:F1} km และลำคลื่นสายอากาศอยู่ที่ {1:F1}° แต่ละสถานีเห็นชั้นได้ไกล {2:F0} km แต่จุดกึ่งกลางของเส้นทาง ({3:F0} km) อยู่ห่าง {4:F0} km การคำนวณเก็บเฉพาะจุดที่ทั้งสองสถานีเห็นที่มุมเงยนั้นเป็นอย่างน้อย ที่นี่ไม่มีเลย ประสิทธิภาพทั้งหมดจึงเป็น 0
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	ไม่มี Hot spot ที่แนะนำ: ทั้งสองสถานีไม่เห็นพื้นที่ร่วมของชั้น (ดูคำเตือน)
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	เพื่อให้คำนวณได้: มุมเงยของลำคลื่น {0:F1}° หรือน้อยกว่า หรือรอยดาวตกที่ความสูงอย่างน้อย {1:F0} km
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	เพื่อให้คำนวณได้: มุมเงยของลำคลื่น {0:F1}° หรือน้อยกว่า
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	จำนวนการสะท้อนต่อชั่วโมงที่คาดไว้บนย่านที่เลือก ได้จากการแปลงจำนวนนับของเรดาร์ Collm ด้วยกฎของ SM6FHZ ต้องมีข้อมูลเรดาร์ (ข้อมูลสดและแบบเรียลไทม์ › ฟลักซ์เรดาร์) ไม่ขึ้นกับเรขาคณิตของเส้นทาง
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	ไม่มีค่า: ตลอดทั้งวันจุดกระจายของฝนดาวตกที่ทำงาน {0} กลุ่มอยู่ใต้ขอบฟ้าหรืออยู่ในตำแหน่งที่ไม่เหมาะกับเส้นทางนี้ (ประสิทธิภาพต่ำกว่า 1 %)
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	ไม่มีค่า: วันนี้ไม่มีฝนดาวตกที่ทำงานซึ่งมี ZHR อย่างน้อย 1 (แคตตาล็อก IMO)
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	ไม่มีค่า: ทั้งสองสถานีไม่เห็นพื้นที่ร่วมของชั้น E (ดูคำเตือนด้านล่าง)
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	มุมเงยของลำคลื่นถูกนับอย่างไร\nเปิด (ค่าเริ่มต้น): จุดสะท้อนถูกถ่วงน้ำหนักด้วยแบบรูปแนวตั้งของสายอากาศของแต่ละสถานี ลำคลื่นมีค่าสูงสุดที่มุมเงยที่เขียนไว้ข้าง ๆ และความกว้างแนวตั้งคำนวณจากความยาวบูม (เส้นโค้ง VE7BQH, Kraus) ใต้ค่าสูงสุดพื้นดินทำให้อัตราขยายลดลงถึงศูนย์ที่ขอบฟ้า จุดต่ำนับน้อยลงแต่ยังนับ: บนเส้นทางยาวประสิทธิภาพจะไม่หายไป\nปิด: มุมเงยของลำคลื่นเป็นขีดจำกัดตายตัว (เหมือนจนถึงรุ่น 1.8.0) จุดที่สถานีใดสถานีหนึ่งเห็นต่ำกว่ามุมนั้นจะไม่นับ บนเส้นทางยาวที่ลำคลื่นอยู่สูงไม่กี่องศา ประสิทธิภาพทั้งหมดอาจเป็น 0
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	มุมเงยของค่าสูงสุดของลำคลื่นแนวตั้งของสายอากาศ สายอากาศทิศทางที่ยึดไว้ที่ 0° ก็ยังมีลำคลื่นหลักสูงกว่าขอบฟ้าไม่กี่องศาเพราะการสะท้อนจากพื้นดิน (ปกติ 3-8° ขึ้นกับความสูงของสายอากาศเป็นความยาวคลื่น)\nเมื่อเปิด "แบบรูปสายอากาศ" ค่านี้คือค่าสูงสุดของลำคลื่น: จุดที่อยู่ต่ำกว่ามีน้ำหนักน้อยลงเรื่อย ๆ จนเป็นศูนย์ที่ขอบฟ้า จุดที่อยู่สูงกว่าเป็นไปตามลำคลื่นแนวตั้งที่คำนวณจากบูม เมื่อปิดช่องนี้จะเป็นขีดจำกัดตายตัว: จุดที่อยู่ต่ำกว่าจะไม่นับ
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	ไม่มีพื้นที่ร่วม: เมื่อรอยดาวตกอยู่ที่ {0:F1} km แต่ละสถานีเห็นชั้นได้เพียงถึงขอบฟ้า ที่ {1:F0} km แต่จุดกึ่งกลางของเส้นทาง ({2:F0} km) อยู่ห่าง {3:F0} km ไม่มีจุดสะท้อนใดที่ทั้งสองสถานีมองเห็น ประสิทธิภาพทั้งหมดจึงเป็น 0
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	ระยะที่ความสูงของรอยดาวตกถึงขอบฟ้า: {0:F0} km ลำคลื่นสายอากาศมีค่าสูงสุดที่ {1:F1}° และความกว้างแนวตั้ง {2:F0}° ที่ -3 dB: จุดนอกลำคลื่นมีน้ำหนักน้อยลง จุดที่ต่ำกว่าค่าสูงสุดลดลงถึงศูนย์ที่ขอบฟ้า
+Servono scie ad almeno {0:F0} km.	ต้องมีรอยดาวตกที่ความสูงอย่างน้อย {0:F0} km
+Spiegazione del calcolo dell'efficienza	คำอธิบายการคำนวณประสิทธิภาพ
+diagramma d'antenna	แบบรูปสายอากาศ
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	สองแนวคิดเรื่องเรขาคณิต ซึ่งมาจากแหล่งต่างกัน\nเปิด (ระมัดระวัง ค่าเริ่มต้น): สูตรเต็มของ McKinley (1961) และ ITU-R P.843, 1 / (1 − cos²β sin²φ) โดย β คือมุมระหว่างรอยกับระนาบของเส้นทาง รอยที่ตัดผ่านระนาบมีค่าน้อยกว่ารอยที่อยู่ในระนาบ 10-15 dB และไม่มีรอยใดถูกประเมินสูงเกิน: จุดกระจายที่อยู่แนวเดียวกับเส้นทางมีน้ำหนักมากกว่า ตัวเลือกนี้ทำให้ YA-MS ตามรูปทรงของเส้นโค้งรายชั่วโมงของ DJ5HG (2004) ได้ดีกว่า บนเส้นทางยาวจะลดค่าลงมาก: JN70CN – JO76QP (1791 km) ฝนดาวตกเจมินิดส์วันที่ 14/12/2026 ได้ 98 % เมื่อปิดช่อง และ 13 % เมื่อเปิด\nปิด: รอยทุกรอยนับเสมือนอยู่ในระนาบของเส้นทาง (β = 0) เหมือนจนถึงรุ่น 1.6 ใช้กฎดั้งเดิมของนักวิทยุสมัครเล่น: จุดกระจายที่ดีที่สุดสูง 15-70° และตั้งขวางเส้นทาง ส่วนที่อยู่แนวเดียวกันถือว่าก้ำกึ่ง (SM6FHZ, DH9GCD, meteor-mcp ของ qso-graph)\nการเปรียบเทียบครั้งแรกกับการนับของ BRAMS ที่ Sonneberg (เพอร์เซอิดส์ 2026, 471 km) แยกสองแนวคิดไม่ออก: ช่อง "คำตัดสินแบบดั้งเดิม" แสดงคำตัดสินของกฎดั้งเดิมใต้ประสิทธิภาพเป็นรายชั่วโมง
+Manuale d'uso	คู่มือการใช้งาน
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	บท: การติดตั้ง หน้าต่าง สถานีและเส้นทาง การคำนวณพยากรณ์ เรขาคณิต ประสิทธิภาพ การพยากรณ์ ข้อมูลสด ฝนดาวตก แผนที่ตาราง เอกสาร โฟลเดอร์ data ขั้นตอน ปัญหา
+PROCEDURA	ขั้นตอน
+NOTA	หมายเหตุ
+ATTENZIONE	ข้อควรระวัง
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	มุมเงยของลำคลื่นถูกนับอย่างไร\nเปิด (ค่าเริ่มต้น): จุดสะท้อนถูกถ่วงน้ำหนักด้วยแบบรูปแนวตั้งของสายอากาศของแต่ละสถานี ลำคลื่นมีค่าสูงสุดที่มุมเงยที่เขียนไว้ข้าง ๆ และความกว้างแนวตั้งคำนวณจากความยาวบูม (เส้นโค้ง VE7BQH, Kraus) ใต้ค่าสูงสุดพื้นดินทำให้อัตราขยายลดลงถึงศูนย์ที่ขอบฟ้า จุดต่ำนับน้อยลงแต่ยังนับ: บนเส้นทางยาวประสิทธิภาพจะไม่หายไป เปิดไว้เป็นค่าเริ่มต้นเพราะอธิบายสายอากาศจริง: JN70CN – JO76QP (1791 km) ลำคลื่นที่ 3° รอยดาวตกที่ 88.5 km ฝนดาวตกเจมินิดส์ 14/12/2026: 7 % เมื่อเปิดช่อง ไม่มีค่าเมื่อปิด\nปิด: มุมเงยของลำคลื่นเป็นขีดจำกัดตายตัว (เหมือนจนถึงรุ่น 1.8.0) จุดที่สถานีใดสถานีหนึ่งเห็นต่ำกว่ามุมนั้นจะไม่นับ บนเส้นทางยาวที่ลำคลื่นอยู่สูงไม่กี่องศา ประสิทธิภาพทั้งหมดอาจเป็น 0
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	สองแนวคิดเรื่องเรขาคณิต ซึ่งมาจากแหล่งต่างกัน\nเปิด (ระมัดระวัง ค่าเริ่มต้น): สูตรเต็มของ McKinley (1961) และ ITU-R P.843, 1 / (1 − cos²β sin²φ) โดย β คือมุมระหว่างรอยกับระนาบของเส้นทาง รอยที่ตัดผ่านระนาบมีค่าน้อยกว่ารอยที่อยู่ในระนาบ 10-15 dB และไม่มีรอยใดถูกประเมินสูงเกิน: จุดกระจายที่อยู่แนวเดียวกับเส้นทางมีน้ำหนักมากกว่า ตัวเลือกนี้ทำให้ YA-MS ตามรูปทรงของเส้นโค้งรายชั่วโมงของ DJ5HG (2004) ได้ดีกว่า\nปิด: รอยทุกรอยนับเสมือนอยู่ในระนาบของเส้นทาง (β = 0) เหมือนจนถึงรุ่น 1.6 ใช้กฎดั้งเดิมของนักวิทยุสมัครเล่น: จุดกระจายที่ดีที่สุดสูง 15-70° และตั้งขวางเส้นทาง ส่วนที่อยู่แนวเดียวกันถือว่าก้ำกึ่ง (SM6FHZ, DH9GCD, meteor-mcp ของ qso-graph)\nการเปรียบเทียบครั้งแรกกับการนับของ BRAMS ที่ Sonneberg (เพอร์เซอิดส์ 2026, 471 km) แยกสองแนวคิดไม่ออก: ช่อง "คำตัดสินแบบดั้งเดิม" แสดงคำตัดสินของกฎดั้งเดิมใต้ประสิทธิภาพเป็นรายชั่วโมง\nมีผลมากแค่ไหน: นี่คือตัวเลือกที่เปลี่ยนผลลัพธ์มากที่สุด บน JN70CN – JO76QP (1791 km) ฝนดาวตกเจมินิดส์ 14/12/2026 ประสิทธิภาพสูงสุดเปลี่ยนจาก 98 % (ปิด) เป็น 13 % (เปิด) ต่างกัน 7 เท่า การปรับละเอียดอื่น ๆ เล็กกว่ามาก: รัศมีเริ่มต้นและระยะเวลาของ ping มีผลไม่กี่ dB และเฉพาะเหนือ 144 MHz แบบรูปสายอากาศมีผลบนเส้นทางใกล้ขีดจำกัดขอบฟ้า ความสูงของรอยดาวตกเปลี่ยน ±7 km จากชั่วโมงหนึ่งไปอีกชั่วโมง ส่วนชั่วโมงที่ดีที่สุดและด้านยังคงเกือบเหมือนเดิมทั้งสองตัวเลือก
+la scelta che pesa di più	ตัวเลือกที่มีผลมากที่สุด
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	ทิ้งสปอต CW ทันที (มี CW หรือ WPM ในหมายเหตุ หรือ 28000-28070 kHz): จะไม่แสดงในคอนโซลและไม่บันทึก สปอตที่ระบุ <MS> ยังคงอยู่
+spot CW scartati: {0}	สปอต CW ที่ทิ้ง: {0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	แสดงสถานีที่กำลังฟังใน MSK144, FSK441, PSK2K และ JTMS (PSKReporter MQTT, สามเหลี่ยม)
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} กำลังฟังที่ {2} MHz ({3})
+ultimo spot ricevuto {0} UTC · {1} spot	สปอตล่าสุดที่รับ {0} UTC · {1} สปอต
+{0:F0} km · azimut {1:F0}°	{0:F0} km · มุมทิศ {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	{0} สถานีที่กำลังฟัง (PSKReporter MQTT)
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	MQTT ไม่ได้เชื่อมต่อ: เชื่อมต่อจากแท็บ "การเก็บข้อมูล"
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	ทิ้งสปอตระหว่างสถานีที่ใกล้กว่า (กม.) ทันที เพราะที่ระยะนี้การติดต่อเป็นแบบตรงหรือโทรโพสเฟียร์: จะไม่แสดงในคอนโซลและไม่ถูกบันทึก หากไม่มีโลเคเตอร์ สปอตจะยังคงอยู่
+spot entro {0} km scartati: {1}	สปอตภายใน {0} กม. ที่ทิ้ง: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	แสดงสปอตของทุกย่านความถี่ รวมถึงย่านที่ไม่ได้เลือกในการเก็บข้อมูล (ซึ่งจะไม่ถูกบันทึก) สปอต CW และสปอตระหว่างสถานีที่อยู่ใกล้เกินไปจะไม่แสดง หากถูกทิ้งในการเก็บข้อมูล
+Aggiorna da solo ogni 12 ore	อัปเดตเองทุก 12 ชั่วโมง
+Aggiornamento di CALL3 già in corso.	กำลังอัปเดต CALL3 อยู่แล้ว
+Aggiornamento di CALL3 non riuscito: {0}	อัปเดต CALL3 ไม่สำเร็จ: {0}
+Aggiungi un file...	เพิ่มไฟล์...
+Annulla	ยกเลิก
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	อัปเดต CALL3.TXT จาก MMMonVHF แล้ว ({0:dd/MM/yyyy HH:mm}) ไฟล์ก่อนหน้าอยู่ใน data/call3.bak
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	ไฟล์ที่ดาวน์โหลดไม่ถูกต้อง ({0} บรรทัดที่ใช้ได้): CALL3 ไม่เปลี่ยน
+Mercatore	เมอร์เคเตอร์
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	นามเรียกขานและโลเคเตอร์ที่เขียนเอง (data/CALL3-MANUALE.TXT): มีผลเหนือทุกอย่าง แม้แต่โลเคเตอร์ที่สถานีส่งมาเอง
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	เมฆ: สัดส่วนของการสะท้อนที่ใช้ได้ของเส้นทางนั้นในชั่วโมงนั้นที่ตกอยู่ในเมฆที่น่าจะเป็นที่สุดบนแผนที่ (การสะท้อนแบบกระจกบนรอยดาวตก ผลรวมของฝนดาวตกที่ทำงาน) ยิ่งสูง รอยที่ดียิ่งรวมอยู่ในบริเวณเดียวที่ควรหันสายอากาศไป "สุ่ม" = ไม่มีฝนดาวตกใดให้การสะท้อนที่ใช้ได้: เหลือเพียงดาวตกสุ่ม กระจายทั้งสองข้างของเส้นทาง (เมฆเส้นประ)
+Proiezione della mappa	การฉายแผนที่
+Salva	บันทึก
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	ดาวน์โหลด CALL3.TXT ล่าสุดจาก MMMonVHF (www.mmmonvhf.de) ตรวจสอบ (อย่างน้อย 100,000 บรรทัดที่ถูกต้อง มิฉะนั้นไม่มีอะไรเปลี่ยน) เก็บไฟล์ก่อนหน้าใน data/call3.bak แล้วแทนที่ รายการที่เขียนเอง ไฟล์ที่เพิ่ม การแก้ไขจากคลัสเตอร์ และโลเคเตอร์ที่เรียนรู้ ยังอยู่ด้านบนและไม่ถูกแตะต้อง
+Scarico CALL3.TXT da mmmonvhf.de...	กำลังดาวน์โหลด CALL3.TXT จาก mmmonvhf.de...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	พิมพ์นามเรียกขานของคู่สถานีแล้วกด Enter: โลเคเตอร์จะมาจากฐานข้อมูล CALL3 (รวมรายการที่เขียนเอง ไฟล์ที่เพิ่ม และการแก้ไข) พิมพ์นามเรียกขานในช่องโลเคเตอร์ก็ได้
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	ไฟล์รูปแบบ CALL3.TXT (นามเรียกขาน,โลเคเตอร์ ใช้อัฒภาค แท็บ และเว้นวรรคได้ด้วย) จะถูกคัดลอกไปที่ data/CALL3-AGGIUNTE และมีผลเหนือ CALL3.TXT หากมีหลายไฟล์ ไฟล์สุดท้ายตามลำดับตัวอักษรจะชนะ
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	หนึ่งรายการต่อบรรทัด: นามเรียกขาน,โลเคเตอร์ มีผลเหนือทุกอย่าง แม้แต่โลเคเตอร์ที่สถานีส่งมาเอง
+Voci a mano	รายการที่เขียนเอง
+Voci a mano...	รายการที่เขียนเอง...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	เขียนเอง {0} · ไฟล์ที่เพิ่ม {1} · จากคลัสเตอร์ {2} · เรียนรู้ {3}
+azimutale (centrata sulla mia stazione)	แบบมุมทิศ (กึ่งกลางที่สถานีของฉัน)
+locator	โลเคเตอร์
+{0} nel CALL3: {1}	{0} ใน CALL3: {1}
+{0} non è nel CALL3: scrivi il locator a mano	{0} ไม่อยู่ใน CALL3: พิมพ์โลเคเตอร์เอง
+Cerca su G7VRD i locator mancanti	ค้นหาโลเคเตอร์ที่ขาดหายใน G7VRD
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	แหล่งสุดท้าย เหมือนใน LIVETROPOVHF: สำหรับนามเรียกขานที่ไม่มีโลเคเตอร์ 6 ตัวในแหล่งอื่นใดเลย โปรแกรมจะถาม API สาธารณะของ G7VRD (api.g7vrd.co.uk) โดยอัตโนมัติทุก 30 นาที ครั้งละ 40 นามเรียกขาน แต่ละนามไม่เกินวันละครั้ง รับเฉพาะโลเคเตอร์ 6 ตัว ไม่ใช่กึ่งกลางช่อง (LL หรือ MM) และต้องอยู่ในช่องเดียวกับที่ได้รับ ผลลัพธ์เก็บใน data/CALL3-G7VRD.TXT และเหมือนการแก้ไขทั้งหมด จะถูกเขียนลงใน data/call3.txt ด้วย
+Ascolta	ฟัง
+Avvia	เริ่ม
+Avvia all'apertura	เริ่มเมื่อเปิด
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	เหมือนใน LIVETROPOVHF: โปรแกรมฟังข้อความ UDP ของโปรแกรมดิจิทัล (ใน WSJT-X: การตั้งค่า, Reporting, UDP Server 127.0.0.1 พอร์ต 2237) และส่งซ้ำแบบเดิมทางพอร์ตส่งต่อให้โปรแกรมอื่น (GridTracker, JTAlert, ล็อก) ทุกสถานีที่ถอดรหัสได้จะกลายเป็นสปอตที่สถานีของคุณได้ยิน ข้อความปิดท้าย (RR73, 73, RRR) ระหว่างสองสถานีอื่นจะกลายเป็นเส้นทาง QSO ของพวกเขา สปอตผ่านตัวกรองเดียวกับสปอตอื่น
+Ferma	หยุด
+Inoltra i pacchetti a	ส่งต่อแพ็กเก็ตไปที่
+WSJT-X / JTDX / MSHV via UDP	WSJT-X / JTDX / MSHV ผ่าน UDP
+fermo	หยุดอยู่
+in ascolto su {0}:{1}	กำลังฟังที่ {0}:{1}
+non in ascolto: {0}	ไม่ได้ฟัง: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	แพ็กเก็ต {0}, ถอดรหัส {1}, QSO {2}, MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	ตัวกรองเหล่านี้ที่มาจาก YA-MS (CW ระยะทางขั้นต่ำ ช่วงความถี่ โหมด MS ย่านความถี่) ใช้เฉพาะกับแท็บ METEOR SCATTER: เป็นตัวตัดสินว่าสปอตใดจะเข้าสู่การเก็บของแท็บนี้ แท็บอื่นได้รับสปอตทั้งหมดและใช้ตัวกรองของตัวเอง
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	รวมถึงสถานีเฝ้าฟังที่ใช้งานอยู่บนแผนที่ PSKReporter แม้ยังไม่ได้รับสปอต (สามเหลี่ยมโปร่ง อัปเดตทุก 5 นาที)
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	สถานีเฝ้าฟังที่ใช้งานอยู่บนแผนที่ PSKReporter เวลา {0} UTC ยังไม่ได้รับสปอต
+{0} solo monitor attivi	{0} สถานีเฝ้าฟังเท่านั้น
+mappa di PSKReporter non raggiungibile: {0}	เข้าถึงแผนที่ PSKReporter ไม่ได้: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	FT8 ไกลกว่า 1100 กม. ที่ไม่มีเส้นทางขนานภายใน 3 นาที (สีเขียวอ่อน)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	FT8 ไกลกว่า 1100 กม. ที่ไม่มีเส้นทางขนานภายใน 3 นาที: ไม่เหมือน E แบบสุ่มหรือโทรโป อาจเป็นการกระเจิงจากดาวตก
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: คู่สถานีตอบกลับฉัน (ข้อความถึงสถานีของฉัน)
+Impostazioni	การตั้งค่า
+Aspetto	ลักษณะ
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	ธีมและภาษาอยู่มุมขวาบนข้างแท็บด้วย
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	ค้นหาเวอร์ชันใหม่บน GitHub (ตอนเริ่มและทุก 30 นาที)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	อัปเดตอัตโนมัติแบบเงียบ: ดาวน์โหลด ติดตั้ง และเริ่มใหม่โดยไม่ถาม
+Controlla adesso	ตรวจสอบเดี๋ยวนี้
+Aggiornamenti del programma	การอัปเดตโปรแกรม
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	หากไม่ใช้อัปเดตอัตโนมัติ เมื่อมีเวอร์ชันใหม่จะมีหน้าต่างที่มี «อัปเดตเดี๋ยวนี้» «ภายหลัง» และ «ข้ามรุ่นนี้»
+Fonti in diretta	แหล่งข้อมูลสด
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	เรดาร์ Collm และ Sodankylä, Global Meteor Network, CMOR และ RMOB หากเลือก
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	แสดงแถวคำสั่งเหนือแท็บ (เหมือนปุ่ม «การควบคุม»)
+Programma	โปรแกรม
+Cartella dei dati	โฟลเดอร์ข้อมูล
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	{0} ได้ยิน (YA-MS): ข้อความส่งถึงสถานีของฉัน
+% sciame	% ฝน
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	เขตฝนดาวตก {0}: {1:F0} % ของการสะท้อน, {2:F0} × {3:F0} km, แกนที่ {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	คำนวณเขตฝนดาวตกสำหรับเส้นทางนี้ไม่ได้ (สั้นหรือยาวเกินไป)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	คลิกเส้นทางบนแผนที่หรือแถวในตารางเพื่อดูรายละเอียดของการติดต่อและเขตฝนดาวตก
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	สปอตจากแท็บ "การเก็บข้อมูล" สำหรับแต่ละการติดต่อ เขตฝนดาวตกแสดงว่ารอยดาวตกที่น่าจะเป็นที่สุดของเส้นทางและเวลานั้นรวมกันอยู่ที่ใด (การสะท้อนแบบกระจก ผลรวมของฝนดาวตกที่ใช้งานอยู่) เขตเส้นประ = ดาวตกประปรายเท่านั้น สปอตที่มีสถานีอยู่นอกแผนที่จะไม่ถูกวาด จะกะพริบเฉพาะการถอดรหัสจาก WSJT-X ของฉัน (UDP) ที่คู่สถานีตอบกลับฉันเท่านั้น
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% ฝน: สัดส่วนการสะท้อนที่ใช้ได้ของเส้นทางนั้นในเวลานั้นที่ตกอยู่ในเขตฝนดาวตกบนแผนที่ (การสะท้อนแบบกระจก ผลรวมของฝนดาวตกที่ใช้งานอยู่) ยิ่งสูง รอยดาวตกที่ดียิ่งรวมอยู่ในพื้นที่เดียวที่ควรหันสายอากาศไป "ประปราย" = ไม่มีฝนดาวตกใดให้การสะท้อนที่ใช้ได้ เหลือเพียงดาวตกประปรายทั้งสองข้างของเส้นทาง (เขตเส้นประ)
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	แผนที่เมอร์เคเตอร์เลื่อนได้โดยลากด้วยเมาส์ ดับเบิลคลิก: กลับมาอยู่กึ่งกลางที่สถานีของฉัน แผนที่แบบแอซิมัททัลยังอยู่กึ่งกลางที่สถานีของฉัน
+Memorizza	บันทึก
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	โลเคเตอร์ที่พิมพ์ต่างจากในฐานข้อมูล CALL3: กดเพื่ออัปเดตและบันทึก (รายการกรอกเอง เขียนลงใน call3.txt ทันทีด้วย)
+{0} memorizzato nel CALL3: {1}	บันทึก {0} ใน CALL3 แล้ว: {1}
+TRA 1 ORA	อีก 1 ชั่วโมง
+TRA {0} ORE	อีก {0} ชั่วโมง
+lato {0} · {1}	ด้าน {0} · {1}
+nessuno sciame utile	ไม่มีฝนดาวตกที่ใช้ได้
+{0:F0} rifl./ora previste	คาด {0:F0} การสะท้อน/ชั่วโมง
+indice {0:F1}	ดัชนี {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	พยากรณ์สำหรับเส้นทางที่เลือก: ค่าเฉลี่ยของชั่วโมงที่เริ่มที่ช่วงเวลานั้น (สี่ตัวอย่างต่อชั่วโมง) ดัชนีเส้นทาง = ผลรวมของ ZHR × ประสิทธิภาพของฝนดาวตกที่ยังมีอยู่ จากนั้นคือด้านหลักของเส้นทางและฝนดาวตกที่มีส่วนมากที่สุด การสะท้อนต่อชั่วโมงมาจากการพยากรณ์ทดลอง (เรดาร์ Collm กฎของ SM6FHZ) เมื่อมีข้อมูลเรดาร์
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	แหล่งหลัก: เรขาคณิตของ meteor scatter, Hot A และ Hot B, มุมเงยของสายอากาศ และการลดทอนของเส้นทาง
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	แนวคิดเรื่องประสิทธิภาพของฝนดาวตก ซึ่งเป็นที่มาของการคำนวณใน YA-MS
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	เครื่องคำนวณประสิทธิภาพตามทิศทางรุ่นแรกและค่าทดสอบของมัน
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	กฎ λ³ และ λ² ของการพยากรณ์ทดลอง จุดกึ่งกลางของเส้นทาง และทิศทางที่ดีที่สุด
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	การกระเจิงรูปกรวย การเลือกระหว่าง Hot A กับ Hot B และกรณีทดสอบฮัมบูร์ก - บาร์เซโลนาที่ใช้ตรวจแบบจำลอง
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	สูตรทิศทางที่ดีที่สุดที่ใช้ในแถวเปรียบเทียบของการคำนวณประสิทธิภาพ
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	อัตราขยายตามความยาวบูมและความกว้างของโลบสายอากาศ
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	การสูญเสียของรอยจาง มุมเบตาระหว่างรอยกับเส้นทาง และรัศมีเริ่มต้นของรอย
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	ปฏิทินฝนดาวตก: ช่วงเวลา จุดสูงสุด เรเดียนต์ ความเร็ว และ ZHR
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	แค็ตตาล็อกฝนดาวตกที่ได้รับการยืนยัน สำหรับเปรียบเทียบเรเดียนต์ในแท็บฝนดาวตก
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	ฟลักซ์และ ZHR ที่วัดได้ของฝนดาวตกและวิถีของวันนั้น
+Il flusso orario delle meteore, base della previsione sperimentale.	ฟลักซ์ดาวตกรายชั่วโมง ซึ่งเป็นฐานของการพยากรณ์ทดลอง
+Il conteggio delle meteore in diretta.	การนับดาวตกแบบสด
+Le mappe dei radianti misurate dal radar canadese.	แผนที่เรเดียนต์ที่วัดโดยเรดาร์ของแคนาดา
+I conteggi radio orari degli osservatori amatoriali.	การนับทางวิทยุรายชั่วโมงของผู้สังเกตสมัครเล่น
+Posizione del trasmettitore, settori e tempi del fascio.	ตำแหน่งเครื่องส่ง ส่วนของลำคลื่น และเวลา
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	สปอตและสถานีที่รับฟังของการจราจรสด และการส่งต่อรายงาน
+Gli spot della Raccolta dati.	สปอตของการเก็บข้อมูล
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	ฐานข้อมูลสัญญาณเรียกขานและโลเคเตอร์ อัปเดตทุก 12 ชั่วโมง
+Il locator dei nominativi che mancano nel CALL3.	โลเคเตอร์ของสัญญาณเรียกขานที่ไม่มีใน CALL3
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	ไฟล์โลเคเตอร์ grid_data.bin ใช้เป็นชั้นสุดท้ายสำหรับโลเคเตอร์ที่ขาด
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	โปรโตคอล UDP ที่ YA-MS ใช้รับการถอดรหัส รวมถึงจาก JTDX และ MSHV
+Il riferimento per la posizione degli hot spot ai lati della tratta.	ข้อมูลอ้างอิงสำหรับตำแหน่งของ hot spot ทั้งสองข้างของเส้นทาง
+Un confronto per la previsione degli sciami.	การเปรียบเทียบสำหรับการพยากรณ์ฝนดาวตก
+Il riferimento per la grafica della volta celeste.	ข้อมูลอ้างอิงสำหรับกราฟิกของโดมท้องฟ้า
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	การแลกเปลี่ยนข้อความแบบเข้ารหัสระหว่างผู้ใช้ YA-MS
+Le coste e i confini delle mappe.	แนวชายฝั่งและพรมแดนของแผนที่
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	อินเทอร์เฟซข้ามแพลตฟอร์ม (Windows, Linux, Mac) และสภาพแวดล้อมการทำงาน
+Il carattere dell'interfaccia.	แบบอักษรของอินเทอร์เฟซ
+fonte citata	แหล่งที่อ้างอิง
+solo idee e formule, nessun codice	แนวคิดและสูตรเท่านั้น ไม่มีโค้ด
+dati dell'ente, citati	ข้อมูลของหน่วยงาน อ้างอิงแล้ว
+dati pubblici, citazione richiesta	ข้อมูลสาธารณะ ต้องอ้างอิง
+servizio pubblico gratuito	บริการสาธารณะฟรี
+dominio pubblico	สาธารณสมบัติ
+Crediti	ขอบคุณ
+Crediti e ringraziamenti	คำขอบคุณและการให้เครดิต
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	YA-MS เกิดขึ้นได้ด้วยผลงานของนักวิทยุสมัครเล่น นักวิจัย และหน่วยงานที่เปิดเผยข้อมูลและโค้ดของตน ขอขอบคุณทุกท่านจากใจ
+Autore	ผู้เขียน
+Licenza	สัญญาอนุญาต
+licenza	สัญญาอนุญาต
+Contatti	ติดต่อ
+Codice sorgente	ซอร์สโค้ด
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	YA-MS ใช้ได้ฟรีสำหรับการใช้งานที่ไม่ใช่เชิงพาณิชย์ทุกประเภท (ส่วนตัว วิทยุสมัครเล่น การศึกษาและการวิจัย รวมถึงโรงเรียน สมาคม และหน่วยงานรัฐ) ภายใต้ PolyForm Noncommercial License 1.0.0 (ไฟล์ LICENSE.md; ข้อความภาษาอังกฤษถือเป็นหลัก) ไม่อนุญาตให้ใช้ในเชิงพาณิชย์โดยไม่ได้รับอนุญาตจากผู้เขียน เผยแพร่โดยไม่มีการรับประกันใด ๆ เวอร์ชันจนถึง 1.8.27 ยังคงอยู่ภายใต้ GNU GPL-3.0
+Modalità compatta	โหมดกะทัดรัด
+automatica (finestra alta meno di 850 pixel)	อัตโนมัติ (หน้าต่างสูงน้อยกว่า 850 พิกเซล)
+sempre	เสมอ
+mai	ไม่เลย
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	โหมดกะทัดรัดจะพับแถวคำสั่งตอนเริ่มโปรแกรม ย่อแถบช่วงเวลา และซ่อนคำอธิบายยาว (ยังดูได้ในคำแนะนำ) เหมาะกับโน้ตบุ๊ก 13-15 นิ้ว
+un'altra copia di YA-MS sta già interrogando PSKReporter	มีสำเนา YA-MS อีกชุดกำลังสอบถาม PSKReporter อยู่แล้ว
+troppe richieste (429): nuova prova alle {0} UTC	คำขอมากเกินไป (429): ลองใหม่เวลา {0} UTC
+La lingua è anche in alto a destra, accanto alle linguette.	ภาษาอยู่ที่มุมขวาบนข้างแท็บด้วย
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  เปรียบเทียบ: เส้นโค้ง DL6WU (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - ตารางอัตราขยายของ Yagi สำหรับ 50, 144 และ 432 MHz (dxmaps.com): เส้นตรงเฉลี่ยของแต่ละย่าน,\n    50 MHz G(dBi) = 7.36 log(L/lambda) + 11.67; 144 MHz 8.27 log + 11.31; 432 MHz 8.68 log + 11.03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, หน้า 130-138: เส้นโค้งอัตราขยายตามความยาวบูม,\n    2.35 dB ต่ออ็อกเทฟ, G(dBi) = 7.81 log(L/lambda) + 11.35 (W8IO, w8io.com ให้ไว้เป็น 7.773 log + 11.43); ใช้เปรียบเทียบ
+(stima poco precisa: boom fuori dal campione VE7BQH)	(ค่าประมาณไม่แม่นยำ: บูมอยู่นอกตัวอย่างของ VE7BQH)
+Aggiorna da IPRMO	อัปเดตจาก IPRMO
+Collm, Germania (radar 36,2 MHz)	Collm เยอรมนี (เรดาร์ 36.2 MHz)
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	การนับด้วยมือของผู้สังเกตชาวญี่ปุ่น (HROFFT) ของเสียงสะท้อนจากบีคอน HAM สำหรับสังเกตดาวตก เผยแพร่รายเดือนโดย IPRMO ช้าไปไม่กี่สัปดาห์: ใช้สำหรับการปรับเทียบและประวัติ ไม่ใช่การพยากรณ์แบบสด ผู้สังเกตแต่ละคนมีสายอากาศและเครื่องรับต่างกัน: ให้เปรียบเทียบเดือนของผู้สังเกตคนเดียวกัน ไม่ใช่ผู้สังเกตต่างคน แปลงค่าตามกฎของ SM6FHZ (λ^k, ตัวคูณ K) ที่ตั้งไว้ในแท็บนี้
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	ค่านับตั้งต้นของการพยากรณ์ รายการญี่ปุ่น (การนับอัตโนมัติของ HROFFT ที่โอกากิบนบีคอน HAM 53 MHz ทุก 10 นาที) จะแสดงเฉพาะเมื่อ QTH อยู่ห่างจากญี่ปุ่นไม่เกิน 3500 km
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	ค่านับรายชั่วโมงของผู้สังเกตชาวญี่ปุ่นบนบีคอน HAM 53 MHz (JA2SDA, JE3AKE, JJ1RLQ) จากไฟล์รายเดือนของ IPRMO: ค่าเฉลี่ยต่อชั่วโมง UTC ที่แปลงไปยังความถี่ปลายทาง และผลรวมรายวัน
+Fonte dei conteggi	แหล่งที่มาของค่านับ
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	แหล่งที่มา: {0} การนับอัตโนมัติของ HROFFT ทุก 10 นาที สูงกว่าการนับด้วยมือเล็กน้อย: เป็นค่าสัมพัทธ์ ต้องปรับเทียบกับไฟล์รายเดือน RMOJ (ปุ่มญี่ปุ่น)
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	ไม่มี GFS ({0}): ใช้บรรยากาศอ้างอิง ITU-R P.453
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	ญี่ปุ่นแบบสด: {0} {1} {2:F3} MHz (โอกากิ)
+Giappone: conteggi HRO mensili (IPRMO)	ญี่ปุ่น: ค่านับ HRO รายเดือน (IPRMO)
+Giappone: conteggi HRO mensili (IPRMO)...	ญี่ปุ่น: ค่านับ HRO รายเดือน (IPRMO)...
+Media del mese per ora UTC - {0}	ค่าเฉลี่ยรายเดือนต่อชั่วโมง UTC - {0}
+Mese	เดือน
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	ไม่มีข้อมูลจากโอกากิ: กำลังรอภาพ HROFFT (ทุก 10 นาที)
+Nessun dato: premi Aggiorna da IPRMO.	ไม่มีข้อมูล: กด อัปเดตจาก IPRMO
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	ชั่วโมงที่ใช้ได้ {0} ในนั้นเป็นค่าประมาณ (น้อยกว่า 60 นาที) {1}; ชั่วโมงที่หายหรือถูกรบกวน {2}; ชั่วโมงที่มี E แบบเกิดเป็นครั้งคราวที่ตัดออก {3}
+Osservatore	ผู้สังเกต
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	ผู้สังเกต: {0} ({1}) บีคอน: {2} {3} ({4:F3} MHz) ตารางเป็น {5} แปลงเป็น UTC แล้ว
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	การหักเห         +{0:F2}° ไปทางจุดกึ่งกลาง ระยะที่ความสูงของรอย +{1:F0} km ({2})
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	การหักเห         ไม่ใช้ (ไม่ได้ติ๊ก): เรขาคณิตแบบรังสีตรง
+Rifrazione troposferica (GFS)	การหักเหในชั้นโทรโพสเฟียร์ (GFS)
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	ปิดเมื่อเริ่ม (ค่าระมัดระวัง) เปิด: โปรแกรมดาวน์โหลดโปรไฟล์อุณหภูมิและความชื้นเหนือทั้งสองสถานีจากแบบจำลอง GFS แล้วติดตามรังสีขึ้นไปจนถึงความสูงของรอย จุดต่ำจะดูสูงขึ้นเล็กน้อยและเขตร่วมกว้างขึ้น (ราว 60-70 km ที่ขอบฟ้า) เหนือ 10° ผลกระทบน้อยจนตัดทิ้งได้ ไม่ใช้ k = 4/3 ซึ่งใช้กับรังสีที่อยู่ในโทรโพสเฟียร์ทั้งหมด
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	ผลรวมรายวัน (วันที่มีข้อมูลอย่างน้อย 20 ชั่วโมง ปรับเป็น 24 ชั่วโมง)
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	การแปลง: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	เส้นทางบีคอน → ผู้สังเกต {0:F0} km จุดกึ่งกลาง {1}
+atmosfera di riferimento ITU-R P.453	บรรยากาศอ้างอิง ITU-R P.453
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	การนับอัตโนมัติของ HROFFT ที่โอกากิ บีคอน {0} {1}
+dati GFS incompleti	ข้อมูล GFS ไม่ครบ
+echi al giorno (UTC)	เสียงสะท้อนต่อวัน (UTC)
+echi/giorno	เสียงสะท้อน/วัน
+echi/ora	เสียงสะท้อน/ชั่วโมง
+ora fuori dalla previsione GFS	เวลาอยู่นอกการพยากรณ์ GFS
+profili {0} su {1} e {2}	โปรไฟล์ {0} เหนือ {1} และ {2}
+scarico...	กำลังดาวน์โหลด...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	อ่านภาพแล้ว {0} ภาพ ล่าสุดเวลา {1} UTC
+{0} mesi disponibili, {1} scaricati ora	มี {0} เดือน ดาวน์โหลดตอนนี้ {1}
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	ค่านับ HRO รายเดือนจากญี่ปุ่น (บีคอน JA2SDA, JE3AKE, JJ1RLQ)
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	การนับอัตโนมัติแบบสดของบีคอนญี่ปุ่นที่ 53 MHz
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	โปรไฟล์อุณหภูมิและความชื้นสำหรับการหักเหในชั้นโทรโพสเฟียร์ (เลือกได้)
+La formula della rifrattività e l'atmosfera di riferimento.	สูตรค่าการหักเหและบรรยากาศอ้างอิง
+L'ellissoide della Terra (semiasse e schiacciamento).	ทรงรีของโลก (กึ่งแกนเอกและความแป้น)
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	ระยะทาง มุมทิศ และจุดของเส้นทางบนเส้นจีโอเดสิกของทรงรี WGS84
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	ตอนนี้ MMMonVHF ให้ CALL3.TXT เฉพาะผู้ที่เข้าสู่ระบบเว็บไซต์แล้ว: ไม่ได้เปลี่ยน CALL3 เข้าสู่ระบบ www.mmmonvhf.de ด้วยบัญชีของคุณ ดาวน์โหลด CALL3.TXT จากหน้าดาวน์โหลด แล้วโหลดด้วย «{0}»
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	MMMonVHF ขอให้เข้าสู่ระบบเว็บไซต์: ใช้ CALL3.TXT ล่าสุดที่พบในคอมพิวเตอร์แล้ว ({0})
+Il pacchetto scaricato non è completo: aggiornamento annullato	แพ็กเกจที่ดาวน์โหลดไม่สมบูรณ์: ยกเลิกการอัปเดต
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	ลายนิ้วมือของแพ็กเกจที่ดาวน์โหลดไม่ตรงกับของ GitHub: ยกเลิกการอัปเดต
+chiave nuova di {0} accettata	ยอมรับคีย์ใหม่ของ {0} แล้ว
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	บนโบรกเกอร์มีคีย์อื่นภายใต้สัญญาณเรียกขานของคุณ: ฉันเผยแพร่คีย์ของคุณใหม่แล้ว
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	คีย์ของ {0} เปลี่ยนไป: ฉันยังใช้คีย์ที่รู้จักอยู่จนกว่าคุณจะยอมรับคีย์ใหม่
+Accetta le chiavi nuove ({0})	ยอมรับคีย์ใหม่ ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	การแลกเปลี่ยนระหว่างผู้ใช้ YA-MS: สัญญาณเรียกขานเหล่านี้มีคีย์ต่างจากคีย์ที่รู้จัก ยอมรับเฉพาะเมื่อคุณรู้ว่าสถานีได้ติดตั้งโปรแกรมใหม่
+Contatti dell'autore e ringraziamenti	ติดต่อผู้เขียนและคำขอบคุณ
+Profilo QRZ.com	โปรไฟล์ QRZ.com
+Scheda del nominativo, QSL e recapiti aggiornati.	หน้าสัญญาณเรียกขาน QSL และข้อมูลติดต่อล่าสุด
+Apri nel browser	เปิดในเบราว์เซอร์
+Posta elettronica	อีเมล
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	สำหรับการแจ้งปัญหา การแก้ไข การแปล และข้อมูลใหม่
+Scrivi una mail	เขียนอีเมล
+Copia indirizzo	คัดลอกที่อยู่
+Ringraziamenti	คำขอบคุณ
+per il confronto continuo sulla materia del meteor scatter	สำหรับการแลกเปลี่ยนความคิดเห็นเรื่อง meteor scatter อย่างต่อเนื่อง
+per l'idea del software previsionale e per le richieste in itinere	สำหรับแนวคิดของซอฟต์แวร์พยากรณ์และคำขอระหว่างการพัฒนา
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	รุ่นนี้ไม่มีลายเซ็นของแพ็กเกจ: เพื่อความปลอดภัยจึงไม่อัปเดตอัตโนมัติ ดาวน์โหลดโปรแกรมจากหน้ารุ่น
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	ลายเซ็นของแพ็กเกจไม่ถูกต้อง: ไม่อัปเดต
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	แพ็กเกจที่ดาวน์โหลดไม่ตรงกับลายเซ็น: ไม่อัปเดต
+Aggressiva	เชิงรุก
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	ในการลดทอนของเส้นทาง (β = 90°, ระมัดระวัง): รัศมีเริ่มต้นของรอย {0:F1} dB (r0 = {1:F2} m ที่ความสูงเสียงสะท้อน {2:F1} km สำหรับ {3:F0} MHz) เมื่อรอยอยู่ในระนาบเส้นทาง (β = 0°, กรณีดีที่สุด) การลดทอนลดลงเป็น {4:F1} dB ({5:F1} dB) และส่วนเผื่อเพิ่มเป็น {6:+0.0;-0.0} dB
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	ตัวเลือกที่เลือกเอง จะถูกเลือกเองเมื่อคุณเปลี่ยนช่องใดช่องหนึ่งของทั้งสองสไตล์
+Ping più lunghi nei punti radenti (sec²φ)	ping ยาวขึ้นที่จุดเฉียด (sec²φ)
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	การพยากรณ์เชิงรุก: ทุกตัวเลือกไปทางกรณีที่เป็นผลดี โดยมีแหล่งอ้างอิงที่ตีพิมพ์เสมอ\nความสูงของรอยจากเรดาร์ Collm, รอยยาวเมื่อจุดกระจายต่ำ (DJ5HG 2004), เปิดมุม β, การหักเหจากแบบจำลอง GFS, จุดกระจายลงไปถึง −20° ใต้ขอบฟ้าของจุดกึ่งกลาง, ระยะเวลาที่สังเกตได้ (HamSCI MSQP) และ ping ยาวขึ้นที่จุดเฉียด (McKinley), เลขชี้กำลัง k จากดัชนีประชากรของฝนดาวตกที่กำลังเกิด, รัศมีเริ่มต้นตาม ITU-R P.843
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	การพยากรณ์แบบระมัดระวัง ค่าเริ่มต้น: ทุกตัวเลือกทำให้ความคาดหวังต่ำ\nความสูงของรอยจากเรดาร์ Collm, รอยปกติ, เปิดมุม β, ปิดการหักเห, ตัดจุดกระจายที่ขอบฟ้าของจุดกึ่งกลาง, ระยะเวลาเชิงทฤษฎี λ² ไม่มีโบนัสให้จุดเฉียด, เลขชี้กำลัง k = 3 (SM6FHZ), รัศมีเริ่มต้นสองเท่าของค่า ITU (Stober 2021)
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	ความสูงเสียงสะท้อน: ค่าเฉลี่ย ITU-R P.843 สำหรับ {0:F0} MHz (124 − 17 log f) ไม่มีการวัดของเรดาร์ Collm
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	ความสูงเสียงสะท้อน: เรดาร์ Collm {0:F1} km ที่ {1:F1} MHz ปรับไปที่ {2:F0} MHz ด้วย −17 km ต่อทศวรรษ (ITU-R P.843): {3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	จุดกระจายลงไปถึง −20° ใต้ขอบฟ้าของจุดกึ่งกลาง
+Soglia di decodifica con l'indice di massa	เกณฑ์ถอดรหัสด้วยดัชนีมวล
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	ปิด (ระมัดระวัง): ประสิทธิภาพเป็นศูนย์เมื่อจุดกระจายอยู่ใต้ขอบฟ้าของจุดกึ่งกลาง\nเปิด: จุดสะท้อนที่อยู่ไกลจากจุดกึ่งกลางมีแนวดิ่งต่างกัน (ราว 17° บนเส้นทาง 2000 km) ดังนั้นจุดกระจายที่เพิ่งตกที่จุดกึ่งกลางยังอยู่สูงสำหรับจุดเหล่านั้น แต่ละจุดใช้มุมเงยของตัวเอง ลงไปถึง −20° ที่จุดกึ่งกลาง
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	ปิด (ระมัดระวัง): แต่ละจุดถ่วงน้ำหนักด้วยกำลังที่รับได้\nเปิด: ถ่วงน้ำหนักด้วยพลังงานของเสียงสะท้อน คือกำลังคูณระยะเวลา ตาม McKinley (1961) และ ITU-R P.843 ระยะเวลาเพิ่มตาม sec²φ ดังนั้นจุดเฉียดที่ไกลจากจุดกึ่งกลางจึงมีน้ำหนักมากขึ้น
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	ปิด: แต่ละจุดถ่วงน้ำหนักด้วยกำลังที่รับได้ (เหมือนดัชนีมวล s = 2)\nเปิด (ทดลอง): จำนวนรอยที่เกินเกณฑ์ถอดรหัสเพิ่มขึ้นแบบ กำลัง^(s−1) โดย s = 1 + 2,5 log10 r จากค่าเฉลี่ยถ่วงด้วย ZHR ของดัชนีประชากร r ของฝนดาวตกที่กำลังเกิด เมื่อ r สูง (ดาวตกจางจำนวนมาก) จุดที่แรงที่สุดมีน้ำหนักลดลงเล็กน้อย
+Stile di previsione:	สไตล์การพยากรณ์:
+Applica	ใช้
+Durata dei ping	ระยะเวลาของ ping
+Durata: teorica λ² o misure HamSCI MSQP	ระยะเวลา: ทฤษฎี λ² หรือการวัด HamSCI MSQP
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	เลขชี้กำลัง k: 3 (SM6FHZ) หรือจากดัชนี r ของฝนดาวตกที่กำลังเกิด
+Ho conteggi RMOB della mia stazione	ฉันมีการนับ RMOB ของสถานีตัวเอง
+Indice di popolazione r	ดัชนีประชากร r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	ระยะเวลาที่สังเกตได้และโบนัสของจุดเฉียดอธิบายผลเดียวกัน: เลือกตรรกะเดียว
+Lavoro a 432 MHz	ฉันใช้งานที่ 432 MHz
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	สามตัวเลือกอธิบายสถานการณ์เดียวกัน: จุดกระจายใกล้ขอบฟ้าและจุดสะท้อนอยู่ไกลจากจุดกึ่งกลาง
+Misto coerente: ogni gruppo segue una sola logica.	การผสมที่สอดคล้อง: แต่ละกลุ่มใช้ตรรกะเดียว
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	การผสมที่ไม่ค่อยสอดคล้อง: {0} กลุ่มมีตัวเลือกตรงข้ามกันในปรากฏการณ์เดียวกัน ใช้ได้ แต่รายงานการคำนวณจะระบุไว้
+Misto…	แบบผสม…
+Ogni scelta tiene bassa l'attesa	ทุกตัวเลือกทำให้ความคาดหวังต่ำ
+Ogni scelta va verso il caso favorevole	ทุกตัวเลือกไปทางกรณีที่เป็นผลดี
+Perché vuoi un misto?	ทำไมคุณต้องการแบบผสม?
+Radiante basso	จุดกระจายต่ำ
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	รัศมีเริ่มต้น: สองเท่าของค่า ITU (Stober 2021) หรือ ITU-R P.843
+Scegli tu, per gruppi	คุณเลือกเอง ทีละกลุ่ม
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	เกณฑ์ถอดรหัสด้วยดัชนีมวล (ทดลอง ไม่อยู่ในการตรวจ)
+Stile di previsione	สไตล์การพยากรณ์
+Stile di previsione: {0}	สไตล์การพยากรณ์: {0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	สไตล์ผสม: เปิดหน้าต่างที่ช่วยเลือกตามกลุ่มปรากฏการณ์และตรวจความสอดคล้องของตัวเลือก จะถูกเลือกเองด้วยเมื่อคุณเปลี่ยนช่องใดช่องหนึ่งของทั้งสองสไตล์ด้วยมือ
+Stile puro: coerente.	สไตล์ล้วน: สอดคล้อง
+Tratta lunga, vicino al limite	เส้นทางยาว ใกล้ขีดจำกัด
+coerente	สอดคล้อง
+poco congruente	ไม่ค่อยสอดคล้อง
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	locator ที่ไม่แม่นยำ (มีเพียง 4 ตัวอักษร) ก็นำมาจาก CALL3 เช่นกัน เมื่อ CALL3 มี locator 6 ตัวอักษรในสี่เหลี่ยมเดียวกัน มิฉะนั้นจะใช้จุดกึ่งกลางของสี่เหลี่ยมของ spot
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	ระยะเวลาที่ใช้ได้ของ ping จากส่วนเผื่อ: t = τ·ln(P/Pเกณฑ์) = τ × ส่วนเผื่อ / 4,34 dB โดย τ = λ² sec²φ / (32 π² D) คือค่าคงที่เวลาการลดลงของกำลัง (McKinley) และ D = {0:F1} m²/s ที่ {1:F1} km (Greenhow และ Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	สไตล์ระมัดระวัง (ไม่มี sec²φ, β = 90°): τ = {0:F1} ms, ส่วนเผื่อ {1:+0.0;-0.0} dB -> {2:F0} ms  สไตล์เชิงรุก (sec²φ ที่ φ = {3:F0}°, β = 0°): τ = {4:F0} ms, ส่วนเผื่อ {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	ตรวจสอบกับ spot
+Calcola sulle ultime 24 ore	คำนวณย้อนหลัง 24 ชั่วโมง
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	spot จากการเก็บข้อมูลในย่านที่เลือกด้านบน เส้นทาง 500 (≥ 144 MHz: 650) ถึง 2300 km ที่สังเกตได้: เส้นทางที่มี spot หารด้วยจำนวนสถานีที่ส่งในชั่วโมงนั้น (ตัดผลของกิจกรรมออก) ที่พยากรณ์: ดัชนีฝนดาวตกบน 60 เส้นทางที่ใช้มากที่สุด ด้วยการตั้งค่าปัจจุบัน เส้นโค้งปรับตามค่าสูงสุดของตัวเอง: รูปร่างคือสิ่งสำคัญ ดาวตกประปรายไม่อยู่ในการพยากรณ์
+Osservato e previsto, ora per ora (UTC)	ที่สังเกตได้และที่พยากรณ์ รายชั่วโมง (UTC)
+% del massimo	% ของค่าสูงสุด
+Calcolo in corso...	กำลังคำนวณ...
+Osservato (tratte per stazione attiva)	ที่สังเกตได้ (เส้นทางต่อสถานีที่ทำงาน)
+Previsto (indice degli sciami)	ที่พยากรณ์ (ดัชนีฝนดาวตก)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	ไม่มี spot ที่ {0} MHz ใน 24 ชั่วโมงที่ผ่านมา: เริ่มการเก็บข้อมูล (PSKReporter MQTT) แล้วลองใหม่ภายหลัง
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, คำนวณ {2} เส้นทาง ค่าสูงสุดที่สังเกตได้ {3} UTC ค่าสูงสุดที่พยากรณ์ {4} UTC สหสัมพันธ์ของเส้นโค้ง: {5} (1 = รูปร่างเดียวกัน, 0 = ไม่สัมพันธ์กัน)

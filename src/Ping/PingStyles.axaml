@@ -1,0 +1,118 @@
+<!-- YA-PING - stili della finestra A: bordi al massimo di 1 pixel, pulsanti pieni senza contorno (IC8TEM, 13/12/2026).
+     I colori arrivano dalle risorse della finestra (PingTheme). Licenza GNU GPL v3 o successiva. -->
+<Styles xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Style Selector="Button.yp">
+    <Setter Property="Background" Value="{DynamicResource PKey}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="CornerRadius" Value="2"/>
+    <Setter Property="Padding" Value="12,6"/>
+    <Setter Property="MinHeight" Value="0"/>
+  </Style>
+  <Style Selector="Button.yp:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PEdge}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+  </Style>
+  <Style Selector="Button.yp:disabled /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PKey}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PMuted}"/>
+    <Setter Property="Opacity" Value="0.6"/>
+  </Style>
+  <Style Selector="Button.go">
+    <Setter Property="Background" Value="{DynamicResource POk}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PInk}"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <!-- segmenti (bande, modi): testo semplice, quello scelto pieno -->
+  <Style Selector="ToggleButton.seg">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="{DynamicResource PMuted}"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="CornerRadius" Value="0"/>
+    <Setter Property="Padding" Value="8,4"/>
+    <Setter Property="MinHeight" Value="0"/>
+  </Style>
+  <Style Selector="ToggleButton.seg:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PLine}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+  </Style>
+  <Style Selector="ToggleButton.seg:checked /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PSel}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PSelFore}"/>
+  </Style>
+  <Style Selector="ToggleButton.seg:checked">
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="ToggleButton.seg:disabled /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="{DynamicResource PMuted}"/>
+  </Style>
+  <Style Selector="ToggleButton.seg:disabled">
+    <Setter Property="Opacity" Value="0.45"/>
+  </Style>
+  <!-- linguette delle fasi del QSO: riga di 1 pixel sotto -->
+  <Style Selector="ToggleButton.step">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="{DynamicResource PMuted}"/>
+    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource PLine}"/>
+    <Setter Property="CornerRadius" Value="0"/>
+    <Setter Property="Padding" Value="4,4"/>
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="ToggleButton.step:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PLine}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+  </Style>
+  <Style Selector="ToggleButton.step:checked /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource PWest}"/>
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+  </Style>
+  <Style Selector="ToggleButton.step:checked">
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="TextBox.flat">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource PLine}"/>
+    <Setter Property="CornerRadius" Value="0"/>
+    <Setter Property="Padding" Value="2,1"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="MinWidth" Value="0"/>
+  </Style>
+  <Style Selector="TextBox.flat:pointerover /template/ Border#PART_BorderElement">
+    <Setter Property="Background" Value="{DynamicResource PLine}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource PEdge}"/>
+  </Style>
+  <Style Selector="TextBox.flat:focus /template/ Border#PART_BorderElement">
+    <Setter Property="Background" Value="{DynamicResource PPanel}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource PWest}"/>
+    <Setter Property="BorderThickness" Value="0,0,0,1"/>
+  </Style>
+  <Style Selector="TextBox.flat:focus">
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+  </Style>
+  <Style Selector="CheckBox.yp">
+    <Setter Property="Foreground" Value="{DynamicResource PFore}"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="Padding" Value="4,0,0,0"/>
+  </Style>
+  <Style Selector="ListBox.dec">
+    <Setter Property="Background" Value="{DynamicResource PPanel}"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="Padding" Value="0,2"/>
+  </Style>
+  <Style Selector="ListBox.dec ListBoxItem">
+    <Setter Property="Padding" Value="8,0"/>
+    <Setter Property="MinHeight" Value="0"/>
+  </Style>
+  <Style Selector="ListBox.dec ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PSel}"/>
+  </Style>
+  <Style Selector="ListBox.dec ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="{DynamicResource PLine}"/>
+  </Style>
+</Styles>

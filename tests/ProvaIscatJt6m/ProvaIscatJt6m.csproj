@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- prova a riga di comando dei soli decoder ISCAT e JT6M (vedi Program.cs) -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/Dsp/MsDecoder.cs;../../src/Dsp/Wav.cs;../../src/Dsp/Fft.cs" LinkBase="Dsp" />
+    <Compile Include="../../src/Dsp/IscatJt6m/*.cs" LinkBase="Dsp/IscatJt6m" />
+  </ItemGroup>
+</Project>

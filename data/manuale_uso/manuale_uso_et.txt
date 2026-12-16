@@ -1,0 +1,273 @@
+TITLE|YA-MS-i kasutusjuhend
+SUB|Versioon 1.8.28 - koostanud Costantino IC8TEM - november 2026
+H1|1. Sissejuhatus
+H2|1.1 Milleks YA-MS on mõeldud
+P|YA-MS aitab prognoosida ja reaalajas jälgida meteor scatteri tingimusi sinu jaama ja korrespondendi vahel sagedustel 28 kuni 432 MHz. Iga aktiivse meteoorivoolu kohta ütleb see, kui palju selle radiandi asend soosib sinu trassi (efektiivsus), millistel tundidel, trassi kummalt poolt peegeldused saabuvad ja kuhu on kõige parem antenn suunata. Prognoosi kõrval näitab see reaalajas mõõdetud andmeid: Collmi meteoorradari loendusi, Global Meteor Networki kaameraid, CMOR-radarit, GRAVESi saatjat ning klastritest ja PSKReporterist kogutud meteor scatteri liiklust.
+P|Programm on tasuta, töötab Windowsis, Linuxis (ka Raspberry Pi-l) ja macOS-is ning on tõlgitud 36 keelde. See ei juhi raadiojaama ega pöörlit: sideks kasutatakse tavalist digitaalmoodide programmi (MSHV, WSJT-X).
+H2|1.2 Kuidas seda juhendit lugeda
+P|Juhend kirjeldab sakke ükshaaval, alustades prognoosarvutusest. Iga peatükk ütleb, mida sakk näitab, mida iga juhtnupp teeb ja kuidas tulemusi lugeda. Peatükk 14 koondab levinumad toimingud, peatükk 15 sagedased probleemid. Kuidas efektiivsust arvutatakse, koos allikate ja kontrollidega, on selgitatud dokumendis „Tõhususe arvutuse selgitus“; täielikud võrrandid on arvutuste juhendis (kaust doc).
+TAG|PROCEDURA|sammud, mida järgida, õiges järjekorras.
+TAG|NOTA|kasulik teave funktsiooni paremaks mõistmiseks või kasutamiseks.
+TAG|ATTENZIONE|sagedane viga, arvutuse piirang või käitumine, mida tasub teada.
+P|Juhtnuppude nimed on kirjutatud nii, nagu need paistavad programmi eestikeelses versioonis; teistes keeltes on neil sama asukoht ja sama järjekord.
+H1|2. Paigaldamine, käivitamine ja uuendused
+H2|2.1 Millise paketi alla laadida
+P|Kõik paketid on GitHubi väljalasete lehel (github.com/ic8tem/YA-MS/releases). .NET-i pole vaja paigaldada: see on juba paketis olemas.
+LI|Windows 64-bitine: YA-MS-<versioon>-windows-x64-setup.exe (paigaldab kausta C:\YA-MS ilma administraatoriõigusteta) või kaasaskantav zip-fail, mille võib lahti pakkida suvalisse kausta. 32-bitise Windowsi jaoks samad failid x86-ga.
+LI|Linux (Debian, Ubuntu, Mint): .deb-pakett, mis paigaldatakse käsuga sudo apt install ./ya-ms_<versioon>_amd64.deb; esimesel käivitamisel kopeerib programm end kausta ~/YA-MS. Teiste distributsioonide jaoks .tar.gz-fail, mis tuleb lahti pakkida ja käivitada käsuga ./YA-MS.
+LI|Raspberry Pi 3, 4, 5, 400 ja 500: pakett raspberry-pi-64bit (Raspberry Pi OS 64-bitine) või raspberry-pi-32bit, .tar.gz- või .deb-vormingus.
+LI|Muud ARM-Linuxi süsteemid (näiteks Slackware ARM64 või armv7l plaadid): pakett linux-arm64 või linux-armv7l, .tar.gz kujul, nagu Linuxi puhul.
+LI|Windows ARM-il (Snapdragoniga arvutid): pakett windows-arm64. Fedora ja openSUSE: .rpm-pakett (x86_64 või aarch64), käsuga sudo dnf install või sudo zypper install.
+LI|Windows 7 SP1, 8 ja 8.1: paketid windows7-x64 ja windows7-x86 (paigaldaja või kaasaskantav zip), koostatud .NET 6-ga, mis on viimane neil süsteemidel töötav. Windows 7 vajab uuendusi KB2533623 ja KB2999226. Teised Windowsi paketid nõuavad Windows 10 või 11: vanemas Windowsis ütleb paigaldaja seda kohe.
+LI|Arch, Manjaro ja Arch Linux ARM: pakett .pkg.tar.zst, käsuga sudo pacman -U. Slackware64 ja Slackware ARM64: pakett .txz, käsuga installpkg root-kasutajana. Mis tahes Linux: AppImage (x86_64 või aarch64), mis tehakse käivitatavaks ja käivitatakse. Alpine Linux: pakett alpine-x64 või alpine-arm64, .tar.gz kujul.
+LI|macOS: .dmg-fail Apple Siliconi (M1 ja uuemad) või Inteli jaoks või app.zip. Lohista YA-MS.app oma kausta (näiteks ~/YA-MS): kaust data luuakse rakenduse kõrvale.
+TAG|ATTENZIONE|Windows võib näidata teadet „Windows kaitses teie arvutit“: vali „Rohkem teavet“ ja seejärel „Käivita siiski“. macOS-is ava rakendus esimesel korral paremklõpsuga ja vali „Ava“. Programm pole allkirjastatud tasulise sertifikaadiga.
+H2|2.2 Esimene käivitamine
+P|Käivitamisel kuvatakse mõneks sekundiks pilt Perseiididest ESO VLT kohal. Esimesel käivitamisel valib YA-MS süsteemi keele, kui see on üks 36-st, muidu itaalia keele; laadib alla Euroopa kaardi (Natural Earth) kausta data/mappa ja näitab näidistrassi. Programmi seadistamine oma jaama jaoks võtab vaid mõne minuti (peatükk 4).
+P|YA-MS avaneb ainult üks kord: kui käivitad selle uuesti, kui see on juba avatud, teine eksemplar ei käivitu ja avatud aken tuleb esiplaanile, isegi kui see oli minimeeritud. Nii ei kirjuta kaks eksemplari kunagi korraga samadesse data-kausta failidesse. Pärast uuendust ootab uus eksemplar, kuni vana on suletud.
+H2|2.3 Kaust data
+P|Kõik seaded ja kõik andmed asuvad ühes kaustas data programmi kõrval: ei mingit AppData-t ega süsteemikaustu. YA-MS-i teise arvutisse viimiseks piisab programmi kausta kopeerimisest koos selle kaustaga data. Kausta sisu on kirjeldatud peatükis 13.
+H2|2.4 Automaatsed uuendused
+P|Alates versioonist 1.8.6 on uuendused automaatsed ja vaiksed: käivitamisel ja seejärel iga 30 minuti järel kontrollib YA-MS GitHubi ning uue versiooni olemasolul laadib selle alla, paigaldab ja käivitub ise uuesti midagi küsimata (seda näitab ainult olekuriba). Ka puuduvad failid laaditakse uuesti alla küsimata. Allpool kirjeldatud aken ilmub ainult nupule "Uuendused" vajutades või kui kirjutad faili data/config.ini rea aggiornamenti_automatici=0.
+P|Alates versioonist 1.8.0 kontrollib YA-MS ise GitHubist käivitamisel ja kõige rohkem kord päevas, kas on ilmunud uus versioon. Kui on, avaneb aken „Uuendus saadaval“ uuenduste loetelu ja kolme nupuga:
+LI|Uuenda kohe: laadib alla sinu süsteemile sobiva paketi, asendab programmi failid, säilitab kausta data ja taaskäivitab YA-MS-i. Kaustas data olevad programmi failid, mida uus versioon muudab, kopeeritakse enne kausta data/backup/v<vana versioon>; sinu faile (seaded, arhiivid, spotid, ADIF) ei puudutata.
+LI|Hiljem: sulgeb akna; kontroll kordub järgmisel päeval.
+LI|Jäta see versioon vahele: seda versiooni käivitamisel enam ei pakuta.
+P|Nupp „Uuendused“ all paremal olekuribal teeb sama kontrolli käsitsi, ka vahele jäetud versiooni puhul.
+TAG|ATTENZIONE|Automaatne uuendus peab saama kirjutada programmi kausta. Kui see ei saa (näiteks kui programm on kopeeritud süsteemikausta), ütleb YA-MS seda ja pakub väljalasete lehe avamist käsitsi paigaldamiseks. Versioonidel kuni 1.7.0 seda funktsiooni pole: esimesel korral tuleb uuendada käsitsi, paigaldades eelmise versiooni peale.
+TAG|NOTA|Kui sa ei soovi enam uusi versioone kontrollida, kirjuta faili data/config.ini rida controlla_aggiornamenti=0.
+H2|2.5 Puuduvad programmifailid
+P|Käivitamisel kontrollib YA-MS, kas kõik tema failid on olemas (tõlked, kataloogid, dokumendid). Kui mõni puudub, näiteks pärast poolikut kopeerimist, loetleb aken „Puuduvad failid“ need ja pakub võimalusi „Laadi puuduvad failid alla“ GitHubist programmiga samas versioonis või „Jätka ilma“. Sama kontroll kordub nupu „Uuendused“ vajutamisel.
+H1|3. Põhiaken
+H2|3.1 Akna osad
+LI|Üleval kaks rida juhtnuppe, mis kehtivad kõigil sakkidel: E-kiht ja antenn, arvutuse aeg (peatükk 4). Sinu jaam (lokaator, kõrgus, sagedusala ja Arvuta) on paremal üleval vahekaardil Liiklus reaalajas.
+LI|Põhisakkide riba, paremal nupp Käsud ja keel. Värviskeem (Teema) valitakse sakis Seaded.
+LI|Alamsakid heledamal real nende sakkide jaoks, millel need on.
+LI|All olekuriba: arvutuse teated, ühenduse hoiatused ja nupp „Uuendused“.
+H2|3.2 Sakid
+LI|Otse ja reaalajas andmed: Liiklus reaalajas, Radari voog, GRAVES-radar, Andmete kogumine (peatükk 9).
+LI|Prognoosarvutus: Prognoosarvutus, Geomeetria ja sumbumine, Efektiivsuse arvutus, Eksperimentaalsed prognoosid (peatükid 5-8).
+LI|Meteoorivoolud reaalajas, Meteoorivoolud, Ruutude kaart (peatükid 10-11).
+LI|Tehnilised dokumendid, viimane: Kasutusjuhend, Allikad, Euroopa radarite kaart, Tõhususe arvutuse selgitus, Tänusõnad (peatükk 12).
+H2|3.3 Keel, värvid, font
+LI|Keel: 36 keelt. Keele vahetamisel ehitatakse aken uuesti üles samas asendis ja samal sakil, ilma taaskäivituseta. Arvud ja kuupäevad järgivad valitud keelt (itaalia keeles kümnendkoma, inglise keeles punkt).
+LI|Teema: 12 värviskeemi; Hele on vaikimisi, Öö ja Must on mõeldud pimedas kasutamiseks, Meteoorijälg on YA-MS-i algne stiil.
+LI|Kiri (Seaded): vähendab või suurendab kogu teksti 85 kuni 140 %, 5 % sammuga. Suure kirja korral murduvad sakid mitmele reale.
+LI|Kompaktne režiim: Kompaktne režiim voldib käivitamisel käsuread kokku, lühendab horisontide riba ja peidab pikad kirjeldused (need jäävad kohtspikritesse): kasulik 13-15-tolliste sülearvutite puhul.
+LI|Juhtnupud: peidab ja avab uuesti kaks juhtnuppude rida, et anda kaartidele ja graafikutele ruumi. Valik jäetakse meelde.
+TAG|NOTA|Peaaegu igal juhtnupul on kohtspikker: hoia hiirt juhtnupu kohal paigal, et lugeda, milleks see on ja millisest allikast algväärtus pärineb.
+H1|4. Jaama ja trassi seadistamine
+H2|4.1 Minu jaam (Liiklus reaalajas)
+LI|Minu lokaator ja kõrgus m: sinu Maidenheadi lokaator (4, 6 või 8 märki; kasutatakse ruudu keskpunkti) ja jaama kõrgus merepinnast.
+LI|Sagedusala MHz: 28, 50, 70, 144, 222 või 432 MHz. Vajalik antenni võimenduse ja peaharu, sumbumise ja lingi eelarve ning voo hinnangu jaoks.
+LI|Arvuta: arvutab trassi uuesti (E-kihi valimi võtmine, alla sekundi).
+H2|4.2 Rida 1: E-kiht ja antenn
+LI|Jälgede kõrgus km ja radarilt: meteoorijälgede kõrgus. Kui „radarilt“ on märgitud, kasutatakse Collmi radari mõõdetud kõige sagedasemat kõrgust (tavaliselt 88-90 km); eemalda märge, et see käsitsi sisestada.
+LI|Peaharu kõrgusnurk °: sinu antenni vertikaalse peaharu maksimumi kõrgusnurk. 0° peale fikseeritud suunaantenni peaharu on maapinnalt peegeldumise tõttu siiski mõne kraadi võrra horisondist kõrgemal: tavaliselt 3-8°, sõltuvalt antenni kõrgusest lainepikkustes.
+LI|antenni suunadiagramm: sisselülitatuna (vaikimisi) arvestatakse peegelduspunkte mõlema antenni vertikaalse võimendusega: täielikult peaharu maksimumi ümbruses ja üha vähem horisondi suunas ning ülespoole. Väljalülitatuna on peaharu kõrgusnurk terav piir: madalamal nähtavaid punkte ei arvestata.
+LI|Yagi antenn: poom m: poomi pikkus. Kõrvale kirjutab programm pikkuse lainepikkustes, võimenduse (sagedusala VE7BQH tabelite keskmine sirge) ning −3 dB peaharu horisontaalselt ja vertikaalselt. Kui poom on väljaspool sagedusala VE7BQH valimit, on hinnang ebatäpne.
+TAG|ATTENZIONE|Kui „antenni suunadiagramm“ on välja lülitatud ja peaharu on mõne kraadi kõrgusel, ei pruugi kaks jaama pikal trassil näha ühtki kihi ühist punkti: kõik efektiivsused on 0 ja kuvatakse hoiatus „ÜHIST TSOONI POLE“ koos peaharu või jälgede kõrgusega, mida oleks vaja. Näide: JN70CN - JO76QP, 1791 km, peaharu 3°, jäljed 88,5 km kõrgusel.
+H2|4.3 Rida 2: arvutuse aeg
+LI|Aeg: UTC kell.
+LI|Arvutuse kuupäev (UTC): arvutuse päev. Kehtib Prognoosarvutuse, Efektiivsuse arvutuse 24 tunni tabeli ja GRAVES-radari ajajoone kohta. Vaikimisi on see tänane päev ja keskööl läheb see üle uuele päevale.
+LI|Troposfääriline refraktsioon (GFS): käivitamisel väljas. Sisse lülitatuna laadib programm GFS-mudelist temperatuuri- ja niiskusprofiili kahe jaama kohal ning arvestab kiire kõverdumist kuni jälgede kõrguseni: madalad punktid paistavad veidi kõrgemal ja ühine tsoon laieneb. Kui GFS ei vasta, kasutab see keskmist atmosfääri. Vahekaardi Geomeetria ja sumbumine aruanne ütleb seda real "Refraktsioon".
+LI|Hot spot keskpunktist km ja auto (AMS): Hot A ja Hot B kaugus keskpunktist. Kui „auto (AMS)“ on märgitud, järgitakse J. Richardsoni tabelit, mida tsiteerib DJ5HG (13° kõrvalekalle 1000 km juures, 10° üle 1500 km); eemalda märge, et sisestada käsitsi 30-400 km (MSHV kasutab 150 km).
+LI|Tunnid (−12 kuni +36 h): nihutab arvutuse hetke 15-minutiliste sammudega. Kõrval: „Arvutus ajale: praegu“ või valitud kuupäev ja kellaaeg.
+LI|Reaalaeg: naaseb praegusele hetkele.
+LI|Ajajoon («Tunnid (−12 kuni +36 h)» ja «Reaalaeg») on saki Prognoosarvutus ülaosas, sest see kehtib ainult selle arvutuse kohta.
+H2|4.4 Oma jaama seadistamine
+TAG|PROCEDURA|1) Kirjuta Minu lokaator ja kõrgus. 2) Kirjuta korrespondendi lokaator ja kõrgus või klõpsa Prognoosarvutuse kaardil: vasak klõps = korrespondent, parem klõps = sinu jaam. 3) Vali sagedusala. 4) Kirjuta oma antenni poomi pikkus ja peaharu kõrgusnurk. 5) Vajuta Arvuta: olekuriba kinnitab „Trass arvutatud: ... km, ... peegelduspunkti valimiga“.
+TAG|NOTA|Seaded salvestatakse faili data/config.ini programmi sulgemisel ja iga arvutuse järel: järgmisel käivitamisel leiad eest sama trassi.
+H1|5. Prognoosarvutus
+P|Rühma Prognoosarvutus esimene alamsakk näitab ühel ekraanil, kuhu kasulikud jäljed praegu langevad ja kuhu antenn suunata. Kõik viitab kuupäeva ja tunniliuguriga valitud hetkele.
+H2|5.1 Kokkuvõtteriba
+P|Kaardi kohal võtab riba kokku arvutuse selle hetke kohta: kuupäev ja kellaaeg, trassi indeks (aktiivsete meteoorivoolude ZHR × efektiivsus summa), kõige kasulikum meteoorivool koos ZHR-i ja efektiivsusega (ka dB-des DJ5HG etaloni suhtes), horisondist kõrgemal olevate meteoorivoolude arv ning soovitatud Hot koos asimuudiga.
+H2|5.2 Pealtvaate kaart
+P|Kaardi kõrval paremal on üks veerg. Üleval on vastasjaama kast: kõigepealt antenni suund (Antenni az, alati vastasjaama poole), siis kutsung (kirjuta see ja vajuta Enter: lokaator võetakse CALL3 andmebaasist, nagu YAECis ja LIVETROPOVHFis), lokaator ja kõrgus. Kutsungi võib kirjutada ka lokaatori kasti. All on kaardi sümbolite legend: klõps pealkirjal paneb selle kokku.
+P|Kui kirjutad sellele kutsungile arhiivis olevast erineva lokaatori, muutub lokaatorikasti kõrval aktiivseks nupp «Salvesta»: sellele vajutades saab uuest lokaatorist käsitsi kirje (data/CALL3-MANUALE.TXT, mis on kõigist teistest allikatest tähtsam) ja see kirjutatakse kohe ka faili data/call3.txt.
+P|Vasakul Euroopa kaart pealtvaates (ida paremal), ümberringi kraadiskaalaga:
+LI|roheline joon: tegelik trass kahe lokaatori vahel;
+LI|Hot A ja Hot B: kaks hot spot'i keskpunkti mõlemal küljel. Punane = soovitatud, roosa = väljaspool antenni peaharu, hall = juba peaharu sees (koos hoiatusega);
+LI|antenni peaharu: sektor -3 dB tasemel antenni asimuudi ümber;
+LI|Piir A ja Piir B, kahvatult: mõlemast jaamast nähtava taeva kaugeimad servad, mitte punktid, kuhu antenn suunata;
+LI|kollane joon: suund, milles valitud (või kõige soodsam) meteoorivool taevast pühib; oranžid punktid: kaks risti asetsevat antennisuunda (radiandi asimuut ±90°);
+LI|PREV alad, heledad ellipsid: kuhu kõige tõenäolisemad jäljed praegu langevad, üks kummalgi pool trassi.
+P|Vasak klõps kaardil = korrespondendi lokaator, parem klõps = sinu jaama lokaator; trass arvutatakse kohe uuesti. Meteoorivoolude loendi kohal olevad märkeruudud lülitavad sisse ja välja Hot-suunad, Euroopa kaardi ja pealtvaate.
+H2|5.3 Meteoorivoolude loend
+P|Iga meteoorivoolu kohta: nimi ja IMO kood, ZHR sel hetkel, radiandi asimuut ja kõrgusnurk sinu jaamast vaadatuna, efektiivsus trassi jaoks, valdav pool (A või B), parim antennisuund, radiandi tõus ja loojang. Klõps real valib meteoorivoolu: kollane joon ja oranžid punktid järgivad seda.
+H2|5.4 Väike taevavõlv ja arvutuse tekst
+P|Sinu jaamast nähtavad radiandid IMO koodi ja ööpäevase teekonnaga tsüaanis. Kollane = efektiivsus vähemalt 50 % ja ZHR vähemalt 2; oranž = vähemalt 20 %; tumepunane = vähem; hall = peaaegu mitteaktiivne. Seniidi läbiv oranž joon annab õiged antennisuunad, risti meteoorivoolu liikumisega. Kõrval on arvutuse tekst: trass, keskpunkt, soovitatud Hot koos oodatavate peegelduste protsendiga, ühisala piirid.
+H2|5.5 Läbilõige
+P|All paremal kõige tõenäolisemad jäljed antennist korrespondendi suunas vaadatuna: horisontaalteljel asimuut korrespondendi suhtes (A vasakul, B paremal), vertikaalteljel kõrgusnurk. Iga jälg on radiandi poole suunatud lõik, seda jämedam, mida tõenäolisem see on. Joonisel on ka antenni peaharu, korrespondent ja Hot-punktid.
+H2|5.6 Hoiatused
+LI|HOIATUS: Hot A (või Hot B) jääb antenni peaharusse: selle suunaga on see hot spot juba kaetud.
+LI|RADIANT LIIGA KÕRGEL: kasulik radiant on üle 70°; jäljed langevad peaaegu vertikaalselt ja peegeldavad trassi suunas vähe.
+LI|MADAL RADIANT PIKI TRASSI: arvutatud efektiivsus jääb madalaks, kuid trassiga joondatud libisevate jälgede korral ennustab DJ5HG harvu ja tugevaid peegeldusi: tasub kuulata.
+LI|TRASS JÄLJE HORISONDIST KAUGEMAL: jälgede kõrgusel on keskpunkt horisondi all; hoiatus ütleb, milline kõrgus oleks vajalik.
+LI|ÜHIST TSOONI POLE: ükski kihi punkt pole nähtav mõlemast jaamast; hoiatus ütleb, kui palju puudu jääb ja mida oleks vaja.
+H1|6. Geomeetria ja sumbumine
+P|Trassi tekstiline aruanne, mida saab valida ja kopeerida, ning paremal graafik antenni kõrgusnurgast sõltuvalt kaugusest peegelduspunktini kolme jälgede kõrguse jaoks.
+H2|6.1 Selle saki andmed
+LI|Võimsus W (400), Antenni võimendus dBi (14; sama antenn mõlemas otsas), Minimaalne signaal dBm (-130), jälje tihedus q = 10^14 elektroni/m: vajalikud lingi eelarve jaoks.
+LI|Jälje algraadius: ITU kahekordne (Stober 2021, ettevaatlik, vaikimisi), ITU-R P.843 või välja jäetud. Mida suurem on raadius, seda suurem on kadu kõrgetel sagedustel.
+LI|Pingide kestus sagedusalade vahel: teoreetiline λ² (McKinley, SM6FHZ; ettevaatlik, vaikimisi) või vaadeldud (NN4SA HamSCI MSQP mõõtmised, Perseiidid 2026: 50-lt 144 MHz-le lühenevad pingid 1,5 korda, mitte 8 korda).
+H2|6.2 Aruanne
+LI|TRASSI GEOMEETRIA: jaamad ja kõrgused, kaugus, asimuut, keskpunkt, jälgede kõrgus, antenni kõrgusnurk keskpunkti suunas.
+LI|HOT A / HOT B: iga hot spot'i lokaator, asimuut, kõrvalekalle otsesuunast, kaugus ja kõrgusnurk.
+LI|ÜHISALA PIIRID: ulatus jälgede kõrgusel kuni horisondini, antenni peaharu koos maksimumi ja vertikaalse laiusega, Piir A ja Piir B; Yagi antenni võimendus ja peaharu.
+LI|TRASSI SUMBUMINE: keskpunkti, Hot A ja Hot B jaoks sagedustel 28, 50, 70, 144, 222 ja 432 MHz (trassi tasandit lõikav jälg, kõige ebasoodsam juhtum).
+LI|LINGI EELARVE: võimsus ja EIRP, sumbumine, signaal antennis, minimaalne signaal ja varu; parim juhtum (jälg trassi tasandis) ja varu OH5IY keskmise sumbumisega.
+LI|EKSPERIMENTAALSED REEGLID SAGEDUSALADE VAHEL: peegelduste arv, tugevus ja kestus võrreldes 144 MHz-ga; IARU maksimaalne ping; MSQP mõõtmistest vaadeldud kestus.
+TAG|NOTA|Positiivne varu tähendab, et keskmisest alatihedast jäljest piisab trassi läbimiseks sinu jaamaga; negatiivne varu tähendab, et vaja on tihedamaid jälgi või ületihedaid meteoore. See on hinnang: aluseks jääb kogemus sagedusalal.
+H1|7. Efektiivsuse arvutus
+P|Efektiivsus näitab protsentides, kui palju meteoorivoolu radiandi asend võimaldab peegeldusi sinu trassil: 100 % on selle trassi jaoks kõige soodsam asend. See alamsakk näitab seda tund-tunnilt „Arvutuse kuupäeva“ päeva kohta, väärtustega iga tunni keskel.
+H2|7.1 Riba sakkide kohal
+P|Need kastid on ribas ajarea all, sakkide kohal, alati nähtaval ka kokku volditud käsuridade korral: vasakul valitud päeva kaks kasti, siis kuus prognoosihorisonti, mis algavad praegusest hetkest.
+LI|PÄEVA PARIM AEG: kõrgeima trassi indeksiga tund ja valdav pool.
+LI|KÕIGE SOODSAM METEOORIVOOL: kõige suurema panusega meteoorivool koos tunni, poole ja kahe parima antennisuunaga.
+LI|PRAEGU · 1, 3, 6, 12 JA 24 TUNNI PÄRAST: iga horisondi jaoks seal algava tunni keskmine (neli proovi): teekonna indeks, valdav pool, kõige rohkem panustav vool ja radari andmete olemasolul eksperimentaalse prognoosi peegeldused tunnis. Kastis PRAEGU näidatakse radari andmeteta soovitatud Hot. Uueneb iga minut.
+P|Kui kastis pole väärtusi, ütleb see põhjuse: ühisala puudub, aktiivset meteoorivoolu pole või radiandid on terve päeva ebasoodsad. Iga kasti kohtspikker selgitab, mida see näitab. Kastide all kuvatakse vajadusel hoiatus ÜHIST TSOONI POLE ja riba, mis selgitab tähti A ja B.
+H2|7.2 Prognoosi stiil
+LI|Ettevaatlik (vaikimisi): jälgede kõrgus radarilt, tavalised jäljed, nurk β sees, murdumine väljas, radiant lõigatud keskpunkti horisondil, teoreetiline kestus λ², k = 3, algraadius ITU väärtusest kaks korda suurem.
+LI|Julge: kõrgus radarilt, pikad jäljed madala radiandiga, nurk β sees, GFS-murdumine, radiant kuni −20° keskpunkti horisondi all, mõõdetud kestus (MSQP) ja pikemad pingid riivavates punktides (kuni φ = 80°), k aktiivsete voolude r-indeksitest, ITU algraadius.
+LI|Segatud…: avab akna nelja nähtuste rühmaga (madal radiant, populatsiooniindeks r, pingide kestus, algraadius). Iga rühma sees peaksid valikud minema samas suunas; kui ei, ilmub stiili kõrvale ⚠ ja aruanne märgib selle. Abinupud seavad terve rühma. Valitakse ka ise, kui muudad kastikest käsitsi.
+LI|Dekodeerimislävi massiindeksiga (proov, väljas): läve ületavate jälgede arv kasvab kui võimsus^(s−1), kus s on aktiivsete voolude r-indeksitest.
+LI|Pikemad jäljed madala radiandi korral (DJ5HG): madala radiandi korral langeb vähem meteoore, kuid jäljed on pikemad ja peegeldavad sagedamini; umbes 9° kohal tasakaalustavad need kaks mõju teineteist.
+LI|Nurk β jälje ja trassi vahel (täielik McKinley), oranžis raamis kirjaga „kõige kaalukam valik“: sisselülitatuna on trassi tasandit lõikavad jäljed 10-15 dB nõrgemad kui selles tasandis asuvad ja ülekaalus on trassiga joondatud radiandid. Väljalülitatuna kehtib klassikaline reegel: parim radiant on 15-70° kõrgusel ja trassiga risti.
+LI|Klassikaline otsus: lisab iga meteoorivoolu alla rea „klassikaline“ raadioamatööride reegli otsusega trassi keskpunktis: ✗ radiant horisondi all, ◐ piiripealne (liiga madal, liiga kõrge või peaaegu trassiga joondatud), ● hea, ★ suurepärane (trassiga risti). Arvutust ei muuda.
+TAG|ATTENZIONE|Nurk β muudab pikkadel trassidel väärtusi palju: JN70CN - JO76QP (1791 km), Geminiidid 14/12/2026, 98 % väljalülitatud β-ga ja 13 % sisselülitatud β-ga. Kahel seisukohal on erinevad allikad ja esimene võrdlus BRAMS-i loendustega ei erista neid: võrdle kaht juhtumit kogemusega sagedusalal. Protsendid on suhtelised selle trassi jaoks parima radiandi asendi suhtes; erinevate trasside võrdlemiseks kasutatakse efektiivsust dB-des.
+TAG|NOTA|Protsendid on suhtelised teekonna parima suuna suhtes valitud stiilis: julgel stiilil on rohkem dB-sid, kuid oma skaalal madalamad protsendid. Eri stiilide vahel võrdle dB-sid.
+H2|7.3 Kui palju numbreid usaldada
+P|Parimad tunnid ja pool on kõige kindlam teave: need muutuvad arvutuse seadetega vähe. Protsendid sõltuvad seevastu palju valikutest, eriti nurgast β. Võrdlus 181 767 tegeliku MSK144 spotiga sagedusel 50 MHz (HamSCI, Perseiidid 11.-12. august 2025) kinnitab trassi indeksi tunnipõhist käiku, kuid näitab ka, et see, millised jaamapaarid teatud tunnil üksteist kuulevad, sõltub peamiselt sporaadilistest meteooridest ja eetris olevast aktiivsusest, mida mudel ei sisalda.
+TAG|NOTA|Kasuta programmi tunni ja selle poole valimiseks, kuhu antenn pöörata; ära loe protsente side õnnestumise tõenäosusena.
+H2|7.4 Graafik
+P|Kuni viie meteoorivoolu jaoks: efektiivsus pideva joonena ja DH9GCD valem sama värvi punktiirjoonena; trassi indeks tulpadena parempoolsel skaalal. Kohalik aeg on kirjutatud UTC aja alla.
+P|Graafikul märgib püstine punane riba arvutuse aega (rea 3 kuupäev ja tunniliugur).
+H2|7.5 24 tunni tabel
+LI|Üks rida iga sel päeval aktiivse meteoorivoolu kohta, 24 veergu UTC tundide jaoks.
+LI|63A: efektiivsus 63 %, enamik peegeldusi poolelt A; 41B: pool B; tühi lahter: alla 1 %; ↑: radiant üle 70° (liiga kõrgel); soojem värv = kõrgem efektiivsus.
+LI|A = vasakul, kui vaadata oma jaamast korrespondendi suunas (Hot A ala); B = paremal (Hot B ala). Antenn tasub pöörata 10-30° selle poole suunas (side-scatter).
+LI|Helesinised read DH9GCD %: DH9GCD parima suuna valem võrdluseks; see ei arvesta horisonti ega peaharu.
+LI|Rida Σ: trassi indeks, kõigi aktiivsete meteoorivoolude ZHR × efektiivsus summa.
+LI|Oranž rida: peegelduste tunnipõhine eksperimentaalne prognoos nende tundide jaoks, mil see on olemas.
+TAG|PROCEDURA|Skedi aja valimiseks: määra kuupäev, vaata rida Σ ja kasti PÄEVA PARIM AEG; loe valitud meteoorivoolu realt täht A või B ja pööra antenn 10-30° selle poole suunas. Hoia hiirt lahtri kohal, et lugeda selle tunni Hot-i üksikasju.
+H1|8. Eksperimentaalsed prognoosid
+P|Teisendab Collmi radari (36,2 MHz) loendused peegelduste hinnanguks tunnis raadioamatööride sagedusalal (vaikimisi 144 MHz, 28 kuni 1300 MHz), teeb sinu trassi jaoks järgmise 24 tunni prognoosi ja võrdleb seda RMOB-i vaatlejaga. Kõik siin on eksperimentaalne: numbrid on mõeldud tundide ja päevade võrdlemiseks.
+H2|8.1 Juhtnupud
+LI|Sihtsagedus MHz: prognoosi sagedus.
+LI|λ^k astendaja (3, SM6FHZ) ja Jaama tegur K (1): sageduse reegel ja parandus sinu jaama jaoks.
+LI|k populatsiooniindeksitest: pakub k väärtuse aktiivsete meteoorivoolude populatsiooniindeksite r põhjal (GMN, muidu IMO; k = 3,75 · log10 r, kaalutud ZHR-iga) ja küsib enne rakendamist kinnitust.
+LI|Loenduste allikas: vaikimisi Collm (radar 36,2 MHz). Kui sinu jaam on Jaapanist kuni 3500 km kaugusel, ilmuvad ka kirjed "Jaapan otse" (majakad JA2SDA Toyokawas ja JE3AKE Otsus, 53 MHz) HROFFT-i automaatloendustega, mida Ogaki avaldab iga 10 minuti järel; valik salvestatakse.
+LI|Jaapan: igakuised HRO-loendused (IPRMO)...: avab akna Jaapani vaatlejate käsitsi tehtud tunniloendustega RMOJ-kuufailidest. Vali kuu ja vaatleja; Uuenda IPRMO-st laadib uued kuud. Esimene graafik on kuu keskmine UTC-tunni kaupa, teisendatud sinu sagedusele, teine päevasummad.
+LI|Laadi RMOB-fail kettalt ja Leia astendaja RMOB-failist: loevad kuise RMOB-faili ja leiavad k Collmiga ühiste tundide põhjal.
+LI|RMOB-i vaatleja, Laadi RMOB kohe alla ja automaatne allalaadimine iga 5 minuti järel: automaatne allalaadimine on välja lülitatud ja selle võib sisse lülitada ainult RMOB-i loal. Need käsud on vahekaardil Seaded.
+H2|8.2 Tulemused
+LI|Eilse ja tänase päeva graafik: meteoorid tunnis Collmis, sinu sagedusele teisendatud väärtused ja, kui need on laaditud, RMOB-i loendused.
+LI|Järgmise 24 tunni prognoos: eelmise päeva sama tund, parandatuna trassi meteoorivoolude indeksi muutusega.
+LI|Tabel hinnanguga: hea, keskmine või kehv võrreldes 24 tunni keskmisega.
+TAG|NOTA|Ogaki automaatloendused on käsitsi loendustest suuremad: need on suhtelised väärtused. Kalibreerimiseks võrdle neid Jaapani aknas sama majaka RMOJ-kuufailidega.
+TAG|NOTA|Peegelduste kestus järgib valikut „Pingide kestus sagedusalade vahel“ sakil Geomeetria ja sumbumine; forward scatteri korral kasvab kestus ka koos sec²φ-ga trassi keskpunktis.
+H1|9. Otse ja reaalajas andmed
+H2|9.1 Liiklus reaalajas
+P|Sinu jaamale tsentreeritud asimuutne võrdkaugusprojektsioonis kaart kogu kogutud meteor scatteri liiklusega: iga side kohta trass sagedusala värvis (28 pruun, 50 roheline, 70 tsüaan, 144 oranž, 222 roosa, 432 violetne), kaks jaama ja selle tunni kõige tõenäolisemate jälgede voo tsoon. Vilguvad ainult sinu WSJT-X-i (UDP) dekodeeringud, milles korrespondent sulle vastab.
+LI|Kaardi raadius: 600-3500 km. Näidatavad spotid: viimased 3, 15 või 30 minutit, viimane tund, viimased 3 või 24 tundi.
+LI|Mercatori kaarti saab hiirega lohistades liigutada; topeltklõps: jälle minu jaama keskel. Asimuutkaart jääb minu jaama keskele.
+LI|Klõps trassil või tabeli real tõstab side esile ja näitab voo tsoon keskpunkti, selle kõrgust ja mõõtmeid.
+LI|Valitud side või kuulava jaama üksikasjad ilmuvad esiletõstetud kastis kaardi kohal üleval vasakul, nii asimutaal- kui ka Mercatori projektsiooniga.
+LI|Näita, kes kuulab: riba värvi kolmnurgad märgivad jaamu, mis PSKReporteri järgi võtavad valitud ajaaknas vastu MSK144, FSK441, PSK2K või JTMS režiimis 28, 50, 70, 144 ja 432 MHz sagedusel. Klõps kolmnurgal näitab kutsungit, lokaatorit, režiime ja viimast spotti. Vahekaardi Andmete kogumine MQTT-voog peab olema ühendatud.
+LI|Ka PSKReporteri kaardi aktiivsed monitorid: tühjad kolmnurgad jaamadele, mis on pskreporter.info kaardil MSK144, FSK441, PSK2K või JTMS režiimis, kuid pole veel ühtegi spotti vastu võtnud (MQTT saadab ainult jaamu, mis midagi vastu võtavad). YA-MS pärib PSKReporteri päringuteenust kord 5 minuti jooksul kõigi režiimide kohta, nagu teenuse reeglid nõuavad; monitor jääb kaardile vähemalt 11 minutiks. Klõps kolmnurgal näitab kutsungit, lokaatorit, dekodeerimisprogrammi ja aega, mil monitor oli aktiivne. Vaikimisi sees.
+LI|FT8 üle 1100 km ilma paralleelsete trassideta: FT8-spot (PSKReporteri MQTT-st, klastritest või WSJT-X-ist UDP kaudu) üle 1100 km kaugusel olevate jaamade vahel, millel pole 3 minuti jooksul enne ja pärast paralleelseid trasse (sama sagedusala, keskpunkt 300 km piires, suund 15° piires, teine jaamapaar), joonistatakse helerohelisena, nagu ka selle rida paremal all tabelis (ilma vilkumiseta). Sporaadiline E ja troposfäär annavad palju lähedasi paralleelseid trasse; üksik spot võib olla meteoorijälg. Seepärast võtab YA-MS MQTT-st vastu ka 6 m, 4 m, 2 m, 1,25 m ja 70 cm FT8-spotid (mitte kunagi 28 MHz). Need spotid ei lähe MS-arhiivi. Vaikimisi sees. Lisakontrollid PSKReporteri MQTT-ga: spot ei ole üksik, kui vastuvõttev jaam kuuleb MQTT-s 3 minuti jooksul samal sagedusalal teisi jaamu üle 1100 km (avatud ala); klastrite ja RBN-i spotid kehtivad ainult siis, kui sama paar tuleb ka MQTT kaudu; RBN-i skimmerid (kutsungid «-#») ei kehti kunagi.
+LI|Sinu WSJT-X-i UDP kaudu tulnud dekodeeringud, milles korrespondent sulle vastab (sõnumi esimene kutsung on sinu oma), joonistatakse vilkuva katkendjoonena igas modulatsioonis ja igal kaugusel ning nende rida tabelis vilgub kollasel taustal. See on ainus juhtum, kus midagi vilgub.
+LI|Vahetus YA-MS-i kasutajate vahel: kui mõni teine YA-MS-i kasutaja dekodeerib UDP kaudu sinu jaamale adresseeritud sõnumi (MSK144, FSK441, PSK2K või JTMS režiimis või FT8-s üle 1100 km), saadab tema YA-MS selle sulle krüptitult kolme avaliku MQTT-maakleri kaudu (HiveMQ, Mosquitto, EMQX); näed seda püsiva violetse katkendjoonena ja reana UDP konsoolis. Ainult sina saad seda lugeda (ECDH P-256 võtmed, AES-256 ja HMAC-SHA256). FT8-spotte näidatakse ainult siis, kui neil pole 3 minuti jooksul paralleelseid trasse. Vaikimisi sees; yams_scambio=0 failis data/config.ini lülitab selle välja.
+LI|Vahetus ühendub maakleritega krüpteeritult (TLS: HiveMQ ja EMQX port 8883, Mosquitto 8886) ja läheb pordile 1883 tagasi ainult siis, kui maakler TLS-i keelab. Iga kutsungi jaoks esimesena nähtud võti jääb kinnitatuks failis data/yams_chiavi.txt: kui jaam ilmub teise võtmega, kasutab programm edasi tuntud võtit ning Andmekogumise UDP-kastis ilmub nupp «Võta uued võtmed vastu», mida kasuta ainult siis, kui tead, et jaam installis YA-MS-i uuesti.
+LI|Näidatakse kõigi sagedusalade spotte, ka nende, mida Andmekogumises ei ole valitud (neid ei salvestata). CW-spotte ja liiga lähedaste jaamade vahelisi spotte ei näidata, kui need Andmekogumises ära visatakse.
+LI|Kaardil kirjutatakse iga spoti mõlema jaama kutsung, üks kord jaama kohta. Projektsioon on valitav: asimuutne (keskel sinu jaam) või Mercator. Veeru voo tsoon kohtspikker selgitab selle tähendust.
+H2|9.2 Radari voog
+P|Collmi SKiYMET-radari (36,2 MHz) meteooride tunniloendused ja jälgede kõrgused ning Sodankylä radari (36,9 MHz) viimane pilt.
+LI|Laadi kohe alla ja Kõigi allikate automaatne uuendus iga 5 minuti järel: iga allikas laaditakse uuesti alla ainult siis, kui see on muutunud. Automaatne uuendus seadistatakse vahekaardil Seaded.
+LI|λ astendaja (SM6FHZ): sinu sagedusala hinnangu astendaja (oranž joon parempoolsel skaalal).
+LI|Jälgede kõrgused: histogramm moodi, keskmise, mediaani ja standardhälbega; valikuga „radarilt“ saab moodist kõigi arvutuste kõrgus.
+TAG|ATTENZIONE|Kui Collmi graafiku skaalat ei õnnestu lugeda, kuvatakse oranž hoiatus ja väärtusi tuleb kontrollida. Ühenduseta kasutab programm viimati salvestatud andmeid, ütleb seda üks kord ja proovib ise uuesti iga 5 minuti järel; olekuriba muutub punaseks, kuni ühendus taastub.
+H2|9.3 GRAVES-radar
+P|GRAVES saadab CW-d sagedusel 143,050 MHz asukohast Broye-lès-Pesmes (JN27SI). Alamsakk käsitleb GRAVES → sina eraldi meteor scatteri trassina: arvutab efektiivsuse, soovitatud Hot-i ja PREV alad, kontrollib, kas ala on kiire sees ja millal kiir seda valgustab.
+LI|Praegu: viib arvutuse tagasi reaalaega. Määra GRAVES DX-iks: korrespondendiks saab GRAVES. Kiire järjestus: 0,8 s sammu kohta (PE1ITR 2021) või 3,2 s (2007).
+LI|Kaardid: KASULIK ALA KIIRES, GRAVES → SINA TRASSI EFEKTIIVSUS PRAEGU (oodatavate kajadega, eksperimentaalne), TRASS (kuhu suunata), KIIRE JÄRGMINE MÖÖDUMINE.
+LI|Päeva kronoloogiline rekonstruktsioon ja järgmiste sekundite üksikasjad.
+TAG|PROCEDURA|GRAVESi kuulamiseks: USB sagedusel 143,049 MHz (toon umbes 1 kHz juures), aeglane või välja lülitatud AGC, helisagedusriba vähemalt 2,4 kHz; antenn kaardil TRASS soovitatud hot spot'i suunas madala kõrgusnurgaga; arvuti kell sünkroniseeritud. Pingid on kosejoonisel (waterfall) lühikesed jooned kandesageduse lähedal.
+H2|9.4 Andmete kogumine
+P|Kogub meteor scatteri spotte kolmest telneti voost (DX-klaster, RBN, DM4X PSKReporteri spottidega) ja PSKReporteri MQTT voost, igaüks oma alamsakil, ning filtreerib neid.
+P|Nagu LIVETROPOVHF-is: programm kuulab digiprogrammi UDP-sõnumeid (WSJT-X-is: Seaded, Reporting, UDP Server 127.0.0.1 port 2237) ja kordab neid muutmata edastusportis teistele programmidele (GridTracker, JTAlert, logi). Iga dekodeeritud jaam muutub sinu jaama kuuldud spotiks; lõpetussõnumid (RR73, 73, RRR) kahe teise jaama vahel muutuvad nende QSO trassiks. Spotid läbivad samad filtrid kui teised.
+LI|Kirjuta üles sisselogimiseks oma kutsung. Igal vool on host, port, käsud pärast sisselogimist, Ühenda uuesti, Ühenda käivitamisel ja konsool.
+LI|Filter võtab vastu spotid meteor scatterile tüüpilistel sagedustel (50190-50300, 70100-70400, 144290-144399 kHz) või MS-moodiga (MSK144, FSK441, PSK2K, JTMS, JT6M, <MS>) ja jätab kõrvale need, mis märgivad teist levi. Aknaid ja sõnu saab muuta; igaühel on oma loendur.
+LI|CW-spotid visatakse kohe ära (CW või WPM kommentaaris või 28000-28070 kHz): need ei ilmu konsooli ega salvestu, välja arvatud <MS> märgiga. Kasti saab välja lülitada.
+LI|Spotid jaamade vahel, mis on lähemal kui 500 km (≥ 144 MHz: 650 km), visatakse kohe ära, sest sellel kaugusel on side otsene või troposfääriline, mitte meteor scatter: need ei ilmu konsooli ega salvestata. Kui lokaator puudub, spot jääb alles. Kaugust saab muuta kasti all.
+LI|Puuduvad lokaatorid võetakse CALL3 arhiivist; vastu võetud spotid salvestatakse kausta data/spot_ms, üks fail päevas, ja kuvatakse Liiklus reaalajas kaardil.
+LI|CALL3 andmebaas LIVETROPOVHF-i reeglitega. „Uuenda kohe" laadib MMMonVHF-ist CALL3.TXT (vähemalt 100 000 kehtivat rida, eelmine jääb faili data/call3.bak); valikuga „Uuenda ise iga 12 tunni järel" tehakse seda käivitamisel. Faili kohal kehtivad järjekorras: käsitsi kirjed (data/CALL3-MANUALE.TXT), klastri parandused (6-märgiline lokaator, mille spottija enda kohta teatab), lisatud failid (data/CALL3-AGGIUNTE), seejärel CALL3.TXT ja otse õpitud 6-märgilised lokaatorid (data/LOC6.TXT). Saadud 4-märgiline lokaator või LL/MM-ga lõppev asendatakse andmebaasi 6-märgilisega; portatiivjaamad (kaldkriipsuga) ainult täpse kirjega.
+LI|Viimane allikas, nagu LIVETROPOVHF-is: kutsungitele, millel üheski teises allikas pole 6-märgilist lokaatorit, küsib programm automaatselt iga 30 minuti järel G7VRD avalikult API-lt (api.g7vrd.co.uk), 40 kutsungi kaupa; iga kutsungit kõige rohkem kord päevas. Aktsepteeritakse ainult 6-märgilist lokaatorit, mitte ruudu keskpunkti (LL või MM), samas ruudus kui saadud. Tulemused on failis data/CALL3-G7VRD.TXT ja need kirjutatakse nagu kõik parandused ka faili data/call3.txt.
+LI|Pärast G7VRD-d tuleb JTDX-kiht (data/grid_data.bin, umbes 365 000 kutsungit): see kehtib ainult kutsungitele, millel pole üheski teises allikas 6-märgilist lokaatorit, ainult samas ruudus kui saadud lokaator, ja seda ei kirjutata kunagi faili data/call3.txt.
+H2|9.5 Kontroll spottide põhjal
+P|Andmekogumise spotid ülal valitud sagedusalas, trassid 300 kuni 2300 km. Vaadeldud: spotidega trassid jagatud selles tunnis saatvate jaamade arvuga (eemaldab aktiivsuse mõju). Ennustatud: voolude indeks 60 enim kasutatud trassil, praeguste seadetega. Kõverad on viidud oma maksimumini: oluline on kuju. Sporaadilised meteoorid ei ole ennustuses.
+H1|10. Meteoorivoolud reaalajas ja meteoorivoolude kataloog
+H2|10.1 Meteoorivoolud reaalajas
+P|Vasakul Global Meteor Networki mõõdetud voog ja ZHR aktiivsete meteoorivoolude kohta koos GMN-i kaamerate päevaste loendustega voolude kaupa (loendus, mitte voog: see sõltub sellest, mitu jaama näeb selget taevast); paremal CMOR-radari radiantide kaardid, sealhulgas päevaste meteoorivoolude omad. Failid laaditakse uuesti alla ainult siis, kui need on muutunud, kõige rohkem iga 30 minuti järel, või nupuga Laadi kohe alla.
+H2|10.2 Meteoorivoolud
+P|Kõigi arvutuste kasutatav kataloog: IMO 2026. ja 2027. aasta kalendri meteoorivoolud pluss Antiheeliumi allikas. Täna aktiivsed meteoorivoolud on esile tõstetud.
+LI|Kood, nimi, aktiivsusperiood, maksimumi päikesepikkus, järgmine maksimum (UTC) ja selle allikas (IMO või arvutatud), radiant, kiirus, populatsiooniindeks r, ZHR, tüüp (visuaalne või päevane raadio).
+LI|k: sageduse teisenduse astendaja populatsiooniindeksist (GMN, kui on saadaval, muidu IMO).
+LI|IAU MDC: lahendused, Δ radiant, Δλ, Δv: võrdlus IAU Meteor Data Centeri kataloogiga (avaldatud lahendused ja programmi kataloogi erinevused nende mediaanist).
+LI|IAU MDC kataloog on juba pakettides kaasas (data/cataloghi), nii et võrdlus töötab esimesest käivitusest alates ka ilma otseallikateta; sisselülitatud otseallikatega laaditakse see vaikselt uuesti alla kõige rohkem kord kuus.
+LI|GMN täna: kinnitatud trajektoorid Global Meteor Networki viimases päevafailis.
+TAG|NOTA|Kataloog on fail data/sciami.csv ja IMO maksimumid on failis data/massimi_imo.csv: neid saab muuta tekstiredaktoriga. Vigane rida märgitakse käivitamisel ära ja jäetakse arvestamata.
+H1|11. Ruutude kaart
+P|Sinu logi ADIF-failist loetud töötatud (oranž) ja kinnitatud (roheline, QSL või LoTW) Maidenheadi ruudud Euroopa kaardil, iga sagedusala jaoks oma alamsakk: 50, 70, 144, 222 ja 432 MHz.
+LI|Laadi ADIF-fail: loeb .adi- või .adif-faili; uus fail asendab eelmise. Tühjenda mälu: kustutab laaditud ruudud.
+LI|Hiireratas = suumimine, lohistamine = liigutamine, hiir ruudu kohal = selle ruudu QSO-d.
+TAG|NOTA|YA-MS ei ühendu LoTW-ga: ekspordi ADIF oma logiprogrammist või LoTW-st ja laadi see siia.
+H1|12. Tehnilised dokumendid
+LI|Kasutusjuhend: see dokument.
+LI|Allikad: kõik programmi allikad koos viidetega.
+LI|Euroopa radarite kaart: kus asuvad Collm, Sodankylä, GRAVES ja CMOR sinu jaama suhtes, koos iga radari poolt nähtava taevaga.
+LI|Tõhususe arvutuse selgitus: kuidas efektiivsust arvutatakse, samm-sammult, siltidega ALLIKAS, KONTROLL ja VALIK.
+LI|Tänusõnad: autor, kontakt, litsents (PolyForm Noncommercial 1.0.0) ja kaardid neist, kes YA-MS-i võimalikuks tegid: artiklid, programmid, andmed, teenused ja teegid koos nende litsentsiga.
+P|Dokumendid järgivad kasutajaliidese keelt, kui tõlge on olemas, muidu on need itaalia keeles. „Ekspordi Wordi (.docx)“ salvestab koopia sinu valitud kohta; „Ava Wordis“ avab selle vaikeprogrammiga. Arvutuste juhend kõigi võrranditega on kaustas doc (itaalia keeles) ja doc/manuali (teised keeled).
+H1|13. Kaust data ja seaded
+H2|13.1 Peamised failid
+LI|config.ini: kõik seaded (tekst, võti=väärtus).
+LI|lingue/: kasutajaliidese tõlked; mappa/: Euroopa kaart.
+LI|sciami.csv, massimi_imo.csv, ant_radiante.csv: meteoorivoolude kataloog ja Antiheeliumi allika asukoht; regole_sperimentali.csv: sagedusalade vahelised reeglid.
+LI|flusso_collm.csv, quote_collm.csv: Collmi radari arhiivid; radar/: viimased pildid, RMOB-failid ja reaalajas allikate andmed; fonti_radar.csv: allikate aadressid, mida saab ükshaaval lubada.
+LI|cataloghi/: IAU MDC kataloog; radar/diretta/: GMN-i ja CMOR-i andmed.
+LI|call3.txt: lokaatorite arhiiv; spot_ms/: kogutud meteor scatteri spotid; adif_quadrati.csv: ADIF-ist saadud ruudud.
+LI|radar/rmoj/: RMOJ-kuufailid Jaapanist; radar/hro_ogaki_*.csv: Ogaki loendused viimase 3 päeva kohta; radar/gfs_*.json: GFS-profiilid refraktsiooni jaoks (kehtivad 3 tundi).
+LI|efficienza_spiegazione.*, spiegazione/, manuale_uso.*, manuale_uso/: tehnilised dokumendid.
+LI|backup/: uuendusega asendatud failide koopiad; aggiornamento/: alla laaditud pakett (kustutatakse taaskäivitamisel).
+H2|13.3 Vahekaart Seaded
+P|Vahekaart Seaded koondab programmi üldise töö: Välimus (kiri, teema ja keel), Programmi uuendused (kontroll GitHubis käivitamisel ja iga 30 minuti järel, automaatsed vaiksed uuendused, Kontrolli kohe), Reaalajas allikad (automaatne uuendus iga 5 minuti järel), RMOB (vaatleja, laadi kohe ja automaatne laadimine) ning Programm (käsuread ja andmekaust). Arvutuse parameetrid jäävad vahekaartide kohal olevatesse käsuridadesse.
+H2|13.2 Mõned config.ini võtmed
+LI|controlla_aggiornamenti=0: ära kontrolli uusi versioone; aggiornamenti_salta: vahele jäetud versioon.
+LI|lobo_diagramma, angolo_beta, lunghezza_scie, giudizio_classico: arvutuse märkeruudud.
+LI|raggio_iniziale (0 = ITU kahekordne, 1 = ITU, 2 = välja jäetud), durata_ping (0 = λ², 1 = vaadeldud).
+LI|rmob_osservatore, rmob_automatico, rmob_url: RMOB.
+LI|rifrazione_gfs (0 = väljas, 1 = sees), prev_fonte (collm, toyokawa, otsu), rmoj_osservatore: refraktsioon ja Jaapani allikad.
+LI|psk_rimando=0: lülitab välja UDP kaudu saadud MS-dekodeeringute (MSK144, FSK441, PSK2K, JTMS) edastamise PSKReporterisse. See on vaikimisi sees ja töötab ise: kui sinu kutsung on PSKReporterile raporteid saatvate jaamade seast puudunud üle 20 minuti (digiprogramm ei saada), saadab YA-MS iga 5 minuti järel sinu dekodeeritud MS-jaamad, sina vastuvõtjana; kui digiprogramm jälle saadab, YA-MS lõpetab. Rida UDP konsoolis ütleb, millal see algab ja lõpeb. Kui WSJT-X.ini (või JTDX.ini) failis on PSKReporterisse saatmine välja lülitatud, edastab YA-MS kohe, ootamata 20 minutit.
+TAG|ATTENZIONE|Muuda faili config.ini ainult siis, kui programm on suletud: sulgemisel kirjutab YA-MS selle üle.
+H1|14. Tüüpilised toimingud
+H2|14.1 Skedi ettevalmistamine meteoorivoolu ajaks
+TAG|PROCEDURA|1) Seadista kaks jaama ja vajuta Arvuta. 2) Kontrolli sakil Meteoorivoolud meteoorivoolu järgmist maksimumi. 3) Pane see kuupäev väljale Arvutuse kuupäev. 4) Vaata sakil Efektiivsuse arvutus meteoorivoolu rida ja rida Σ: vali kõrgeima efektiivsusega tunnid. 5) Märgi üles pool (A või B) ja pööra antenn 10-30° selle poole suunas. 6) Kontrolli sakil Geomeetria ja sumbumine lingi eelarve varu.
+H2|14.2 Seansi jälgimine reaalajas
+TAG|PROCEDURA|1) Vajuta Reaalaeg. 2) Jälgi sakil Prognoosarvutus soovitatud Hot-i ja PREV alasid, mis uuenevad iga minut. 3) Kontrolli sakil Radari voog, et Collmi radar loendab meteoore. 4) Vaata sakil Liiklus reaalajas, kes on eetris ja kuhu nende jäljed langevad.
+H2|14.3 Jaama proovimine GRAVESiga
+TAG|PROCEDURA|1) Kontrolli sakil GRAVES-radar kaarti KASULIK ALA KIIRES. 2) Suuna antenn nii, nagu ütleb kaart TRASS. 3) Kuula USB-s sagedusel 143,049 MHz kiire järgmise möödumise akendes. 4) Võrdle pinge oodatavate kajade ja RMOB-i vaatlejatega.
+H2|14.4 Prognoosi kalibreerimine RMOB-iga
+TAG|PROCEDURA|1) Laadi sakil Eksperimentaalsed prognoosid sinu sagedusala vaatleja kuine RMOB-fail. 2) Vajuta Leia astendaja RMOB-failist ja nõustu k-ga, kui ühiseid tunde on piisavalt. 3) Sea jaama tegur K soovitatud väärtusele.
+H1|15. Sagedased probleemid
+LI|Kõik efektiivsused on 0: loe hoiatust ÜHIST TSOONI POLE. Kui „antenni suunadiagramm“ on välja lülitatud, vähenda peaharu kõrgusnurka; muidu on trass jälgede kõrgusel horisondist kaugemal.
+LI|Väärtused on palju madalamad kui DH9GCD-l või vanemas versioonis: kontrolli nurga β märkeruutu (peatükk 7.2).
+LI|„Jaama lokaator on vigane“: kirjuta 4, 6 või 8 märgiga lokaator (näiteks JN70CN või JN70CN83).
+LI|Hot A ja Hot B on hallid: korrespondendi suunas pööratud antenni korral on need juba peaharu sees; antenni pole vaja pöörata.
+LI|Euroopa kaart puudub: esimesel käivitamisel on vaja võrguühendust; programm proovib ise uuesti.
+LI|Tekst on liiga väike või graafikutel pole ruumi: kasuta valikut Font ja nuppu Juhtnupud.
+LI|GRAVESi kiire möödumine tundub nihkes olevat: sünkroniseeri arvuti kell NTP-serveriga; juhtimisjaam nihutab kiire järjestust mõnikord.
+LI|Linux, hiina või jaapani tekst ruudukestena: paigalda Noto CJK fondid.
+H1|16. Kontaktid
+P|YA-MS on tasuta programm raadioamatööridele, mille on koostanud Costantino IC8TEM (Capri). Veateated, ettepanekud ja võrdlusandmed on teretulnud: märgi operatsioonisüsteem, YA-MS-i versioon ja mida sa tegid. Kood ja väljalasked: github.com/ic8tem/YA-MS. Kontaktid: ccerrotta@gmail.com, ic8tem@gmail.com, www.qrz.com/db/ic8tem. Kes soovib tööd toetada, saab seda teha aadressil ko-fi.com/ic8tem.

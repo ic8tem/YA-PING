@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- prova del solo decoder MSK144/MSK40 (compila solo i file che servono) -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <EnableSourceLink>false</EnableSourceLink>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/Dsp/MsDecoder.cs;../../src/Dsp/Fft.cs;../../src/Dsp/Wav.cs" LinkBase="Dsp" />
+    <Compile Include="../../src/Dsp/Msk144/*.cs" LinkBase="Dsp/Msk144" />
+  </ItemGroup>
+</Project>

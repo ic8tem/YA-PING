@@ -1,0 +1,1000 @@
+﻿# YA-MS - Swedish (sv) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+(confermato)	(bekräftad)
+(destra)  B →	(höger)   B →
+(lettura Collm: {0})	(avläsning Collm: {0})
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> mittpunkten under horisonten på spårhöjden: sträckan ligger bortom den geometriska räckvidden för ett enkelt hopp (kräver spår på minst {0:F0} km höjd)
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	0,8 s per steg · cykel 4,8 s (PE1ITR 2021)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	1:a kriteriet: typiska frekvenser för meteor scatter-spots (kHz)
+2° criterio: modi digitali MS e <MS>	2:a kriteriet: digitala MS-moder och <MS>
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	3,2 s per steg · cykel 19,2 s (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- typvärde uppmätt av Collm-radarn
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  lob {2:F0}° hor. / {3:F0}° vert.{4}
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	Till vänster: uppmätt flöde och ZHR för de aktiva svärmarna från Global Meteor Network (kameror, daglig uppdatering; röd linje = senaste uppdatering). Till höger: radianter som CMOR-radarn (Kanada, 43° N) upptäcker i nästan realtid, även dagtidssvärmar; nedanför samma radianter färgade efter hastighet.
+A.R.	R.A.
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	ACCEPTERAD för "{0}": {1} av {2}, {3} MHz
+ADESSO	NU
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} QSO-rutor)
+ALTRI RIFERIMENTI DELL'ARTICOLO	ÖVRIGA REFERENSER I ARTIKELN
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	STRÄCKDÄMPNING (underdenst spår, McKinley 1961 och ITU-R P.843; antennförstärkning ej medräknad)
+ATTENZIONE: {0}	VARNING: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	VARNING: {0} och {1} ligger inom antennloben ({2}° vid -3 dB kring {3}°): med denna riktning täcks de redan. Visas i grått på kartan.
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	VARNING: {0} ligger inom antennloben ({1}° vid -3 dB kring {2}°): med denna riktning täcks den redan. Visas i grått på kartan.
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	På (försiktig, startinställning): varje spårs effekt följer den fullständiga formeln från McKinley och ITU-R P.843, 1 / (1 − cos²β sin²φ): spår som korsar sträckans plan ger 10-15 dB mindre än de som ligger i det, och inget spår överskattas.\nVerkan: radianter längs sträckan dominerar, inte de vinkelräta; DJ5HG:s kurvor följs bättre timme för timme, med djupa minima när radianten står lågt.\nAv: varje spår viktas som om det låg i sträckans plan (β = 0), som till och med version 1.6: följer regeln om radianter vinkelräta mot sträckan (SM6FHZ, DH9GCD), men överskattar spåren som korsar planet.
+Adesso	Nu
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	Automatisk uppdatering av alla källor var 5:e minut
+Aggiungi	Lägg till
+Andromedidi	Andromediderna
+Angolo β tra scia e tratta (McKinley completo)	Vinkel β mellan spår och sträcka (fullständig McKinley)
+Antenna	Antenn
+Antenna Yagi: boom m	Yagiantenn: bom m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	Yagiantenn: bom {0:F2} m = {1:F2} lambda vid {2:F0} MHz -> förstärkning {3:F1} dBi (VE7BQH-kurvan),\n  lob vid -3 dB {4:F0}° horisontellt / {5:F0}° vertikalt (Kraus korrigerad med W4RNL:s NEC-simuleringar)
+Antenna az: -	Antenn az: -
+Antenna az: {0}° (verso il DX)	Antenn az: {0}° (mot DX)
+Apri in Word	Öppna i Word
+Apri la cartella degli spot	Öppna spotmappen
+Argomenti di partenza	Standardämnen
+Arietidi di maggio Sud diurne	Dagtida sydliga maj-Arietiderna
+Arietidi diurne	Dagtida Arietiderna
+Assi del flusso non trovati nella posizione attesa.	Flödesaxlarna hittades inte på förväntad plats.
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	Dämpning {0:F1} dB -> signal vid antennen {1:F1} dBm, minsta mottagbara {2:F0} dBm, marginal {3:+0.0;-0.0} dB
+Attività	Aktivitet
+Attuazione sperimentale previsioni	Experimentella prognoser
+Aurigidi	Aurigiderna
+Azimut	Azimut
+BILANCIO A {0:F0} MHz (punto medio)	LÄNKBUDGET VID {0:F0} MHz (mittpunkt)
+Banda MHz	Band MHz
+Bande (MHz)	Band (MHz)
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki, "Graves" – antenngrupper, sektorer och lobens tidsschema
+Bootidi di giugno	Juni-Bootiderna
+CALCOLO E TEORIA DELL'EFFICIENZA	EFFEKTIVITET: BERÄKNING OCH TEORI
+CALL3: caricamento...	CALL3: laddar...
+CALL3: nessun archivio (data/call3.txt)	CALL3: ingen databas (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} anropssignaler
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: radiantkartor
+COME ASCOLTARE I PING DI GRAVES	SÅ HÖR DU GRAVES-PINGARNA
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	INGEN INTERNETANSLUTNING: externa data ej uppdaterade (nytt försök om 5 minuter)
+Calcola	Beräkna
+Calcolo dell'efficienza	Effektivitetsberäkning
+Calcolo non riuscito: {0}	Beräkningen misslyckades: {0}
+Calcolo per {0} UTC	Beräkning för {0} UTC
+Calcolo per: adesso	Beräkning för: nu
+Calcolo per: {0} UTC	Beräkning för: {0} UTC
+Calcolo previsionale	Prognosberäkning
+Camelopardalidi di ottobre	Oktober-Camelopardaliderna
+Cancella memoria	Rensa minnet
+Cancellare tutti i quadrati caricati dal file ADIF?	Radera alla rutor som lästs in från ADIF-filen?
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	Kapitel: inledning, E-skiktet, geometri, radiant, reflexion, effektivitet, tolkning av resultaten, frekvens, begränsningar, källor
+Carattere	Typsnitt
+Carica file ADIF...	Läs in ADIF-fil...
+Carica file RMOB dal disco...	Läs in RMOB-fil från disk...
+Catalogo sciami	Svärmkatalog
+Che cosa fare	Vad du gör
+Chiaro	Ljust
+Chiuso	Stängd
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Klicka på en sträcka på kartan eller en rad i tabellen för detaljer om förbindelsen och dess moln.
+Cluster con PSKReporter	Kluster med PSKReporter
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	DM4X:s kluster med spots från PSKReporter (dm4x.ddns.net, port 8500): hit kommer MSK144-avkodningarna från WSJT-X och MSHV. Alternativt HamAlert (hamalert.org 7300, kräver ett konto med triggers).
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Kluster valt av användaren. På ON0DXK är VHF-banden filtrerade: aktivera dem med set/filter dxbm/pass 6 (sedan 4, 2...). Ett annat exempel: hamqth.com 7300.
+Collm stessa ora	Collm samma timme
+Collm {0} MHz (validi)	Collm {0} MHz (giltiga)
+Comae Berenicidi	Coma Bereniciderna
+Comandi	Reglage
+Come DJ5HG	Som DJ5HG
+Commento	Kommentar
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Med OH5IY:s medeldämpning (200 dB vid 144 MHz, skalad med λ³: {0:F1} dB vid {1:F0} MHz) skulle marginalen bli {2:+0.0;-0.0} dB
+Connessione a {0}...	Ansluter till {0}...
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	Ingen internetanslutning.\n\nRadar- och RMOB-data kan inte uppdateras: programmet använder senast sparade data och försöker igen automatiskt var 5:e minut.
+Connessione ripristinata.	Anslutningen återställd.
+Connesso: {0} argomenti	Ansluten: {0} ämnen
+Connetti	Anslut
+Connetti all'avvio	Anslut vid start
+Contatori	Räknare
+Conteggio	Räkning
+Controllo le fonti di dati esterne...	Kontrollerar externa datakällor...
+Corrispondente	Motstation
+Corrispondente  {0}   quota {1:F0} m	Motstation      {0}   höjd {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (ekvationen för underdensa spår)
+DATI DEGLI SCIAMI	SVÄRMDATA
+DATI RADAR IN DIRETTA	LIVE-RADARDATA
+DENTRO il lobo	INOM loben
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX cluster
+DX cluster a scelta	Valfritt DX-kluster
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	Härifrån: spår i E-skiktet på cirka 90 km (SKiYMET-radar), elevationsformeln, Hot A / Hot B, side-scatter, sträckdämpning, IARU:s pinglängd.
+Data del calcolo (UTC)	Beräkningsdatum (UTC)
+Decl.	Dekl.
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	Spårets täthet q = {0:E1} elektroner/m. Referenser: 172-190 dB (G4BAO:s beräkningar, citerade av GM8JBJ), 200 dB medel vid 144 MHz (OH5IY)
+Densita' scia q = 10^	Spårtäthet q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	Detalj för de närmaste {0:F0} s: den användbara zonen ligger inte i något lobsteg
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	Detalj för de närmaste {0:F0} s: steg i sektor {1} ({2:F1} s vardera) och steget som belyser den användbara zonen
+Direzioni Hot A / Hot B	Riktningar Hot A / Hot B
+Disconnesso	Frånkopplad
+Disconnetti	Koppla från
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	Avstånd         {0:F0} km   azimut {1:F1}°   (från motstationen {2:F1}°)
+Documenti tecnici	Tekniska dokument
+Documento Word	Word-dokument
+Documento esportato: {0}	Dokument exporterat: {0}
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	Var källorna till livedata finns. Streckade cirklar = den del av himlen som radarn ser (cirka 300 km runt stationen, spår på 90 km): ingen radar tittar på himlen ovanför din sträcka, data visar hur aktiv svärmen är. Prickade linjer = avstånd från din station.
+Draconidi di ottobre	Oktober-Draconiderna
+E	Ö
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	EFFEKTIVITET FÖR STRÄCKAN GRAVES → DIG NU
+Effic. %	Eff. %
+Efficienza - spiegazione	Effektivitet - förklaring
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Effektivitet per timme för {0} den {1} (UTC, värden vid halvtimme)
+Efficienza tratta GRAVES → te	Sträckeffektivitet GRAVES → dig
+Elev.	Elev.
+Elevazione d'antenna in funzione della distanza dallo scatter point	Antennelevation som funktion av avståndet till scatterpunkten
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	Antennelevation mot mittpunkten: {0:F1}°   (artikelns formel, bild 7)
+Elevazione lobo °	Lobelevation °
+Errore all'avvio: {0}	Startfel: {0}
+Errore: {0}	Fel: {0}
+Esponente	Exponent
+Esponente dal confronto RMOB	Exponent från RMOB-jämförelse
+Esponente non calcolabile con questi dati.	Exponenten kan inte beräknas med dessa data.
+Esponente λ (SM6FHZ)	λ-exponent (SM6FHZ)
+Esponente λ^k	λ^k-exponent
+Esporta	Exportera
+Esporta il documento in Word	Exportera dokumentet till Word
+Esporta in Word (.docx)...	Exportera till Word (.docx)...
+Europa	Europa
+FONTE PRINCIPALE	HUVUDKÄLLA
+FONTI	KÄLLOR
+Fattore di stazione K	Stationsfaktor K
+File ADIF	ADIF-fil
+File ADIF del log	Loggens ADIF-fil
+File RMOB	RMOB-fil
+File RMOB (conteggi orari del mese)	RMOB-fil (månadens timräkningar)
+File mancante: {0}	Fil saknas: {0}
+Filtro	Filter
+Filtro degli spot meteor scatter	Filter för meteor scatter-spots
+Finestra utile	Användbart fönster
+Flusso radar	Radarflöde
+Flusso radar: nessun dato. Premi "Scarica adesso".	Radarflöde: inga data. Tryck på "Hämta nu".
+Fonte	Källa
+Fonte del massimo	Källa för maximum
+Fonti	Källor
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	Diagrammets format har ändrats ({0}x{1}): kan inte läsas.
+Formato file mensile, {0}/{1}.	Månadsfilformat, {0}/{1}.
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	Bulletinens tabellformat ({0}/{1}): om filen innehåller flera observatörer läses de efter varandra; använd en fil med en enda observatör.
+Foto	Foto
+Frequenza di arrivo MHz	Målfrekvens MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk, WSJT-X-manualen, WB2FKO (pingar), IU6GIR (aktivitet 143,050 MHz), IARU Region 1 VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	STRÄCKANS GEOMETRI (WGS84-ellipsoid)
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN och CMOR kl. {0} UTC: {1} fel ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN och CMOR kontrollerade kl. {0} UTC ({1} nya filer). GMN-data: CC BY 4.0.
+GRAVES in linea diretta: az {0:F0}°	GRAVES direktväg: az {0:F0}°
+Geminidi	Geminiderna
+Geometria e attenuazione	Geometri och dämpning
+Giorno per la tabella 24 h (UTC)	Dag för 24 h-tabellen (UTC)
+Giudizio	Bedömning
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Accepterade spots sparas i data/spot_ms, en CSV-fil per dag. Saknade lokatorer hämtas från CALL3-databasen (data/call3.txt).
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: uppmätt flöde och ZHR för svärmarna. Data CC BY 4.0; Vida et al. 2021, MNRAS 506(4), och Vida et al. 2022, MNRAS 515(2)
+Guadagno antenna dBi (tx = rx)	Antennförstärkning dBi (tx = rx)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (klassiska hot spots, för antennriktning)
+Host	Värd
+Hot A	Hot A
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: hot spots {0} km från mittpunkten (värde inmatat för hand).
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: hot spots {0} km från mittpunkten, avvikelse {1}° (AMS-tabellen av J. Richardson, DJ5HG).
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	Rekommenderad Hot
+Hot fuori lobo	Hot utanför loben
+Hot nel lobo	Hot i loben
+Hot spot dal punto medio km	Hot spot från mittpunkt km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	Pingar är korta linjer nära bärvågen; långa (overdense) spår är bredare och visar doppler
+IL CIELO VISTO DA GRAVES	HIMLEN SEDD FRÅN GRAVES
+IMO {0} (giorno)	IMO {0} (dag)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	Motstationen blir GRAVES (JN27SI, höjd 200 m) och huvudsträckan beräknas om
+Il file scelto non e' un file locale.	Den valda filen är inte en lokal fil.
+Il mio locator	Min lokator
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (begreppet svärmeffektivitet), www.kolumbus.fi/oh5iy (historisk webbplats)
+Importa CALL3.TXT...	Importera CALL3.TXT...
+Impossibile leggere {0}: {1}	Kan inte läsa {0}: {1}
+Impostazione del calcolo:	Beräkningsinställning:
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	I forward scatter växer varaktigheten också med sec²φ (φ = {0:F0}° i sträckans mittpunkt; Collm mäter i backscatter, φ = 0): x {1:F1}, så ett eko på 1 s vid Collm varar cirka {2:F0} ms på sträckan.
+Indice della tratta Σ ZHR×η: {0}	Sträckindex Σ ZHR×η: {0}
+Indice sciami tratta	Sträckans svärmindex
+Indice tratta (ZHR×eff.)	Sträckindex (ZHR×eff.)
+Indirizzo mancante	Adress saknas
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maj 2025 (lambda^3- och lambda^2-reglerna, mittpunkt, bästa riktning)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (polärdiagram med bästa riktning)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabell 5, 6 och 7)
+Invia	Skicka
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: förstärkning och lobbredd, G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW", DARC-konferens, januari 2018: formeln för bästa riktning\n    av DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), konspridning och val av HOT-A / HOT-B enligt DJ5HG,\n    användbar radiant mellan 20 och 70 grader, bästa avstånd 1300-1500 km, sporadiska meteorer enligt KB0VUK
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: förstärkningsuppskattningar för varianterna VK3AUU, WA2PHW och DJ9BV
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (från Kaiser & Closs 1952; citerar John Worsnop G4BAO:s beräkningar, 172-190 dB)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): fast referens i dB, långa spår med låg radiant,\n    kurvor för sträckor från Hamburg och från München; AMS-tabellen av J. Richardson för hot spot-avståndet
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI och meteor scatter) och manualen "QTFGUI Help" 2007: konspridningslagen,\n    testfallet Hamburg - Barcelona under Kvadrantiderna, använt för att verifiera modellen
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (kontroll av de två reglerna);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design och 70-CM Yagi Stacks Part 2 (David Tanners VK3AUU-yagi):\n    NEC-simuleringar använda för att verifiera förstärkningskurvan och korrigera den horisontella loben (0,93 x Kraus)
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	GRÄNSER FÖR DEN GEMENSAMMA ZONEN (skärningar mellan kurvorna där varje stations horisont möter E-skiktet, artikeln)
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	Ordet "{0}" finns, men raden är inte en giltig "DX de ..."-spot.
+La riga non è uno spot "DX de ..." valido.	Raden är inte en giltig "DX de ..."-spot.
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	Höjddiagrammets skala har ändrats: höjdstatistiken (typvärde, medel, median) gäller fortfarande, de absoluta antalen inte.
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	Lobsekvensen beräknas från datorns klocka: synkronisera den med en NTP-server (fel på högst några tiondels sekund).
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	Sekvensen är knuten till UTC (PE1ITR): sedan 2021 varar varje steg 0,8 s och en sektorcykel 4,8 s; 2007 var de 3,2 s och 19,2 s. Kommandostationen förskjuter ibland sekvensen några steg: detaljen är en prognos som ska bekräftas genom lyssning. Ett spår hörs bara om loben belyser det medan det varar: sannolikhet ≈ min(1, (steg + spår) / cykel) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (typisk varaktighet för ett underdenst spår vid 143 MHz ≈ {1:F1} s).
+Lato	Sida
+Lato A = a sinistra della tratta, B = a destra	Sida A = till vänster om sträckan, B = till höger
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	Bokstäverna bredvid procenttalet visar från vilken sida av sträckan de flesta reflexionerna kommer. A = till VÄNSTER sett från din station mot motstationen (Hot A-zonen); B = till HÖGER (Hot B-zonen). Det lönar sig att vrida antennen 10-30° mot den sidan (side-scatter). Ingen bokstav = effektivitet under 1 %. Raden Σ: sträckindex = summan av ZHR x effektivitet för alla aktiva svärmar. Ljusblå rader: jämförelse med DH9GCD:s formel (DF5HC 2018). ↑ = radianten över 70° från din station (för högt).
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	Markerade rader är de svärmar som är aktiva idag (UTC)
+Legenda	Teckenförklaring
+Leonidi	Leoniderna
+Leonis Minoridi	Leonis Minoriderna
+Limite A	Gräns A
+Limite B	Gräns B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	Gränser gemensam zon: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	September-Lynciderna
+Lingua dell'interfaccia	Gränssnittets språk
+Liridi	Lyriderna
+Live e dati real-time	Live och realtidsdata
+Loc DX	DX-lok
+Loc spotter	Spotter-lok
+Locator del corrispondente non valido	Ogiltig lokator för motstationen
+Locator della stazione non valido	Ogiltig stationslokator
+Manca il nominativo per il login	Anropssignal för inloggning saknas
+Mappa d'Europa	Europakarta
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	Europakartan är inte tillgänglig (nätverk krävs vid första start).
+Mappa dei radar europei	Karta över europeiska radarer
+Mappa quadrati	Rutkarta
+Mappa:	Karta:
+Mappa: bordo = {0} km dalla stazione. {1}	Karta: kant = {0} km från stationen. {1}
+Mese non indicato: uso il mese corrente.	Månad ej angiven: använder aktuell månad.
+Meteore/ora - ieri {0} e oggi {1} (UTC)	Meteorer/timme - igår {0} och idag {1} (UTC)
+Metti GRAVES come DX	Sätt GRAVES som DX
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	Bästa riktning för svärmen: VINKELRÄT mot ankomst-\nriktningen (radiantens azimut +-90°, tolerans +-40-50°,\nSM6FHZ). Planvy: gul linje = svärmens\nförflyttning, orange punkter = riktningar, ellipser\nPREV = mest sannolika spår nu.\nKlicka på en radiant: bana med UTC-tider
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	Uppmätt i Collm och omräknat till {0} MHz - igår {1} och idag {2} (UTC)
+Mondo	Världen
+Monocerotidi di dicembre	December-Monocerotiderna
+N	N
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Reflexionernas varaktighet x ({1:F1}/{0:F0})^2 = x {5:F4}: ett eko på 1 s vid {1:F1} MHz varar cirka {6:F0} ms vid {0:F0} MHz (IARU:s maximala ping vid {0:F0} MHz: {7:F0} ms).\nExperimentella regler av SM6FHZ (VUSHF 2025). Faktorn K tar hänsyn till mottagarstationen (effekt, antenner): den fås genom jämförelse med en RMOB-observatör på samma band.
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - kustlinjer och gränser 1:50 miljoner, public domain, www.naturalearthdata.com (Europakarta)
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	I dämpningen (β = 90°, försiktig): spårets initiala radie {0:F1} dB (r0 = {1:F2} m på ITU:s medelhöjd {2:F1} km för {3:F0} MHz). Med spåret i sträckans plan (β = 0°, bästa fall) sjunker dämpningen till {4:F1} dB ({5:F1} dB) och marginalen ökar till {6:+0.0;-0.0} dB
+Nero	Svart
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Ingen rekommenderad Hot: nästan inga aktiva svärmar just nu
+Nessun dato GMN: premi "Scarica adesso".	Inga GMN-data: tryck på "Hämta nu".
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	Inga radardata: hämta dem från underfliken Live och realtidsdata › Radarflöde.
+Nessuna fonte Collm in fonti_radar.csv	Ingen Collm-källa i fonti_radar.csv
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	Inga spår väntas: aktiva svärmar under horisonten eller med noll effektivitet för denna sträcka.
+Nessuna zona comune dello strato E ({0})	Ingen gemensam zon i E-skiktet ({0})
+Nessuno sciame utile in questo momento	Ingen användbar svärm just nu
+No	Nej
+No: fuori dai settori	Nej: utanför sektorerna
+No: sopra il fascio (circa 25°)	Nej: över loben (cirka 25°)
+No: sotto l'orizzonte di GRAVES	Nej: under GRAVES horisont
+Nominativo per il login	Anropssignal för inloggning
+Non connesso	Ej ansluten
+Non ho riconosciuto il formato del file.	Filformatet känns inte igen.
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	Kan inte läsa flödets vertikala skala (översta etiketten: {0}): värdena bör kontrolleras.
+Non riesco ad aprire il documento: {0}	Kan inte öppna dokumentet: {0}
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	Det är ingen punkt på kartan: det är ett världsomspännande nätverk av kameror (mest amatörer) i många länder på alla kontinenter.
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	Obs: radardata tillhör respektive institution. Innan programmet distribueras måste tillstånd begäras för att hämta dem automatiskt.
+Notte	Natt
+Nuovo locator del corrispondente dalla mappa: {0}	Ny lokator för motstationen från kartan: {0}
+Nuovo locator della stazione dalla mappa: {0}	Ny stationslokator från kartan: {0}
+Nuovo tentativo tra 30 s	Nytt försök om 30 s
+Nuvola	Moln
+O	V
+ORA MIGLIORE DEL GIORNO	DAGENS BÄSTA TID
+Ora	Tid
+Ora UTC	UTC-tid
+Ore (da −12 a +36 h)	Timmar (−12 till +36 h)
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Gemensamma timmar: {0}. Medianförhållande RMOB/Collm = {1:F4}.\nEmpirisk exponent (med K = 1): k = {2:F2}  (SM6FHZ-regeln: 3).\n\nTillämpa denna exponent? (Alternativt behålls k = 3 och faktorn K = {3:F2} justeras.)
+Orionidi	Orioniderna
+Orionidi di novembre	November-Orioniderna
+Osservatore RMOB	RMOB-observatör
+PREVISIONE SPERIMENTALE	EXPERIMENTELL PROGNOS
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	NÄSTA LOBPASSAGE ÖVER ZONEN
+PSKReporter MQTT	PSKReporter MQTT
+Passo	Steg
+Pastello acquamarina	Pastell akvamarin
+Pastello arancione	Pastell orange
+Pastello azzurro	Pastell ljusblå
+Pastello indaco	Pastell indigo
+Pastello lilla	Pastell lila
+Pastello marrone	Pastell brun
+Pastello rosa	Pastell rosa
+Pastello verde	Pastell grön
+Pegasidi di luglio	Juli-Pegasiderna
+Perseidi	Perseiderna
+Personalizzata	Anpassad
+Phoenicidi	Phoeniciderna
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Planvy: gul linje = förflyttning av vald svärm (eller den mest gynnsamma), PREV-ellipser = där de mest sannolika spåren faller nu. Himlavalvet till höger (Uppgång/Nedgång i UTC den {0}): gul = effektivitet >= 50 % och ZHR >= 2, orange >= 20 %, grå = nästan inaktiv.
+Piscidi di aprile diurne	Dagtida april-Pisciderna
+Porta	Port
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	Räckvidd på spårhöjd med lob vid {0:F1}°: {1:F0} km
+Potenza W	Effekt W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	Effekt {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (förstärkning i dBi)
+Previsione /ora	Prognos /timme
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	Prognos och beräkning live av meteorsvärmarnas effektivitet för meteor scatter
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	Experimentell prognos för de närmaste 24 timmarna vid {0} MHz för {1}
+Previsione {0} /ora	Prognos {0} /timme
+Previsione {0} MHz (rifl./ora)	Prognos {0} MHz (refl./timme)
+Pronto	Klar
+Prossimo massimo (UTC)	Nästa maximum (UTC)
+Prova del filtro	Test av filtret
+Prudente	Försiktig
+Punt. migliore	Bästa riktn.
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	Riktning {0:F0}°: Hot A {1}, Hot B {2}
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	Punkter {0:F0} km på var sida om mittpunkten, vinkelrätt mot sträckan (värde inmatat för hand; MSHV använder 150 km)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	Punkter {0:F0} km på var sida om mittpunkten, vinkelrätt mot sträckan: avvikelse {1:F1}° från AMS-tabellen av J. Richardson (13° vid 1000 km, 11° vid 1250, 10° vid 1500 och 2000), återgiven av DJ5HG
+Punto di riflessione	Reflexionspunkt
+Punto medio     {0}  ({1:F2}N {2:F2}E)	Mittpunkt       {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	Mittpunkt (forward)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Mittpunkt {0}, elev. för {1:F1} km: {2:F1}°
+Puppidi-Velidi	Puppid-Veliderna
+Quadrantidi	Kvadrantiderna
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Fyra fasstyrda antenngrupper täcker den södra himlen, från 90° till 270° azimut, i fyra sektorer om 45° (D, C, B, A); varje sektor är indelad i 6 steg om 7,5°, som belyses ett efter ett, samtidigt i alla fyra sektorerna (steg numrerade 1 till 6 från lägsta azimut). Loben är cirka 25° bred i elevation: på spårhöjden täcker den den färgade ringen mellan de två streckade cirklarna. Orange/rosa punkter = PREV-zoner för sträckan GRAVES → dig, grön linje = riktning till din station, röd linje = från din station till rekommenderad hot spot (PE1ITR).
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Spårhöjd och alternativ valda för hand. Väljs automatiskt när du ändrar höjden, rutan "från radar", de långa spåren eller vinkeln β.
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Fast höjd på 102 km, längre spår med låg radiant och vinkeln β, som i "Die Geometrie von Meteorscatterverbindungen" av DJ5HG (2004).\nJämförelse med hans kurvor: i medel 2 dB under, typisk avvikelse 5 dB; radianter längs sträckan dominerar.
+Quota scie      {0:F1} km (strato E){1}	Spårhöjd        {0:F1} km (E-skiktet){1}
+Quota scie km	Spårhöjd km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Spårhöjder (Collm): vanligast {0:F1} km, medel {1:F1}, median {2:F1}, std.avv. {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	GRAVES-RADAR (fliken GRAVES-radar)
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	LÅG RADIANT LÄNGS STRÄCKAN: {0}. Den beräknade effektiviteten förblir låg, men med strykande spår längs sträckan väntar sig DJ5HG sällsynta, starka reflexer: värt att lyssna.
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	RADIANTEN FÖR HÖGT (över {0}°): {1}. Spåren faller nästan lodrätt och reflekterar lite mot sträckan (DF5HC, DH9GCD).
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: port 7000 = CW och RTTY, port 7001 = FT8. Inloggning med enbart anropssignalen. RBN-skimmers avkodar sällan MS-moder: det är främst användbart för spots med <MS> i kommentaren.
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	EXPERIMENTELLA REGLER MELLAN BANDEN (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	KRONOLOGISK REKONSTRUKTION · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	RMOB använder GRAVES för meteorräkning per timme: jämför dina pingar med observatörerna på 143,050 MHz
+RMOB {0} (scala a destra)	RMOB {0} (höger skala)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: {1} timmar lästa kl. {2} UTC
+RMOB – osservatori su 143,050 MHz	RMOB – observatörer på 143,050 MHz
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; månadsbulletiner rmob.org/rmobtext (GRAVES-observatörer 143,050 MHz: Venedigs planetarium, Faenza, Rovereto m.fl.)
+Raccolta dati	Datainsamling
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	Rekommendation ITU-R P.843-1 (1997): vinkeln beta mellan spår och sträckans plan, spårets initiala radie, medelhöjd som funktion av frekvensen
+Radar GRAVES	GRAVES-radar
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	Collms meteorradar, Leipzigs universitet (LIM) och IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	Radiant:
+Raggio della mappa	Kartradie
+Reverse Beacon Network	Reverse Beacon Network
+Ricava l'esponente dal file RMOB	Härled exponenten från RMOB-filen
+Ricevitore	Mottagare
+Riconnessione tra {0} s	Återansluter om {0} s
+Riconnetti	Återanslut
+Riepilogo dell'anno (ZHR misurati, GMN)	Årsöversikt (uppmätt ZHR, GMN)
+Riga {0} ignorata (colonne insufficienti)	Rad {0} ignorerad (för få kolumner)
+Riga {0}: {1}	Rad {0}: {1}
+Riporta il momento del calcolo al tempo reale	För beräkningstidpunkten tillbaka till realtid
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	Jämfört med 144 MHz: antal/intensitet x {0:F3} ({1:+0.0;-0.0} dB), varaktighet x {2:F2}. IARU:s maximala ping vid {3:F0} MHz: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) och "Graves Radar Update April 2021" – pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	Skrollhjul = zoom, dra = panorera, mus över en ruta = QSO
+S	S
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	AVVISAD: "{0}" hittad, men frekvensen {1:F1} kHz ligger inte i ett valt band.
+SCARTATO: frequenza sotto 27990,0 kHz.	AVVISAD: frekvens under 27990,0 kHz.
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	AVVISAD: utanför MS-fönstren och inget filterord.
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	AVVISAD: kommentaren anger en annan utbredning ({0}) och det finns ingen MS-mod.
+SCIAME PIÙ FAVOREVOLE	MEST GYNNSAM SVÄRM
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	TVÄRSNITT - de mest sannolika spåren sedda från antennen mot motstationen (az. {0}°)
+SGO, Finlandia	SGO, Finland
+Scarica RMOB adesso	Hämta RMOB nu
+Scarica adesso	Hämta nu
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	Släng direkt klusterrader under 27990,0 kHz (de visas inte i konsolen och sparas inte)
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	Antennavvikelse för hot spots från AMS-tabellen av J. Richardson, återgiven av DJ5HG: 13° vid 1000 km, 11° vid 1250 km, 10° vid 1500 och 2000 km. Avmarkera för att mata in avståndet för hand (MSHV använder 150 km).
+Scia meteorica	Meteorspår
+Sciame	Svärm
+Sciame più favorevole	Mest gynnsam svärm
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	Mest användbara svärm: {0} (ZHR {1}, effektivitet {2} %)
+Sciami	Svärmar
+Sciami in diretta	Svärmar live
+Sciami sopra l'orizzonte: {0}	Svärmar ovanför horisonten: {0}
+Scie più lunghe con il radiante basso (DJ5HG)	Längre spår med låg radiant (DJ5HG)
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	Skriv RMOB-observatörens namn så som det står i filnamnet (t.ex. NAMN_112026rmob.TXT -> NAMN).
+Scrivi il nominativo per il login prima di connettere.	Skriv anropssignalen för inloggning innan du ansluter.
+Segnale minimo dBm	Minsta signal dBm
+Sequenza del fascio	Lobsekvens
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	Både Collm-data och en RMOB-fil för samma timmar behövs.
+Sextantidi diurne	Dagtida Sextantiderna
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (optimal elevation och offset)
+Sigla	Kod
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	Detta är de yttersta kanterna av himlen sedd från båda stationerna, inte punkter att rikta mot.
+Sorge	Uppgång
+Sorgente Antielio	Antihelionkällan
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Av (försiktig): varje spår viktas med sinus för radiantens elevation, eftersom färre meteorer per km² faller när radianten står lågt.\nPå: som hos DJ5HG (2004) är spåren längre med låg radiant (skiktets användbara tjocklek, 15 km, delat med sinus för elevationen, upp till 100 km) och uppfyller oftare reflexionslagen. De två effekterna tar ut varandra över cirka 9° elevation: effektiviteten med låg radiant ökar, med hög radiant ändras den inte.
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	MS-spots från fliken "Datainsamling". För varje förbindelse visar molnet var de mest sannolika spåren samlas för den sträckan och den timmen (spegelreflektion, summan av de aktiva svärmarna). Streckade moln = endast sporadiska meteorer. Spots med en station utanför kartan ritas inte; de som just har kommit (mindre än 3 minuter) blinkar i en minut.
+Spot MS raccolti	Insamlade MS-spots
+Spot da mostrare	Spots att visa
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	PSKReporter-spots live via MQTT (mqtt.pskreporter.info, en tjänst från M0LTE): ingen inloggning, spotsen kommer redan med lokatorerna för den sändande och den mottagande stationen. Ett ämne per rad eller åtskilda med ;  format pskr/filter/v2/band/mod/anropssignal tx/anropssignal rx/... (+ = valfri, # = resten).
+Spot meteor scatter raccolti (i più recenti in alto)	Insamlade meteor scatter-spots (nyaste överst)
+Stazione	Station
+Stazione        {0}   quota {1:F0} m	Station         {0}   höjd {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	Experimentell uppskattning (SM6FHZ-regler): meteorer/timme vid {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; pinglängd x {4:F3}. IARU:s maximala ping vid {0:F0} MHz: {5:F0} ms. Ungefärliga värden, att jämföra med erfarenhet på bandet.{6}
+Svuota la tabella	Töm tabellen
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	DL1DBC:s Swan Meteor Skyview - swan.ms (förebild för himlavalvets grafik)
+Sì	Ja
+Sì · settore {0}	Ja · sektor {0}
+TRATTA	STRÄCKA
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	STRÄCKA BORTOM SPÅRETS HORISONT: med spår på {0:F1} km ligger mittpunkten {1:F1}° under horisonten. Det krävs spår på minst {2:F0} km höjd: förbindelse möjlig bara med de högsta spåren, effektivitet och dämpning ligger vid modellens gräns.
+Tauridi Nord	Nordliga Tauriderna
+Tauridi Sud	Sydliga Tauriderna
+Tavistock, Ontario (Canada)	Tavistock, Ontario (Kanada)
+Tema	Tema
+Tempo reale	Realtid
+Tipo	Typ
+Traffico MS in diretta · {0}	MS-trafik live · {0}
+Traffico in diretta	Trafik live
+Traffico meteor scatter in diretta	Meteor scatter-trafik live
+Tramonta	Nedgång
+Traslato	Omräknat
+Traslato {0}	Omräknat {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	Sträcka beräknad: {0:F0} km, {1} reflexionspunkter samplade på {2:F1} s. {3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	Sträckan är längre än dubbla räckvidden på spårhöjden: de två stationerna ser ingen gemensam zon i E-skiktet.
+Tratta troppo corta	För kort sträcka
+Tratta {0}: {1:F0} km, az. {2:F0}°	Sträcka {0}: {1:F0} km, az. {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	För få gemensamma timmar ({0}) mellan Collm och RMOB-filen.
+Tutti i file	Alla filer
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	USB på 143,049 MHz (ton vid cirka 1 kHz) eller 143,050 MHz, långsam eller avstängd AGC, ljudbandbredd minst 2,4 kHz
+Univ. Lipsia / IAP Kühlungsborn	Leipzigs univ. / IAP Kühlungsborn
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	En spot i dessa fönster accepteras även utan modens namn, utom när kommentaren anger en annan utbredning med någon av dessa märkningar:
+Ursidi	Ursiderna
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Gäller spots utanför fönstren och spots med en märkning för en annan utbredning: de behålls om de innehåller ett av de aktiverade orden, skrivet med versaler, gemener eller blandat. MSK144, FSK441, PSK2K, JTMS och JT6M är digitala moder som bara används för meteor scatter: spoten är säkert MS. <MS> anger allmänt att förbindelsen gjordes via meteor scatter.
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Mest försiktiga värden, startinställning: spårhöjd uppmätt av Collm-radarn (rutan "från radar"), normala spår, vinkeln β på.\nJämförelse med DJ5HG:s kurvor (Kvadrantiderna, sträckor från Hamburg): i medel 7 dB under, med samma förlopp timme för timme (formavvikelse cirka 3 dB).
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Försiktiga värden: spår som korsar sträckans plan (β = 90°, sämsta fall), inklusive spårets initiala radie (ITU-R P.843) på ekonas medelhöjd för varje frekvens
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Mot rekommenderad hot spot för sträckan GRAVES → dig (rutan Sträcka), med låg elevation
+Vista dall'alto (E a destra)	Vy ovanifrån (Ö till höger)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – sändare i Broye-lès-Pesmes (47,348° N 5,515° E)
+YA-MS - nessuna connessione	YA-MS - ingen anslutning
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC av IC8TEM – fliken GRAVES-radar (skissen den härstammar från)
+ZHR ora	ZHR nu
+ZONA UTILE NEL FASCIO DI GRAVES	ANVÄNDBAR ZON I GRAVES-LOBEN
+a DESTRA guardando verso il corrispondente	till HÖGER sett mot motstationen
+a SINISTRA guardando verso il corrispondente	till VÄNSTER sett mot motstationen
+a cura di	av
+a cura di Costantino IC8TEM	av Costantino IC8TEM
+accettati per finestra di frequenza: {0}	accepterade via frekvensfönster: {0}
+adesso	nu
+adesso {0}	nu {0}
+adesso · ancora {0:F1} s	nu · {0:F1} s kvar
+aggiornamento una volta al giorno	uppdateras en gång om dagen
+alfa-Capricornidi	alfa-Capricorniderna
+alfa-Centauridi	alfa-Centauriderna
+alfa-Monocerotidi	alfa-Monocerotiderna
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: rad ignorerad: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	antenn mot {0}: az {1:F0}° · el {2:F1}°\nGRAVES direktväg: az {3:F0}°
+antenna {0}°	antenn {0}°
+auto (AMS)	auto (AMS)
+azimut rispetto al corrispondente	azimut relativt motstationen
+beta-Tauridi diurne	Dagtida beta-Tauriderna
+buono	bra
+calcolato da λ	beräknad från λ
+calcolo della tratta GRAVES → te in corso...	beräknar sträckan GRAVES → dig...
+circumpolare	cirkumpolär
+clic destro =	högerklick =
+clic sinistro =	vänsterklick =
+collegamento via meteor scatter	förbindelse via meteor scatter
+comandi dopo il login, separati da ;	kommandon efter inloggning, åtskilda med ;
+comando da inviare (es. sh/dx 20)	kommando att skicka (t.ex. sh/dx 20)
+confermato (QSL o LoTW)	bekräftad (QSL eller LoTW)
+copia locale del {0} UTC	lokal kopia från {0} UTC
+corrispondente	motstation
+dal radar	från radar
+dati CC BY 4.0 (Vida et al. 2021, 2022)	data CC BY 4.0 (Vida et al. 2021, 2022)
+delta-Aquaridi Sud	Sydliga delta-Aquariiderna
+eco	eko
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	förväntade ekon ≈ {0:F0}/timme (experimentellt: prognos × lob {1:F0} %)
+eco possibile (+{0:F1} s di scia)	möjligt eko (+{0:F1} s spår)
+effic. %	eff. %
+effic. < 20%	eff. < 20%
+effic. >= 20%	eff. >= 20%
+effic. >= 50%	eff. >= 50%
+efficienza %	effektivitet %
+efficienza {0}% alle {1}:30, lato {2}	effektivitet {0}% kl. {1}:30, sida {2}
+elettroni/m	elektroner/m
+epsilon-Geminidi	epsilon-Geminiderna
+epsilon-Perseidi di settembre	September-epsilon-Perseiderna
+errore {0}	fel {0}
+errore: {0}	fel: {0}
+eta-Aquaridi	eta-Aquariiderna
+eta-Eridanidi	eta-Eridaniderna
+eta-Liridi	eta-Lyriderna
+finestra {0} kHz	fönster {0} kHz
+fuori dal lobo	utanför loben
+gamma-Draconidi di luglio	Juli-gamma-Draconiderna
+gamma-Ursae Minoridi	gamma-Ursae Minoriderna
+gradi	grader
+hot spot (solo sporadiche) {0}	hot spot (endast sporadiska) {0}
+il giorno scelto non è oggi	vald dag är inte idag
+indice	index
+indice sciami tratta (scala a destra)	sträckans svärmindex (höger skala)
+indice tratta	sträckindex
+invariato	oförändrat
+invariato (controllato alle {0} UTC)	oförändrat (kontrollerat kl. {0} UTC)
+kappa-Cygnidi	kappa-Cygniderna
+kappa-Leonidi diurne	Dagtida kappa-Leoniderna
+la mia stazione	min station
+la tua stazione	din station
+lato prevalente {0} ({1:F0}%)	dominerande sida {0} ({1:F0}%)
+lavorato	körd
+lim. A	gr. A
+lim. B	gr. B
+limiti zona comune	gränser gemensam zon
+linguetta "{0}"	fliken "{0}"
+lobo antenna	antennlob
+lobo {0}°	lob {0}°
+locale	lokal
+mai scaricato	aldrig hämtad
+mappa: bordo = {0} km dalla stazione	karta: kant = {0} km från stationen
+max Σ {0:F1} alle {1:00}:30	max Σ {0:F1} kl. {1:00}:30
+medio	medel
+meteore	meteorer
+meteore per km di quota	meteorer per km höjd
+meteore/ora radar	radarmeteorer/timme
+meteore/ora stimate	uppskattade meteorer/timme
+miglior punt.	bästa riktn.
+misura il flusso e lo ZHR di ogni sciame attivo	mäter flöde och ZHR för varje aktiv svärm
+mobile	rörlig
+modo digitale MS	digital MS-mod
+nessun ADIF caricato	ingen ADIF inläst
+nessun dato radar: vedi Live e dati real-time › Flusso radar	inga radardata: se Live och realtidsdata › Radarflöde
+nessun file RMOB caricato	ingen RMOB-fil inläst
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	inget lobsteg belyser den användbara zonen\nfångat spår ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	inget aktivt nätverk
+nessuno sciame utile adesso: hot spot più adatto al fascio	ingen användbar svärm nu: hot spot bäst anpassad till loben
+nessuno sciame utile in questo giorno	ingen användbar svärm denna dag
+nessuno sciame utile in questo momento	ingen användbar svärm just nu
+nominativo	anropssignal
+nuova parola	nytt ord
+nuovo dato	nya data
+nuovo dato alle {0} UTC	nya data kl. {0} UTC
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	moln kan inte beräknas för denna sträcka (för kort eller för lång)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	moln {0}: {1:F0} % av reflektionerna, {2:F0} × {3:F0} km, axel vid {4:F0}°
+omega-Cetidi Nord diurne	Dagtida nordliga omega-Cetiderna
+omega-Cetidi Sud diurne	Dagtida sydliga omega-Cetiderna
+orizzonte del fascio	lobens horisont
+orologio del PC sincronizzato	datorns klocka synkroniserad
+osservatori RMOB che ascoltano GRAVES	RMOB-observatörer som lyssnar på GRAVES
+parola aggiunta	tillagt ord
+passi	steg
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	steg {0}{1} var {2:F1} s · kl. {3} ...\nfångat spår ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	rad.-bana
+pi-Puppidi	pi-Puppiderna
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	automatisk hämtning var 5:e minut (aktivera endast med tillstånd från RMOB)
+previsione {0} MHz /ora	prognos {0} MHz /timme
+puntamento migliore {0}° / {1}°	bästa riktning {0}° / {1}°
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	rikta mot {0:F0}° ({1:+0;-0}° från motstationen), elevation {2:F1}°, hot spot på {3:F0} km
+quasi inattivo	nästan inaktiv
+quota m	höjd m
+radar SKiYMET 36,2 MHz	SKiYMET-radar 36,2 MHz
+radar meteorico 17-38 MHz, orbite	meteorradar 17-38 MHz, banor
+radar meteorico 36,9 MHz	meteorradar 36,9 MHz
+radio, diurno	radio, dagtid
+rete assente: {0}	inget nätverk: {0}
+riflessioni/ora	reflexioner/timme
+riflessioni/ora a {0} MHz	reflexioner/timme vid {0} MHz
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	mottagna rader            {0}\nlästa spots               {1}\naccepterade MS-spots      {2}\navvisade (ord)            {3}\navvisade (band)           {4}\nMS-spots senaste timmen   {5}
+righe sotto 27990 kHz scartate: {0}	rader under 27990 kHz slängda: {0}
+righe {0}, spot letti {1}, MS {2}	rader {0}, lästa spots {1}, MS {2}
+scala letta dal grafico: 0-{0} meteore/ora	skala avläst från diagrammet: 0-{0} meteorer/timme
+scala non letta	skala ej avläst
+scala tarata 0-1200 meteore/ora	kalibrerad skala 0-1200 meteorer/timme
+scarso	dålig
+scartati	kasserade
+scartati per altra propagazione: {0}	avvisade för annan utbredning: {0}
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	bästa svärm {0} {1}: ZHR {2:F0} × eff. {3:F0} %
+scorrimento sciame	svärmens förflyttning
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	segment = spår (±10 km kring höjden) riktade mot radianten; tjockare = mer sannolika
+sempre sotto	alltid under
+sigma-Hydridi	sigma-Hydriderna
+sporadiche	sporadiska
+stima a {0} MHz (scala a destra)	uppskattning vid {0} MHz (höger skala)
+tra {0:F1} s	om {0:F1} s
+traslato a {0} MHz (scala a destra)	omräknat till {0} MHz (höger skala)
+trasmettitore 143,050 MHz	sändare 143,050 MHz
+tratta / DX	sträcka / DX
+tratta GRAVES → te non calcolata	sträckan GRAVES → dig ej beräknad
+tu {0}	du {0}
+ultima ora	senaste timmen
+ultime 24 ore	senaste 24 timmarna
+ultime {0} ore	senaste {0} timmarna
+ultimi {0} minuti	senaste {0} minuterna
+var.	var.
+varie (tab. 6 IMO)	diverse (IMO tab. 6)
+versione	version
+visuale	visuell
+zeta-Perseidi diurne	Dagtida zeta-Perseiderna
+zona PREV	PREV-zon
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nsträckindex {1:F1}\ndominerande sida {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - index {2:F1}\ndominerande sida {3}\n{4}
+{0:F0} % delle riflessioni arriva da questo lato	{0:F0} % av reflexionerna kommer från denna sida
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, förväntade reflexioner/timme\nnu {1:F0} - om 1 h {2} - om 2 h {3}\nexperimentellt (Collm, SM6FHZ-regler)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (från radianten, az. {1}°)
+{0} (in rosso sulla mappa)	{0} (i rött på kartan)
+{0} (~{1} calc.)	{0} (~{1} ber.)
+{0} MHz: {1}	{0} MHz: {1}
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	{0} QSO lästa, {1} QSO-rutor på banden 50-432 MHz, {2} QSO kasserade (andra band eller utan ruta).
+{0} UTC (momento del calcolo)	{0} UTC (beräkningstidpunkt)
+{0} UTC (tempo reale)	{0} UTC (realtid)
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} consigliato ora: az. {1}°	{0} rekommenderas nu: az. {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	{0} rekommenderas nu: az. {1}° ({2}% av förväntade reflexioner)
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	{0} förbindelser på kartan · {1} utanför kartan · {2} utan lokator
+{0} dB rispetto al riferimento di DJ5HG	{0} dB i förhållande till DJ5HG:s referens
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	{0} från GRAVES: az {1:F1}° · el {2:F1}° (steg {3} av 6)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	{0} från GRAVES: az {1:F1}° · el {2:F1}° (sektorer från 90° till 270°, lob upp till cirka 25°)
+{0} h	{0} h
+{0} h rispetto ad adesso	{0} h från nu
+{0} km dalla tua stazione	{0} km från din station
+{0} spot MS in memoria	{0} MS-spots i minnet
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {2:F0} % kl. {3} UTC ({4} lokal tid)
+{0} · zona	{0} · zon
+{0}: non lavorato	{0}: inte körd
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  az. från mig {2:F0}° (avvikelse {3:+0;-0}°), från motstationen {4:F0}°, avstånd {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  az. från mig {2:F1}° (avvikelse {3:+0.0;-0.0}° från direktriktningen), från motstationen {4:F0}°, avstånd {5:F0} km, elevation {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: {1} timmar lästa.
+{0}: {1} quadrati lavorati, {2} confermati	{0}: {1} rutor körda, {2} bekräftade
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)
+Σ ZHR x effic.	Σ ZHR x eff.
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (vänster)
+FONTE	KÄLLA
+RILIEVO	KONTROLL
+SCELTA	VAL
+(sopra 144 MHz nessuna misura: λ²)	(inga mätningar över 144 MHz: λ²)
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	Hur pingarnas längd ändras från ett band till ett annat.\nTeoretisk (försiktig, standard): längd proportionell mot λ² (McKinley 1961; SM6FHZ:s regel): från 50 till 144 MHz blir pingarna 8 gånger kortare.\nObserverad: medianer uppmätta av NN4SA (EM64) under Perseiderna 2026 i HamSCI:s MSQP (R. Suggs NN4NT): 148 ms på 28 MHz, 78 ms på 50 MHz, 53 ms på 144 MHz; från 50 till 144 MHz blir pingarna bara 1,5 gånger kortare. En enda mottagarstation, preliminär analys; över 144 MHz finns inga mätningar och λ² används.
+Durata dei ping tra le bande	Pingarnas längd mellan banden
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	Observerad längd (HamSCI MSQP, NN4SA, Perseiderna 2026; medianer 148 / 78 / 53 ms på 28 / 50 / 144 MHz): cirka {0:F0} ms på {1:F0} MHz, x {2:F2} jämfört med 144 MHz{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	Längd enligt mätningarna i HamSCI MSQP (NN4SA, Perseiderna 2026) i stället för λ²: x {0:F3}, alltså varar ett eko på 1 s på {1:F1} MHz cirka {2:F0} ms på {3:F0} MHz.
+Raggio iniziale della scia	Spårets initialradie
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	Spårets initialradie r0: ju större den är, desto mer förloras på höga frekvenser.\nDubbla ITU-värdet (försiktig, standard): radarn CMOR på 17, 29 och 38 MHz finner r0 på 0,5-2 m mellan 85 och 95 km, oftast 1-1,5 m, med en spridning på en faktor två; ungefär dubbelt så mycket som tidigare mätningar (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m på 90 km), medelvärde.\nUtesluten: utan initialradiefaktorn.
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	Initialradie: med medelvärdet från ITU-R P.843 (r0 = {0:F2} m) skulle faktorn vara {1:F1} dB; aktuellt val {2}. CMOR-mätningar: r0 på 0,5-2 m mellan 85 och 95 km, spridning på en faktor två (Stober et al. 2021)
+doppio dell'ITU (Stober 2021, prudente)	dubbla ITU-värdet (Stober 2021, försiktig)
+escluso	utesluten
+osservata (HamSCI MSQP, NN4SA 2026)	observerad (HamSCI MSQP, NN4SA 2026)
+teorica λ² (McKinley, SM6FHZ; prudente)	teoretisk λ² (McKinley, SM6FHZ; försiktig)
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	Lägger under varje svärm till raden "klassisk": domen enligt radioamatörernas regel, beräknad i förbindelsens mittpunkt.\n✗ radianten under horisonten; ◐ marginell (radianten under 15° eller över 70°, eller mindre än 30° från förbindelsens riktning); ● bra; ★ bäst (radianten mellan 15° och 70° och mer än 60° från förbindelsens riktning).\nTrösklar som i meteor-mcp (qso-graph, 2026); samma idé som DH9GCD:s formel och SM6FHZ:s regler. Ändrar inte beräkningen: används för att jämföra de två synsätten på vinkeln β.
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Beräknar k = 3,75·log10 r för varje svärm som är aktiv nu (r från GMN-tabellen, annars från IMO-katalogen) och tar det ZHR-viktade medelvärdet.\nTeori: med massindex s = 1 + 2,5·log10 r skalar antalet spår över en fast tröskel med λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nStandard förblir k = 3 (SM6FHZ:s erfarenhetsregel), försiktigare: ett lägre k förutsäger fler reflexer på höga frekvenser.\nObs: Collms räkningar är mest sporadiska meteorer, för vilka GMN inte publicerar r.
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Kameraräkning, inte flöde: beror på hur många stationer som har klar och mörk himmel.
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Avstånd mellan programmets radiant och MDC:s: median {0:F1}°, max {1:F1}°.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Två synsätt på geometrin, med olika källor.\nPå (försiktig, standard): fullständig formel från McKinley (1961) och ITU-R P.843, 1 / (1 − cos²β sin²φ), där β är vinkeln mellan spåret och förbindelsens plan. Spår som korsar planet är värda 10-15 dB mindre än de som ligger i det och inget spår överskattas: radianter i linje med förbindelsen dominerar. Med detta val följer YA-MS formen på DJ5HG:s timkurvor (2004) bättre.\nAv: varje spår räknas som om det låg i förbindelsens plan (β = 0), som fram till version 1.6. Radioamatörernas klassiska regel gäller: bästa radianten står 15-70° högt och tvärs över förbindelsen, en radiant i linje är marginell (SM6FHZ, DH9GCD, meteor-mcp från qso-graph).\nDe två synsätten har ännu inte jämförts med oberoende mätningar: rutan "Klassisk dom" visar timme för timme den klassiska regelns dom under effektiviteten.
+GMN oggi	GMN i dag
+Giudizio classico	Klassisk dom
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} bekräftade banor från {1} till {2} UTC, varav {3} sporadiska. Kameraräkning, inte flöde. Data CC BY 4.0.
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC ({0}): {1} lösningar. Medianer: λ {2:F1}°, RA {3:F1}°, dekl. {4:+0.0;-0.0}°, v {5:F1} km/s.
+IAU MDC: soluzioni	IAU MDC: lösningar
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	ZHR-viktat medelvärde: k = {0:F2} (SM6FHZ:s regel: 3, försiktigare).\n\nAnvända denna exponent?
+Nessuno sciame attivo con un indice di popolazione valido.	Ingen aktiv svärm med giltigt populationsindex.
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	Banor bekräftade av GMN från {0} till {1} UTC: {2} (sporadiska {3})
+classico	klassisk
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3,75·log10 r = {0}, med r = {1} ({2}). SM6FHZ:s erfarenhetsregel använder k = 3, försiktigare.
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = exponent för frekvensomräkningen från populationsindex r (GMN om tillgängligt, annars IMO): k = 3,75·log10 r. IAU MDC: lösningar publicerade i IAU Meteor Data Centers katalog; Δ = programmets IMO-katalog minus median av MDC-lösningarna (radianten jämförd vid samma sollongitud). GMN i dag: banor bekräftade i Global Meteor Networks senaste dagsfil (räkning, inte flöde).
+k dagli indici di popolazione	k från populationsindex
+Δ radiante	Δ radiant
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Två synsätt på geometrin, med olika källor.\nPå (försiktig, standard): fullständig formel från McKinley (1961) och ITU-R P.843, 1 / (1 − cos²β sin²φ), där β är vinkeln mellan spåret och förbindelsens plan. Spår som korsar planet är värda 10-15 dB mindre än de som ligger i det och inget spår överskattas: radianter i linje med förbindelsen dominerar. Med detta val följer YA-MS formen på DJ5HG:s timkurvor (2004) bättre.\nAv: varje spår räknas som om det låg i förbindelsens plan (β = 0), som fram till version 1.6. Radioamatörernas klassiska regel gäller: bästa radianten står 15-70° högt och tvärs över förbindelsen, en radiant i linje är marginell (SM6FHZ, DH9GCD, meteor-mcp från qso-graph).\nEn första jämförelse med BRAMS-räkningarna i Sonneberg (Perseiderna 2026, 471 km) skiljer dem inte åt: rutan "Klassisk dom" visar timme för timme den klassiska regelns dom under effektiviteten.
+... e altri {0}	... och {0} till
+Aggiorna adesso	Uppdatera nu
+Aggiornamenti	Uppdateringar
+Aggiornamento disponibile	Uppdatering tillgänglig
+Aggiornamento installato	Uppdatering installerad
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	Vissa ändringar syns först efter att programmet startats om.
+Apri la pagina delle release	Öppna sidan med utgåvor
+Chiudi	Stäng
+Continua senza	Fortsätt utan
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Kontrollera internetanslutningen, eller ladda ner hela paketet igen från sidan med utgåvor.
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Kontrollerar på GitHub om det finns en nyare version av YA-MS och installerar den i så fall; kontrollerar också att inga programfiler saknas.
+Controllo degli aggiornamenti su GitHub...	Söker efter uppdateringar på GitHub...
+File mancanti	Saknade filer
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Programmet laddar ner paketet {0}, ersätter sina filer, behåller mappen data (ändrade programfiler kopieras först till data/backup) och startar om.
+Installazione dell'aggiornamento...	Installerar uppdateringen...
+L'aggiornamento non è riuscito: {0}	Uppdateringen misslyckades: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	{0} programfiler saknas:\n{1}\n\nLadda ner dem från GitHub (version {2})?
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	Utgåvan har inget paket för det här systemet ({0}): ladda ner det för hand från sidan med utgåvor.
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	Jag kan inte skriva i programmappen ({0}): installera den nya versionen för hand.
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	Kan inte läsa versionerna som publicerats på GitHub: {0}
+Più tardi	Senare
+Riavvia YA-MS a mano: {0}	Starta om YA-MS för hand: {0}
+Salta questa versione	Hoppa över den här versionen
+Scarica i file mancanti	Ladda ner saknade filer
+Scaricamento dei file mancanti: {0} di {1}	Laddar ner saknade filer: {0} av {1}
+Scaricamento dell'aggiornamento...	Laddar ner uppdateringen...
+Scaricamento dell'aggiornamento: {0} %	Laddar ner uppdateringen: {0} %
+Scaricati {0} file mancanti.	{0} saknade filer nedladdade.
+Scaricati {0} file su {1}.	{0} av {1} filer nedladdade.
+YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} är installerat. Programmet startar nu om.
+YA-MS è aggiornato (versione {0}).	YA-MS är uppdaterat (version {0}).
+YA-MS.app non trovato nel pacchetto	YA-MS.app hittades inte i paketet
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	{0} filer i mappen data har ersatts: de tidigare kopiorna finns i data/backup/v{1}.
+{0} non trovato nel pacchetto	{0} hittades inte i paketet
+È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} finns tillgänglig (detta är {1}).
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Inte ens med loben på 0° räcker det: det behövs spår på minst {0:F0} km.
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Sträckans index under den aktuella timmen, den dominerande sidan och rekommenderad Hot spot. Visas bara om den valda dagen är i dag.
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Den timme under den valda dagen med högst sträckindex (summan av ZHR × effektivitet för alla aktiva svärmar) och den sida av sträckan som de flesta reflexer kommer från.
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD:s formel (blå rader) tar inte hänsyn till horisonten eller loben, därför ger den värden även här.
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Den svärm som ger störst bidrag (ZHR × effektivitet) den valda dagen, med timme, sida och de två bästa antennriktningarna.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	INGEN GEMENSAM ZON: med spår på {0:F1} km och antennloben på {1:F1}° ser varje station skiktet upp till {2:F0} km, men sträckans mittpunkt ({3:F0} km) ligger {4:F0} km bort. Beräkningen behåller bara punkter som båda stationerna ser minst på den elevationen: här finns inga, så alla effektiviteter är 0.
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Ingen Hot spot rekommenderas: de två stationerna ser ingen gemensam zon av skiktet (se varningen)
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	För att få en beräkning: lobens elevation {0:F1}° eller lägre, eller spår på minst {1:F0} km.
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	För att få en beräkning: lobens elevation {0:F1}° eller lägre.
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Förväntade reflexer per timme på det valda bandet, framtagna genom att räkna om Collm-radarns antal med SM6FHZ:s regler. Kräver radardata (Live- och realtidsdata › Radarflöde). Beror inte på sträckans geometri.
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	inget värde: hela dagen har de {0} aktiva svärmarna radianten under horisonten eller i ett ogynnsamt läge för den här sträckan (effektivitet under 1 %)
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	inget värde: den här dagen finns ingen aktiv svärm med ZHR på minst 1 (IMO-katalogen)
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	inget värde: de två stationerna ser ingen gemensam zon av E-skiktet (se varningen nedan)
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Hur lobens elevation räknas.\nPå (standard): reflexpunkterna vägs med det vertikala diagrammet för varje stations antenn. Loben har sitt maximum vid elevationen som står bredvid och den vertikala bredd som räknas fram ur bommen (VE7BQH-kurvan, Kraus); under maximum får marken förstärkningen att falla till noll vid horisonten. En låg punkt räknas mindre, men den räknas: på en lång sträcka försvinner inte effektiviteten.\nAv: lobens elevation är en skarp gräns (som fram till version 1.8.0). Punkter som någon av stationerna ser under den elevationen räknas inte; på en lång sträcka med loben några grader upp kan alla effektiviteter bli 0.
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Elevation för maximum hos antennens vertikala lob. En riktantenn fast på 0° har ändå sin huvudlob några grader över horisonten på grund av markreflexen (oftast 3-8°, beroende på antennhöjden i våglängder).\nMed "antenndiagram" på är värdet lobens maximum: punkter under väger allt mindre ner till noll vid horisonten, punkter över följer den vertikala lob som räknas fram ur bommen. Med rutan av är det en skarp gräns: punkter under räknas inte.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	INGEN GEMENSAM ZON: med spår på {0:F1} km ser varje station skiktet bara fram till horisonten, på {1:F0} km, men sträckans mittpunkt ({2:F0} km) ligger {3:F0} km bort. Ingen reflexpunkt syns från båda stationerna, så alla effektiviteter är 0.
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Räckvidd på spårhöjd fram till horisonten: {0:F0} km. Antennlob med maximum på {1:F1}° och vertikal bredd {2:F0}° vid -3 dB: punkter utanför loben väger mindre, de under maximum faller till noll vid horisonten
+Servono scie ad almeno {0:F0} km.	Det behövs spår på minst {0:F0} km.
+Spiegazione del calcolo dell'efficienza	Förklaring av effektivitetsberäkningen
+diagramma d'antenna	antenndiagram
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Två synsätt på geometrin, med olika källor.\nPå (försiktig, standard): fullständig formel från McKinley (1961) och ITU-R P.843, 1 / (1 − cos²β sin²φ), där β är vinkeln mellan spåret och förbindelsens plan. Spår som korsar planet är värda 10-15 dB mindre än de som ligger i det och inget spår överskattas: radianter i linje med förbindelsen dominerar. Med detta val följer YA-MS formen på DJ5HG:s timkurvor (2004) bättre. På långa sträckor sänker den värdena mycket: JN70CN – JO76QP (1791 km), Geminiderna 14/12/2026, 98 % med rutan av och 13 % med den på.\nAv: varje spår räknas som om det låg i förbindelsens plan (β = 0), som fram till version 1.6. Radioamatörernas klassiska regel gäller: bästa radianten står 15-70° högt och tvärs över förbindelsen, en radiant i linje är marginell (SM6FHZ, DH9GCD, meteor-mcp från qso-graph).\nEn första jämförelse med BRAMS-räkningarna i Sonneberg (Perseiderna 2026, 471 km) skiljer dem inte åt: rutan "Klassisk dom" visar timme för timme den klassiska regelns dom under effektiviteten.
+Manuale d'uso	Bruksanvisning
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Kapitel: installation, fönster, station och sträcka, prognosberäkning, geometri, effektivitet, prognoser, livedata, svärmar, rutkarta, dokument, datamapp, rutiner, problem
+PROCEDURA	TILLVÄGAGÅNG
+NOTA	OBS
+ATTENZIONE	VARNING
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Hur lobens elevation räknas.\nPå (standard): reflexpunkterna vägs med det vertikala diagrammet för varje stations antenn. Loben har sitt maximum vid elevationen som står bredvid och den vertikala bredd som räknas fram ur bommen (VE7BQH-kurvan, Kraus); under maximum får marken förstärkningen att falla till noll vid horisonten. En låg punkt räknas mindre, men den räknas: på en lång sträcka försvinner inte effektiviteten. Den är på som standard eftersom den beskriver den verkliga antennen: JN70CN – JO76QP (1791 km), lob på 3°, spår på 88,5 km, Geminiderna 14/12/2026: 7 % med rutan på, inget värde med rutan av.\nAv: lobens elevation är en skarp gräns (som fram till version 1.8.0). Punkter som någon av stationerna ser under den elevationen räknas inte; på en lång sträcka med loben några grader upp kan alla effektiviteter bli 0.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	Två synsätt på geometrin, med olika källor.\nPå (försiktig, standard): fullständig formel från McKinley (1961) och ITU-R P.843, 1 / (1 − cos²β sin²φ), där β är vinkeln mellan spåret och förbindelsens plan. Spår som korsar planet är värda 10-15 dB mindre än de som ligger i det och inget spår överskattas: radianter i linje med förbindelsen dominerar. Med detta val följer YA-MS formen på DJ5HG:s timkurvor (2004) bättre.\nAv: varje spår räknas som om det låg i förbindelsens plan (β = 0), som fram till version 1.6. Radioamatörernas klassiska regel gäller: bästa radianten står 15-70° högt och tvärs över förbindelsen, en radiant i linje är marginell (SM6FHZ, DH9GCD, meteor-mcp från qso-graph).\nEn första jämförelse med BRAMS-räkningarna i Sonneberg (Perseiderna 2026, 471 km) skiljer dem inte åt: rutan "Klassisk dom" visar timme för timme den klassiska regelns dom under effektiviteten.\nHur mycket den väger: det är valet som ändrar resultaten mest. På JN70CN – JO76QP (1791 km), Geminiderna 14/12/2026, går den högsta effektiviteten från 98 % (av) till 13 % (på), en faktor 7. De andra förfiningarna är mycket mindre: initialradie och pinglängd betyder några dB och bara över 144 MHz, antenndiagrammet räknas på sträckor nära horisontgränsen, spårhöjden varierar ±7 km från timme till timme. De bästa timmarna och sidan blir däremot nästan desamma med båda valen.
+la scelta che pesa di più	valet som väger tyngst
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	Kasta CW-spottar direkt (CW eller WPM i kommentaren, eller 28000-28070 kHz): de visas inte i konsolen och sparas inte. Spottar märkta <MS> behålls.
+spot CW scartati: {0}	kastade CW-spottar: {0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	Visa vem som lyssnar i MSK144, FSK441, PSK2K och JTMS (PSKReporter MQTT, trianglar)
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} lyssnar på {2} MHz ({3})
+ultimo spot ricevuto {0} UTC · {1} spot	senast mottagna spot {0} UTC · {1} spottar
+{0:F0} km · azimut {1:F0}°	{0:F0} km · azimut {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	{0} lyssnande stationer (PSKReporter MQTT)
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	MQTT inte anslutet: anslut från fliken "Datainsamling"
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	Kasta direkt spottar mellan stationer närmare än (km), eftersom förbindelsen på det avståndet är direkt eller troposfärisk: de visas inte i konsolen och sparas inte. Saknas en lokator behålls spotten.
+spot entro {0} km scartati: {1}	spottar inom {0} km kastade: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	Spottar från alla band visas, även från band som inte valts i Datainsamling (de sparas inte). CW-spottar och spottar mellan för närliggande stationer visas inte, om de kastas i Datainsamling.
+Aggiorna da solo ogni 12 ore	Uppdatera själv var 12:e timme
+Aggiornamento di CALL3 già in corso.	CALL3-uppdatering pågår redan.
+Aggiornamento di CALL3 non riuscito: {0}	CALL3-uppdateringen misslyckades: {0}
+Aggiungi un file...	Lägg till en fil...
+Annulla	Avbryt
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	CALL3.TXT uppdaterad från MMMonVHF ({0:dd/MM/yyyy HH:mm}). Den föregående finns i data/call3.bak.
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Nedladdad fil ogiltig ({0} användbara rader): CALL3 oförändrad.
+Mercatore	Mercator
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Anropssignal och lokator skrivna för hand (data/CALL3-MANUALE.TXT): de gäller före allt annat, även före lokatorn som stationen själv skickar.
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Moln: andel av de användbara reflexerna på den sträckan, vid den timmen, som hamnar i det mest sannolika molnet på kartan (spegelreflex i spåren, summan av aktiva svärmar). Ju högre, desto mer är de bra spåren samlade i ett enda område att rikta antennen mot. "sporadiska" = ingen aktiv svärm ger användbara reflexer: bara sporadiska meteorer återstår, spridda på båda sidor om sträckan (streckade moln).
+Proiezione della mappa	Kartprojektion
+Salva	Spara
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Laddar ner senaste CALL3.TXT från MMMonVHF (www.mmmonvhf.de), kontrollerar den (minst 100 000 giltiga rader, annars ändras inget), sparar den föregående i data/call3.bak och ersätter den. Handposter, tillagda filer, klusterkorrigeringar och inlärda lokatorer ligger kvar överst och rörs inte.
+Scarico CALL3.TXT da mmmonvhf.de...	Laddar ner CALL3.TXT från mmmonvhf.de...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	Skriv motstationens anropssignal och tryck Enter: lokatorn hämtas från CALL3-databasen (med handposter, tillagda filer och korrigeringar). Anropssignalen kan också skrivas i lokatorrutan.
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	En fil i CALL3.TXT-format (anropssignal,lokator; semikolon, tabb och mellanslag går också) kopieras till data/CALL3-AGGIUNTE och gäller före CALL3.TXT; med flera filer vinner den sista i alfabetisk ordning.
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	En post per rad: ANROPSSIGNAL,LOKATOR. De gäller före allt annat, även före lokatorn som stationen själv skickar.
+Voci a mano	Handposter
+Voci a mano...	Handposter...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	för hand {0} · tillagda filer {1} · från kluster {2} · inlärda {3}
+azimutale (centrata sulla mia stazione)	azimutal (centrerad på min station)
+locator	lokator
+{0} nel CALL3: {1}	{0} i CALL3: {1}
+{0} non è nel CALL3: scrivi il locator a mano	{0} finns inte i CALL3: skriv lokatorn för hand
+Cerca su G7VRD i locator mancanti	Sök saknade lokatorer hos G7VRD
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	Sista källan, som i LIVETROPOVHF: för anropssignaler utan 6-teckens lokator i någon annan källa frågar programmet automatiskt var 30:e minut G7VRD:s öppna API (api.g7vrd.co.uk), i grupper om 40 anropssignaler; varje anropssignal högst en gång om dagen. Endast en 6-teckens lokator godtas, inte rutans mitt (LL eller MM), i samma ruta som den mottagna. Resultaten finns i data/CALL3-G7VRD.TXT och skrivs, som alla korrigeringar, även in i data/call3.txt.
+Ascolta	Lyssna
+Avvia	Starta
+Avvia all'apertura	Starta vid öppning
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	Som i LIVETROPOVHF: programmet lyssnar på UDP-meddelandena från det digitala programmet (i WSJT-X: Inställningar, Reporting, UDP Server 127.0.0.1 port 2237) och upprepar dem oförändrade på vidarebefordringsporten för de andra programmen (GridTracker, JTAlert, logg). Varje avkodad station blir en spott hörd av din station; avslutningsmeddelanden (RR73, 73, RRR) mellan två andra stationer blir sträckan för deras QSO. Spottarna går genom samma filter som de andra.
+Ferma	Stoppa
+Inoltra i pacchetti a	Vidarebefordra paket till
+WSJT-X / JTDX / MSHV via UDP	WSJT-X / JTDX / MSHV via UDP
+fermo	stoppad
+in ascolto su {0}:{1}	lyssnar på {0}:{1}
+non in ascolto: {0}	lyssnar inte: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	paket {0}, avkodningar {1}, QSO {2}, MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Dessa filter från YA-MS (CW, minsta avstånd, frekvensfönster, MS-moder, band) gäller bara fliken METEOR SCATTER: de avgör vilka spottar som kommer in i dess insamling. De andra flikarna får alla spottar och använder sina egna filter.
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Även de aktiva monitorerna på PSKReporter-kartan, också utan mottagna spotar (tomma trianglar, uppdateras var 5:e minut)
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	aktiv monitor på PSKReporter-kartan kl. {0} UTC, inga spotar mottagna
+{0} solo monitor attivi	{0} endast aktiva monitorer
+mappa di PSKReporter non raggiungibile: {0}	PSKReporter-kartan kan inte nås: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	FT8 över 1100 km utan parallella sträckor inom 3 minuter (ljusgrön)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	FT8 över 1100 km utan parallella sträckor inom 3 minuter: liknar inte sporadiskt E eller tropo, kan vara meteorscatter
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: en motstation svarar mig (meddelande till min station)
+Impostazioni	Inställningar
+Aspetto	Utseende
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	Tema och språk finns också uppe till höger, bredvid flikarna.
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Sök efter ny version på GitHub (vid start och var 30:e minut)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Automatiska tysta uppdateringar: hämtar, installerar och startar om utan att fråga
+Controlla adesso	Kontrollera nu
+Aggiornamenti del programma	Programuppdateringar
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	Utan automatiska uppdateringar visas ett fönster med «Uppdatera nu», «Senare» och «Hoppa över den här versionen» när en ny version kommer.
+Fonti in diretta	Källor i realtid
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	Radarerna i Collm och Sodankylä, Global Meteor Network, CMOR och, om valt, RMOB.
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	Visa kommandoraderna ovanför flikarna (samma som knappen «Reglage»)
+Programma	Program
+Cartella dei dati	Datamapp
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	Hört av {0} (YA-MS): meddelandet är riktat till min station
+% sciame	% svärm
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	svärmzon {0}: {1:F0} % av reflektionerna, {2:F0} × {3:F0} km, axel vid {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	svärmzonen kan inte beräknas för denna sträcka (för kort eller för lång)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	Klicka på en sträcka på kartan eller en rad i tabellen för detaljer om förbindelsen och dess svärmzon.
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	Spotar från fliken "Datainsamling". För varje förbindelse visar svärmzonen var de mest sannolika spåren för den sträckan och tiden koncentreras (spegelreflektion, summa av aktiva svärmar); streckade zoner = endast sporadiska meteorer. Spotar med en station utanför kartan ritas inte. Endast avkodningar i min WSJT-X (UDP) där en motstation svarar mig blinkar.
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% svärm: andel av sträckans användbara reflektioner vid den tiden som faller i svärmzonen på kartan (spegelreflektion, summa av aktiva svärmar). Ju högre, desto mer är de goda spåren samlade i ett enda område att rikta antennen mot. "sporadiska" = ingen aktiv svärm ger användbara reflektioner: bara sporadiska meteorer återstår, på båda sidor av sträckan (streckade zoner).
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	Mercatorkartan flyttas genom att dra den med musen; dubbelklick: centrerad på min station igen. Den azimutala kartan förblir centrerad på min station.
+Memorizza	Spara
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	Den inskrivna lokatorn skiljer sig från den i CALL3-arkivet: tryck för att uppdatera och spara den (manuell post, skrivs genast även in i call3.txt).
+{0} memorizzato nel CALL3: {1}	{0} sparad i CALL3: {1}
+TRA 1 ORA	OM 1 TIMME
+TRA {0} ORE	OM {0} TIMMAR
+lato {0} · {1}	sida {0} · {1}
+nessuno sciame utile	ingen användbar svärm
+{0:F0} rifl./ora previste	{0:F0} refl./timme väntas
+indice {0:F1}	index {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	Prognos för vald sträcka: medel för timmen som börjar vid den horisonten (fyra stickprov per timme). Sträckindex = summan av ZHR × effektivitet för de aktiva svärmarna; sedan sträckans dominerande sida och svärmen som bidrar mest. Reflexer per timme kommer från den experimentella prognosen (Collm-radarn, SM6FHZ:s regler) när radardata finns.
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	Huvudkällan: meteorscatterns geometri, Hot A och Hot B, antennens elevation och sträckdämpning.
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	Begreppet svärmeffektivitet, som YA-MS beräkning bygger på.
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	Den ursprungliga kalkylatorn för effektivitet per riktning och dess testvärden.
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	λ³- och λ²-reglerna i den experimentella prognosen, sträckans mittpunkt och bästa riktning.
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	Konspridningen, valet mellan Hot A och Hot B och testfallet Hamburg - Barcelona som används för att kontrollera modellen.
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	Formeln för bästa riktning i jämförelseraden i Effektivitetsberäkningen.
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	Förstärkningen som funktion av bomlängden och antennlobens bredd.
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	Förlusten i underdensa spår, vinkeln beta mellan spår och sträcka och spårets begynnelseradie.
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	Svärmkalendern: perioder, maxima, radianter, hastigheter och ZHR.
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	Katalogen över etablerade svärmar, för jämförelsen av radianter i fliken Svärmar.
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	Uppmätt flöde och ZHR för svärmarna samt dagens banor.
+Il flusso orario delle meteore, base della previsione sperimentale.	Det timvisa meteorflödet, grunden för den experimentella prognosen.
+Il conteggio delle meteore in diretta.	Meteorräkningen i realtid.
+Le mappe dei radianti misurate dal radar canadese.	Radiantkartorna uppmätta av den kanadensiska radarn.
+I conteggi radio orari degli osservatori amatoriali.	Amatörobservatörernas timvisa radioräkningar.
+Posizione del trasmettitore, settori e tempi del fascio.	Sändarens position, strålens sektorer och tider.
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Spots och lyssnande stationer i Trafik i realtid, samt vidarebefordran av rapporter.
+Gli spot della Raccolta dati.	Spots i Datainsamling.
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Databasen över anropssignaler och lokatorer, uppdaterad var 12:e timme.
+Il locator dei nominativi che mancano nel CALL3.	Lokatorn för anropssignaler som saknas i CALL3.
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Lokatorfilen grid_data.bin, som sista nivå för saknade lokatorer.
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP-protokollet som YA-MS tar emot avkodningar genom, även från JTDX och MSHV.
+Il riferimento per la posizione degli hot spot ai lati della tratta.	Referensen för hot spotens läge på båda sidor om sträckan.
+Un confronto per la previsione degli sciami.	En jämförelse för svärmprognosen.
+Il riferimento per la grafica della volta celeste.	Referensen för himlavalvets grafik.
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	Det krypterade meddelandeutbytet mellan YA-MS-användare.
+Le coste e i confini delle mappe.	Kartornas kustlinjer och gränser.
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	Det plattformsoberoende gränssnittet (Windows, Linux, Mac) och körmiljön.
+Il carattere dell'interfaccia.	Gränssnittets typsnitt.
+fonte citata	citerad källa
+solo idee e formule, nessun codice	endast idéer och formler, ingen kod
+dati dell'ente, citati	institutionens data, citerade
+dati pubblici, citazione richiesta	öppna data, källhänvisning krävs
+servizio pubblico gratuito	kostnadsfri öppen tjänst
+dominio pubblico	allmän egendom
+Crediti	Tack
+Crediti e ringraziamenti	Tack och erkännanden
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	YA-MS finns tack vare arbetet av radioamatörer, forskare och institutioner som gör sina data och sin kod offentliga. Ett varmt tack till var och en av dem.
+Autore	Författare
+Licenza	Licens
+licenza	licens
+Contatti	Kontakt
+Codice sorgente	Källkod
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	YA-MS är gratis för all icke-kommersiell användning (personlig, amatörradio, studier och forskning, även av skolor, föreningar och offentliga organ) enligt PolyForm Noncommercial License 1.0.0 (filen LICENSE.md; den engelska texten gäller). Kommersiell användning är inte tillåten utan upphovsmannens tillstånd. Det distribueras utan någon garanti. Versioner till och med 1.8.27 förblir under GNU GPL-3.0.
+Modalità compatta	Kompakt läge
+automatica (finestra alta meno di 850 pixel)	automatiskt (fönster lägre än 850 pixlar)
+sempre	alltid
+mai	aldrig
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	Kompakt läge fäller ihop kommandoraderna vid start, kortar horisontbandet och döljer de långa beskrivningarna (de finns kvar i verktygstipsen): praktiskt på bärbara datorer med 13-15 tum.
+un'altra copia di YA-MS sta già interrogando PSKReporter	en annan kopia av YA-MS frågar redan PSKReporter
+troppe richieste (429): nuova prova alle {0} UTC	för många förfrågningar (429): nytt försök kl. {0} UTC
+La lingua è anche in alto a destra, accanto alle linguette.	Språket finns också uppe till höger, bredvid flikarna.
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  jämförelse: DL6WU-kurva (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - Yagi-förstärkningstabeller för 50, 144 och 432 MHz (dxmaps.com): medellinje per band,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, s. 130-138: kurva för förstärkning mot bomlängd,\n    2,35 dB per oktav, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, anger den som 7,773 log + 11,43); för jämförelse
+(stima poco precisa: boom fuori dal campione VE7BQH)	(grov uppskattning: bom utanför VE7BQH-urvalet)
+Aggiorna da IPRMO	Uppdatera från IPRMO
+Collm, Germania (radar 36,2 MHz)	Collm, Tyskland (radar 36,2 MHz)
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	Handräkningar av japanska observatörer (HROFFT) av ekona från HAM-fyrarna för meteorobservation, publicerade månatligen av IPRMO med några veckors fördröjning: de används för kalibrering och historik, inte för direktprognosen. Varje observatör har olika antenn och mottagare: jämför månader från samma observatör, inte olika observatörer. Omräkning med SM6FHZ:s regler (λ^k, faktor K) inställda i denna flik.
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	Utgångsräkningar för prognosen. Japan-posterna (automatisk HROFFT-räkning i Ogaki på HAM-fyrarna på 53 MHz, var 10:e minut) visas bara om QTH ligger inom 3500 km från Japan.
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	Timräkningar från japanska observatörer på HAM-fyrarna på 53 MHz (JA2SDA, JE3AKE, JJ1RLQ) från IPRMO:s månadsfiler: medelvärde per UTC-timme omräknat till målfrekvensen, och dygnssummor.
+Fonte dei conteggi	Källa för räkningarna
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	Källa: {0}. Automatisk HROFFT-räkning var 10:e minut, något högre än handräkningen: ett relativt värde som ska kalibreras med RMOJ-månadsfilerna (knappen Japan).
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	GFS inte tillgänglig ({0}): använder referensatmosfären ITU-R P.453
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	Japan direkt: {0} {1} {2:F3} MHz (Ogaki)
+Giappone: conteggi HRO mensili (IPRMO)	Japan: månatliga HRO-räkningar (IPRMO)
+Giappone: conteggi HRO mensili (IPRMO)...	Japan: månatliga HRO-räkningar (IPRMO)...
+Media del mese per ora UTC - {0}	Månadsmedel per UTC-timme - {0}
+Mese	Månad
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	Inga data från Ogaki: väntar på HROFFT-bilderna (en var 10:e minut).
+Nessun dato: premi Aggiorna da IPRMO.	Inga data: tryck på Uppdatera från IPRMO.
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	Giltiga timmar {0}, varav uppskattade (under 60 minuter) {1}; förlorade eller störda timmar {2}; timmar med sporadiskt E uteslutna {3}.
+Osservatore	Observatör
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	Observatör: {0} ({1}). Fyr: {2} {3} ({4:F3} MHz). Tabell i {5}, omräknad till UTC.
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	Refraktion      +{0:F2}° mot mittpunkten, räckvidd på spårhöjd +{1:F0} km ({2})
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	Refraktion      inte tillämpad (rutan av): geometri med raka strålar
+Rifrazione troposferica (GFS)	Troposfärisk refraktion (GFS)
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	Av vid start (försiktigt värde). På: programmet hämtar från GFS-modellen temperatur- och fuktighetsprofilen över de två stationerna och följer strålen upp till spårhöjden. Låga punkter syns något högre och den gemensamma zonen blir bredare (cirka 60-70 km vid horisonten); över 10° är effekten försumbar. k = 4/3 används inte; den gäller för strålar helt inom troposfären.
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	Dygnssumma (dagar med minst 20 timmars data, omräknat till 24 timmar)
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	Omräkning: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	Sträcka fyr → observatör {0:F0} km, mittpunkt {1}.
+atmosfera di riferimento ITU-R P.453	referensatmosfären ITU-R P.453
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	automatisk HROFFT-räkning i Ogaki, fyr {0} {1}
+dati GFS incompleti	ofullständiga GFS-data
+echi al giorno (UTC)	ekon per dygn (UTC)
+echi/giorno	ekon/dygn
+echi/ora	ekon/timme
+ora fuori dalla previsione GFS	tid utanför GFS-prognosen
+profili {0} su {1} e {2}	profiler {0} över {1} och {2}
+scarico...	hämtar...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	{0} bilder lästa nu, senaste kl. {1} UTC
+{0} mesi disponibili, {1} scaricati ora	{0} månader tillgängliga, {1} hämtade nu
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	De månatliga HRO-räkningarna från Japan (fyrarna JA2SDA, JE3AKE, JJ1RLQ).
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	Den automatiska direkträkningen av de japanska fyrarna på 53 MHz.
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	Temperatur- och fuktighetsprofilerna för den valfria troposfäriska refraktionen.
+La formula della rifrattività e l'atmosfera di riferimento.	Formeln för refraktiviteten och referensatmosfären.
+L'ellissoide della Terra (semiasse e schiacciamento).	Jordens ellipsoid (halva storaxeln och avplattning).
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	Avstånd, azimut och punkter på sträckan på WGS84-ellipsoidens geodet.
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	MMMonVHF ger nu bara CALL3.TXT till användare som är inloggade: CALL3 inte ändrad. Logga in på www.mmmonvhf.de med ditt konto, hämta CALL3.TXT från nedladdningssidan och läs in den med «{0}».
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	MMMonVHF kräver inloggning på webbplatsen: den senaste CALL3.TXT som hittades på datorn har använts ({0}).
+Il pacchetto scaricato non è completo: aggiornamento annullato	Det nedladdade paketet är inte komplett: uppdateringen avbröts
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	Fingeravtrycket för det nedladdade paketet stämmer inte med GitHubs: uppdateringen avbröts
+chiave nuova di {0} accettata	ny nyckel från {0} godkänd
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	brokern hade en annan nyckel under din anropssignal: jag publicerade din igen
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	nyckeln för {0} har ändrats: jag använder fortfarande den kända tills du godkänner den nya
+Accetta le chiavi nuove ({0})	Godkänn de nya nycklarna ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	Utbyte mellan YA-MS-användare: dessa anropssignaler har en annan nyckel än den kända. Godkänn den bara om du vet att stationen har installerat om programmet.
+Contatti dell'autore e ringraziamenti	Kontakt med upphovsmannen och tack
+Profilo QRZ.com	QRZ.com-profil
+Scheda del nominativo, QSL e recapiti aggiornati.	Anropssignalsida, QSL och aktuella kontaktuppgifter.
+Apri nel browser	Öppna i webbläsaren
+Posta elettronica	E-post
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	För felrapporter, rättelser, översättningar och nya data.
+Scrivi una mail	Skriv ett e-postmeddelande
+Copia indirizzo	Kopiera adress
+Ringraziamenti	Tack
+per il confronto continuo sulla materia del meteor scatter	för det ständiga utbytet om meteor scatter
+per l'idea del software previsionale e per le richieste in itinere	för idén till prognosprogrammet och för önskemålen under arbetets gång
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	Releasen innehåller ingen signatur för paketen: av säkerhetsskäl görs ingen automatisk uppdatering. Hämta programmet från releasesidan.
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Paketens signatur är inte giltig: uppdateringen görs inte.
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Det hämtade paketet stämmer inte med signaturen: uppdateringen görs inte.
+Aggressiva	Offensiv
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	I sträckdämpningen (β = 90°, försiktig): spårets begynnelseradie {0:F1} dB (r0 = {1:F2} m på ekohöjden {2:F1} km för {3:F0} MHz). Med spåret i sträckans plan (β = 0°, bästa fall) sjunker dämpningen till {4:F1} dB ({5:F1} dB) och marginalen stiger till {6:+0.0;-0.0} dB
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Alternativ valda för hand. Väljs automatiskt när du ändrar någon av rutorna i de två stilarna.
+Ping più lunghi nei punti radenti (sec²φ)	Längre pingar vid strykande punkter (sec²φ)
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Offensiv prognos: varje val går mot det gynnsamma fallet, alltid med publicerade källor.\nSpårhöjd från Collm-radarn, långa spår med låg radiant (DJ5HG 2004), vinkel β på, brytning från GFS-modellen, radiant ned till −20° under mittpunktens horisont, observerad varaktighet (HamSCI MSQP) och längre pingar vid strykande punkter (McKinley), exponent k från de aktiva svärmarnas populationsindex, begynnelseradie enligt ITU-R P.843.
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Försiktig prognos, standard: varje val håller förväntan låg.\nSpårhöjd från Collm-radarn, normala spår, vinkel β på, brytning av, radiant avskuren vid mittpunktens horisont, teoretisk varaktighet λ² utan bonus för strykande punkter, exponent k = 3 (SM6FHZ), begynnelseradie dubbelt så stor som ITU:s (Stober 2021).
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	Ekohöjd: ITU-R P.843-medelvärde för {0:F0} MHz (124 − 17 log f), utan mätningen från Collm-radarn
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	Ekohöjd: Collm-radar {0:F1} km vid {1:F1} MHz, omräknad till {2:F0} MHz med −17 km per dekad (ITU-R P.843): {3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	Radiant ned till −20° under mittpunktens horisont
+Soglia di decodifica con l'indice di massa	Avkodningströskel med massindex
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	Av (försiktig): noll verkningsgrad när radianten är under mittpunktens horisont.\nPå: reflektionspunkter långt från mittpunkten har en annan lodlinje (cirka 17° på en sträcka på 2000 km), så en radiant som just gått ned vid mittpunkten står fortfarande högt för dem. Varje punkt använder sin egen elevation, ned till −20° vid mittpunkten.
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	Av (försiktig): varje punkt viktas med den mottagna effekten.\nPå: viktas med ekots energi, effekt gånger varaktighet. Enligt McKinley (1961) och ITU-R P.843 växer varaktigheten med sec²φ, så strykande punkter långt från mittpunkten räknas mer.
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	Av: varje punkt viktas med den mottagna effekten (som ett massindex s = 2).\nPå (försök): antalet spår över avkodningströskeln växer som effekt^(s−1), med s = 1 + 2,5 log10 r från det ZHR-viktade medelvärdet av de aktiva svärmarnas populationsindex r. Med högt r (många svaga meteorer) räknas de starkaste punkterna lite mindre.
+Stile di previsione:	Prognosstil:
+Applica	Verkställ
+Durata dei ping	Pingarnas varaktighet
+Durata: teorica λ² o misure HamSCI MSQP	Varaktighet: teoretisk λ² eller HamSCI MSQP-mätningar
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	Exponent k: 3 (SM6FHZ) eller från de aktiva svärmarnas r-index
+Ho conteggi RMOB della mia stazione	Jag har RMOB-räkningar från min station
+Indice di popolazione r	Populationsindex r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	Den observerade varaktigheten och bonusen för strykande punkter beskriver samma effekt: välj en logik.
+Lavoro a 432 MHz	Jag kör på 432 MHz
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	De tre valen beskriver samma situation: radiant nära horisonten och reflektionspunkter långt från mittpunkten.
+Misto coerente: ogni gruppo segue una sola logica.	Sammanhängande blandning: varje grupp följer en logik.
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	Föga sammanhängande blandning: {0} grupper med motsatta val om samma fenomen. Du kan verkställa den, men beräkningsrapporten flaggar det.
+Misto…	Blandad…
+Ogni scelta tiene bassa l'attesa	Varje val håller förväntan låg
+Ogni scelta va verso il caso favorevole	Varje val går mot det gynnsamma fallet
+Perché vuoi un misto?	Varför vill du ha en blandning?
+Radiante basso	Låg radiant
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	Begynnelseradie: dubbla ITU-värdet (Stober 2021) eller ITU-R P.843
+Scegli tu, per gruppi	Du väljer, gruppvis
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	Avkodningströskel med massindex (försök, utanför kontrollen)
+Stile di previsione	Prognosstil
+Stile di previsione: {0}	Prognosstil: {0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	Blandad stil: öppnar fönstret som hjälper dig välja per grupp av fenomen och kontrollerar att valen hänger ihop. Väljs också automatiskt när du för hand ändrar en ruta i de två stilarna.
+Stile puro: coerente.	Ren stil: sammanhängande.
+Tratta lunga, vicino al limite	Lång sträcka, nära gränsen
+coerente	sammanhängande
+poco congruente	föga sammanhängande
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	Även oprecisa lokatorer (bara 4 tecken) hämtas från CALL3 när CALL3 har lokatorn med 6 tecken i samma ruta; annars behålls mitten av spottens ruta.
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	Användbar pingtid utifrån marginalen: t = τ·ln(P/Ptröskel) = τ × marginal / 4,34 dB, där τ = λ² sec²φ / (32 π² D) är effektens avklingningstidskonstant (McKinley) och D = {0:F1} m²/s på {1:F1} km (Greenhow och Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Försiktig stil (utan sec²φ, β = 90°): τ = {0:F1} ms, marginal {1:+0.0;-0.0} dB -> {2:F0} ms.  Aggressiv stil (sec²φ med φ = {3:F0}°, β = 0°): τ = {4:F0} ms, marginal {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	Kontroll mot spottar
+Calcola sulle ultime 24 ore	Beräkna över de senaste 24 timmarna
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spottar från datainsamlingen på bandet som valts överst, sträckor mellan 500 (≥ 144 MHz: 650) och 2300 km. Observerat: sträckor med spottar delat med stationerna som sänder den timmen (tar bort effekten av aktiviteten). Förutsagt: svärmindex över de 60 mest använda sträckorna, med aktuella inställningar. Kurvorna är skalade till sitt eget maximum: det är formen som räknas. Sporadiska meteorer finns inte i prognosen.
+Osservato e previsto, ora per ora (UTC)	Observerat och förutsagt, timme för timme (UTC)
+% del massimo	% av maximum
+Calcolo in corso...	Beräknar...
+Osservato (tratte per stazione attiva)	Observerat (sträckor per aktiv station)
+Previsto (indice degli sciami)	Förutsagt (svärmindex)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Inga spottar på {0} MHz de senaste 24 timmarna: starta datainsamlingen (PSKReporter MQTT) och försök igen senare.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spottar, {2} sträckor beräknade. Observerat maximum {3} UTC, förutsagt maximum {4} UTC. Korrelation mellan kurvorna: {5} (1 = samma form, 0 = inget samband).

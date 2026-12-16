@@ -1,0 +1,1000 @@
+﻿# YA-MS - Lithuanian (lt) translation of the user interface. UTF-8.
+# One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
+# In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
+(confermato)	(patvirtinta)
+(destra)  B →	(dešinėje)  B →
+(lettura Collm: {0})	(Collm rodmuo: {0})
+-> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> vidurio taškas žemiau horizonto pėdsakų aukštyje: trasa už vieno šuolio geometrinio nuotolio (reikia pėdsakų ne žemiau kaip {0:F0} km)
+0,8 s per passo · ciclo 4,8 s (PE1ITR 2021)	0,8 s žingsniui · ciklas 4,8 s (PE1ITR 2021)
+1° criterio: frequenze tipiche degli spot meteor scatter (kHz)	1-as kriterijus: tipiniai meteor scatter spotų dažniai (kHz)
+2° criterio: modi digitali MS e <MS>	2-as kriterijus: MS skaitmeninės modos ir <MS>
+3,2 s per passo · ciclo 19,2 s (PE1ITR 2007)	3,2 s žingsniui · ciklas 19,2 s (PE1ITR 2007)
+<- moda misurata dal radar Collm	<- moda, išmatuota Collm radaru
+= {0:F1} λ  G {1:F1} dBi  lobo {2:F0}° oriz. / {3:F0}° vert.{4}	= {0:F1} λ  G {1:F1} dBi  lapelis {2:F0}° horiz. / {3:F0}° vert.{4}
+A sinistra: flusso e ZHR misurati degli sciami attivi dal Global Meteor Network (telecamere, aggiornamento giornaliero; linea rossa = ultimo aggiornamento). A destra: radianti rilevati dal radar CMOR (Canada, 43° N) in tempo quasi reale, anche gli sciami diurni; sotto, gli stessi radianti colorati per velocità.	Kairėje: Global Meteor Network išmatuotas aktyvių srautų tankis ir ZHR (kameros, kasdienis atnaujinimas; raudona linija = paskutinis atnaujinimas). Dešinėje: CMOR radaro (Kanada, 43° N) beveik realiuoju laiku aptikti radiantai, įskaitant dieninius srautus; apačioje tie patys radiantai, nuspalvinti pagal greitį.
+A.R.	R.A.
+ACCETTATO per "{0}": {1} da {2}, {3} MHz	PRIIMTA ("{0}"): {1}, pranešė {2}, {3} MHz
+ADESSO	DABAR
+ADIF: {0} ({1} quadrati-QSO)	ADIF: {0} ({1} QSO kvadratų)
+ALTRI RIFERIMENTI DELL'ARTICOLO	KITI STRAIPSNIO ŠALTINIAI
+ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	TRASOS SLOPINIMAS (retasis pėdsakas, McKinley 1961 ir ITU-R P.843; be antenų stiprinimo)
+ATTENZIONE: {0}	DĖMESIO: {0}
+ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	DĖMESIO: {0} ir {1} patenka į antenos lapelį ({2}° ties -3 dB apie {3}°): šiuo nukreipimu jie jau padengti. Žemėlapyje pažymėti pilkai.
+ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	DĖMESIO: {0} patenka į antenos lapelį ({1}° ties -3 dB apie {2}°): šiuo nukreipimu jis jau padengtas. Žemėlapyje pažymėtas pilkai.
+Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Įjungta (atsargiai, pradinė nuostata): kiekvieno pėdsako galia skaičiuojama pagal visą McKinley ir ITU-R P.843 formulę 1 / (1 − cos²β sin²φ): trasos plokštumą kertantys pėdsakai duoda 10-15 dB mažiau nei joje esantys, ir nė vienas pėdsakas nepervertinamas.\nPoveikis: vyrauja išilgai trasos išsidėstę radiantai, o ne statmeni; DJ5HG kreivės geriau atkartojamos pagal valandas, su giliais minimumais, kai radiantas žemas.\nIšjungta: kiekvienas pėdsakas vertinamas taip, lyg būtų trasos plokštumoje (β = 0), kaip iki 1.6 versijos imtinai: atitinka trasai statmenų radiantų taisyklę (SM6FHZ, DH9GCD), bet pervertina plokštumą kertančius pėdsakus.
+Adesso	Dabar
+Aggiornamento automatico di tutte le fonti ogni 5 minuti	Visų šaltinių automatinis atnaujinimas kas 5 minutes
+Aggiungi	Pridėti
+Andromedidi	Andromedidai
+Angolo β tra scia e tratta (McKinley completo)	Kampas β tarp pėdsako ir trasos (visa McKinley formulė)
+Antenna	Antena
+Antenna Yagi: boom m	Yagi antena: strėlė m
+Antenna Yagi: boom {0:F2} m = {1:F2} lambda a {2:F0} MHz -> guadagno {3:F1} dBi (curva VE7BQH),\n  lobo a -3 dB {4:F0}° orizzontale / {5:F0}° verticale (Kraus corretto con le simulazioni NEC di W4RNL)	Yagi antena: strėlė {0:F2} m = {1:F2} lambda ties {2:F0} MHz -> stiprinimas {3:F1} dBi (VE7BQH kreivė),\n  lapelis ties -3 dB {4:F0}° horizontaliai / {5:F0}° vertikaliai (Kraus, pataisyta pagal W4RNL NEC modeliavimus)
+Antenna az: -	Antenos az: -
+Antenna az: {0}° (verso il DX)	Antenos az: {0}° (DX kryptimi)
+Apri in Word	Atverti Word
+Apri la cartella degli spot	Atverti spotų aplanką
+Argomenti di partenza	Numatytosios temos
+Arietidi di maggio Sud diurne	Dieniniai pietų gegužės Arietidai
+Arietidi diurne	Dieniniai Arietidai
+Assi del flusso non trovati nella posizione attesa.	Srauto ašys nerastos numatytoje vietoje.
+Attenuazione {0:F1} dB -> segnale in antenna {1:F1} dBm, minimo ricevibile {2:F0} dBm, margine {3:+0.0;-0.0} dB	Slopinimas {0:F1} dB -> signalas antenoje {1:F1} dBm, minimalus priimamas {2:F0} dBm, atsarga {3:+0.0;-0.0} dB
+Attività	Aktyvumas
+Attuazione sperimentale previsioni	Eksperimentinės prognozės
+Aurigidi	Aurigidai
+Azimut	Azimutas
+BILANCIO A {0:F0} MHz (punto medio)	BIUDŽETAS TIES {0:F0} MHz (vidurio taškas)
+Banda MHz	Diapazonas MHz
+Bande (MHz)	Juostos (MHz)
+Bolidozor wiki, "Graves" – schiere, settori e tempi del fascio	Bolidozor wiki, „Graves“ – gardelės, sektoriai ir spindulio laikai
+Bootidi di giugno	Birželio Bootidai
+CALCOLO E TEORIA DELL'EFFICIENZA	EFEKTYVUMAS: SKAIČIAVIMAS IR TEORIJA
+CALL3: caricamento...	CALL3: įkeliama...
+CALL3: nessun archivio (data/call3.txt)	CALL3: bazės nėra (data/call3.txt)
+CALL3: {0:N0} nominativi	CALL3: {0:N0} šaukinių
+CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: mappe dei radianti	CMOR, Canadian Meteor Orbit Radar (University of Western Ontario, NASA Meteoroid Environment Office) - fireballs.ndc.nasa.gov/cmor-radiants: radiantų žemėlapiai
+COME ASCOLTARE I PING DI GRAVES	KAIP IŠGIRSTI GRAVES ATSPINDŽIUS
+CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)	NĖRA INTERNETO RYŠIO: išoriniai duomenys neatnaujinti (kitas bandymas po 5 minučių)
+Calcola	Skaičiuoti
+Calcolo dell'efficienza	Efektyvumo skaičiavimas
+Calcolo non riuscito: {0}	Skaičiavimas nepavyko: {0}
+Calcolo per {0} UTC	Skaičiavimas {0} UTC
+Calcolo per: adesso	Skaičiavimas: dabar
+Calcolo per: {0} UTC	Skaičiavimas: {0} UTC
+Calcolo previsionale	Prognozės skaičiavimas
+Camelopardalidi di ottobre	Spalio Kamelopardalidai
+Cancella memoria	Išvalyti atmintį
+Cancellare tutti i quadrati caricati dal file ADIF?	Ištrinti visus iš ADIF failo įkeltus kvadratus?
+Capitoli: introduzione, strato E, geometria, radiante, riflessione, efficienza, lettura dei risultati, frequenza, limiti, fonti	Skyriai: įvadas, E sluoksnis, geometrija, radiantas, atspindys, efektyvumas, rezultatų skaitymas, dažnis, ribos, šaltiniai
+Carattere	Šriftas
+Carica file ADIF...	Įkelti ADIF failą...
+Carica file RMOB dal disco...	Įkelti RMOB failą iš disko...
+Catalogo sciami	Srautų katalogas
+Che cosa fare	Ką daryti
+Chiaro	Šviesi
+Chiuso	Uždaryta
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Spustelėkite trasą žemėlapyje arba lentelės eilutę, kad pamatytumėte ryšio ir jo debesies informaciją.
+Cluster con PSKReporter	Klasteris su PSKReporter
+Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	DM4X klasteris su PSKReporter spotais (dm4x.ddns.net, prievadas 8500): čia ateina WSJT-X ir MSHV MSK144 dekodavimai. Arba HamAlert (hamalert.org 7300, reikia paskyros su trigeriais).
+Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Naudotojo pasirinktas klasteris. ON0DXK VHF juostos filtruojamos: jos įjungiamos komanda set/filter dxbm/pass 6 (toliau 4, 2...). Kitas pavyzdys: hamqth.com 7300.
+Collm stessa ora	Collm ta pačia valanda
+Collm {0} MHz (validi)	Collm {0} MHz (galiojantys)
+Comae Berenicidi	Comae Berenicidai
+Comandi	Valdymas
+Come DJ5HG	Kaip DJ5HG
+Commento	Komentaras
+Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Su vidutiniu OH5IY slopinimu (200 dB ties 144 MHz, perskaičiuota pagal λ³: {0:F1} dB ties {1:F0} MHz) atsarga būtų {2:+0.0;-0.0} dB
+Connessione a {0}...	Jungiamasi prie {0}...
+Connessione internet assente.\n\nI dati dei radar e di RMOB non possono essere aggiornati: il programma usa gli ultimi dati salvati e riprova da solo ogni 5 minuti.	Nėra interneto ryšio.\n\nRadarų ir RMOB duomenų atnaujinti negalima: programa naudoja paskutinius išsaugotus duomenis ir pati bando iš naujo kas 5 minutes.
+Connessione ripristinata.	Ryšys atkurtas.
+Connesso: {0} argomenti	Prisijungta: {0} temos
+Connetti	Prisijungti
+Connetti all'avvio	Prisijungti paleidžiant
+Contatori	Skaitikliai
+Conteggio	Skaičiavimas
+Controllo le fonti di dati esterne...	Tikrinami išoriniai duomenų šaltiniai...
+Corrispondente	Korespondentas
+Corrispondente  {0}   quota {1:F0} m	Korespondentas  {0}   aukštis {1:F0} m
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).
+D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (retųjų pėdsakų lygtis)
+DATI DEGLI SCIAMI	SRAUTŲ DUOMENYS
+DATI RADAR IN DIRETTA	RADARŲ DUOMENYS TIESIOGIAI
+DENTRO il lobo	LAPELIO VIDUJE
+DM4X (PSKReporter)	DM4X (PSKReporter)
+DX cluster	DX cluster
+DX cluster a scelta	Pasirinktas DX klasteris
+Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	Iš čia: pėdsakai E sluoksnyje apie 90 km aukštyje (SKiYMET radaras), elevacijos formulė, Hot A / Hot B, šoninė sklaida, trasos slopinimas, IARU atspindžių trukmė.
+Data del calcolo (UTC)	Skaičiavimo data (UTC)
+Decl.	Dekl.
+Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	Pėdsako tankis q = {0:E1} elektronų/m. Atskaitos: 172-190 dB (G4BAO skaičiavimai, cituojami GM8JBJ), 200 dB vidutiniškai ties 144 MHz (OH5IY)
+Densita' scia q = 10^	Pėdsako tankis q = 10^
+Dettaglio dei prossimi {0:F0} s: la zona utile non è in nessun passo del fascio	Kitų {0:F0} s detalės: naudingoji zona nepatenka į jokį spindulio žingsnį
+Dettaglio dei prossimi {0:F0} s: passi del settore {1} ({2:F1} s ciascuno) e passo che illumina la zona utile	Kitų {0:F0} s detalės: sektoriaus {1} žingsniai (po {2:F1} s) ir žingsnis, apšviečiantis naudingąją zoną
+Direzioni Hot A / Hot B	Hot A / Hot B kryptys
+Disconnesso	Atsijungta
+Disconnetti	Atsijungti
+Distanza        {0:F0} km   azimut {1:F1}°   (dal corrispondente {2:F1}°)	Atstumas        {0:F0} km   azimutas {1:F1}°   (nuo korespondento {2:F1}°)
+Documenti tecnici	Techniniai dokumentai
+Documento Word	Word dokumentas
+Documento esportato: {0}	Dokumentas eksportuotas: {0}
+Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.	Kur yra tiesioginių duomenų šaltiniai. Brūkšniniai apskritimai = radaro matoma dangaus zona (apie 300 km aplink stotį, pėdsakai 90 km aukštyje): joks radaras nežiūri į dangų virš jūsų trasos, duomenys rodo, koks aktyvus srautas. Taškinės linijos = atstumas nuo jūsų stoties.
+Draconidi di ottobre	Spalio Drakonidai
+E	R
+EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	GRAVES → JŪSŲ TRASOS EFEKTYVUMAS DABAR
+Effic. %	Efekt. %
+Efficienza - spiegazione	Efektyvumas - paaiškinimas
+Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Valandinis efektyvumas: {0}, {1} (UTC, vertės valandos viduryje)
+Efficienza tratta GRAVES → te	GRAVES → jūsų trasos efektyvumas
+Elev.	Elev.
+Elevazione d'antenna in funzione della distanza dallo scatter point	Antenos elevacija priklausomai nuo atstumo iki sklaidos taško
+Elevazione d'antenna verso il punto medio: {0:F1}°   (formula dell'articolo, Immagine 7)	Antenos elevacija į vidurio tašką: {0:F1}°   (straipsnio formulė, 7 pav.)
+Elevazione lobo °	Lapelio elevacija °
+Errore all'avvio: {0}	Klaida paleidžiant: {0}
+Errore: {0}	Klaida: {0}
+Esponente	Rodiklis
+Esponente dal confronto RMOB	Rodiklis iš RMOB palyginimo
+Esponente non calcolabile con questi dati.	Rodiklio su šiais duomenimis apskaičiuoti negalima.
+Esponente λ (SM6FHZ)	λ rodiklis (SM6FHZ)
+Esponente λ^k	λ^k rodiklis
+Esporta	Eksportuoti
+Esporta il documento in Word	Eksportuoti dokumentą į Word
+Esporta in Word (.docx)...	Eksportuoti į Word (.docx)...
+Europa	Europa
+FONTE PRINCIPALE	PAGRINDINIS ŠALTINIS
+FONTI	ŠALTINIAI
+Fattore di stazione K	Stoties koeficientas K
+File ADIF	ADIF failas
+File ADIF del log	Žurnalo ADIF failas
+File RMOB	RMOB failas
+File RMOB (conteggi orari del mese)	RMOB failas (mėnesio valandiniai skaičiai)
+File mancante: {0}	Trūksta failo: {0}
+Filtro	Filtras
+Filtro degli spot meteor scatter	Meteor scatter spotų filtras
+Finestra utile	Tinkamas langas
+Flusso radar	Radaro srautas
+Flusso radar: nessun dato. Premi "Scarica adesso".	Radaro srautas: duomenų nėra. Spauskite „Atsisiųsti dabar“.
+Fonte	Šaltinis
+Fonte del massimo	Maksimumo šaltinis
+Fonti	Šaltiniai
+Formato del grafico cambiato ({0}x{1}): lettura non possibile.	Pasikeitė grafiko formatas ({0}x{1}): nuskaityti negalima.
+Formato file mensile, {0}/{1}.	Mėnesio failo formatas, {0}/{1}.
+Formato tabella del bollettino ({0}/{1}): se il file contiene piu' osservatori vengono letti di seguito, usa un file con un solo osservatore.	Biuletenio lentelės formatas ({0}/{1}): jei faile yra keli stebėtojai, jie nuskaitomi iš eilės; naudokite failą su vienu stebėtoju.
+Foto	Nuotrauka
+Frequenza di arrivo MHz	Tikslinis dažnis MHz
+G3WZT, DH8BQA, geekshed.co.uk, manuale WSJT-X, WB2FKO (pings), IU6GIR (attivita' 143,050 MHz), IARU Regione 1 VHF Handbook	G3WZT, DH8BQA, geekshed.co.uk, WSJT-X vadovas, WB2FKO (pings), IU6GIR (aktyvumas 143,050 MHz), IARU 1 regiono VHF Handbook
+GEOMETRIA DELLA TRATTA (ellissoide WGS84)	TRASOS GEOMETRIJA (WGS84 elipsoidas)
+GMN e CMOR alle {0} UTC: {1} errori ({2})	GMN ir CMOR {0} UTC: {1} klaidų ({2})
+GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN ir CMOR patikrinti {0} UTC ({1} naujų failų). GMN duomenys: CC BY 4.0.
+GRAVES in linea diretta: az {0:F0}°	GRAVES tiesiogine kryptimi: az {0:F0}°
+Geminidi	Geminidai
+Geometria e attenuazione	Geometrija ir slopinimas
+Giorno per la tabella 24 h (UTC)	24 h lentelės diena (UTC)
+Giudizio	Įvertinimas
+Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Priimti spotai įrašomi į data/spot_ms, po vieną CSV failą per dieną. Trūkstami lokatoriai imami iš CALL3 bazės (data/call3.txt).
+Global Meteor Network (GMN)	Global Meteor Network (GMN)
+Global Meteor Network (GMN) - globalmeteornetwork.org/flux: flusso e ZHR misurati degli sciami. Dati CC BY 4.0; Vida et al. 2021, MNRAS 506(4), e Vida et al. 2022, MNRAS 515(2)	Global Meteor Network (GMN) - globalmeteornetwork.org/flux: išmatuotas srautų tankis ir ZHR. Duomenys CC BY 4.0; Vida et al. 2021, MNRAS 506(4), ir Vida et al. 2022, MNRAS 515(2)
+Guadagno antenna dBi (tx = rx)	Antenos stiprinimas dBi (tx = rx)
+HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (klasikiniai hot spot, antenai nukreipti)
+Host	Serveris
+Hot A	Hot A
+Hot A/B: hot spot a {0} km dal punto medio (valore scritto a mano).	Hot A/B: hot spot {0} km nuo vidurio taško (ranka įvesta vertė).
+Hot A/B: hot spot a {0} km dal punto medio, scarto {1}° (tabella AMS di J. Richardson, DJ5HG).	Hot A/B: hot spot {0} km nuo vidurio taško, nuokrypis {1}° (J. Richardsono AMS lentelė, DJ5HG).
+Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot A: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot B	Hot B
+Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}	Hot B: az. {0:F0}° ({1:+0;-0}°)  {2}
+Hot consigliato	Rekomenduojamas Hot
+Hot fuori lobo	Hot už lapelio
+Hot nel lobo	Hot lapelyje
+Hot spot dal punto medio km	Hot spot nuo vidurio taško km
+I ping sono righe brevi vicino alla portante; le scie lunghe (overdense) sono più larghe e mostrano il Doppler	Atspindžiai (ping) – trumpos linijos šalia nešlio; ilgi (tankieji) pėdsakai platesni ir rodo Doplerį
+IL CIELO VISTO DA GRAVES	DANGUS, MATOMAS IŠ GRAVES
+IMO {0} (giorno)	IMO {0} (diena)
+Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata	Korespondentu tampa GRAVES (JN27SI, aukštis 200 m), o pagrindinė trasa perskaičiuojama
+Il file scelto non e' un file locale.	Pasirinktas failas nėra vietinis.
+Il mio locator	Mano lokatorius
+Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (srauto efektyvumo sąvoka), www.kolumbus.fi/oh5iy (istorinė svetainė)
+Importa CALL3.TXT...	Importuoti CALL3.TXT...
+Impossibile leggere {0}: {1}	Nepavyko perskaityti {0}: {1}
+Impostazione del calcolo:	Skaičiavimo nuostata:
+In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	Forward scatter atveju trukmė dar auga su sec²φ (φ = {0:F0}° trasos vidurio taške; Collm matuoja backscatter režimu, φ = 0): x {1:F1}, taigi 1 s aidas Collm trasoje trunka apie {2:F0} ms.
+Indice della tratta Σ ZHR×η: {0}	Trasos indeksas Σ ZHR×η: {0}
+Indice sciami tratta	Trasos srautų indeksas
+Indice tratta (ZHR×eff.)	Trasos indeksas (ZHR×efekt.)
+Indirizzo mancante	Trūksta adreso
+Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, maggio 2025 (regole lambda^3 e lambda^2, punto medio, direzione migliore)	Ingolf SM6FHZ - "432 MHz Meteorscatter, Challenges and Techniques", 45th Nordic VUSHF, 2025 m. gegužė (lambda^3 ir lambda^2 taisyklės, vidurio taškas, geriausia kryptis)
+Ingolf SM6FHZ - RadiantCalc (grafico polare con la direzione migliore)	Ingolf SM6FHZ - RadiantCalc (polinė diagrama su geriausia kryptimi)
+International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (tabelle 5, 6 e 7)	International Meteor Organization - Meteor Shower Calendar 2026, www.imo.net (5, 6 ir 7 lentelės)
+Invia	Siųsti
+J.D. Kraus - Antennas: guadagno e apertura del lobo, G = 41253 / (thetaE x thetaH)	J.D. Kraus - Antennas: stiprinimas ir lapelio plotis, G = 41253 / (thetaE x thetaH)
+Jens DF5HC - "Meteorscatter auf UKW", conferenza DARC, gennaio 2018: formula della migliore direzione\n    di DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), diffusione a cono e scelta HOT-A / HOT-B di DJ5HG,\n    radiante utile tra 20 e 70 gradi, distanza migliore 1300-1500 km, meteore sporadiche di KB0VUK	Jens DF5HC - "Meteorscatter auf UKW", DARC konferencija, 2018 m. sausis: geriausios krypties formulė\n    pagal DH9GCD (Sin(El) x Cos(El) x Sin(P-Az)), kūginė sklaida ir HOT-A / HOT-B pasirinkimas pagal DJ5HG,\n    naudingas radiantas tarp 20 ir 70 laipsnių, geriausias atstumas 1300-1500 km, sporadiniai meteorai pagal KB0VUK
+John Drew VK5DJ - Yagi Calculator: stime del guadagno per le varianti VK3AUU, WA2PHW e DJ9BV	John Drew VK5DJ - Yagi Calculator: stiprinimo įverčiai VK3AUU, WA2PHW ir DJ9BV variantams
+John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (pagal Kaiser & Closs 1952; cituoja John Worsnop G4BAO skaičiavimus, 172-190 dB)
+Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): fiksuotas atskaitos lygis dB, ilgi pėdsakai esant žemam radiantui,\n    trasų iš Hamburgo ir iš Miuncheno kreivės; J. Richardsono AMS lentelė hot spot atstumui
+Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello	Klaus von der Heide DJ5HG - QTFGUI (pašvaistė, FAI ir meteor scatter) ir vadovas "QTFGUI Help" 2007: kūginės sklaidos dėsnis,\n    bandomasis atvejis Hamburgas - Barselona per Kvadrantidus, naudotas modeliui patikrinti
+L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (verifica delle due regole);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design e 70-CM Yagi Stacks Part 2 (Yagi VK3AUU di David Tanner):\n    simulazioni NEC usate per verificare la curva del guadagno e correggere il lobo orizzontale (0,93 x Kraus)	L.B. Cebik W4RNL - Long-Boom Yagi Rules of Thumb: A Comparison with Modeling Data (abiejų taisyklių patikra);\n    Appreciating DL6WU Wide-Band Long-Boom Yagi Design ir 70-CM Yagi Stacks Part 2 (David Tanner VK3AUU Yagi):\n    NEC modeliavimai, naudoti stiprinimo kreivei patikrinti ir horizontaliam lapeliui pataisyti (0,93 x Kraus)
+LIMITI DELLA ZONA COMUNE (incroci delle curve dove l'orizzonte di ciascuna stazione incontra lo strato E, articolo)	BENDROSIOS ZONOS RIBOS (kreivių sankirtos, kur kiekvienos stoties horizontas susitinka su E sluoksniu, straipsnis)
+La parola "{0}" c'è, ma la riga non è uno spot "DX de ..." valido.	Žodis "{0}" yra, bet eilutė nėra tinkamas "DX de ..." spotas.
+La riga non è uno spot "DX de ..." valido.	Eilutė nėra tinkamas "DX de ..." spotas.
+La scala del grafico delle quote e' cambiata: le statistiche delle quote (moda, media, mediana) restano valide, i conteggi assoluti no.	Pasikeitė aukščių grafiko skalė: aukščių statistika (moda, vidurkis, mediana) lieka galioti, absoliutūs skaičiai – ne.
+La sequenza del fascio si calcola con l'orologio del PC: sincronizzalo con un server NTP (errore di pochi decimi di secondo al massimo).	Spindulio seka skaičiuojama pagal PC laikrodį: sinchronizuokite jį su NTP serveriu (paklaida daugiausia kelios sekundės dešimtosios).
+La sequenza è legata all'ora UTC (PE1ITR): dal 2021 i passi durano 0,8 s e il ciclo di un settore 4,8 s; nel 2007 erano 3,2 s e 19,2 s. La stazione di comando a volte sposta la sequenza di qualche passo: il dettaglio è una previsione da confermare con l'ascolto. Una scia si sente solo se il fascio la illumina mentre dura: probabilità ≈ min(1, (passo + scia) / ciclo) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (durata tipica di una scia sottodensa a 143 MHz ≈ {1:F1} s).	Seka susieta su UTC laiku (PE1ITR): nuo 2021 m. žingsnis trunka 0,8 s, o sektoriaus ciklas 4,8 s; 2007 m. buvo 3,2 s ir 19,2 s. Valdymo stotis kartais paslenka seką keliais žingsniais: detalės yra prognozė, kurią reikia patvirtinti klausantis. Pėdsakas girdimas tik tada, jei spindulys jį apšviečia, kol jis egzistuoja: tikimybė ≈ min(1, (žingsnis + pėdsakas) / ciklas) = ({0:F1} + {1:F1}) / {2:F1} ≈ {3:F0} % (tipinė retojo pėdsako trukmė ties 143 MHz ≈ {1:F1} s).
+Lato	Pusė
+Lato A = a sinistra della tratta, B = a destra	Pusė A = trasos kairėje, B = dešinėje
+Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).	Raidės šalia procentų rodo, iš kurios trasos pusės ateina dauguma atspindžių. A = KAIRĖJE, žiūrint iš jūsų stoties į korespondentą (Hot A zona); B = DEŠINĖJE (Hot B zona). Verta pasukti anteną 10-30° į tą pusę (šoninė sklaida). Nėra raidės = efektyvumas mažesnis nei 1 %. Eilutė Σ: trasos indeksas = visų aktyvių srautų ZHR x efektyvumas suma. Žydros eilutės: palyginimas su DH9GCD formule (DF5HC 2018). ↑ = radiantas aukščiau nei 70° iš jūsų stoties (per aukštai).
+Le righe evidenziate sono gli sciami attivi oggi (UTC)	Paryškintos eilutės – šiandien (UTC) aktyvūs srautai
+Legenda	Legenda
+Leonidi	Leonidai
+Leonis Minoridi	Leonis Minoridai
+Limite A	Riba A
+Limite B	Riba B
+Limiti zona comune: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)	Bendrosios zonos ribos: A {0:F0}° ({1:+0;-0}°), B {2:F0}° ({3:+0;-0}°)
+Lincidi di settembre	Rugsėjo Lyncidai
+Lingua dell'interfaccia	Sąsajos kalba
+Liridi	Lyridai
+Live e dati real-time	Tiesiogiai ir realiojo laiko duomenys
+Loc DX	DX lok.
+Loc spotter	Spoterio lok.
+Locator del corrispondente non valido	Netinkamas korespondento lokatorius
+Locator della stazione non valido	Netinkamas stoties lokatorius
+Manca il nominativo per il login	Trūksta šaukinio prisijungimui
+Mappa d'Europa	Europos žemėlapis
+Mappa d'Europa non disponibile (serve la rete al primo avvio).	Europos žemėlapis neprieinamas (pirmą kartą paleidžiant reikia tinklo).
+Mappa dei radar europei	Europos radarų žemėlapis
+Mappa quadrati	Kvadratų žemėlapis
+Mappa:	Žemėlapis:
+Mappa: bordo = {0} km dalla stazione. {1}	Žemėlapis: kraštas = {0} km nuo stoties. {1}
+Mese non indicato: uso il mese corrente.	Mėnuo nenurodytas: naudojamas einamasis mėnuo.
+Meteore/ora - ieri {0} e oggi {1} (UTC)	Meteorai/val. - vakar {0} ir šiandien {1} (UTC)
+Metti GRAVES come DX	GRAVES kaip DX
+Miglior puntamento per lo sciame: ORTOGONALE alla direzione\ndi arrivo (azimut del radiante +-90°, tolleranza +-40-50°,\nSM6FHZ). In pianta: linea gialla = scorrimento\ndello sciame, punti arancioni = puntamenti, ellissi\nPREV = scie piu' probabili adesso.\nClic su un radiante: percorso con le ore UTC	Geriausias nukreipimas srautui: STATMENAI atėjimo\nkrypčiai (radianto azimutas +-90°, tolerancija +-40-50°,\nSM6FHZ). Plane: geltona linija = srauto\nslinkimas, oranžiniai taškai = nukreipimai, PREV\nelipsės = labiausiai tikėtini pėdsakai dabar.\nSpustelėkite radiantą: kelias su UTC valandomis
+Misurato a Collm e traslato a {0} MHz - ieri {1} e oggi {2} (UTC)	Išmatuota Collm ir perskaičiuota į {0} MHz - vakar {1} ir šiandien {2} (UTC)
+Mondo	Pasaulis
+Monocerotidi di dicembre	Gruodžio Monocerotidai
+N	Š
+N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Atspindžių trukmė x ({1:F1}/{0:F0})^2 = x {5:F4}: 1 s aidas ties {1:F1} MHz trunka apie {6:F0} ms ties {0:F0} MHz (IARU didžiausias atspindys ties {0:F0} MHz: {7:F0} ms).\nEksperimentinės SM6FHZ taisyklės (VUSHF 2025). Koeficientas K įvertina priimančiąją stotį (galia, antenos): jis gaunamas lyginant su RMOB stebėtoju tame pačiame diapazone.
+Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - pakrantės ir sienos 1:50 milijonų, viešoji nuosavybė, www.naturalearthdata.com (Europos žemėlapis)
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Slopinime (β = 90°, atsargiai): pradinis pėdsako spindulys {0:F1} dB (r0 = {1:F2} m ITU vidutiniame {2:F1} km aukštyje, {3:F0} MHz). Kai pėdsakas yra trasos plokštumoje (β = 0°, palankiausias atvejis), slopinimas sumažėja iki {4:F1} dB ({5:F1} dB), o atsarga padidėja iki {6:+0.0;-0.0} dB
+Nero	Juoda
+Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Nėra rekomenduojamo Hot: šiuo metu beveik nėra aktyvių srautų
+Nessun dato GMN: premi "Scarica adesso".	Nėra GMN duomenų: spauskite „Atsisiųsti dabar“.
+Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	Nėra radaro duomenų: atsisiųskite juos vidinėje kortelėje Tiesiogiai ir realiojo laiko duomenys › Radaro srautas.
+Nessuna fonte Collm in fonti_radar.csv	fonti_radar.csv nėra Collm šaltinio
+Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla per questa tratta.	Pėdsakų nenumatoma: aktyvūs srautai žemiau horizonto arba jų efektyvumas šiai trasai nulinis.
+Nessuna zona comune dello strato E ({0})	Nėra bendrosios E sluoksnio zonos ({0})
+Nessuno sciame utile in questo momento	Šiuo metu naudingų srautų nėra
+No	Ne
+No: fuori dai settori	Ne: už sektorių ribų
+No: sopra il fascio (circa 25°)	Ne: virš spindulio (apie 25°)
+No: sotto l'orizzonte di GRAVES	Ne: žemiau GRAVES horizonto
+Nominativo per il login	Šaukinys prisijungimui
+Non connesso	Neprisijungta
+Non ho riconosciuto il formato del file.	Failo formatas neatpažintas.
+Non riesco a leggere la scala verticale del flusso (etichetta in cima: {0}): valori da verificare.	Nepavyko nuskaityti vertikalios srauto skalės (viršutinė žymė: {0}): vertes reikia patikrinti.
+Non riesco ad aprire il documento: {0}	Nepavyko atverti dokumento: {0}
+Non è un punto sulla mappa: è una rete mondiale di telecamere (soprattutto amatoriali) sparse in molti paesi di tutti i continenti.	Tai ne taškas žemėlapyje: tai pasaulinis kamerų (daugiausia mėgėjiškų) tinklas, išsidėstęs daugelyje šalių visuose žemynuose.
+Nota: i dati dei radar appartengono ai rispettivi enti. Prima di distribuire il programma va chiesto il permesso di prelevarli automaticamente.	Pastaba: radarų duomenys priklauso atitinkamoms institucijoms. Prieš platinant programą reikia gauti leidimą juos automatiškai atsisiųsti.
+Notte	Naktinė
+Nuovo locator del corrispondente dalla mappa: {0}	Naujas korespondento lokatorius iš žemėlapio: {0}
+Nuovo locator della stazione dalla mappa: {0}	Naujas stoties lokatorius iš žemėlapio: {0}
+Nuovo tentativo tra 30 s	Kitas bandymas po 30 s
+Nuvola	Debesis
+O	V
+ORA MIGLIORE DEL GIORNO	GERIAUSIAS DIENOS LAIKAS
+Ora	Laikas
+Ora UTC	UTC laikas
+Ore (da −12 a +36 h)	Valandos (nuo −12 iki +36 h)
+Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Bendros valandos: {0}. RMOB/Collm santykio mediana = {1:F4}.\nEmpirinis rodiklis (kai K = 1): k = {2:F2}  (SM6FHZ taisyklė: 3).\n\nTaikyti šį rodiklį? (Arba palikti k = 3 ir nustatyti koeficientą K = {3:F2}.)
+Orionidi	Orionidai
+Orionidi di novembre	Lapkričio Orionidai
+Osservatore RMOB	RMOB stebėtojas
+PREVISIONE SPERIMENTALE	EKSPERIMENTINĖ PROGNOZĖ
+PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	KITAS PLUOŠTO PRAĖJIMAS PER ZONĄ
+PSKReporter MQTT	PSKReporter MQTT
+Passo	Žingsnis
+Pastello acquamarina	Pastelinė akvamarino
+Pastello arancione	Pastelinė oranžinė
+Pastello azzurro	Pastelinė žydra
+Pastello indaco	Pastelinė indigo
+Pastello lilla	Pastelinė alyvinė
+Pastello marrone	Pastelinė ruda
+Pastello rosa	Pastelinė rožinė
+Pastello verde	Pastelinė žalia
+Pegasidi di luglio	Liepos Pegasidai
+Perseidi	Perseidai
+Personalizzata	Pasirinktinė
+Phoenicidi	Phoenicidai
+Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Planas: geltona linija = pasirinkto (arba palankiausio) srauto slinkimas, PREV elipsės = kur dabar krenta labiausiai tikėtini pėdsakai. Dangaus skliautas dešinėje (Teka/Leidžiasi UTC laiku, {0}): geltona = efektyvumas >= 50 % ir ZHR >= 2, oranžinė >= 20 %, pilka = beveik neaktyvus.
+Piscidi di aprile diurne	Dieniniai balandžio Piscidai
+Porta	Prievadas
+Portata alla quota delle scie con lobo a {0:F1}°: {1:F0} km	Nuotolis pėdsakų aukštyje, kai lapelis {0:F1}°: {1:F0} km
+Potenza W	Galia W
+Potenza {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (guadagno in dBi)	Galia {0:F0} W = {1:F1} dBm, EIRP = {2:F1} dBm (stiprinimas dBi)
+Previsione /ora	Prognozė /val.
+Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	Meteorų srautų efektyvumo prognozė ir skaičiavimas tiesiogiai meteor scatter ryšiams
+Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}	Eksperimentinė kitų 24 valandų prognozė ties {0} MHz: {1}
+Previsione {0} /ora	Prognozė {0} /val.
+Previsione {0} MHz (rifl./ora)	Prognozė {0} MHz (atsp./val.)
+Pronto	Paruošta
+Prossimo massimo (UTC)	Kitas maksimumas (UTC)
+Prova del filtro	Filtro bandymas
+Prudente	Atsargi
+Punt. migliore	Geriausias nukr.
+Puntamento {0:F0}°: Hot A {1}, Hot B {2}	Nukreipimas {0:F0}°: Hot A {1}, Hot B {2}
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta (valore scritto a mano; MSHV usa 150 km)	Taškai {0:F0} km abipus vidurio taško, statmenai trasai (ranka įvesta vertė; MSHV naudoja 150 km)
+Punti a {0:F0} km ai lati del punto medio, perpendicolari alla tratta: scarto {1:F1}° dalla tabella AMS di J. Richardson (13° a 1000 km, 11° a 1250, 10° a 1500 e 2000), riportata da DJ5HG	Taškai {0:F0} km abipus vidurio taško, statmenai trasai: nuokrypis {1:F1}° pagal J. Richardsono AMS lentelę (13° ties 1000 km, 11° ties 1250, 10° ties 1500 ir 2000), pateiktą DJ5HG
+Punto di riflessione	Atspindžio taškas
+Punto medio     {0}  ({1:F2}N {2:F2}E)	Vidurio taškas  {0}  ({1:F2}N {2:F2}E)
+Punto medio (forward)	Vidurio taškas (forward)
+Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Vidurio taškas {0}, elev. {1:F1} km: {2:F1}°
+Puppidi-Velidi	Puppidai-Velidai
+Quadrantidi	Kvadrantidai
+Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Keturios fazuotosios gardelės dengia pietinę dangaus dalį nuo 90° iki 270° azimuto keturiais 45° sektoriais (D, C, B, A); kiekvienas sektorius padalytas į 6 žingsnius po 7,5°, apšviečiamus vienas po kito, tuo pačiu metu visuose keturiuose sektoriuose (žingsniai numeruojami nuo 1 iki 6 pradedant mažiausiu azimutu). Spindulys apie 25° pločio pagal elevaciją: pėdsakų aukštyje jis dengia spalvotą žiedą tarp dviejų brūkšninių apskritimų. Oranžiniai/rožiniai taškai = GRAVES → jūsų trasos PREV zonos, žalia linija = jūsų stoties kryptis, raudona linija = nuo jūsų stoties iki rekomenduojamo hot spot (PE1ITR).
+Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Pėdsakų aukštis ir parinktys pasirinkti rankiniu būdu. Pasirenkama automatiškai, kai pakeičiate aukštį, langelį „iš radaro“, ilgus pėdsakus ar kampą β.
+Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Fiksuotas 102 km aukštis, ilgesni pėdsakai esant žemam radiantui ir kampas β, kaip DJ5HG darbe "Die Geometrie von Meteorscatterverbindungen" (2004).\nPalyginimas su jo kreivėmis: vidutiniškai 2 dB mažiau, tipinis nuokrypis 5 dB; vyrauja išilgai trasos išsidėstę radiantai.
+Quota scie      {0:F1} km (strato E){1}	Pėdsakų aukštis {0:F1} km (E sluoksnis){1}
+Quota scie km	Pėdsakų aukštis km
+Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Pėdsakų aukščiai (Collm): dažniausias {0:F1} km, vidurkis {1:F1}, mediana {2:F1}, st. nuokr. {3:F1} km
+RADAR GRAVES (linguetta Radar GRAVES)	GRAVES RADARAS (kortelė GRAVES radaras)
+RADIANTE BASSO LUNGO LA TRATTA: {0}. L'efficienza calcolata resta bassa, ma con scie radenti allineate alla tratta DJ5HG prevede riflessioni rare e forti: vale la pena ascoltare.	ŽEMAS RADIANTAS IŠILGAI TRASOS: {0}. Apskaičiuotas efektyvumas lieka mažas, tačiau esant slystantiems pėdsakams išilgai trasos DJ5HG tikisi retų ir stiprių atspindžių: verta klausytis.
+RADIANTE TROPPO ALTO (sopra {0}°): {1}. Le scie scendono quasi verticali e riflettono poco verso la tratta (DF5HC, DH9GCD).	RADIANTAS PER AUKŠTAI (virš {0}°): {1}. Pėdsakai krenta beveik vertikaliai ir mažai atspindi trasos kryptimi (DF5HC, DH9GCD).
+RBN: porta 7000 = CW e RTTY, porta 7001 = FT8. Login con il solo nominativo. Gli skimmer RBN raramente decodificano i modi MS: serve soprattutto per gli spot con <MS> nel commento.	RBN: prievadas 7000 = CW ir RTTY, prievadas 7001 = FT8. Prisijungimas tik su šaukiniu. RBN skimeriai retai dekoduoja MS modas: jis naudingas daugiausia spotams su <MS> komentare.
+REGOLE SPERIMENTALI TRA LE BANDE (SM6FHZ, VUSHF 2025)	EKSPERIMENTINĖS TAISYKLĖS TARP JUOSTŲ (SM6FHZ, VUSHF 2025)
+RICOSTRUZIONE CRONOLOGICA · {0} UTC	CHRONOLOGINĖ REKONSTRUKCIJA · {0} UTC
+RMOB usa GRAVES per i conteggi orari delle meteore: confronta i tuoi ping con gli osservatori su 143,050 MHz	RMOB naudoja GRAVES valandiniams meteorų skaičiams: palyginkite savo atspindžius su stebėtojais 143,050 MHz dažniu
+RMOB {0} (scala a destra)	RMOB {0} (skalė dešinėje)
+RMOB {0}: {1} ore lette alle {2} UTC	RMOB {0}: {1} val. nuskaityta {2} UTC
+RMOB – osservatori su 143,050 MHz	RMOB – stebėtojai 143,050 MHz dažniu
+RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; bollettini mensili rmob.org/rmobtext (osservatori GRAVES 143,050 MHz: Planetario di Venezia, Faenza, Rovereto e altri)	RMOB, Radio Meteor Observatories On Line (Pierre Terrier) - www.rmob.org; mėnesio biuleteniai rmob.org/rmobtext (GRAVES 143,050 MHz stebėtojai: Venecijos planetariumas, Faenza, Roveretas ir kiti)
+Raccolta dati	Duomenų rinkimas
+Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	Rekomendacija ITU-R P.843-1 (1997): kampas beta tarp pėdsako ir trasos plokštumos, pradinis pėdsako spindulys, vidutinis aukštis priklausomai nuo dažnio
+Radar GRAVES	GRAVES radaras
+Radar meteorico di Collm, Universita' di Lipsia (LIM) e IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php	Collm meteorų radaras, Leipcigo universitetas (LIM) ir IAP Kuehlungsborn - wetterdaten.meteo.uni-leipzig.de/radar_flux.php
+Radiante:	Radiantas:
+Raggio della mappa	Žemėlapio spindulys
+Reverse Beacon Network	Reverse Beacon Network
+Ricava l'esponente dal file RMOB	Rodiklį gauti iš RMOB failo
+Ricevitore	Imtuvas
+Riconnessione tra {0} s	Prisijungiama iš naujo po {0} s
+Riconnetti	Prisijungti iš naujo
+Riepilogo dell'anno (ZHR misurati, GMN)	Metų apžvalga (išmatuoti ZHR, GMN)
+Riga {0} ignorata (colonne insufficienti)	Eilutė {0} praleista (per mažai stulpelių)
+Riga {0}: {1}	Eilutė {0}: {1}
+Riporta il momento del calcolo al tempo reale	Grąžinti skaičiavimo laiką į realų laiką
+Rispetto a 144 MHz: numero/intensità x {0:F3} ({1:+0.0;-0.0} dB), durata x {2:F2}. Ping massimo IARU a {3:F0} MHz: {4:F0} ms	Palyginti su 144 MHz: skaičius/intensyvumas x {0:F3} ({1:+0.0;-0.0} dB), trukmė x {2:F2}. IARU didžiausias atspindys ties {3:F0} MHz: {4:F0} ms
+Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) e "Graves Radar Update April 2021" – pe1itr.com/graves	Rob Hardenberg PE1ITR, "The 143.050 MHz Graves Radar, a VHF Beacon" (DUBUS 4/2007) ir "Graves Radar Update April 2021" – pe1itr.com/graves
+Rotellina = zoom, trascina = sposta, mouse sopra un quadrato = QSO	Ratukas = mastelis, tempti = slinkti, pelė virš kvadrato = QSO
+S	P
+SCARTATO: "{0}" trovato, ma la frequenza {1:F1} kHz non è in una banda scelta.	ATMESTA: "{0}" rastas, bet dažnis {1:F1} kHz nėra pasirinktame diapazone.
+SCARTATO: frequenza sotto 27990,0 kHz.	ATMESTA: dažnis žemiau 27990,0 kHz.
+SCARTATO: fuori dalle finestre MS e nessuna parola del filtro.	ATMESTA: už MS langų ir nėra nė vieno filtro žodžio.
+SCARTATO: il commento dichiara un'altra propagazione ({0}) e non c'è un modo MS.	ATMESTA: komentare nurodytas kitas sklidimas ({0}) ir nėra MS modos.
+SCIAME PIÙ FAVOREVOLE	PALANKIAUSIAS SRAUTAS
+SEZIONE - le scie più probabili viste dall'antenna verso il corrispondente (az. {0}°)	PJŪVIS - labiausiai tikėtini pėdsakai, matomi iš antenos korespondento kryptimi (az. {0}°)
+SGO, Finlandia	SGO, Suomija
+Scarica RMOB adesso	Atsisiųsti RMOB dabar
+Scarica adesso	Atsisiųsti dabar
+Scarta subito le righe del cluster sotto 27990,0 kHz (non compaiono nella console e non si memorizzano)	Iš karto atmesti klasterio eilutes žemiau 27990,0 kHz (jos nerodomos konsolėje ir nesaugomos)
+Scarto d'antenna degli hot spot dalla tabella AMS di J. Richardson riportata da DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km. Togli la spunta per scrivere la distanza a mano (MSHV usa 150 km).	Hot spot antenos nuokrypis pagal J. Richardsono AMS lentelę, pateiktą DJ5HG: 13° ties 1000 km, 11° ties 1250 km, 10° ties 1500 ir 2000 km. Nuimkite varnelę, kad atstumą įvestumėte ranka (MSHV naudoja 150 km).
+Scia meteorica	Meteoro pėdsakas
+Sciame	Srautas
+Sciame più favorevole	Palankiausias srautas
+Sciame più utile: {0} (ZHR {1}, efficienza {2} %)	Naudingiausias srautas: {0} (ZHR {1}, efektyvumas {2} %)
+Sciami	Srautai
+Sciami in diretta	Srautai tiesiogiai
+Sciami sopra l'orizzonte: {0}	Srautų virš horizonto: {0}
+Scie più lunghe con il radiante basso (DJ5HG)	Ilgesni pėdsakai esant žemam radiantui (DJ5HG)
+Scrivi il nome dell'osservatore RMOB come compare nel nome del suo file (es. NOME_112026rmob.TXT -> NOME).	Įrašykite RMOB stebėtojo vardą taip, kaip jis yra failo pavadinime (pvz., VARDAS_112026rmob.TXT -> VARDAS).
+Scrivi il nominativo per il login prima di connettere.	Prieš jungdamiesi įrašykite šaukinį prisijungimui.
+Segnale minimo dBm	Minimalus signalas dBm
+Sequenza del fascio	Spindulio seka
+Servono sia i dati di Collm sia un file RMOB delle stesse ore.	Reikia ir Collm duomenų, ir tų pačių valandų RMOB failo.
+Sextantidi diurne	Dieniniai Sextantidai
+Shelby W8WN - qsl.net/w8wn/hscw (elevazione e offset ottimali)	Shelby W8WN - qsl.net/w8wn/hscw (optimali elevacija ir poslinkis)
+Sigla	Kodas
+Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti da puntare.	Tai tolimiausi dangaus kraštai, matomi iš abiejų stočių, o ne taškai, į kuriuos reikia nukreipti.
+Sorge	Teka
+Sorgente Antielio	Antihelio šaltinis
+Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Išjungta (atsargiai): kiekvienas pėdsakas sveriamas radianto elevacijos sinusu, nes esant žemam radiantui į km² nukrenta mažiau meteorų.\nĮjungta: kaip DJ5HG (2004), esant žemam radiantui pėdsakai ilgesni (naudingas sluoksnio storis, 15 km, padalytas iš elevacijos sinuso, iki 100 km) ir dažniau tenkina atspindžio dėsnį. Abu poveikiai kompensuoja vienas kitą virš maždaug 9° elevacijos: efektyvumas esant žemam radiantui didėja, esant aukštam nesikeičia.
+Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	MS spotai iš kortelės „Duomenų rinkimas“. Kiekvienam ryšiui debesis rodo, kur susitelkia labiausiai tikėtini pėdsakai tai trasai ir tai valandai (veidrodinis atspindys, aktyvių srautų suma). Brūkšniniai debesys = tik sporadiniai meteorai. Spotai, kurių stotis yra už žemėlapio ribų, nepiešiami; ką tik atėję (mažiau nei 3 minutės) mirksi vieną minutę.
+Spot MS raccolti	Surinkti MS spotai
+Spot da mostrare	Rodomi spotai
+Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	PSKReporter spotai tiesiogiai per MQTT (mqtt.pskreporter.info, M0LTE paslauga): prisijungti nereikia, spotai ateina jau su siunčiančios ir priimančios stoties lokatoriais. Viena tema eilutėje arba atskirtos ;  formatas pskr/filter/v2/diapazonas/režimas/tx šaukinys/rx šaukinys/... (+ = bet koks, # = likusi dalis).
+Spot meteor scatter raccolti (i più recenti in alto)	Surinkti meteor scatter spotai (naujausi viršuje)
+Stazione	Stotis
+Stazione        {0}   quota {1:F0} m	Stotis          {0}   aukštis {1:F0} m
+Stima sperimentale (regole SM6FHZ): meteore/ora a {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; durata dei ping x {4:F3}. Ping massimo IARU a {0:F0} MHz: {5:F0} ms. Valori indicativi, da confrontare con l'esperienza in banda.{6}	Eksperimentinis įvertis (SM6FHZ taisyklės): meteorai/val. ties {0:F0} MHz = Collm {1:F1} MHz x ({1:F1}/{0:F0})^{2:F1} = x {3:F4}; atspindžių trukmė x {4:F3}. IARU didžiausias atspindys ties {0:F0} MHz: {5:F0} ms. Orientacinės vertės, lygintinos su patirtimi eteryje.{6}
+Svuota la tabella	Išvalyti lentelę
+Swan Meteor Skyview di DL1DBC - swan.ms (riferimento per la grafica della volta celeste)	DL1DBC Swan Meteor Skyview - swan.ms (dangaus skliauto grafikos pavyzdys)
+Sì	Taip
+Sì · settore {0}	Taip · sektorius {0}
+TRATTA	TRASA
+TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	TRASA UŽ PĖDSAKO HORIZONTO: kai pėdsakai {0:F1} km aukštyje, vidurio taškas yra {1:F1}° žemiau horizonto. Reikia pėdsakų ne žemiau kaip {2:F0} km: ryšys galimas tik per aukščiausius pėdsakus, efektyvumas ir slopinimas yra ties modelio riba.
+Tauridi Nord	Šiaurės Tauridai
+Tauridi Sud	Pietų Tauridai
+Tavistock, Ontario (Canada)	Tavistock, Ontarijas (Kanada)
+Tema	Tema
+Tempo reale	Realus laikas
+Tipo	Tipas
+Traffico MS in diretta · {0}	MS eismas tiesiogiai · {0}
+Traffico in diretta	Eismas tiesiogiai
+Traffico meteor scatter in diretta	Meteor scatter eismas tiesiogiai
+Tramonta	Leidžiasi
+Traslato	Perskaičiuota
+Traslato {0}	Perskaičiuota {0}
+Tratta calcolata: {0:F0} km, {1} punti di riflessione campionati in {2:F1} s. {3}	Trasa apskaičiuota: {0:F0} km, {1} atspindžio taškų imtis per {2:F1} s. {3}
+Tratta piu' lunga del doppio della portata alla quota delle scie: le due stazioni non vedono una zona comune dello strato E.	Trasa ilgesnė nei dvigubas nuotolis pėdsakų aukštyje: abi stotys nemato bendrosios E sluoksnio zonos.
+Tratta troppo corta	Trasa per trumpa
+Tratta {0}: {1:F0} km, az. {2:F0}°	Trasa {0}: {1:F0} km, az. {2:F0}°
+Troppe poche ore in comune ({0}) tra Collm e il file RMOB.	Per mažai bendrų valandų ({0}) tarp Collm ir RMOB failo.
+Tutti i file	Visi failai
+USB su 143,049 MHz (nota a circa 1 kHz) oppure 143,050 MHz, AGC lento o spento, banda audio di almeno 2,4 kHz	USB ties 143,049 MHz (tonas apie 1 kHz) arba 143,050 MHz, lėtas arba išjungtas AGC, garso juosta ne siauresnė nei 2,4 kHz
+Univ. Lipsia / IAP Kühlungsborn	Leipcigo univ. / IAP Kühlungsborn
+Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Šiuose languose esantis spotas priimamas ir be modos pavadinimo, išskyrus atvejus, kai komentare nurodytas kitas sklidimas viena iš šių žymų:
+Ursidi	Ursidai
+Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Taikoma spotams už langų ir spotams su kito sklidimo žyma: jie paliekami, jei juose yra vienas iš įjungtų žodžių, parašytas didžiosiomis, mažosiomis ar mišriomis raidėmis. MSK144, FSK441, PSK2K, JTMS ir JT6M yra skaitmeninės modos, naudojamos tik meteor scatter: spotas tikrai yra MS. <MS> bendrai nurodo, kad ryšys įvyko per meteor scatter.
+Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Atsargiausios vertės, pradinė nuostata: pėdsakų aukštis, išmatuotas Collm radaru (langelis „iš radaro“), įprasti pėdsakai, kampas β įjungtas.\nPalyginimas su DJ5HG kreivėmis (Kvadrantidai, trasos iš Hamburgo): vidutiniškai 7 dB mažiau, su ta pačia eiga pagal valandas (formos nuokrypis apie 3 dB).
+Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Atsargios vertės: trasos plokštumą kertantis pėdsakas (β = 90°, nepalankiausias atvejis), įskaitant pradinį pėdsako spindulį (ITU-R P.843) vidutiniame aidų aukštyje kiekvienam dažniui
+Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Į GRAVES → jūsų trasos rekomenduojamą hot spot (skydelis Trasa), maža elevacija
+Vista dall'alto (E a destra)	Vaizdas iš viršaus (R dešinėje)
+Waterfall	Waterfall
+Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – siųstuvas Broye-lès-Pesmes (47,348° N 5,515° E)
+YA-MS - nessuna connessione	YA-MS - nėra ryšio
+YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	IC8TEM YAEC – kortelė GRAVES radaras (eskizas, iš kurio ji kilo)
+ZHR ora	ZHR dabar
+ZONA UTILE NEL FASCIO DI GRAVES	NAUDINGOJI ZONA GRAVES PLUOŠTE
+a DESTRA guardando verso il corrispondente	DEŠINĖJE, žiūrint į korespondentą
+a SINISTRA guardando verso il corrispondente	KAIRĖJE, žiūrint į korespondentą
+a cura di	parengė
+a cura di Costantino IC8TEM	parengė Costantino IC8TEM
+accettati per finestra di frequenza: {0}	priimta pagal dažnių langą: {0}
+adesso	dabar
+adesso {0}	dabar {0}
+adesso · ancora {0:F1} s	dabar · dar {0:F1} s
+aggiornamento una volta al giorno	atnaujinama kartą per dieną
+alfa-Capricornidi	alfa Kaprikornidai
+alfa-Centauridi	alfa Centauridai
+alfa-Monocerotidi	alfa Monocerotidai
+ant_radiante.csv: riga ignorata: {0}	ant_radiante.csv: eilutė praleista: {0}
+antenna verso {0}: az {1:F0}° · el {2:F1}°\nGRAVES in linea diretta: az {3:F0}°	antena į {0}: az {1:F0}° · el {2:F1}°\nGRAVES tiesiogine kryptimi: az {3:F0}°
+antenna {0}°	antena {0}°
+auto (AMS)	auto (AMS)
+azimut rispetto al corrispondente	azimutas korespondento atžvilgiu
+beta-Tauridi diurne	Dieniniai beta Tauridai
+buono	geras
+calcolato da λ	apskaičiuota iš λ
+calcolo della tratta GRAVES → te in corso...	skaičiuojama GRAVES → jūsų trasa...
+circumpolare	cirkumpoliarinis
+clic destro =	dešinysis spust. =
+clic sinistro =	kairysis spust. =
+collegamento via meteor scatter	ryšys per meteor scatter
+comandi dopo il login, separati da ;	komandos po prisijungimo, atskirtos ;
+comando da inviare (es. sh/dx 20)	siunčiama komanda (pvz., sh/dx 20)
+confermato (QSL o LoTW)	patvirtinta (QSL arba LoTW)
+copia locale del {0} UTC	vietinė kopija, {0} UTC
+corrispondente	korespondentas
+dal radar	iš radaro
+dati CC BY 4.0 (Vida et al. 2021, 2022)	duomenys CC BY 4.0 (Vida et al. 2021, 2022)
+delta-Aquaridi Sud	Pietų delta Akvaridai
+eco	aidas
+eco attese ≈ {0:F0}/ora (sperimentale: previsione × fascio {1:F0} %)	laukiami aidai ≈ {0:F0}/val. (eksperimentinis: prognozė × spindulys {1:F0} %)
+eco possibile (+{0:F1} s di scia)	aidas galimas (+{0:F1} s pėdsako)
+effic. %	efekt. %
+effic. < 20%	efekt. < 20%
+effic. >= 20%	efekt. >= 20%
+effic. >= 50%	efekt. >= 50%
+efficienza %	efektyvumas %
+efficienza {0}% alle {1}:30, lato {2}	efektyvumas {0}% {1}:30, pusė {2}
+elettroni/m	elektronų/m
+epsilon-Geminidi	epsilon Geminidai
+epsilon-Perseidi di settembre	Rugsėjo epsilon Perseidai
+errore {0}	klaida {0}
+errore: {0}	klaida: {0}
+eta-Aquaridi	eta Akvaridai
+eta-Eridanidi	eta Eridanidai
+eta-Liridi	eta Lyridai
+finestra {0} kHz	langas {0} kHz
+fuori dal lobo	už lapelio
+gamma-Draconidi di luglio	Liepos gama Drakonidai
+gamma-Ursae Minoridi	gama Ursae Minoridai
+gradi	laipsniai
+hot spot (solo sporadiche) {0}	hot spot (tik sporadiniai) {0}
+il giorno scelto non è oggi	pasirinkta diena nėra šiandien
+indice	indeksas
+indice sciami tratta (scala a destra)	trasos srautų indeksas (skalė dešinėje)
+indice tratta	trasos indeksas
+invariato	nepakito
+invariato (controllato alle {0} UTC)	nepakito (tikrinta {0} UTC)
+kappa-Cygnidi	kapa Cygnidai
+kappa-Leonidi diurne	Dieniniai kapa Leonidai
+la mia stazione	mano stotis
+la tua stazione	jūsų stotis
+lato prevalente {0} ({1:F0}%)	vyraujanti pusė {0} ({1:F0}%)
+lavorato	dirbta
+lim. A	rib. A
+lim. B	rib. B
+limiti zona comune	bendrosios zonos ribos
+linguetta "{0}"	kortelė „{0}“
+lobo antenna	antenos lapelis
+lobo {0}°	lapelis {0}°
+locale	vietinis
+mai scaricato	niekada neatsisiųsta
+mappa: bordo = {0} km dalla stazione	žemėlapis: kraštas = {0} km nuo stoties
+max Σ {0:F1} alle {1:00}:30	maks. Σ {0:F1} {1:00}:30
+medio	vidutinis
+meteore	meteorai
+meteore per km di quota	meteorai aukščio kilometrui
+meteore/ora radar	radaro meteorai/val.
+meteore/ora stimate	įvertinti meteorai/val.
+miglior punt.	geriaus. nukr.
+misura il flusso e lo ZHR di ogni sciame attivo	matuoja kiekvieno aktyvaus srauto tankį ir ZHR
+mobile	judantis
+modo digitale MS	MS skaitmeninė moda
+nessun ADIF caricato	ADIF neįkeltas
+nessun dato radar: vedi Live e dati real-time › Flusso radar	nėra radaro duomenų: žr. Tiesiogiai ir realiojo laiko duomenys › Radaro srautas
+nessun file RMOB caricato	RMOB failas neįkeltas
+nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	joks spindulio žingsnis neapšviečia naudingosios zonos\npagautas pėdsakas ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
+nessuna rete attiva	nėra aktyvaus tinklo
+nessuno sciame utile adesso: hot spot più adatto al fascio	dabar naudingų srautų nėra: spinduliui tinkamiausias hot spot
+nessuno sciame utile in questo giorno	šią dieną naudingų srautų nėra
+nessuno sciame utile in questo momento	šiuo metu naudingų srautų nėra
+nominativo	šaukinys
+nuova parola	naujas žodis
+nuovo dato	nauji duomenys
+nuovo dato alle {0} UTC	nauji duomenys {0} UTC
+nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	debesies šiai trasai apskaičiuoti negalima (per trumpa arba per ilga)
+nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	debesis {0}: {1:F0} % atspindžių, {2:F0} × {3:F0} km, ašis {4:F0}°
+omega-Cetidi Nord diurne	Dieniniai šiaurės omega Cetidai
+omega-Cetidi Sud diurne	Dieniniai pietų omega Cetidai
+orizzonte del fascio	spindulio horizontas
+orologio del PC sincronizzato	kompiuterio laikrodis sinchronizuotas
+osservatori RMOB che ascoltano GRAVES	RMOB stebėtojai, klausantys GRAVES
+parola aggiunta	pridėtas žodis
+passi	žingsniai
+passo {0}{1} ogni {2:F1} s · alle {3} ...\nscia colta ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}	žingsnis {0}{1} kas {2:F1} s · {3} ...\npagautas pėdsakas ≈ {4:F0} % = ({5:F1} + {6:F1}) / {2:F1}
+percorso rad.	rad. kelias
+pi-Puppidi	pi Puppidai
+prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)	automatinis atsisiuntimas kas 5 minutes (įjungti tik gavus RMOB leidimą)
+previsione {0} MHz /ora	prognozė {0} MHz /val.
+puntamento migliore {0}° / {1}°	geriausias nukreipimas {0}° / {1}°
+puntare a {0:F0}° ({1:+0;-0}° dal corrispondente), elevazione {2:F1}°, hot spot a {3:F0} km	nukreipti į {0:F0}° ({1:+0;-0}° nuo korespondento krypties), elevacija {2:F1}°, hot spot už {3:F0} km
+quasi inattivo	beveik neaktyvus
+quota m	aukštis m
+radar SKiYMET 36,2 MHz	SKiYMET radaras 36,2 MHz
+radar meteorico 17-38 MHz, orbite	meteorų radaras 17-38 MHz, orbitos
+radar meteorico 36,9 MHz	meteorų radaras 36,9 MHz
+radio, diurno	radijo, dieninis
+rete assente: {0}	nėra tinklo: {0}
+riflessioni/ora	atspindžiai/val.
+riflessioni/ora a {0} MHz	atspindžiai/val. ties {0} MHz
+righe ricevute      {0}\nspot letti          {1}\nspot MS accettati   {2}\nscartati (parola)   {3}\nscartati (banda)    {4}\nspot MS ultima ora  {5}	gauta eilučių       {0}\nperskaityta spotų   {1}\npriimta MS spotų    {2}\natmesta (žodis)     {3}\natmesta (diapaz.)   {4}\nMS spotų per val.   {5}
+righe sotto 27990 kHz scartate: {0}	atmesta eilučių žemiau 27990 kHz: {0}
+righe {0}, spot letti {1}, MS {2}	eilutės {0}, perskaityti spotai {1}, MS {2}
+scala letta dal grafico: 0-{0} meteore/ora	skalė, nuskaityta iš grafiko: 0-{0} meteorų/val.
+scala non letta	skalė nenuskaityta
+scala tarata 0-1200 meteore/ora	kalibruota skalė 0-1200 meteorų/val.
+scarso	silpnas
+scartati	atmesti
+scartati per altra propagazione: {0}	atmesta dėl kito sklidimo: {0}
+sciame migliore {0} {1}: ZHR {2:F0} × eff. {3:F0} %	geriausias srautas {0} {1}: ZHR {2:F0} × efekt. {3:F0} %
+scorrimento sciame	srauto slinkimas
+segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili	atkarpos = pėdsakai (±10 km apie aukštį), orientuoti į radiantą; storesni = labiau tikėtini
+sempre sotto	visada žemiau
+sigma-Hydridi	sigma Hydridai
+sporadiche	sporadiniai
+stima a {0} MHz (scala a destra)	įvertis ties {0} MHz (skalė dešinėje)
+tra {0:F1} s	po {0:F1} s
+traslato a {0} MHz (scala a destra)	perskaičiuota į {0} MHz (skalė dešinėje)
+trasmettitore 143,050 MHz	siųstuvas 143,050 MHz
+tratta / DX	trasa / DX
+tratta GRAVES → te non calcolata	GRAVES → jūsų trasa neapskaičiuota
+tu {0}	jūs {0}
+ultima ora	paskutinė valanda
+ultime 24 ore	paskutinės 24 valandos
+ultime {0} ore	paskutinės {0} val.
+ultimi {0} minuti	paskutinės {0} min.
+var.	kint.
+varie (tab. 6 IMO)	įvairūs (IMO 6 lent.)
+versione	versija
+visuale	vizualinis
+zeta-Perseidi diurne	Dieniniai zeta Perseidai
+zona PREV	PREV zona
+{0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
+{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\ntrasos indeksas {1:F1}\nvyraujanti pusė {2} ({3:F0}%)
+{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indeksas {2:F1}\nvyraujanti pusė {3}\n{4}
+{0:F0} % delle riflessioni arriva da questo lato	{0:F0} % atspindžių ateina iš šios pusės
+{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, numatomi atspindžiai/val.\ndabar {1:F0} - po 1 h {2} - po 2 h {3}\neksperimentinis (Collm, SM6FHZ taisyklės)
+{0:F0} km	{0:F0} km
+{0} (dal radiante, az. {1}°)	{0} (nuo radianto, az. {1}°)
+{0} (in rosso sulla mappa)	{0} (raudonai žemėlapyje)
+{0} (~{1} calc.)	{0} (~{1} apsk.)
+{0} MHz: {1}	{0} MHz: {1}
+{0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).	Nuskaityta {0} QSO, {1} QSO kvadratų 50-432 MHz juostose, atmesta {2} QSO (kitos juostos arba be kvadrato).
+{0} UTC (momento del calcolo)	{0} UTC (skaičiavimo laikas)
+{0} UTC (tempo reale)	{0} UTC (realus laikas)
+{0} UTC · {1:F1} kHz · {2:F0} km	{0} UTC · {1:F1} kHz · {2:F0} km
+{0} consigliato ora: az. {1}°	{0} rekomenduojamas dabar: az. {1}°
+{0} consigliato ora: az. {1}° ({2}% delle riflessioni previste)	{0} rekomenduojamas dabar: az. {1}° ({2}% numatomų atspindžių)
+{0} contatti sulla mappa · {1} fuori dalla mappa · {2} senza locator	{0} ryšių žemėlapyje · {1} už žemėlapio · {2} be lokatoriaus
+{0} dB rispetto al riferimento di DJ5HG	{0} dB DJ5HG atskaitos atžvilgiu
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (passo {3} di 6)	{0} iš GRAVES: az {1:F1}° · el {2:F1}° (žingsnis {3} iš 6)
+{0} da GRAVES: az {1:F1}° · el {2:F1}° (settori da 90° a 270°, fascio fino a circa 25°)	{0} iš GRAVES: az {1:F1}° · el {2:F1}° (sektoriai nuo 90° iki 270°, spindulys iki maždaug 25°)
+{0} h	{0} h
+{0} h rispetto ad adesso	{0} h nuo dabar
+{0} km dalla tua stazione	{0} km nuo jūsų stoties
+{0} spot MS in memoria	atmintyje {0} MS spotų
+{0} {1} - {2:F0} % alle {3} UTC ({4} ora locale)	{0} {1} - {2:F0} % {3} UTC ({4} vietos laiku)
+{0} · zona	{0} · zona
+{0}: non lavorato	{0}: nedirbta
+{0}: {1}  az. da me {2:F0}° (scarto {3:+0;-0}°), dal corrispondente {4:F0}°, distanza {5:F0} km	{0}: {1}  az. nuo manęs {2:F0}° (nuokrypis {3:+0;-0}°), nuo korespondento {4:F0}°, atstumas {5:F0} km
+{0}: {1}  az. da me {2:F1}° (scarto {3:+0.0;-0.0}° dalla direzione diretta), dal corrispondente {4:F0}°, distanza {5:F0} km, elevazione {6:F1}°	{0}: {1}  az. nuo manęs {2:F1}° (nuokrypis {3:+0.0;-0.0}° nuo tiesioginės krypties), nuo korespondento {4:F0}°, atstumas {5:F0} km, elevacija {6:F1}°
+{0}: {1} QSO	{0}: {1} QSO
+{0}: {1} ore lette.	{0}: nuskaityta {1} val.
+{0}: {1} quadrati lavorati, {2} confermati	{0}: dirbta {1} kvadratų, patvirtinta {2}
+· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)	· 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)
+Σ ZHR x effic.	Σ ZHR x efekt.
+Σ {0:F1}	Σ {0:F1}
+← A  (sinistra)	← A  (kairėje)
+FONTE	ŠALTINIS
+RILIEVO	PATIKRA
+SCELTA	PASIRINKIMAS
+(sopra 144 MHz nessuna misura: λ²)	(virš 144 MHz matavimų nėra: λ²)
+Come cambia la durata dei ping da una banda all'altra.\nTeorica (prudente, di partenza): durata proporzionale a λ² (McKinley 1961; regola di SM6FHZ): da 50 a 144 MHz i ping si accorciano di 8 volte.\nOsservata: mediane misurate da NN4SA (EM64) durante le Perseidi 2026 nel MSQP di HamSCI (R. Suggs NN4NT): 148 ms a 28 MHz, 78 ms a 50 MHz, 53 ms a 144 MHz; da 50 a 144 MHz i ping si accorciano solo di 1,5 volte. Una sola stazione ricevente, analisi preliminare; sopra 144 MHz non ci sono misure e si usa λ².	Kaip pingų trukmė keičiasi iš vienos juostos į kitą.\nTeorinė (atsargi, numatytoji): trukmė proporcinga λ² (McKinley 1961; SM6FHZ taisyklė): nuo 50 iki 144 MHz pingai sutrumpėja 8 kartus.\nStebėta: medianos, kurias išmatavo NN4SA (EM64) per 2026 m. Perseidus HamSCI MSQP metu (R. Suggs NN4NT): 148 ms ties 28 MHz, 78 ms ties 50 MHz, 53 ms ties 144 MHz; nuo 50 iki 144 MHz pingai sutrumpėja tik 1,5 karto. Viena priėmimo stotis, preliminari analizė; virš 144 MHz matavimų nėra ir naudojama λ².
+Durata dei ping tra le bande	Pingų trukmė tarp juostų
+Durata osservata (HamSCI MSQP, NN4SA, Perseidi 2026; mediane 148 / 78 / 53 ms a 28 / 50 / 144 MHz): circa {0:F0} ms a {1:F0} MHz, x {2:F2} rispetto a 144 MHz{3}	Stebėta trukmė (HamSCI MSQP, NN4SA, Perseidai 2026; medianos 148 / 78 / 53 ms ties 28 / 50 / 144 MHz): apie {0:F0} ms ties {1:F0} MHz, x {2:F2}, palyginti su 144 MHz{3}
+Durata secondo le misure HamSCI MSQP (NN4SA, Perseidi 2026) invece di λ²: x {0:F3}, quindi un eco di 1 s a {1:F1} MHz dura circa {2:F0} ms a {3:F0} MHz.	Trukmė pagal HamSCI MSQP matavimus (NN4SA, Perseidai 2026) vietoje λ²: x {0:F3}, taigi 1 s aidas ties {1:F1} MHz trunka apie {2:F0} ms ties {3:F0} MHz.
+Raggio iniziale della scia	Pradinis pėdsako spindulys
+Raggio iniziale della scia r0: più è grande, più si perde alle frequenze alte.\nDoppio dell'ITU (prudente, di partenza): il radar CMOR a 17, 29 e 38 MHz trova r0 di 0,5-2 m tra 85 e 95 km, per lo più 1-1,5 m, con dispersione di un fattore due; circa il doppio delle misure precedenti (Stober et al. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m a 90 km), valore medio.\nEscluso: senza il fattore del raggio iniziale.	Pradinis pėdsako spindulys r0: kuo jis didesnis, tuo daugiau prarandama aukštuose dažniuose.\nDviguba ITU vertė (atsargi, numatytoji): radaras CMOR ties 17, 29 ir 38 MHz randa r0 0,5-2 m tarp 85 ir 95 km, dažniausiai 1-1,5 m, su dvigubu išsibarstymu; maždaug dvigubai daugiau nei ankstesni matavimai (Stober ir kt. 2021).\nITU-R P.843: log10 r0 = 0,035 h − 3,45 (0,5 m ties 90 km), vidutinė vertė.\nNeįtrauktas: be pradinio spindulio daugiklio.
+Raggio iniziale: con il valore medio ITU-R P.843 (r0 = {0:F2} m) il fattore varrebbe {1:F1} dB; scelta attuale {2}. Misure CMOR: r0 di 0,5-2 m tra 85 e 95 km, dispersione di un fattore due (Stober et al. 2021)	Pradinis spindulys: su ITU-R P.843 vidutine verte (r0 = {0:F2} m) daugiklis būtų {1:F1} dB; dabartinis pasirinkimas {2}. CMOR matavimai: r0 0,5-2 m tarp 85 ir 95 km, dvigubas išsibarstymas (Stober ir kt. 2021)
+doppio dell'ITU (Stober 2021, prudente)	dviguba ITU vertė (Stober 2021, atsargi)
+escluso	neįtrauktas
+osservata (HamSCI MSQP, NN4SA 2026)	stebėta (HamSCI MSQP, NN4SA 2026)
+teorica λ² (McKinley, SM6FHZ; prudente)	teorinė λ² (McKinley, SM6FHZ; atsargi)
+ITU-R P.843	ITU-R P.843
+Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radioamatori, calcolato al punto medio della tratta.\n✗ radiante sotto l'orizzonte; ◐ marginale (radiante sotto 15° o sopra 70°, oppure a meno di 30° dalla direzione della tratta); ● buono; ★ migliore (radiante tra 15° e 70° e a più di 60° dalla direzione della tratta).\nSoglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β.	Po kiekvienu srautu prideda eilutę „klasikinis“: radijo mėgėjų taisyklės įvertinimą, apskaičiuotą trasos vidurio taške.\n✗ radiantas žemiau horizonto; ◐ ribinis (radiantas žemiau 15° ar aukščiau 70°, arba mažiau nei 30° nuo trasos krypties); ● geras; ★ geriausias (radiantas tarp 15° ir 70° ir daugiau nei 60° nuo trasos krypties).\nRibos kaip meteor-mcp (qso-graph, 2026); ta pati idėja kaip DH9GCD formulėje ir SM6FHZ taisyklėse. Skaičiavimo nekeičia: skirta abiem požiūriams į kampą β palyginti.
+Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Apskaičiuoja k = 3,75·log10 r kiekvienam dabar aktyviam srautui (r iš GMN lentelės, kitaip iš IMO katalogo) ir ima ZHR svertinį vidurkį.\nTeorija: kai masės indeksas s = 1 + 2,5·log10 r, pėdsakų virš fiksuoto slenksčio skaičius kinta kaip λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nNumatytoji reikšmė lieka k = 3 (SM6FHZ patirties taisyklė), atsargesnė: mažesnis k prognozuoja daugiau atspindžių aukštuose dažniuose.\nDėmesio: Collm skaičiavimai daugiausia yra sporadiniai meteorai, kuriems GMN r neskelbia.
+Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Kamerų skaičiavimas, ne srautas: priklauso nuo to, kiek stočių turi giedrą ir tamsų dangų.
+Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Atstumas tarp programos radianto ir MDC radiantų: mediana {0:F1}°, didžiausias {1:F1}°.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Du požiūriai į geometriją, su skirtingais šaltiniais.\nĮjungta (atsargu, numatytoji): visa McKinley (1961) ir ITU-R P.843 formulė 1 / (1 − cos²β sin²φ), kur β yra kampas tarp pėdsako ir trasos plokštumos. Plokštumą kertantys pėdsakai vertingi 10-15 dB mažiau nei joje gulintys, ir nė vienas pėdsakas nepervertinamas: vyrauja su trasa sulygiuoti radiantai. Su šiuo pasirinkimu YA-MS geriau atkartoja DJ5HG valandinių kreivių formą (2004).\nIšjungta: kiekvienas pėdsakas skaičiuojamas taip, lyg gulėtų trasos plokštumoje (β = 0), kaip iki 1.6 versijos. Galioja klasikinė radijo mėgėjų taisyklė: geriausias radiantas yra 15-70° aukštyje ir skersai trasos, sulygiuotas yra ribinis (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nAbu požiūriai dar nepalyginti su nepriklausomais matavimais: langelis „Klasikinis įvertinimas“ kas valandą rodo klasikinės taisyklės įvertinimą po efektyvumu.
+GMN oggi	GMN šiandien
+Giudizio classico	Klasikinis įvertinimas
+Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} patvirtintos trajektorijos nuo {1} iki {2} UTC, iš jų {3} sporadinės. Kamerų skaičiavimas, ne srautas. Duomenys CC BY 4.0.
+IAU MDC ({0}): {1} soluzioni. Mediane: λ {2:F1}°, A.R. {3:F1}°, decl. {4:+0.0;-0.0}°, v {5:F1} km/s.	IAU MDC ({0}): {1} sprendiniai. Medianos: λ {2:F1}°, rekt. {3:F1}°, dekl. {4:+0.0;-0.0}°, v {5:F1} km/s.
+IAU MDC: soluzioni	IAU MDC: sprendiniai
+Media pesata con lo ZHR: k = {0:F2} (regola SM6FHZ: 3, più prudente).\n\nApplico questo esponente?	ZHR svertinis vidurkis: k = {0:F2} (SM6FHZ taisyklė: 3, atsargesnė).\n\nTaikyti šį laipsnio rodiklį?
+Nessuno sciame attivo con un indice di popolazione valido.	Nėra aktyvaus srauto su galiojančiu populiacijos indeksu.
+Traiettorie confermate dal GMN dal {0} al {1} UTC: {2} (sporadiche {3})	GMN patvirtintos trajektorijos nuo {0} iki {1} UTC: {2} (sporadinės {3})
+classico	klasikinis
+k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa k = 3, più prudente.	k = 3,75·log10 r = {0}, kai r = {1} ({2}). SM6FHZ patirties taisyklė naudoja k = 3, atsargesnę.
+k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = dažnio perskaičiavimo laipsnio rodiklis iš populiacijos indekso r (GMN, jei yra, kitaip IMO): k = 3,75·log10 r. IAU MDC: IAU Meteor Data Center kataloge paskelbti sprendiniai; Δ = programos IMO katalogas minus MDC sprendinių mediana (radiantas lyginamas ties ta pačia Saulės ilguma). GMN šiandien: paskutiniame Global Meteor Network dienos faile patvirtintos trajektorijos (skaičiavimas, ne srautas).
+k dagli indici di popolazione	k iš populiacijos indeksų
+Δ radiante	Δ radiantas
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Du požiūriai į geometriją, su skirtingais šaltiniais.\nĮjungta (atsargu, numatytoji): visa McKinley (1961) ir ITU-R P.843 formulė 1 / (1 − cos²β sin²φ), kur β yra kampas tarp pėdsako ir trasos plokštumos. Plokštumą kertantys pėdsakai vertingi 10-15 dB mažiau nei joje gulintys, ir nė vienas pėdsakas nepervertinamas: vyrauja su trasa sulygiuoti radiantai. Su šiuo pasirinkimu YA-MS geriau atkartoja DJ5HG valandinių kreivių formą (2004).\nIšjungta: kiekvienas pėdsakas skaičiuojamas taip, lyg gulėtų trasos plokštumoje (β = 0), kaip iki 1.6 versijos. Galioja klasikinė radijo mėgėjų taisyklė: geriausias radiantas yra 15-70° aukštyje ir skersai trasos, sulygiuotas yra ribinis (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nPirmasis palyginimas su BRAMS skaičiavimais Zonnberge (Perseidai 2026, 471 km) jų neatskiria: langelis „Klasikinis įvertinimas“ kas valandą rodo klasikinės taisyklės įvertinimą po efektyvumu.
+... e altri {0}	... ir dar {0}
+Aggiorna adesso	Atnaujinti dabar
+Aggiornamenti	Atnaujinimai
+Aggiornamento disponibile	Yra atnaujinimas
+Aggiornamento installato	Atnaujinimas įdiegtas
+Alcune modifiche si vedono solo dopo aver riavviato il programma.	Kai kurie pakeitimai matomi tik iš naujo paleidus programą.
+Apri la pagina delle release	Atverti leidimų puslapį
+Chiudi	Uždaryti
+Continua senza	Tęsti be jų
+Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Patikrinkite interneto ryšį arba vėl atsisiųskite visą paketą iš leidimų puslapio.
+Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Patikrina GitHub, ar yra naujesnė YA-MS versija, ir, jei yra, ją įdiegia; taip pat patikrina, ar netrūksta programos failų.
+Controllo degli aggiornamenti su GitHub...	Ieškoma atnaujinimų GitHub...
+File mancanti	Trūkstami failai
+Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Programa atsisiunčia paketą {0}, pakeičia savo failus, palieka aplanką data (pakeisti programos failai prieš tai nukopijuojami į data/backup) ir pasileidžia iš naujo.
+Installazione dell'aggiornamento...	Diegiamas atnaujinimas...
+L'aggiornamento non è riuscito: {0}	Atnaujinti nepavyko: {0}
+Mancano {0} file del programma:\n{1}\n\nLi scarico da GitHub (versione {2})?	Trūksta {0} programos failų:\n{1}\n\nAtsisiųsti juos iš GitHub (versija {2})?
+Nella release non c'è il pacchetto per questo sistema ({0}): scaricalo a mano dalla pagina delle release.	Leidime nėra paketo šiai sistemai ({0}): atsisiųskite jį rankiniu būdu iš leidimų puslapio.
+Non posso scrivere nella cartella del programma ({0}): installa la nuova versione a mano.	Negaliu rašyti į programos aplanką ({0}): įdiekite naują versiją rankiniu būdu.
+Non riesco a leggere le versioni pubblicate su GitHub: {0}	Nepavyksta perskaityti GitHub paskelbtų versijų: {0}
+Più tardi	Vėliau
+Riavvia YA-MS a mano: {0}	Paleiskite YA-MS iš naujo rankiniu būdu: {0}
+Salta questa versione	Praleisti šią versiją
+Scarica i file mancanti	Atsisiųsti trūkstamus failus
+Scaricamento dei file mancanti: {0} di {1}	Atsisiunčiami trūkstami failai: {0} iš {1}
+Scaricamento dell'aggiornamento...	Atsisiunčiamas atnaujinimas...
+Scaricamento dell'aggiornamento: {0} %	Atsisiunčiamas atnaujinimas: {0} %
+Scaricati {0} file mancanti.	Atsisiųsta trūkstamų failų: {0}.
+Scaricati {0} file su {1}.	Atsisiųsta {0} failų iš {1}.
+YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} įdiegta. Programa dabar pasileis iš naujo.
+YA-MS è aggiornato (versione {0}).	YA-MS yra naujausia (versija {0}).
+YA-MS.app non trovato nel pacchetto	Pakete nerasta YA-MS.app
+{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	Aplanke data pakeista failų: {0}; ankstesnės kopijos yra data/backup/v{1}.
+{0} non trovato nel pacchetto	Pakete nerasta {0}
+È disponibile YA-MS {0} (questa è la {1}).	Yra YA-MS {0} (ši yra {1}).
+Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Net su skiltimi ties 0° nepakanka: reikia pėdsakų bent {0:F0} km aukštyje.
+L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Trasos indeksas dabartinę valandą, vyraujanti pusė ir rekomenduojamas Hot spot. Rodoma tik tada, kai pasirinkta diena yra šiandien.
+L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Pasirinktos dienos valanda su didžiausiu trasos indeksu (visų aktyvių srautų ZHR × efektyvumo suma) ir trasos pusė, iš kurios ateina daugiausia atspindžių.
+La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD formulė (mėlynos eilutės) neatsižvelgia nei į horizontą, nei į skiltį, todėl ir čia duoda reikšmes.
+Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Srautas, pasirinktą dieną duodantis didžiausią indėlį (ZHR × efektyvumas), su valanda, puse ir dviem geriausiomis antenos kryptimis.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni stazione vede lo strato fino a {2:F0} km, ma il punto medio della tratta ({3:F0} km) è a {4:F0} km. Il calcolo tiene solo i punti visti da entrambe le stazioni almeno a quell'elevazione: qui non ce n'è nessuno, quindi tutte le efficienze valgono 0.	NĖRA BENDROS ZONOS: kai pėdsakai yra {0:F1} km aukštyje, o antenos skiltis ties {1:F1}°, kiekviena stotis mato sluoksnį iki {2:F0} km, bet trasos vidurio taškas ({3:F0} km) yra už {4:F0} km. Skaičiavime lieka tik taškai, kuriuos abi stotys mato bent tokiu pakilimo kampu: čia tokių nėra, todėl visi efektyvumai lygūs 0.
+Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Hot spot nerekomenduojamas: abi stotys nemato bendros sluoksnio zonos (žr. įspėjimą)
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Kad būtų skaičiavimas: skilties pakilimas {0:F1}° ar mažiau arba pėdsakai bent {1:F0} km aukštyje.
+Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Kad būtų skaičiavimas: skilties pakilimas {0:F1}° ar mažiau.
+Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Tikėtini atspindžiai per valandą pasirinktame diapazone, gauti perskaičiuojant Collm radaro skaičius pagal SM6FHZ taisykles. Reikia radaro duomenų (Tiesioginiai ir realaus laiko duomenys › Radaro srautas). Nepriklauso nuo trasos geometrijos.
+nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	nėra reikšmės: visą dieną {0} aktyvių srautų radiantas yra žemiau horizonto arba šiai trasai nepalankioje padėtyje (efektyvumas mažesnis nei 1 %)
+nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	nėra reikšmės: šią dieną nėra aktyvaus srauto, kurio ZHR būtų bent 1 (IMO katalogas)
+nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	nėra reikšmės: abi stotys nemato bendros E sluoksnio zonos (žr. įspėjimą žemiau)
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Kaip įskaičiuojamas skilties pakilimas.\nĮjungta (numatytoji): atspindžio taškai sveriami kiekvienos stoties antenos vertikaliąja diagrama. Skilties maksimumas yra šalia įrašytame pakilime, o vertikalusis plotis apskaičiuojamas iš strėlės (VE7BQH kreivė, Kraus); žemiau maksimumo žemė stiprinimą sumažina iki nulio ties horizontu. Žemas taškas reiškia mažiau, bet reiškia: ilgoje trasoje efektyvumas neišnyksta.\nIšjungta: skilties pakilimas yra griežta riba (kaip iki 1.8.0 versijos). Taškai, kuriuos kuri nors stotis mato žemiau to pakilimo, neįskaičiuojami; ilgoje trasoje, kai skiltis keliais laipsniais aukščiau, visi efektyvumai gali būti 0.
+Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Antenos vertikaliosios skilties maksimumo pakilimas. Ties 0° įtvirtintos kryptinės antenos pagrindinė skiltis dėl atspindžio nuo žemės vis tiek yra keliais laipsniais virš horizonto (dažniausiai 3-8°, priklausomai nuo antenos aukščio bangos ilgiais).\nKai „antenos diagrama“ įjungta, ši reikšmė yra skilties maksimumas: žemiau esantys taškai sveria vis mažiau iki nulio ties horizontu, aukščiau esantys seka iš strėlės apskaičiuotą vertikaliąją skiltį. Kai langelis išjungtas, tai griežta riba: žemiau esantys taškai neįskaičiuojami.
+NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	NĖRA BENDROS ZONOS: kai pėdsakai yra {0:F1} km aukštyje, kiekviena stotis mato sluoksnį tik iki horizonto, iki {1:F0} km, bet trasos vidurio taškas ({2:F0} km) yra už {3:F0} km. Joks atspindžio taškas nematomas iš abiejų stočių, todėl visi efektyvumai lygūs 0.
+Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Siekis pėdsakų aukštyje iki horizonto: {0:F0} km. Antenos skiltis su maksimumu ties {1:F1}° ir vertikaliuoju pločiu {2:F0}° ties -3 dB: taškai už skilties sveria mažiau, esantys žemiau maksimumo krinta iki nulio ties horizontu
+Servono scie ad almeno {0:F0} km.	Reikia pėdsakų bent {0:F0} km aukštyje.
+Spiegazione del calcolo dell'efficienza	Efektyvumo skaičiavimo paaiškinimas
+diagramma d'antenna	antenos diagrama
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Du požiūriai į geometriją, su skirtingais šaltiniais.\nĮjungta (atsargu, numatytoji): visa McKinley (1961) ir ITU-R P.843 formulė 1 / (1 − cos²β sin²φ), kur β yra kampas tarp pėdsako ir trasos plokštumos. Plokštumą kertantys pėdsakai vertingi 10-15 dB mažiau nei joje gulintys, ir nė vienas pėdsakas nepervertinamas: vyrauja su trasa sulygiuoti radiantai. Su šiuo pasirinkimu YA-MS geriau atkartoja DJ5HG valandinių kreivių formą (2004). Ilgose trasose tai labai sumažina reikšmes: JN70CN – JO76QP (1791 km), Geminidai 2026-12-14, 98 % su išjungtu langeliu ir 13 % su įjungtu.\nIšjungta: kiekvienas pėdsakas skaičiuojamas taip, lyg gulėtų trasos plokštumoje (β = 0), kaip iki 1.6 versijos. Galioja klasikinė radijo mėgėjų taisyklė: geriausias radiantas yra 15-70° aukštyje ir skersai trasos, sulygiuotas yra ribinis (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nPirmasis palyginimas su BRAMS skaičiavimais Zonnberge (Perseidai 2026, 471 km) jų neatskiria: langelis „Klasikinis įvertinimas“ kas valandą rodo klasikinės taisyklės įvertinimą po efektyvumu.
+Manuale d'uso	Naudotojo vadovas
+Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Skyriai: įdiegimas, langas, stotis ir trasa, prognozės skaičiavimas, geometrija, efektyvumas, prognozės, tiesioginiai duomenys, srautai, kvadratų žemėlapis, dokumentai, duomenų aplankas, procedūros, problemos
+PROCEDURA	PROCEDŪRA
+NOTA	PASTABA
+ATTENZIONE	DĖMESIO
+Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce. È accesa di partenza perché descrive l'antenna reale: JN70CN – JO76QP (1791 km), lobo a 3°, scie a 88,5 km, Geminidi del 14/12/2026: 7 % con la casella accesa, nessun valore con la casella spenta.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Kaip įskaičiuojamas skilties pakilimas.\nĮjungta (numatytoji): atspindžio taškai sveriami kiekvienos stoties antenos vertikaliąja diagrama. Skilties maksimumas yra šalia įrašytame pakilime, o vertikalusis plotis apskaičiuojamas iš strėlės (VE7BQH kreivė, Kraus); žemiau maksimumo žemė stiprinimą sumažina iki nulio ties horizontu. Žemas taškas reiškia mažiau, bet reiškia: ilgoje trasoje efektyvumas neišnyksta. Pagal numatymą ji įjungta, nes aprašo tikrą anteną: JN70CN – JO76QP (1791 km), skiltis ties 3°, pėdsakai 88,5 km, Geminidai 2026-12-14: 7 % su įjungtu langeliu, nėra reikšmės su išjungtu.\nIšjungta: skilties pakilimas yra griežta riba (kaip iki 1.8.0 versijos). Taškai, kuriuos kuri nors stotis mato žemiau to pakilimo, neįskaičiuojami; ilgoje trasoje, kai skiltis keliais laipsniais aukščiau, visi efektyvumai gali būti 0.
+Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.	Du požiūriai į geometriją, su skirtingais šaltiniais.\nĮjungta (atsargu, numatytoji): visa McKinley (1961) ir ITU-R P.843 formulė 1 / (1 − cos²β sin²φ), kur β yra kampas tarp pėdsako ir trasos plokštumos. Plokštumą kertantys pėdsakai vertingi 10-15 dB mažiau nei joje gulintys, ir nė vienas pėdsakas nepervertinamas: vyrauja su trasa sulygiuoti radiantai. Su šiuo pasirinkimu YA-MS geriau atkartoja DJ5HG valandinių kreivių formą (2004).\nIšjungta: kiekvienas pėdsakas skaičiuojamas taip, lyg gulėtų trasos plokštumoje (β = 0), kaip iki 1.6 versijos. Galioja klasikinė radijo mėgėjų taisyklė: geriausias radiantas yra 15-70° aukštyje ir skersai trasos, sulygiuotas yra ribinis (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nPirmasis palyginimas su BRAMS skaičiavimais Zonnberge (Perseidai 2026, 471 km) jų neatskiria: langelis „Klasikinis įvertinimas“ kas valandą rodo klasikinės taisyklės įvertinimą po efektyvumu.\nKiek tai sveria: tai pasirinkimas, kuris labiausiai keičia rezultatus. Trasoje JN70CN – JO76QP (1791 km), Geminidai 2026-12-14, didžiausias efektyvumas pasikeičia nuo 98 % (išjungta) iki 13 % (įjungta), 7 kartus. Kiti patikslinimai daug mažesni: pradinis spindulys ir pingo trukmė lemia kelis dB ir tik virš 144 MHz, antenos diagrama svarbi trasose prie horizonto ribos, pėdsakų aukštis kas valandą kinta ±7 km. Geriausios valandos ir pusė su abiem pasirinkimais išlieka beveik tos pačios.
+la scelta che pesa di più	labiausiai sveriantis pasirinkimas
+Scarta subito gli spot CW (CW o WPM nel commento, oppure 28000-28070 kHz): non compaiono nella console e non si memorizzano. Restano quelli segnati <MS>.	Iškart atmesti CW spotus (CW ar WPM komentare arba 28000-28070 kHz): jie nerodomi konsolėje ir neišsaugomi. Spotai su <MS> lieka.
+spot CW scartati: {0}	atmesti CW spotai: {0}
+Mostra chi è in ascolto in MSK144, FSK441, PSK2K e JTMS (PSKReporter MQTT, triangoli)	Rodyti, kas klausosi MSK144, FSK441, PSK2K ir JTMS (PSKReporter MQTT, trikampiai)
+{0} {1} in ascolto su {2} MHz ({3})	{0} {1} klausosi {2} MHz ({3})
+ultimo spot ricevuto {0} UTC · {1} spot	paskutinis gautas spotas {0} UTC · {1} spotai
+{0:F0} km · azimut {1:F0}°	{0:F0} km · azimutas {1:F0}°
+{0} stazioni in ascolto (PSKReporter MQTT)	{0} besiklausančios stotys (PSKReporter MQTT)
+MQTT non connesso: si connette dalla linguetta "Raccolta dati"	MQTT neprisijungęs: prisijunkite kortelėje "Duomenų rinkimas"
+Scarta subito gli spot tra stazioni più vicine di (km), perché a quella distanza il collegamento è diretto o troposferico: non compaiono nella console e non si memorizzano. Se manca un locator lo spot resta.	Iš karto atmesti spotus tarp stočių, esančių arčiau nei (km), nes tokiu atstumu ryšys yra tiesioginis arba troposferinis: jie nerodomi konsolėje ir neišsaugomi. Jei trūksta lokatoriaus, spotas paliekamas.
+spot entro {0} km scartati: {1}	atmesti spotai {0} km ribose: {1}
+Si vedono gli spot di tutte le bande, anche di quelle non scelte nella Raccolta dati (quelli non si memorizzano). Gli spot CW e quelli tra stazioni troppo vicine non si vedono, se sono scartati nella Raccolta dati.	Rodomi visų juostų spotai, taip pat ir juostų, nepasirinktų Duomenų rinkime (jie neišsaugomi). CW spotai ir spotai tarp per arti esančių stočių nerodomi, jei Duomenų rinkime jie atmetami.
+Aggiorna da solo ogni 12 ore	Atnaujinti pačiam kas 12 valandų
+Aggiornamento di CALL3 già in corso.	CALL3 atnaujinimas jau vyksta.
+Aggiornamento di CALL3 non riuscito: {0}	CALL3 atnaujinti nepavyko: {0}
+Aggiungi un file...	Pridėti failą...
+Annulla	Atšaukti
+CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in data/call3.bak.	CALL3.TXT atnaujintas iš MMMonVHF ({0:dd/MM/yyyy HH:mm}). Ankstesnis yra data/call3.bak.
+File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Atsisiųstas failas netinkamas ({0} tinkamų eilučių): CALL3 nepakeistas.
+Mercatore	Merkatoriaus
+Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Ranka įrašyti šaukiniai ir lokatoriai (data/CALL3-MANUALE.TXT): galioja virš visko, net virš lokatoriaus, kurį siunčia pati stotis.
+Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Debesis: tos trasos naudingų atspindžių dalis tą valandą, patenkanti į labiausiai tikėtiną žemėlapyje nupieštą debesį (veidrodinis atspindys nuo pėdsakų, aktyvių srautų suma). Kuo didesnė, tuo labiau geri pėdsakai sutelkti vienoje zonoje, į kurią nukreipti anteną. „sporadiniai" = joks aktyvus srautas neduoda naudingų atspindžių: lieka tik sporadiniai meteorai, išsibarstę abiejose trasos pusėse (brūkšniniai debesys).
+Proiezione della mappa	Žemėlapio projekcija
+Salva	Išsaugoti
+Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Atsisiunčia naujausią CALL3.TXT iš MMMonVHF (www.mmmonvhf.de), jį patikrina (bent 100 000 tinkamų eilučių, kitaip niekas nesikeičia), išsaugo ankstesnį data/call3.bak ir jį pakeičia. Rankiniai įrašai, pridėti failai, klasterio pataisos ir išmokti lokatoriai lieka viršuje ir neliečiami.
+Scarico CALL3.TXT da mmmonvhf.de...	Atsisiunčiamas CALL3.TXT iš mmmonvhf.de...
+Scrivi il nominativo del corrispondente e premi Invio: il locator si prende dall'archivio CALL3 (con le voci a mano, i file aggiunti e le correzioni). Si può scrivere il nominativo anche nella casella del locator.	Įrašyk korespondento šaukinį ir paspausk Enter: lokatorius imamas iš CALL3 duomenų bazės (su rankiniais įrašais, pridėtais failais ir pataisomis). Šaukinį galima rašyti ir lokatoriaus langelyje.
+Un file nel formato di CALL3.TXT (nominativo,locatore; vanno bene anche punto e virgola, tabulazione e spazio) si copia in data/CALL3-AGGIUNTE e vale sopra CALL3.TXT; con più file vince l'ultimo in ordine alfabetico.	CALL3.TXT formato failas (šaukinys,lokatorius; tinka ir kabliataškis, tabuliacija ir tarpas) nukopijuojamas į data/CALL3-AGGIUNTE ir galioja virš CALL3.TXT; kai failų keli, laimi abėcėlės tvarka paskutinis.
+Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Vienas įrašas eilutėje: ŠAUKINYS,LOKATORIUS. Galioja virš visko, net virš lokatoriaus, kurį siunčia pati stotis.
+Voci a mano	Rankiniai įrašai
+Voci a mano...	Rankiniai įrašai...
+a mano {0} · file aggiunti {1} · dal cluster {2} · imparati {3}	ranka {0} · pridėti failai {1} · iš klasterio {2} · išmokti {3}
+azimutale (centrata sulla mia stazione)	azimutinė (centre mano stotis)
+locator	lokatorius
+{0} nel CALL3: {1}	{0} CALL3: {1}
+{0} non è nel CALL3: scrivi il locator a mano	{0} nėra CALL3: įrašyk lokatorių ranka
+Cerca su G7VRD i locator mancanti	Ieškoti trūkstamų lokatorių G7VRD
+Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.	Paskutinis šaltinis, kaip LIVETROPOVHF: šaukiniams, kurie jokiame kitame šaltinyje neturi 6 simbolių lokatoriaus, programa automatiškai kas 30 minučių klausia viešosios G7VRD API (api.g7vrd.co.uk), grupėmis po 40 šaukinių; kiekvieną šaukinį ne dažniau kaip kartą per dieną. Priimamas tik 6 simbolių lokatorius, ne kvadrato centras (LL ar MM), tame pačiame kvadrate kaip gautasis. Rezultatai saugomi data/CALL3-G7VRD.TXT ir, kaip visos pataisos, įrašomi ir į data/call3.txt.
+Ascolta	Klausytis
+Avvia	Paleisti
+Avvia all'apertura	Paleisti atidarant
+Come in LIVETROPOVHF: il programma ascolta i messaggi UDP del programma digitale (in WSJT-X: Impostazioni, Reporting, UDP Server 127.0.0.1 porta 2237) e li ripete identici sulla porta di inoltro per gli altri programmi (GridTracker, JTAlert, log). Ogni stazione decodificata diventa uno spot sentito dalla tua stazione; i messaggi di chiusura (RR73, 73, RRR) tra due altre stazioni diventano la tratta del loro QSO. Gli spot passano dagli stessi filtri degli altri.	Kaip LIVETROPOVHF: programa klausosi skaitmeninės programos UDP pranešimų (WSJT-X: Nustatymai, Reporting, UDP Server 127.0.0.1 prievadas 2237) ir pakartoja juos nepakeistus persiuntimo prievade kitoms programoms (GridTracker, JTAlert, žurnalas). Kiekviena iškoduota stotis tampa tavo stoties girdėtu spotu; uždarymo pranešimai (RR73, 73, RRR) tarp dviejų kitų stočių tampa jų QSO trasa. Spotai eina per tuos pačius filtrus kaip ir kiti.
+Ferma	Sustabdyti
+Inoltra i pacchetti a	Persiųsti paketus į
+WSJT-X / JTDX / MSHV via UDP	WSJT-X / JTDX / MSHV per UDP
+fermo	sustabdyta
+in ascolto su {0}:{1}	klausosi {0}:{1}
+non in ascolto: {0}	nesiklauso: {0}
+pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	paketai {0}, iškodavimai {1}, QSO {2}, MS {3}
+Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Šie iš YA-MS kilę filtrai (CW, mažiausias atstumas, dažnių langai, MS režimai, juostos) galioja tik kortelei METEOR SCATTER: jie nusprendžia, kurie spotai patenka į jos rinkinį. Kitos kortelės gauna visus spotus ir naudoja savo filtrus.
+Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Taip pat aktyvūs PSKReporter žemėlapio monitoriai, net be gautų spotų (tušti trikampiai, atnaujinami kas 5 minučių)
+monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	aktyvus monitorius PSKReporter žemėlapyje {0} UTC, spotų negauta
+{0} solo monitor attivi	{0} tik aktyvūs monitoriai
+mappa di PSKReporter non raggiungibile: {0}	PSKReporter žemėlapis nepasiekiamas: {0}
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti (verde chiaro)	FT8 virš 1100 km be lygiagrečių trasų per 3 minutes (šviesiai žalia)
+FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E-sporadico o della tropo, può essere meteor scatter	FT8 virš 1100 km be lygiagrečių trasų per 3 minutes: nepanašu į sporadinį E ar tropo, gali būti meteorų sklaida
+WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: korespondentas man atsako (žinutė mano stočiai)
+Impostazioni	Nustatymai
+Aspetto	Išvaizda
+Tema e lingua sono anche in alto a destra, accanto alle linguette.	Tema ir kalba yra ir viršuje dešinėje, šalia kortelių.
+Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Ieškoti naujos versijos GitHub (paleidžiant ir kas 30 minučių)
+Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Automatiniai tylūs atnaujinimai: atsisiunčia, įdiegia ir paleidžia iš naujo neklausdamas
+Controlla adesso	Tikrinti dabar
+Aggiornamenti del programma	Programos atnaujinimai
+Senza aggiornamenti automatici, quando esce una versione nuova compare una finestra con «Aggiorna adesso», «Più tardi» e «Salta questa versione».	Be automatinių atnaujinimų, išėjus naujai versijai atsiranda langas su «Atnaujinti dabar», «Vėliau» ir «Praleisti šią versiją».
+Fonti in diretta	Tiesioginiai šaltiniai
+Radar di Collm e Sodankylä, Global Meteor Network, CMOR e, se scelto, RMOB.	Collm ir Sodankylä radarai, Global Meteor Network, CMOR ir, jei pasirinkta, RMOB.
+Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)	Rodyti komandų eilutes virš kortelių (kaip mygtukas «Valdymas»)
+Programma	Programa
+Cartella dei dati	Duomenų aplankas
+Sentito da {0} (YA-MS): il messaggio è rivolto alla mia stazione	Girdėjo {0} (YA-MS): pranešimas skirtas mano stočiai
+% sciame	% srautas
+zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	srauto zona {0}: {1:F0} % atspindžių, {2:F0} × {3:F0} km, ašis {4:F0}°
+zona dello sciame non calcolabile per questa tratta (troppo corta o troppo lunga)	srauto zonos šiai trasai apskaičiuoti negalima (per trumpa arba per ilga)
+Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua zona dello sciame.	Spustelėkite trasą žemėlapyje arba lentelės eilutę, kad matytumėte ryšio ir jo srauto zonos duomenis.
+Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.	Spotai iš kortelės "Duomenų rinkimas". Kiekvienam ryšiui srauto zona rodo, kur susitelkia labiausiai tikėtini pėdsakai tai trasai ir tam laikui (veidrodinis atspindys, aktyvių srautų suma); brūkšninės zonos = tik sporadiniai meteorai. Spotai su stotimi už žemėlapio ribų nepiešiami. Mirksi tik mano WSJT-X (UDP) dekodavimai, kuriuose korespondentas man atsako.
+% sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).	% srautas: trasos naudingų atspindžių dalis tuo laiku, patenkanti į žemėlapyje nupieštą srauto zoną (veidrodinis atspindys, aktyvių srautų suma). Kuo didesnė, tuo labiau geri pėdsakai susitelkę vienoje vietoje, į kurią nukreipti anteną. "sporadiniai" = joks aktyvus srautas neduoda naudingų atspindžių: lieka tik sporadiniai meteorai abiejose trasos pusėse (brūkšninės zonos).
+Il Mercatore si sposta trascinandolo con il mouse; doppio clic: di nuovo centrato sulla mia stazione. L'azimutale resta centrata sulla mia stazione.	Merkatoriaus žemėlapį galima tempti pele; dukart spustelėjus: vėl centruojamas į mano stotį. Azimutinis žemėlapis lieka centruotas į mano stotį.
+Memorizza	Įrašyti
+Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt).	Įvestas lokatorius skiriasi nuo esančio CALL3 archyve: spauskite, kad jį atnaujintumėte ir įrašytumėte (rankinis įrašas, iš karto įrašomas ir į call3.txt).
+{0} memorizzato nel CALL3: {1}	{0} įrašytas į CALL3: {1}
+TRA 1 ORA	PO 1 VALANDOS
+TRA {0} ORE	PO {0} VALANDŲ
+lato {0} · {1}	pusė {0} · {1}
+nessuno sciame utile	nėra naudingo srauto
+{0:F0} rifl./ora previste	{0:F0} atsp./val. tikimasi
+indice {0:F1}	indeksas {0:F1}
+Previsione per la tratta scelta: media dell'ora che comincia a quell'orizzonte (quattro campioni nell'ora). Indice della tratta = somma di ZHR × efficienza degli sciami attivi; poi il lato prevalente della tratta e lo sciame che contribuisce di più. Le riflessioni all'ora vengono dalla previsione sperimentale (radar di Collm, regole SM6FHZ), quando c'è il dato del radar.	Prognozė pasirinktai trasai: valandos, prasidedančios tame horizonte, vidurkis (keturi mėginiai per valandą). Trasos indeksas = aktyvių srautų ZHR × efektyvumo suma; toliau vyraujanti trasos pusė ir daugiausia prisidedantis srautas. Atspindžiai per valandą imami iš eksperimentinės prognozės (Collm radaras, SM6FHZ taisyklės), kai yra radaro duomenų.
+La fonte principale: geometria del meteor scatter, Hot A e Hot B, elevazione d'antenna e attenuazione di tratta.	Pagrindinis šaltinis: meteorų sklaidos geometrija, Hot A ir Hot B, antenos pakilimas ir trasos slopinimas.
+Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.	Srauto efektyvumo sąvoka, iš kurios gimė YA-MS skaičiavimas.
+Il calcolatore di partenza dell'efficienza per direzioni e i suoi valori di prova.	Pradinis efektyvumo pagal kryptis skaičiuotuvas ir jo bandomosios vertės.
+Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.	Eksperimentinės prognozės λ³ ir λ² taisyklės, trasos vidurio taškas ir geriausia kryptis.
+La diffusione a cono, la scelta tra Hot A e Hot B e il caso di prova Amburgo - Barcellona usato per collaudare il modello.	Kūginė sklaida, pasirinkimas tarp Hot A ir Hot B ir bandomasis atvejis Hamburgas - Barselona modeliui patikrinti.
+La formula della direzione migliore usata nella riga di confronto del Calcolo dell'efficienza.	Geriausios krypties formulė, naudojama Efektyvumo skaičiavimo palyginimo eilutėje.
+Il guadagno in funzione della lunghezza del boom e l'apertura del lobo d'antenna.	Stiprinimas priklausomai nuo strėlės ilgio ir antenos spinduliuotės pločio.
+La perdita delle scie sottodense, l'angolo beta tra scia e tratta e il raggio iniziale della scia.	Retų pėdsakų nuostoliai, kampas beta tarp pėdsako ir trasos ir pradinis pėdsako spindulys.
+Il calendario degli sciami: periodi, massimi, radianti, velocità e ZHR.	Srautų kalendorius: laikotarpiai, maksimumai, radiantai, greičiai ir ZHR.
+Il catalogo degli sciami stabiliti, per il confronto dei radianti nella linguetta Sciami.	Nusistovėjusių srautų katalogas radiantams palyginti kortelėje Srautai.
+Flusso e ZHR misurati degli sciami e traiettorie del giorno.	Išmatuotas srautų srautas ir ZHR bei dienos trajektorijos.
+Il flusso orario delle meteore, base della previsione sperimentale.	Valandinis meteorų srautas, eksperimentinės prognozės pagrindas.
+Il conteggio delle meteore in diretta.	Meteorų skaičiavimas realiuoju laiku.
+Le mappe dei radianti misurate dal radar canadese.	Kanados radaro išmatuoti radiantų žemėlapiai.
+I conteggi radio orari degli osservatori amatoriali.	Mėgėjų stebėtojų valandiniai radijo skaičiavimai.
+Posizione del trasmettitore, settori e tempi del fascio.	Siųstuvo vieta, spindulio sektoriai ir laikai.
+Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Tiesioginio eismo spotai ir klausančios stotys bei ataskaitų persiuntimas.
+Gli spot della Raccolta dati.	Duomenų rinkimo spotai.
+L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Šaukinių ir lokatorių duomenų bazė, atnaujinama kas 12 valandų.
+Il locator dei nominativi che mancano nel CALL3.	Šaukinių, kurių trūksta CALL3, lokatorius.
+Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Lokatorių failas grid_data.bin, paskutinis lygis trūkstamiems lokatoriams.
+Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP protokolas, kuriuo YA-MS gauna dekodavimus, taip pat iš JTDX ir MSHV.
+Il riferimento per la posizione degli hot spot ai lati della tratta.	Nuoroda hot spot padėčiai abiejose trasos pusėse.
+Un confronto per la previsione degli sciami.	Palyginimas srautų prognozei.
+Il riferimento per la grafica della volta celeste.	Nuoroda dangaus skliauto grafikai.
+Lo scambio cifrato dei messaggi tra gli utenti di YA-MS.	Šifruotas pranešimų mainai tarp YA-MS naudotojų.
+Le coste e i confini delle mappe.	Žemėlapių pakrantės ir sienos.
+L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.	Daugiaplatformė sąsaja (Windows, Linux, Mac) ir vykdymo aplinka.
+Il carattere dell'interfaccia.	Sąsajos šriftas.
+fonte citata	cituojamas šaltinis
+solo idee e formule, nessun codice	tik idėjos ir formulės, jokio kodo
+dati dell'ente, citati	įstaigos duomenys, cituojami
+dati pubblici, citazione richiesta	atvirieji duomenys, būtina nuoroda
+servizio pubblico gratuito	nemokama vieša paslauga
+dominio pubblico	vieša nuosavybė
+Crediti	Padėkos
+Crediti e ringraziamenti	Padėkos ir pripažinimai
+YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	YA-MS gyvuoja dėka radijo mėgėjų, tyrėjų ir įstaigų, kurie viešina savo duomenis ir kodą. Nuoširdus ačiū kiekvienam iš jų.
+Autore	Autorius
+Licenza	Licencija
+licenza	licencija
+Contatti	Kontaktai
+Codice sorgente	Pirminis kodas
+YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	YA-MS nemokamas bet kokiam nekomerciniam naudojimui (asmeniniam, radijo mėgėjų, mokymosi ir mokslinių tyrimų, taip pat mokyklose, asociacijose ir viešosiose įstaigose) pagal PolyForm Noncommercial License 1.0.0 (failas LICENSE.md; galioja tekstas anglų kalba). Komercinis naudojimas be autoriaus leidimo neleidžiamas. Platinamas be jokių garantijų. Versijos iki 1.8.27 imtinai lieka pagal GNU GPL-3.0.
+Modalità compatta	Kompaktiškas režimas
+automatica (finestra alta meno di 850 pixel)	automatinis (langas žemesnis nei 850 taškų)
+sempre	visada
+mai	niekada
+La modalità compatta ripiega all'avvio le righe dei comandi, accorcia la fascia degli orizzonti e nasconde le descrizioni lunghe (restano nei fumetti): utile sui notebook da 13-15 pollici.	Kompaktiškas režimas paleidžiant suskleidžia komandų eilutes, sutrumpina horizontų juostą ir paslepia ilgus aprašymus (jie lieka patarimuose): naudinga 13-15 colių nešiojamuosiuose kompiuteriuose.
+un'altra copia di YA-MS sta già interrogando PSKReporter	kita YA-MS kopija jau užklausia PSKReporter
+troppe richieste (429): nuova prova alle {0} UTC	per daug užklausų (429): kitas bandymas {0} UTC
+La lingua è anche in alto a destra, accanto alle linguette.	Kalba taip pat yra viršuje dešinėje, šalia kortelių.
+  confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi	  palyginimas: DL6WU kreivė (VHF Communications 3/1982) {0:F1} dBi
+Lionel Edwards VE7BQH - tabelle dei guadagni delle Yagi per 50, 144 e 432 MHz (dxmaps.com): retta media per banda,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03	Lionel Edwards VE7BQH - Yagi stiprinimo lentelės 50, 144 ir 432 MHz (dxmaps.com): vidutinė tiesė kiekvienai juostai,\n    50 MHz G(dBi) = 7,36 log(L/lambda) + 11,67; 144 MHz 8,27 log + 11,31; 432 MHz 8,68 log + 11,03
+Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, pp. 130-138: curva guadagno/lunghezza del boom,\n    2,35 dB per ottava, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, la riporta come 7,773 log + 11,43); per confronto	Gunter Hoch DL6WU - "Extremely Long Yagi Antennas", VHF Communications 3/1982, p. 130-138: stiprinimo priklausomybė nuo strėlės ilgio,\n    2,35 dB oktavai, G(dBi) = 7,81 log(L/lambda) + 11,35 (W8IO, w8io.com, pateikia ją kaip 7,773 log + 11,43); palyginimui
+(stima poco precisa: boom fuori dal campione VE7BQH)	(apytikslis įvertis: strėlė už VE7BQH imties ribų)
+Aggiorna da IPRMO	Atnaujinti iš IPRMO
+Collm, Germania (radar 36,2 MHz)	Collm, Vokietija (radaras 36,2 MHz)
+Conteggi a mano degli osservatori giapponesi (HROFFT) sugli echi dei fari HAM per l'osservazione delle meteore, pubblicati da IPRMO ogni mese con alcune settimane di ritardo: servono per la taratura e lo storico, non per la previsione in diretta. Ogni osservatore ha antenna e ricevitore diversi: confronta i mesi dello stesso osservatore, non osservatori diversi. Traslazione con le regole di SM6FHZ (λ^k, fattore K) impostate in questa linguetta.	Japonijos stebėtojų rankiniai aidų nuo meteorų stebėjimo HAM švyturių skaičiavimai (HROFFT), kuriuos IPRMO kas mėnesį skelbia keliomis savaitėmis vėliau: jie skirti kalibravimui ir istorijai, o ne tiesioginei prognozei. Kiekvienas stebėtojas turi skirtingą anteną ir imtuvą: lyginkite to paties stebėtojo mėnesius, o ne skirtingus stebėtojus. Perskaičiavimas pagal SM6FHZ taisykles (λ^k, koeficientas K), nustatytas šiame skirtuke.
+Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone.	Pradiniai prognozės skaičiavimai. Japonijos punktai (automatinis HROFFT skaičiavimas Ogakyje prie 53 MHz HAM švyturių, kas 10 minučių) rodomi tik tada, jei QTH yra ne toliau kaip 3500 km nuo Japonijos.
+Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri.	Japonijos stebėtojų valandiniai skaičiavimai prie 53 MHz HAM švyturių (JA2SDA, JE3AKE, JJ1RLQ) iš IPRMO mėnesinių failų: vidurkis per UTC valandą, perskaičiuotas į tikslinį dažnį, ir paros sumos.
+Fonte dei conteggi	Skaičiavimų šaltinis
+Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).	Šaltinis: {0}. Automatinis HROFFT skaičiavimas kas 10 minučių, šiek tiek didesnis nei rankinis: santykinė vertė, kurią reikia kalibruoti pagal RMOJ mėnesinius failus (mygtukas Japonija).
+GFS non disponibile ({0}): uso l'atmosfera di riferimento ITU-R P.453	GFS nepasiekiamas ({0}): naudoju ITU-R P.453 etaloninę atmosferą
+GFS {0} UTC	GFS {0} UTC
+Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)	Japonija tiesiogiai: {0} {1} {2:F3} MHz (Ogaki)
+Giappone: conteggi HRO mensili (IPRMO)	Japonija: mėnesiniai HRO skaičiavimai (IPRMO)
+Giappone: conteggi HRO mensili (IPRMO)...	Japonija: mėnesiniai HRO skaičiavimai (IPRMO)...
+Media del mese per ora UTC - {0}	Mėnesio vidurkis pagal UTC valandas - {0}
+Mese	Mėnuo
+Nessun dato da Ogaki: attendo le immagini di HROFFT (una ogni 10 minuti).	Nėra duomenų iš Ogakio: laukiu HROFFT vaizdų (po vieną kas 10 minučių).
+Nessun dato: premi Aggiorna da IPRMO.	Nėra duomenų: spauskite Atnaujinti iš IPRMO.
+Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.	Galiojančių valandų {0}, iš jų įvertintų (mažiau nei 60 minučių) {1}; prarastų ar trikdytų valandų {2}; dėl sporadinio E išbrauktų valandų {3}.
+Osservatore	Stebėtojas
+Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.	Stebėtojas: {0} ({1}). Švyturys: {2} {3} ({4:F3} MHz). Lentelė pagal {5}, perskaičiuota į UTC.
+Rifrazione      +{0:F2}° verso il punto medio, portata alla quota delle scie +{1:F0} km ({2})	Refrakcija      +{0:F2}° link vidurio taško, nuotolis pėdsakų aukštyje +{1:F0} km ({2})
+Rifrazione      non applicata (casella spenta): geometria a raggi diritti	Refrakcija      netaikoma (langelis išjungtas): tiesių spindulių geometrija
+Rifrazione troposferica (GFS)	Troposferinė refrakcija (GFS)
+Spenta all'avvio (valore prudente). Accesa: il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e traccia il raggio fino alla quota delle scie. I punti bassi si vedono un po' più alti e la zona comune si allarga (circa 60-70 km all'orizzonte); sopra 10° l'effetto è trascurabile. Non usa il k = 4/3, che vale per raggi tutti dentro la troposfera.	Paleidus išjungta (atsargi vertė). Įjungta: programa iš GFS modelio atsisiunčia temperatūros ir drėgmės profilį virš abiejų stočių ir seka spindulį iki pėdsakų aukščio. Žemi taškai atrodo šiek tiek aukščiau, o bendra zona išsiplečia (apie 60-70 km prie horizonto); virš 10° poveikis nereikšmingas. Nenaudojamas k = 4/3, galiojantis spinduliams, kurie visi eina troposferoje.
+Totale giornaliero (giorni con almeno 20 ore di dati, riportati a 24 ore)	Paros suma (dienos su bent 20 valandų duomenų, perskaičiuota į 24 valandas)
+Traslazione: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.	Perskaičiavimas: x ({0:F3}/{1:F0})^{2:F2} x K {3:F2} = x {4:F4}.
+Tratta faro → osservatore {0:F0} km, punto medio {1}.	Trasa švyturys → stebėtojas {0:F0} km, vidurio taškas {1}.
+atmosfera di riferimento ITU-R P.453	ITU-R P.453 etaloninė atmosfera
+conteggio automatico di HROFFT a Ogaki, faro {0} {1}	automatinis HROFFT skaičiavimas Ogakyje, švyturys {0} {1}
+dati GFS incompleti	nepilni GFS duomenys
+echi al giorno (UTC)	aidų per parą (UTC)
+echi/giorno	aidų/parą
+echi/ora	aidų/val.
+ora fuori dalla previsione GFS	laikas už GFS prognozės ribų
+profili {0} su {1} e {2}	profiliai {0} virš {1} ir {2}
+scarico...	atsisiunčiama...
+{0} - {1:F3} MHz	{0} - {1:F3} MHz
+{0} immagini lette ora, ultima delle {1} UTC	{0} vaizdų nuskaityta dabar, paskutinis {1} UTC
+{0} mesi disponibili, {1} scaricati ora	{0} mėnesių pasiekiama, {1} atsisiųsta dabar
+I conteggi HRO mensili del Giappone (fari JA2SDA, JE3AKE, JJ1RLQ).	Mėnesiniai HRO skaičiavimai iš Japonijos (švyturiai JA2SDA, JE3AKE, JJ1RLQ).
+Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.	Automatinis tiesioginis Japonijos švyturių skaičiavimas 53 MHz dažniu.
+I profili di temperatura e umidità per la rifrazione troposferica facoltativa.	Temperatūros ir drėgmės profiliai pasirenkamai troposferinei refrakcijai.
+La formula della rifrattività e l'atmosfera di riferimento.	Refraktyvumo formulė ir etaloninė atmosfera.
+L'ellissoide della Terra (semiasse e schiacciamento).	Žemės elipsoidas (didysis pusašis ir suplojimas).
+Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	Atstumai, azimutai ir trasos taškai WGS84 elipsoido geodezinėje linijoje.
+MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».	MMMonVHF dabar CALL3.TXT duoda tik prisijungusiems naudotojams: CALL3 nepakeistas. Prisijunkite prie www.mmmonvhf.de savo paskyra, atsisiųskite CALL3.TXT iš atsisiuntimų puslapio ir įkelkite jį mygtuku «{0}».
+MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).	MMMonVHF reikalauja prisijungti prie svetainės: panaudotas naujausias kompiuteryje rastas CALL3.TXT ({0}).
+Il pacchetto scaricato non è completo: aggiornamento annullato	Atsisiųstas paketas nepilnas: atnaujinimas atšauktas
+L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato	Atsisiųsto paketo kontrolinis kodas nesutampa su GitHub: atnaujinimas atšauktas
+chiave nuova di {0} accettata	nauja {0} raktas priimtas
+sul broker c'era un'altra chiave sotto il tuo nominativo: ho ripubblicato la tua	brokeryje buvo kitas raktas su tavo šaukiniu: iš naujo paskelbiau tavąjį
+la chiave di {0} è cambiata: uso ancora quella conosciuta finché non accetti la nuova	{0} raktas pasikeitė: toliau naudoju žinomą, kol priimsi naują
+Accetta le chiavi nuove ({0})	Priimti naujus raktus ({0})
+Scambio tra utenti di YA-MS: questi nominativi hanno una chiave diversa da quella conosciuta. Accettala solo se sai che il corrispondente ha reinstallato il programma.	Mainai tarp YA-MS naudotojų: šie šaukiniai turi kitokį raktą nei žinomas. Priimk jį tik jei žinai, kad stotis iš naujo įdiegė programą.
+Contatti dell'autore e ringraziamenti	Autoriaus kontaktai ir padėkos
+Profilo QRZ.com	QRZ.com profilis
+Scheda del nominativo, QSL e recapiti aggiornati.	Šaukinio puslapis, QSL ir naujausi kontaktai.
+Apri nel browser	Atidaryti naršyklėje
+Posta elettronica	El. paštas
+Per segnalazioni, correzioni, traduzioni e nuovi dati.	Pranešimams, pataisymams, vertimams ir naujiems duomenims.
+Scrivi una mail	Rašyti laišką
+Copia indirizzo	Kopijuoti adresą
+Ringraziamenti	Padėkos
+per il confronto continuo sulla materia del meteor scatter	už nuolatinį keitimąsi mintimis apie meteor scatter
+per l'idea del software previsionale e per le richieste in itinere	už prognozavimo programos idėją ir pageidavimus kūrimo metu
+La release non contiene la firma dei pacchetti: per sicurezza l'aggiornamento automatico non si fa. Scarica il programma dalla pagina della release.	Leidime nėra paketų parašo: saugumo sumetimais automatinis atnaujinimas neatliekamas. Atsisiųskite programą iš leidimo puslapio.
+La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Paketų parašas negalioja: atnaujinimas neatliekamas.
+Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Atsisiųstas paketas neatitinka parašo: atnaujinimas neatliekamas.
+Aggressiva	Drąsi
+Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Trasos slopinime (β = 90°, atsargiai): pradinis pėdsako spindulys {0:F1} dB (r0 = {1:F2} m aidų aukštyje {2:F1} km, {3:F0} MHz). Kai pėdsakas trasos plokštumoje (β = 0°, geriausias atvejis), slopinimas sumažėja iki {4:F1} dB ({5:F1} dB), o atsarga padidėja iki {6:+0.0;-0.0} dB
+Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Rankiniu būdu pasirinktos parinktys. Pasirenkama savaime, kai pakeiti kurį nors dviejų stilių langelį.
+Ping più lunghi nei punti radenti (sec²φ)	Ilgesni pingai liečiamuosiuose taškuose (sec²φ)
+Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Drąsi prognozė: kiekvienas pasirinkimas krypsta į palankų atvejį, visada su paskelbtais šaltiniais.\nPėdsakų aukštis iš Collm radaro, ilgi pėdsakai esant žemam radiantui (DJ5HG 2004), kampas β įjungtas, refrakcija iš GFS modelio, radiantas iki −20° po vidurio taško horizontu, stebėta trukmė (HamSCI MSQP) ir ilgesni pingai liečiamuosiuose taškuose (McKinley), rodiklis k iš aktyvių srautų populiacijos indeksų, pradinis spindulys pagal ITU-R P.843.
+Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Atsargi prognozė, numatytoji: kiekvienas pasirinkimas laiko lūkesčius žemus.\nPėdsakų aukštis iš Collm radaro, įprasti pėdsakai, kampas β įjungtas, refrakcija išjungta, radiantas nukirptas ties vidurio taško horizontu, teorinė trukmė λ² be premijos liečiamiesiems taškams, rodiklis k = 3 (SM6FHZ), pradinis spindulys dvigubai didesnis nei ITU (Stober 2021).
+Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm	Aidų aukštis: ITU-R P.843 vidurkis {0:F0} MHz (124 − 17 log f), be Collm radaro matavimo
+Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km	Aidų aukštis: Collm radaras {0:F1} km ties {1:F1} MHz, perskaičiuotas į {2:F0} MHz su −17 km dekadai (ITU-R P.843): {3:F1} km
+Radiante fino a −20° sotto l'orizzonte del punto medio	Radiantas iki −20° po vidurio taško horizontu
+Soglia di decodifica con l'indice di massa	Dekodavimo slenkstis su masės indeksu
+Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio.	Išjungta (atsargiai): nulinis efektyvumas, kai radiantas po vidurio taško horizontu.\nĮjungta: toli nuo vidurio taško esantys atspindžio taškai turi kitą vertikalę (apie 17° 2000 km trasoje), todėl vidurio taške ką tik nusileidęs radiantas jiems dar aukštai. Kiekvienas taškas naudoja savo aukščio kampą, iki −20° vidurio taške.
+Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più.	Išjungta (atsargiai): kiekvienas taškas sveriamas gauta galia.\nĮjungta: sveriamas aido energija, galia kart trukmė. Pagal McKinley (1961) ir ITU-R P.843 trukmė auga su sec²φ, todėl liečiamieji taškai toli nuo vidurio taško sveria daugiau.
+Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno.	Išjungta: kiekvienas taškas sveriamas gauta galia (kaip masės indeksas s = 2).\nĮjungta (bandymas): pėdsakų virš dekodavimo slenksčio skaičius auga kaip galia^(s−1), kur s = 1 + 2,5 log10 r iš aktyvių srautų populiacijos indeksų r vidurkio, sverto ZHR. Kai r didelis (daug blankių meteorų), stipriausi taškai sveria šiek tiek mažiau.
+Stile di previsione:	Prognozės stilius:
+Applica	Taikyti
+Durata dei ping	Pingų trukmė
+Durata: teorica λ² o misure HamSCI MSQP	Trukmė: teorinė λ² arba HamSCI MSQP matavimai
+Esponente k: 3 (SM6FHZ) o dagli indici r degli sciami attivi	Rodiklis k: 3 (SM6FHZ) arba iš aktyvių srautų r indeksų
+Ho conteggi RMOB della mia stazione	Turiu savo stoties RMOB skaičiavimus
+Indice di popolazione r	Populiacijos indeksas r
+La durata osservata e il premio ai punti radenti descrivono lo stesso effetto: scegli una sola logica.	Stebėta trukmė ir premija liečiamiesiems taškams aprašo tą patį reiškinį: rinkis vieną logiką.
+Lavoro a 432 MHz	Dirbu 432 MHz
+Le tre scelte descrivono la stessa situazione: radiante vicino all'orizzonte e punti di riflessione lontani dal punto medio.	Trys pasirinkimai aprašo tą pačią situaciją: radiantas prie horizonto ir atspindžio taškai toli nuo vidurio taško.
+Misto coerente: ogni gruppo segue una sola logica.	Nuoseklus mišinys: kiekviena grupė laikosi vienos logikos.
+Misto poco congruente: {0} gruppi con scelte opposte sullo stesso fenomeno. Puoi applicarlo, ma il resoconto del calcolo lo segnalerà.	Mažai nuoseklus mišinys: {0} grupės su priešingais pasirinkimais tam pačiam reiškiniui. Gali jį taikyti, bet skaičiavimo ataskaita tai pažymės.
+Misto…	Mišrus…
+Ogni scelta tiene bassa l'attesa	Kiekvienas pasirinkimas laiko lūkesčius žemus
+Ogni scelta va verso il caso favorevole	Kiekvienas pasirinkimas krypsta į palankų atvejį
+Perché vuoi un misto?	Kodėl nori mišinio?
+Radiante basso	Žemas radiantas
+Raggio iniziale: doppio dell'ITU (Stober 2021) o ITU-R P.843	Pradinis spindulys: dviguba ITU vertė (Stober 2021) arba ITU-R P.843
+Scegli tu, per gruppi	Renkiesi tu, grupėmis
+Soglia di decodifica con l'indice di massa (in prova, fuori dal controllo)	Dekodavimo slenkstis su masės indeksu (bandymas, už patikros ribų)
+Stile di previsione	Prognozės stilius
+Stile di previsione: {0}	Prognozės stilius: {0}
+Stile misto: apre la finestra che aiuta a scegliere per gruppi di fenomeni e controlla la coerenza delle scelte. Si seleziona da sola anche quando cambi a mano una delle caselle dei due stili.	Mišrus stilius: atveria langą, kuris padeda rinktis pagal reiškinių grupes ir tikrina pasirinkimų nuoseklumą. Pasirenkamas ir savaime, kai rankiniu būdu pakeiti kurį nors dviejų stilių langelį.
+Stile puro: coerente.	Grynas stilius: nuoseklus.
+Tratta lunga, vicino al limite	Ilga trasa, arti ribos
+coerente	nuoseklus
+poco congruente	mažai nuoseklus
+Anche i locator imprecisi (solo 4 caratteri) si prendono da CALL3, quando CALL3 ha il locator a 6 caratteri nello stesso quadrato; altrimenti resta il centro del quadrato dello spot.	Netikslūs lokatoriai (tik 4 simboliai) taip pat imami iš CALL3, kai CALL3 turi 6 simbolių lokatorių tame pačiame kvadrate; kitaip lieka spoto kvadrato centras.
+Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 dB, con τ = λ² sec²φ / (32 π² D) costante di decadimento della potenza (McKinley) e D = {0:F1} m²/s a {1:F1} km (Greenhow e Neufeld)	Naudinga pingo trukmė pagal atsargą: t = τ·ln(P/Pslenkstis) = τ × atsarga / 4,34 dB, kur τ = λ² sec²φ / (32 π² D) – galios slopimo laiko konstanta (McKinley), D = {0:F1} m²/s {1:F1} km aukštyje (Greenhow ir Neufeld)
+Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Atsargus stilius (be sec²φ, β = 90°): τ = {0:F1} ms, atsarga {1:+0.0;-0.0} dB -> {2:F0} ms.  Agresyvus stilius (sec²φ su φ = {3:F0}°, β = 0°): τ = {4:F0} ms, atsarga {5:+0.0;-0.0} dB -> {6:F0} ms
+N ± √N (Poisson)	N ± √N (Poisson)
+± √N	± √N
+Verifica sugli spot	Patikra pagal spotus
+Calcola sulle ultime 24 ore	Skaičiuoti per paskutines 24 valandas
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Duomenų rinkimo spotai viršuje pasirinktoje juostoje, trasos nuo 500 (≥ 144 MHz: 650) iki 2300 km. Stebėta: trasos su spotais, padalytos iš tą valandą siunčiančių stočių skaičiaus (pašalina aktyvumo įtaką). Prognozuota: srautų indeksas 60 dažniausiai naudojamų trasų su dabartiniais nustatymais. Kreivės sulygintos su savo maksimumu: svarbi forma. Sporadiniai meteorai į prognozę neįtraukti.
+Osservato e previsto, ora per ora (UTC)	Stebėta ir prognozuota, valanda po valandos (UTC)
+% del massimo	% maksimumo
+Calcolo in corso...	Skaičiuojama...
+Osservato (tratte per stazione attiva)	Stebėta (trasos vienai aktyviai stočiai)
+Previsto (indice degli sciami)	Prognozuota (srautų indeksas)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Per paskutines 24 valandas {0} MHz juostoje spotų nėra: paleiskite duomenų rinkimą (PSKReporter MQTT) ir bandykite vėliau.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotai, apskaičiuota trasų: {2}. Stebėtas maksimumas {3} UTC, prognozuotas maksimumas {4} UTC. Kreivių koreliacija: {5} (1 = ta pati forma, 0 = jokio ryšio).

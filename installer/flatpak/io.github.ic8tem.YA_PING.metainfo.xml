@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ic8tem.YA_PING</id>
+  <name>YA-PING</name>
+  <summary>Meteor scatter: MSK144, FSK441, JTMS, ISCAT, JT6M with path forecasts</summary>
+  <summary xml:lang="it">Meteor scatter: MSK144, FSK441, JTMS, ISCAT, JT6M con le previsioni della tratta</summary>
+  <developer id="io.github.ic8tem">
+    <name>Costantino Cerrotta IC8TEM</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>Meteor scatter program for amateur radio (28-432 MHz): receives and decodes MSK144, FSK441, JTMS, ISCAT and JT6M (decoders ported from MSHV by LZ2HV), with carrier ZAP and a ping-sparing NB2, and shows the meteor shower forecast of YA-MS for the path: hot spots, best side and the next 24 hours.</p>
+    <p xml:lang="it">Programma meteor scatter per radioamatori (28-432 MHz): riceve e decodifica MSK144, FSK441, JTMS, ISCAT e JT6M (decoder portati da MSHV di LZ2HV), con ZAP delle portanti e NB2 che risparmia i ping, e mostra la previsione degli sciami di YA-MS per la tratta: hot spot, lato migliore e prossime 24 ore.</p>
+    <p>Free software, GNU GPL v3 or later.</p>
+  </description>
+  <launchable type="desktop-id">io.github.ic8tem.YA_PING.desktop</launchable>
+  <url type="homepage">https://github.com/ic8tem/YA-PING</url>
+  <url type="bugtracker">https://github.com/ic8tem/YA-PING/issues</url>
+  <url type="donation">https://ko-fi.com/ic8tem</url>
+  <categories><category>HamRadio</category><category>Science</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VER@" date="@DATE@"/>
+  </releases>
+</component>

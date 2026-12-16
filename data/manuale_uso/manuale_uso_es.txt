@@ -1,0 +1,273 @@
+TITLE|Manual de uso de YA-MS
+SUB|Versión 1.8.28 - a cargo de Costantino IC8TEM - noviembre de 2026
+H1|1. Introducción
+H2|1.1 Para qué sirve YA-MS
+P|YA-MS ayuda a prever y a seguir en directo las condiciones de meteor scatter entre tu estación y un corresponsal, de 28 a 432 MHz. Para cada lluvia de meteoros activa indica en qué medida la posición de su radiante favorece tu trayecto (la eficiencia), en qué horas, desde qué lado del trayecto llegan las reflexiones y hacia dónde conviene apuntar la antena. Junto a la previsión muestra los datos medidos en directo: los recuentos del radar de meteoros de Collm, las cámaras de la Global Meteor Network, el radar CMOR, el transmisor GRAVES y el tráfico de meteor scatter recogido de los clústeres y de PSKReporter.
+P|El programa es gratuito, funciona en Windows, Linux (también Raspberry Pi) y macOS, y está traducido a 36 idiomas. No controla la radio ni el rotor: para el contacto se usa el programa habitual de modos digitales (MSHV, WSJT-X).
+H2|1.2 Cómo leer este manual
+P|El manual describe las pestañas una por una, empezando por el cálculo de previsión. Cada capítulo explica qué muestra la pestaña, qué hace cada control y cómo leer los resultados. El capítulo 14 reúne los procedimientos más comunes y el capítulo 15 los problemas frecuentes. Cómo se calcula la eficiencia, con las fuentes y las verificaciones, se explica en el documento "Explicación del cálculo de la eficiencia"; las ecuaciones completas están en el Manual de cálculos (carpeta doc).
+TAG|PROCEDURA|pasos que hay que seguir, en orden.
+TAG|NOTA|información útil para entender o usar mejor una función.
+TAG|ATTENZIONE|error frecuente, límite del cálculo o comportamiento que conviene conocer.
+P|Los nombres de los controles aparecen escritos tal como se muestran en el programa en español; en los demás idiomas ocupan el mismo lugar y el mismo orden.
+H1|2. Instalación, arranque y actualizaciones
+H2|2.1 Qué paquete descargar
+P|Todos los paquetes están en la página de releases de GitHub (github.com/ic8tem/YA-MS/releases). No hace falta instalar .NET: ya va incluido en el paquete.
+LI|Windows de 64 bits: YA-MS-<versión>-windows-x64-setup.exe (instala en C:\YA-MS, sin derechos de administrador) o bien el zip portátil, que se extrae en cualquier carpeta. Para Windows de 32 bits, los mismos archivos con x86.
+LI|Linux (Debian, Ubuntu, Mint): el paquete .deb, que se instala con sudo apt install ./ya-ms_<versión>_amd64.deb; en el primer arranque el programa se copia en ~/YA-MS. Para las demás distribuciones, el .tar.gz, que se extrae y se ejecuta con ./YA-MS.
+LI|Raspberry Pi 3, 4, 5, 400 y 500: el paquete raspberry-pi-64bit (Raspberry Pi OS de 64 bits) o bien raspberry-pi-32bit, en .tar.gz o .deb.
+LI|Otros Linux ARM (por ejemplo Slackware ARM64 o placas armv7l): el paquete linux-arm64 o linux-armv7l, en .tar.gz, como para Linux.
+LI|Windows en ARM (PC con Snapdragon): el paquete windows-arm64. Fedora y openSUSE: el paquete .rpm (x86_64 o aarch64), con sudo dnf install o sudo zypper install.
+LI|Windows 7 SP1, 8 y 8.1: los paquetes windows7-x64 y windows7-x86 (instalador o zip portátil), compilados con .NET 6, el último que funciona en estos sistemas. Windows 7 necesita las actualizaciones KB2533623 y KB2999226. Los demás paquetes de Windows requieren Windows 10 u 11: en un Windows más antiguo el instalador lo indica enseguida.
+LI|Arch, Manjaro y Arch Linux ARM: el paquete .pkg.tar.zst, con sudo pacman -U. Slackware64 y Slackware ARM64: el paquete .txz, con installpkg como root. Cualquier Linux: la AppImage (x86_64 o aarch64), se hace ejecutable y se inicia. Alpine Linux: el paquete alpine-x64 o alpine-arm64, en .tar.gz.
+LI|macOS: el .dmg para Apple Silicon (M1 y posteriores) o para Intel, o bien el app.zip. Arrastra YA-MS.app a una carpeta tuya (por ejemplo ~/YA-MS): la carpeta data se crea junto a la aplicación.
+TAG|ATTENZIONE|Windows puede mostrar "Windows protegió su PC": elige "Más información" y luego "Ejecutar de todas formas". En macOS, la primera vez, abre la aplicación con el botón derecho y "Abrir". El programa no está firmado con un certificado de pago.
+H2|2.2 El primer arranque
+P|Al arrancar aparece durante unos segundos la pantalla con las Perseidas sobre el VLT de ESO. En el primer arranque YA-MS elige el idioma del sistema, si es uno de los 36; si no, el italiano; descarga el mapa de Europa (Natural Earth) en la carpeta data/mappa y muestra un trayecto de ejemplo. Bastan unos minutos para configurarlo para tu estación (capítulo 4).
+P|YA-MS se abre una sola vez: si lo inicias de nuevo mientras ya está abierto, la segunda copia no arranca y la ventana ya abierta pasa al primer plano, aunque estuviera minimizada. Así dos copias nunca escriben a la vez en los mismos archivos de la carpeta data. Tras una actualización, la copia nueva espera a que la antigua se cierre.
+H2|2.3 La carpeta data
+P|Todos los ajustes y todos los datos están en una única carpeta data junto al programa: nada de AppData ni de carpetas del sistema. Para pasar YA-MS a otro ordenador basta con copiar la carpeta del programa con su carpeta data. El contenido de la carpeta se describe en el capítulo 13.
+H2|2.4 Actualizaciones automáticas
+P|Desde la versión 1.8.6 las actualizaciones son automáticas y silenciosas: al arrancar y luego cada 30 minutos YA-MS consulta GitHub y, si hay una versión nueva, la descarga, la instala y se reinicia solo sin preguntar nada (solo lo indica la barra de estado). También los archivos que faltan se vuelven a descargar sin preguntar. La ventana descrita abajo aparece solo al pulsar "Actualizaciones" o si escribes aggiornamenti_automatici=0 en el archivo data/config.ini.
+P|Desde la versión 1.8.0, YA-MS comprueba por sí solo en GitHub, al arrancar y como mucho una vez al día, si ha salido una versión nueva. Si la hay, aparece la ventana "Actualización disponible" con las novedades y tres botones:
+LI|Actualizar ahora: descarga el paquete adecuado para tu sistema, sustituye los archivos del programa, conserva la carpeta data y reinicia YA-MS. Los archivos del programa de la carpeta data que la nueva versión modifica se copian antes en data/backup/v<versión anterior>; tus archivos (ajustes, archivos históricos, spots, ADIF) no se tocan.
+LI|Más tarde: cierra la ventana; la comprobación se repite al día siguiente.
+LI|Omitir esta versión: ya no vuelve a proponer esa versión al arrancar.
+P|El botón "Actualizaciones", abajo a la derecha en la barra de estado, hace la misma comprobación a mano, también para una versión omitida.
+TAG|ATTENZIONE|La actualización automática necesita poder escribir en la carpeta del programa. Si no puede (por ejemplo, con un programa copiado en una carpeta del sistema), YA-MS lo indica y propone abrir la página de releases para instalar a mano. Las versiones hasta la 1.7.0 no tienen esta función: la primera vez la actualización se hace a mano, instalando encima de la versión anterior.
+TAG|NOTA|Para no comprobar más las versiones nuevas, escribe controlla_aggiornamenti=0 en el archivo data/config.ini.
+H2|2.5 Archivos del programa que faltan
+P|Al arrancar, YA-MS comprueba que tiene todos sus archivos (traducciones, catálogos, documentos). Si falta alguno, por ejemplo tras una copia incompleta, la ventana "Archivos que faltan" los enumera y propone "Descargar los archivos que faltan" desde GitHub, en la misma versión del programa, o bien "Continuar sin ellos". La misma comprobación se repite pulsando "Actualizaciones".
+H1|3. La ventana principal
+H2|3.1 Las partes de la ventana
+LI|Arriba, dos filas de controles válidas para todas las pestañas: capa E y antena, hora del cálculo (capítulo 4). Su estación (locator, altura, banda y Calcular) está arriba a la derecha en Tráfico en directo.
+LI|La barra de pestañas principales, con a la derecha el botón Mandos y el idioma. El esquema de colores (Tema) se elige en la pestaña Ajustes.
+LI|Las subpestañas, en una fila más clara, para las pestañas que las tienen.
+LI|Abajo, la barra de estado: mensajes del cálculo, avisos sobre la conexión y el botón "Actualizaciones".
+H2|3.2 Las pestañas
+LI|En directo y datos en tiempo real: Tráfico en directo, Flujo radar, Radar GRAVES, Recogida de datos (capítulo 9).
+LI|Cálculo de previsión: Cálculo de previsión, Geometría y atenuación, Cálculo de la eficiencia, Previsiones experimentales (capítulos 5-8).
+LI|Lluvias en directo, Lluvias, Mapa de cuadrículas (capítulos 10-11).
+LI|Documentos técnicos, la última: Manual de uso, Fuentes, Mapa de los radares europeos, Explicación del cálculo de la eficiencia, Créditos (capítulo 12).
+H2|3.3 Idioma, colores, tipo de letra
+LI|Idioma: 36 idiomas. Al cambiar de idioma la ventana se reconstruye en la misma posición y en la misma pestaña, sin reiniciar. Los números y las fechas siguen el idioma elegido (coma decimal en español, punto en inglés).
+LI|Tema: 12 esquemas de colores; Claro es el inicial, Noche y Negro sirven para la oscuridad, Estela meteórica es el estilo original de YA-MS.
+LI|Letra (Ajustes): reduce o amplía todo el texto del 85 al 140 %, en pasos del 5 %. Con letras grandes las pestañas pasan a otra línea.
+LI|Modo compacto: El modo compacto pliega al arrancar las filas de mandos, acorta la franja de horizontes y oculta las descripciones largas (quedan en las ayudas emergentes): útil en portátiles de 13-15 pulgadas.
+LI|Controles: pliega y vuelve a abrir las dos filas de controles, para dejar espacio a mapas y gráficos. La elección se recuerda.
+TAG|NOTA|Casi todos los controles tienen una información emergente: deja el ratón quieto sobre el control para leer para qué sirve y de qué fuente procede el valor inicial.
+H1|4. Configurar la estación y el trayecto
+H2|4.1 Mi estación (Tráfico en directo)
+LI|Mi locator y altitud m: tu locator Maidenhead (4, 6 u 8 caracteres; se usa el centro de la cuadrícula) y la altitud de la estación sobre el nivel del mar.
+LI|Banda MHz: 28, 50, 70, 144, 222 o 432 MHz. Sirve para la ganancia y el lóbulo de la antena, para la atenuación y el balance, y para la estimación del flujo.
+LI|Calcular: vuelve a calcular el trayecto (muestreo de la capa E, menos de un segundo).
+H2|4.2 Fila 1: capa E y antena
+LI|Altura estelas km y del radar: altura de las estelas meteóricas. Con "del radar" marcado se usa la altura más frecuente medida por el radar de Collm (normalmente 88-90 km); desmárcalo para escribirla a mano.
+LI|Elevación lóbulo °: elevación del máximo del lóbulo vertical de tu antena. Una directiva fijada a 0° tiene de todos modos el lóbulo principal unos grados por encima del horizonte, debido a la reflexión en el suelo: normalmente 3-8°, según la altura de la antena en longitudes de onda.
+LI|diagrama de antena: activado (opción inicial), los puntos de reflexión cuentan con la ganancia vertical de las dos antenas: plena alrededor del máximo del lóbulo y cada vez menor hacia el horizonte y hacia arriba. Desactivado, la elevación del lóbulo es un límite tajante: los puntos vistos más abajo no cuentan.
+LI|Antena Yagi: boom m: longitud del boom. Al lado el programa escribe la longitud en longitudes de onda, la ganancia (recta media de las tablas VE7BQH de la banda) y el lóbulo a −3 dB horizontal y vertical. Si el boom está fuera de la muestra VE7BQH de la banda, la estimación es poco precisa.
+TAG|ATTENZIONE|Con "diagrama de antena" desactivado y el lóbulo a unos pocos grados, en un trayecto largo las dos estaciones pueden no ver ningún punto común de la capa: todas las eficiencias valen 0 y aparece el aviso "NINGUNA ZONA COMÚN" con el lóbulo o la altura de las estelas que harían falta. Ejemplo: JN70CN - JO76QP, 1791 km, lóbulo a 3°, estelas a 88,5 km.
+H2|4.3 Fila 2: hora del cálculo
+LI|Hora: reloj UTC.
+LI|Fecha del cálculo (UTC): el día del cálculo. Se aplica a Cálculo de previsión, a la tabla de 24 horas de Cálculo de la eficiencia y a la cronología de Radar GRAVES. Inicialmente es hoy y a medianoche pasa al día nuevo.
+LI|Refracción troposférica (GFS): desmarcada al inicio. Marcada, el programa descarga del modelo GFS el perfil de temperatura y humedad sobre las dos estaciones y tiene en cuenta la curvatura del rayo hasta la altura de las estelas: los puntos bajos se ven un poco más altos y la zona común se ensancha. Si el GFS no responde usa una atmósfera media. El informe de Geometría y atenuación lo indica en la línea "Refracción".
+LI|Hot spot desde punto medio km y auto (AMS): distancia de Hot A y Hot B al punto medio. Con "auto (AMS)" marcado sigue la tabla de J. Richardson citada por DJ5HG (13° de desviación a 1000 km, 10° más allá de 1500 km); desmárcalo para escribir 30-400 km a mano (MSHV usa 150 km).
+LI|Horas (de −12 a +36 h): desplaza el momento del cálculo, en pasos de 15 minutos. Al lado: "Cálculo para: ahora" o bien la fecha y la hora elegidas.
+LI|Tiempo real: vuelve al momento actual.
+LI|La línea del tiempo («Horas (de −12 a +36 h)» y «Tiempo real») está arriba en la pestaña Cálculo de previsión, porque solo vale para ese cálculo.
+H2|4.4 Configurar la propia estación
+TAG|PROCEDURA|1) Escribe Mi locator y la altitud. 2) Escribe el locator y la altitud del corresponsal, o haz clic en el mapa de Cálculo de previsión: clic izquierdo = corresponsal, clic derecho = tu estación. 3) Elige la banda. 4) Escribe la longitud del boom y la elevación del lóbulo de tu antena. 5) Pulsa Calcular: la barra de estado confirma "Trayecto calculado: ... km, ... puntos de reflexión muestreados".
+TAG|NOTA|Los ajustes se guardan en data/config.ini al cerrar y en cada cálculo: en el siguiente arranque encuentras el mismo trayecto.
+H1|5. Cálculo de previsión
+P|La primera subpestaña del grupo Cálculo de previsión reúne en una sola pantalla dónde caen ahora las estelas útiles y hacia dónde apuntar. Todo se refiere al momento elegido con la fecha y el cursor de las horas.
+H2|5.1 La franja de resumen
+P|Encima del mapa una franja resume el cálculo para ese momento: fecha y hora, índice del trayecto (suma de ZHR × eficiencia de las lluvias activas), la lluvia más útil con su ZHR y su eficiencia (también en dB respecto a la referencia de DJ5HG), el número de lluvias por encima del horizonte y el Hot recomendado con su acimut.
+H2|5.2 El mapa en planta
+P|Junto al mapa, a la derecha, hay una sola columna. Arriba, el recuadro del corresponsal: primero el apuntamiento de la antena (Azimut antena, siempre hacia el corresponsal), luego el indicativo (escríbalo y pulse Intro: el locator se toma de la base CALL3, como en YAEC y LIVETROPOVHF), el locator y la altura. El indicativo también puede escribirse en la casilla del locator. Abajo, la leyenda de los símbolos del mapa: un clic en su título la pliega.
+P|Si escribes para ese indicativo un locator distinto del de la base, se activa el botón «Guardar» junto a la casilla del locator: al pulsarlo el nuevo locator pasa a ser una entrada manual (data/CALL3-MANUALE.TXT, que prevalece sobre todas las demás fuentes) y se escribe enseguida también en data/call3.txt.
+P|A la izquierda, el mapa de Europa visto desde arriba (este a la derecha), con la escala de grados alrededor:
+LI|línea verde: el trayecto real entre los dos locators;
+LI|Hot A y Hot B: los dos hot spots a los lados del punto medio. Rojo = recomendado, rosa = fuera del lóbulo de la antena, gris = ya dentro del lóbulo (con un aviso);
+LI|lóbulo de la antena: el sector a -3 dB alrededor del acimut de la antena;
+LI|Límite A y Límite B, tenues: los bordes más lejanos del cielo visto por ambas estaciones, no los puntos hacia los que apuntar;
+LI|línea amarilla: la dirección en la que la lluvia seleccionada (o la más favorable) barre el cielo; puntos naranjas: los dos apuntamientos perpendiculares (acimut del radiante ±90°);
+LI|zonas PREV, elipses claras: dónde caen ahora las estelas más probables, una por cada lado del trayecto.
+P|Clic izquierdo en el mapa = locator del corresponsal, clic derecho = locator de tu estación; el trayecto se recalcula enseguida. Las casillas encima de la lista de lluvias activan y desactivan las direcciones de los Hot, el mapa de Europa y la vista desde arriba.
+H2|5.3 La lista de lluvias
+P|Para cada lluvia: nombre y código IMO, ZHR en este momento, acimut y elevación del radiante desde tu estación, eficiencia para el trayecto, lado predominante (A o B), mejor apuntamiento, salida y puesta del radiante. Un clic en una fila selecciona la lluvia: la línea amarilla y los puntos naranjas la siguen.
+H2|5.4 La pequeña bóveda celeste y el texto del cálculo
+P|Los radiantes vistos desde tu estación, con el código IMO y el recorrido diario en cian. Amarillo = eficiencia de al menos el 50 % y ZHR de al menos 2; naranja = al menos el 20 %; rojo oscuro = menos; gris = casi inactiva. La línea naranja que pasa por el cenit da las direcciones de antena correctas, ortogonales al desplazamiento de la lluvia. Al lado, el texto del cálculo: trayecto, punto medio, Hot recomendado con el porcentaje de reflexiones previstas, límites de la zona común.
+H2|5.5 La sección
+P|Abajo a la derecha, las estelas más probables vistas desde la antena hacia el corresponsal: en horizontal el acimut respecto al corresponsal (A a la izquierda, B a la derecha), en vertical la elevación. Cada estela es un segmento orientado hacia el radiante, más grueso cuanto más probable es. También se dibujan el lóbulo de la antena, el corresponsal y los Hot.
+H2|5.6 Los avisos
+LI|ATENCIÓN: Hot A (o Hot B) entra en el lóbulo de la antena: con este apuntamiento ese hot spot ya está cubierto.
+LI|RADIANTE DEMASIADO ALTO: un radiante útil está por encima de 70°; las estelas caen casi verticales y reflejan poco hacia el trayecto.
+LI|RADIANTE BAJO A LO LARGO DEL TRAYECTO: la eficiencia calculada sigue siendo baja, pero con estelas rasantes alineadas DJ5HG prevé reflexiones raras y fuertes: vale la pena escuchar.
+LI|TRAYECTO MÁS ALLÁ DEL HORIZONTE DE LA ESTELA: a la altura de las estelas el punto medio está bajo el horizonte; el aviso indica qué altura haría falta.
+LI|NINGUNA ZONA COMÚN: ningún punto de la capa es visible desde ambas estaciones; el aviso indica cuánto falta y qué haría falta.
+H1|6. Geometría y atenuación
+P|Un informe de texto del trayecto, seleccionable y copiable, y a la derecha el gráfico de la elevación de la antena en función de la distancia al punto de reflexión, para tres alturas de las estelas.
+H2|6.1 Los datos de esta pestaña
+LI|Potencia W (400), Ganancia antena dBi (14; la misma antena en los dos extremos), Señal mínima dBm (-130), Densidad estela q = 10^14 electrones/m: sirven para el balance del enlace.
+LI|Radio inicial de la estela: doble del ITU (Stober 2021, prudente, opción inicial), ITU-R P.843, o bien excluido. Cuanto mayor es el radio, más se pierde en las frecuencias altas.
+LI|Duración de los pings entre bandas: teórica λ² (McKinley, SM6FHZ; prudente, opción inicial) o bien observada (medidas HamSCI MSQP de NN4SA, Perseidas 2026: de 50 a 144 MHz los pings se acortan 1,5 veces en lugar de 8).
+H2|6.2 El informe
+LI|GEOMETRÍA DEL TRAYECTO: estaciones y altitudes, distancia, acimut, punto medio, altura de las estelas, elevación de la antena hacia el punto medio.
+LI|HOT A / HOT B: locator, acimut, desviación respecto a la dirección directa, distancia y elevación de cada hot spot.
+LI|LÍMITES DE LA ZONA COMÚN: alcance a la altura de las estelas hasta el horizonte, el lóbulo de la antena con su máximo y su anchura vertical, Límite A y Límite B; ganancia y lóbulo de la Yagi.
+LI|ATENUACIÓN DEL TRAYECTO: para punto medio, Hot A y Hot B, a 28, 50, 70, 144, 222 y 432 MHz (estela que atraviesa el plano del trayecto, el caso más desfavorable).
+LI|BALANCE: potencia y PIRE, atenuación, señal en la antena, señal mínima y margen; el mejor caso (estela en el plano del trayecto) y el margen con la atenuación media de OH5IY.
+LI|REGLAS EXPERIMENTALES ENTRE BANDAS: número, intensidad y duración de las reflexiones respecto a 144 MHz; ping máximo IARU; duración observada según las medidas MSQP.
+TAG|NOTA|Un margen positivo indica que una estela subdensa media basta para cerrar el trayecto con tu estación; un margen negativo indica que hacen falta estelas más densas o meteoros sobredensos. Es una estimación: la referencia sigue siendo la experiencia en la banda.
+H1|7. Cálculo de la eficiencia
+P|La eficiencia indica, en porcentaje, en qué medida la posición del radiante de una lluvia permite reflexiones en tu trayecto: 100 % es la posición más favorable para ese trayecto. Esta subpestaña la muestra hora a hora para el día de la "Fecha del cálculo", con los valores a mitad de cada hora.
+H2|7.1 La franja encima de las pestañas
+P|Estos recuadros están en una franja bajo la fila de la hora, encima de las pestañas, siempre visible aunque las filas de mandos estén plegadas: a la izquierda los dos recuadros del día elegido, luego los seis horizontes de previsión, que empiezan ahora.
+LI|MEJOR HORA DEL DÍA: la hora con el índice del trayecto más alto y el lado predominante.
+LI|LLUVIA MÁS FAVORABLE: la lluvia que más contribuye, con la hora, el lado y los dos mejores apuntamientos.
+LI|AHORA · DENTRO DE 1, 3, 6, 12 Y 24 HORAS: para cada horizonte, la media de la hora que empieza allí (cuatro muestras): índice de la trayectoria, lado predominante, lluvia que más contribuye y, cuando hay dato del radar, las reflexiones por hora de la previsión experimental. En AHORA, sin dato del radar, aparece el Hot recomendado. Se actualiza cada minuto.
+P|Cuando un recuadro no tiene valores, indica por qué: ninguna zona común, ninguna lluvia activa, o bien radiantes desfavorables durante todo el día. La información emergente de cada recuadro explica qué muestra. Debajo de los recuadros, cuando hace falta, el aviso NINGUNA ZONA COMÚN y una franja que explica las letras A y B.
+H2|7.2 El estilo de previsión
+LI|Prudente (por defecto): altura de las estelas del radar, estelas normales, ángulo β activado, refracción desactivada, radiante cortado en el horizonte del punto medio, duración teórica λ², k = 3, radio inicial doble del de la UIT.
+LI|Agresiva: altura del radar, estelas largas con el radiante bajo, ángulo β activado, refracción GFS, radiante hasta −20° bajo el horizonte del punto medio, duración observada (MSQP) y pings más largos en los puntos rasantes (hasta φ = 80°), k de los índices r de las lluvias activas, radio inicial UIT.
+LI|Mixto…: abre una ventana con cuatro grupos de fenómenos (radiante bajo, índice de población r, duración de los pings, radio inicial). Dentro de cada grupo las elecciones deberían ir en la misma dirección; si no, aparece ⚠ junto al estilo y el informe lo señala. Los botones de ayuda ajustan un grupo entero. También se selecciona solo cuando cambias una casilla a mano.
+LI|Umbral de decodificación con el índice de masa (prueba, desactivado): el número de estelas sobre el umbral crece como potencia^(s−1), con s de los índices r de las lluvias activas.
+LI|Estelas más largas con el radiante bajo (DJ5HG): con el radiante bajo caen menos meteoros, pero las estelas son más largas y reflejan más a menudo; por encima de unos 9° los dos efectos se compensan.
+LI|Ángulo β entre estela y trayecto (McKinley completo), en el recuadro naranja con el texto "la elección que más pesa": activado, las estelas que atraviesan el plano del trayecto valen 10-15 dB menos que las que están en él y predominan los radiantes alineados con el trayecto. Desactivado, vale la regla clásica: el mejor radiante está a 15-70° de altura y de través respecto al trayecto.
+LI|Veredicto clásico: añade debajo de cada lluvia la fila "clásico" con el veredicto de la regla de los radioaficionados en el punto medio del trayecto: ✗ radiante bajo el horizonte, ◐ marginal (demasiado bajo, demasiado alto o casi alineado con el trayecto), ● bueno, ★ óptimo (de través respecto al trayecto). No cambia el cálculo.
+TAG|ATTENZIONE|El ángulo β cambia mucho los valores en los trayectos largos: JN70CN - JO76QP (1791 km), Gemínidas del 14/12/2026, 98 % con β desactivado y 13 % con β activado. Las dos tesis tienen fuentes distintas y una primera comparación con los recuentos de BRAMS no permite distinguirlas: compara los dos casos con la experiencia en la banda. Los porcentajes son relativos a la mejor posición del radiante para ese trayecto; para comparar trayectos distintos se usa la eficiencia en dB.
+TAG|NOTA|Los porcentajes son relativos a la mejor dirección del trayecto con el estilo elegido: el estilo agresivo tiene más dB pero, en su propia escala, porcentajes más bajos. Entre estilos distintos compara los dB.
+H2|7.3 Cuánto fiarse de los números
+P|Las mejores horas y el lado son la información más sólida: cambian poco con la configuración del cálculo. Los porcentajes, en cambio, dependen mucho de las elecciones, sobre todo del ángulo β. La comparación con 181 767 spots MSK144 reales en 50 MHz (HamSCI, Perseidas del 11-12 de agosto de 2025) confirma la evolución horaria del índice del trayecto, pero muestra también que qué pareja de estaciones se oye a una hora determinada depende sobre todo de los meteoros esporádicos y de la actividad en el aire, que el modelo no contiene.
+TAG|NOTA|Usa el programa para elegir la hora y el lado hacia el que girar la antena; no leas los porcentajes como probabilidades de éxito del contacto.
+H2|7.4 El gráfico
+P|Para un máximo de cinco lluvias: la eficiencia como línea continua y la fórmula de DH9GCD como línea punteada del mismo color; el índice del trayecto como barras en la escala de la derecha. Las horas locales aparecen escritas debajo de las UTC.
+P|En el gráfico una barra roja vertical marca la hora del cálculo (fecha y cursor de horas de la fila 3).
+H2|7.5 La tabla de 24 horas
+LI|Una fila por cada lluvia activa ese día, 24 columnas para las horas UTC.
+LI|63A: eficiencia del 63 %, la mayor parte de las reflexiones desde el lado A; 41B: lado B; celda vacía: por debajo del 1 %; ↑: radiante por encima de 70° (demasiado alto); color más cálido = eficiencia más alta.
+LI|A = a la izquierda mirando desde tu estación hacia el corresponsal (zona Hot A); B = a la derecha (zona Hot B). Conviene girar la antena 10-30° hacia ese lado (side-scatter).
+LI|Filas celestes DH9GCD %: la fórmula de la mejor dirección de DH9GCD, como comparación; no tiene en cuenta ni el horizonte ni el lóbulo.
+LI|Fila Σ: índice del trayecto, suma de ZHR × eficiencia de todas las lluvias activas.
+LI|Fila naranja: la previsión experimental de las reflexiones por hora, para las horas en que existe.
+TAG|PROCEDURA|Para elegir la hora de un sked: fija la fecha, mira la fila Σ y el recuadro MEJOR HORA DEL DÍA; en la fila de la lluvia elegida lee la letra A o B y gira la antena 10-30° hacia ese lado. Mantén el ratón sobre una celda para leer el detalle del Hot de esa hora.
+H1|8. Previsiones experimentales
+P|Convierte los recuentos del radar de Collm (36,2 MHz) en una estimación de las reflexiones por hora en una banda de radioaficionado (144 MHz como opción inicial, de 28 a 1300 MHz), hace la previsión de las próximas 24 horas para tu trayecto y la compara con un observador RMOB. Todo aquí es experimental: los números sirven para comparar horas y días.
+H2|8.1 Los controles
+LI|Frecuencia de destino MHz: frecuencia de la previsión.
+LI|Exponente λ^k (3, SM6FHZ) y Factor de estación K (1): regla sobre la frecuencia y corrección para tu estación.
+LI|k a partir de los índices de población: propone k a partir de los índices de población r de las lluvias activas (GMN, o si no IMO; k = 3,75 · log10 r, ponderado con el ZHR) y pide confirmación antes de aplicarlo.
+LI|Fuente de los conteos: Collm (radar 36,2 MHz) por defecto. Si tu estación está a menos de 3500 km de Japón aparecen también las entradas "Japón en directo" (balizas JA2SDA en Toyokawa y JE3AKE en Otsu, 53 MHz), con los conteos automáticos de HROFFT que Ogaki publica cada 10 minutos; la elección queda guardada.
+LI|Japón: conteos HRO mensuales (IPRMO)...: abre la ventana con los conteos horarios a mano de los observadores japoneses de los archivos mensuales RMOJ. Elige el mes y el observador; Actualizar desde IPRMO descarga los meses nuevos. El primer gráfico es la media del mes por hora UTC trasladada a tu frecuencia, el segundo los totales diarios.
+LI|Cargar archivo RMOB desde el disco y Obtener el exponente del archivo RMOB: leen un archivo mensual RMOB y obtienen k de las horas en común con Collm.
+LI|Observador RMOB, Descargar RMOB ahora y descarga automática cada 5 minutos: la descarga automática está desactivada y solo debe activarse con el permiso de RMOB. Estos mandos están en la pestaña Ajustes.
+H2|8.2 Los resultados
+LI|El gráfico de ayer y hoy: meteoros por hora en Collm, valores escalados a tu frecuencia y, si se han cargado, los recuentos RMOB.
+LI|La previsión de las próximas 24 horas: la misma hora del día anterior, corregida según la variación del índice de las lluvias del trayecto.
+LI|La tabla con la valoración: bueno, medio o escaso respecto a la media de las 24 horas.
+TAG|NOTA|Los conteos automáticos de Ogaki son más altos que los conteos a mano: son valores relativos. Para calibrarlos compáralos con los archivos mensuales RMOJ de la misma baliza en la ventana de Japón.
+TAG|NOTA|La duración de las reflexiones sigue la opción "Duración de los pings entre bandas" de Geometría y atenuación; en forward scatter la duración crece también con sec²φ en el punto medio del trayecto.
+H1|9. En directo y datos en tiempo real
+H2|9.1 Tráfico en directo
+P|Un mapa acimutal equidistante centrado en tu estación con todo el tráfico de meteor scatter recogido: para cada contacto, el trayecto en el color de la banda (28 marrón, 50 verde, 70 cian, 144 naranja, 222 rosa, 432 violeta), las dos estaciones y la zona del enjambre de las estelas más probables a esa hora. Solo parpadean las decodificaciones de su WSJT-X (UDP) en las que un corresponsal le responde.
+LI|Radio del mapa: 600-3500 km. Spots a mostrar: últimos 3, 15 o 30 minutos, última hora, últimas 3 o 24 horas.
+LI|El mapa Mercator se mueve arrastrándolo con el ratón; doble clic: otra vez centrado en mi estación. El azimutal sigue centrado en mi estación.
+LI|Un clic en un trayecto o en una fila de la tabla resalta el contacto y muestra el centro de la zona del enjambre, su altura y sus dimensiones.
+LI|Los detalles del contacto o de la estación en escucha elegidos aparecen en un recuadro en relieve sobre el mapa, arriba a la izquierda, tanto con la azimutal como con la Mercator.
+LI|Mostrar quién escucha: triángulos del color de la banda marcan las estaciones que, según PSKReporter, reciben en MSK144, FSK441, PSK2K o JTMS en 28, 50, 70, 144 y 432 MHz en la ventana de tiempo elegida. Un clic en un triángulo muestra indicativo, locator, modos y último spot. El flujo MQTT de la pestaña Recogida de datos debe estar conectado.
+LI|También los monitores activos del mapa de PSKReporter: triángulos vacíos para las estaciones que aparecen en el mapa de pskreporter.info en MSK144, FSK441, PSK2K o JTMS pero aún no han recibido ningún spot (MQTT solo envía las estaciones que reciben algo). YA-MS consulta el servicio de consulta de PSKReporter una vez cada 5 minutos para todos los modos, como piden las normas del servicio; un monitor permanece en el mapa al menos 11 minutos. Un clic en el triángulo muestra indicativo, locator, programa de decodificación y la hora en que el monitor estaba activo. Activado de serie.
+LI|FT8 a más de 1100 km sin trayectos paralelos: un spot FT8 (de PSKReporter MQTT, de los clusters o de WSJT-X vía UDP) entre estaciones separadas más de 1100 km que no tiene trayectos paralelos en los 3 minutos antes y después (misma banda, punto medio a menos de 300 km, dirección a menos de 15°, otro par de estaciones) se dibuja en verde claro, igual que su fila en la tabla de abajo a la derecha (sin parpadeo). La E esporádica y la tropo dan muchos trayectos cercanos y paralelos; un spot aislado puede ser una estela meteórica. Por eso YA-MS recibe de MQTT también los FT8 de 6 m, 4 m, 2 m, 1,25 m y 70 cm (nunca 28 MHz, en ningún caso). Estos spots no entran en el archivo MS. Activado de serie. Controles adicionales con PSKReporter MQTT: el spot no está aislado si la estación receptora oye en MQTT otras estaciones a más de 1100 km en la misma banda en 3 minutos (banda abierta); los spots de los clusters y de RBN solo cuentan si el mismo par llega también por MQTT; los skimmers de RBN (indicativos con «-#») nunca cuentan.
+LI|Las decodificaciones de su WSJT-X vía UDP en las que un corresponsal le responde (el primer indicativo del mensaje es el suyo) se dibujan con una línea discontinua que parpadea, en cualquier modo y a cualquier distancia, y su fila en la tabla parpadea sobre fondo amarillo. Es el único caso en que algo parpadea.
+LI|Intercambio entre usuarios de YA-MS: cuando otro usuario de YA-MS decodifica por UDP un mensaje dirigido a su estación (en MSK144, FSK441, PSK2K o JTMS, o en FT8 a más de 1100 km), su YA-MS se lo envía cifrado a través de tres brokers MQTT públicos (HiveMQ, Mosquitto, EMQX); lo ve como una línea discontinua violeta fija y como una línea en la consola UDP. Solo usted puede leerlo (claves ECDH P-256, AES-256 y HMAC-SHA256). Los spots FT8 solo se muestran si no tienen trayectos paralelos en 3 minutos. Activado de serie; yams_scambio=0 en data/config.ini lo apaga.
+LI|El intercambio se conecta a los brokers de forma cifrada (TLS: HiveMQ y EMQX puerto 8883, Mosquitto 8886) y vuelve al puerto 1883 solo si un broker rechaza TLS. La primera clave vista para cada indicativo queda fijada en data/yams_chiavi.txt: si una estación aparece con una clave distinta, el programa sigue usando la conocida y en el recuadro UDP de la Recogida de datos aparece el botón «Aceptar las claves nuevas», que solo debes usar si sabes que la estación ha reinstalado YA-MS.
+LI|Se muestran los spots de todas las bandas, también de las no elegidas en Recogida de datos (estos no se guardan). Los spots CW y los de estaciones demasiado cercanas no se muestran si se descartan en Recogida de datos.
+LI|El mapa muestra los indicativos de las dos estaciones de cada spot, una sola vez por estación. La proyección puede ser azimutal (centrada en tu estación) o Mercator. La ayuda emergente de la columna zona del enjambre explica su significado.
+H2|9.2 Flujo radar
+P|Los recuentos horarios de meteoros y las alturas de las estelas del radar SKiYMET de Collm (36,2 MHz) y la última imagen del radar de Sodankylä (36,9 MHz).
+LI|Descargar ahora y Actualización automática de todas las fuentes cada 5 minutos: cada fuente se vuelve a descargar solo si ha cambiado. La actualización automática se configura en la pestaña Ajustes.
+LI|Exponente λ (SM6FHZ): exponente de la estimación en tu banda (línea naranja en la escala de la derecha).
+LI|Alturas de las estelas: histograma con moda, media, mediana y desviación estándar; con "del radar" la moda pasa a ser la altura de todos los cálculos.
+TAG|ATTENZIONE|Si no se consigue leer la escala del gráfico de Collm aparece un aviso naranja y hay que verificar los valores. Sin conexión el programa usa los últimos datos guardados, lo indica una vez y vuelve a intentarlo por sí solo cada 5 minutos; la barra de estado se vuelve roja hasta que vuelve la conexión.
+H2|9.3 Radar GRAVES
+P|GRAVES transmite en CW en 143,050 MHz desde Broye-lès-Pesmes (JN27SI). La subpestaña trata GRAVES → tú como un trayecto de meteor scatter independiente: calcula la eficiencia, el Hot recomendado y las zonas PREV, comprueba si la zona está dentro del haz y cuándo la ilumina el haz.
+LI|Ahora: devuelve el cálculo al tiempo real. Poner GRAVES como DX: el corresponsal pasa a ser GRAVES. Secuencia del haz: 0,8 s por paso (PE1ITR 2021) o bien 3,2 s (2007).
+LI|Las fichas: ZONA ÚTIL EN EL HAZ, EFICIENCIA DEL TRAYECTO GRAVES → TÚ AHORA (con los ecos esperados, experimentales), TRAYECTO (hacia dónde apuntar), PRÓXIMO PASO DEL HAZ.
+LI|La reconstrucción cronológica del día y el detalle de los próximos segundos.
+TAG|PROCEDURA|Para escuchar GRAVES: USB en 143,049 MHz (tono de aproximadamente 1 kHz), AGC lento o desactivado, banda de audio de al menos 2,4 kHz; antena hacia el hot spot recomendado de la ficha TRAYECTO, con baja elevación; reloj del PC sincronizado. Los pings son líneas cortas cerca de la portadora en el waterfall.
+H2|9.4 Recogida de datos
+P|Recoge los spots de meteor scatter de tres flujos telnet (DX cluster, RBN, DM4X con los spots de PSKReporter) y del flujo MQTT de PSKReporter, cada uno en su subpestaña, y los filtra.
+P|Como en LIVETROPOVHF: el programa escucha los mensajes UDP del programa digital (en WSJT-X: Ajustes, Reporting, UDP Server 127.0.0.1 puerto 2237) y los repite idénticos en el puerto de reenvío para los otros programas (GridTracker, JTAlert, log). Cada estación decodificada se convierte en un spot oído por tu estación; los mensajes de cierre (RR73, 73, RRR) entre otras dos estaciones se convierten en el trayecto de su QSO. Los spots pasan por los mismos filtros que los demás.
+LI|Escribe arriba tu indicativo para el login. Cada flujo tiene host, puerto, comandos tras el login, Reconectar, Conectar al inicio y una consola.
+LI|El filtro acepta los spots en las frecuencias típicas del meteor scatter (50190-50300, 70100-70400, 144290-144399 kHz) o con un modo MS (MSK144, FSK441, PSK2K, JTMS, JT6M, <MS>), y descarta los que declaran otra propagación. Las ventanas y las palabras se pueden modificar; cada una tiene su contador.
+LI|Los spots CW se descartan enseguida (CW o WPM en el comentario, o 28000-28070 kHz): no aparecen en la consola y no se guardan, salvo los marcados <MS>. La casilla se puede desactivar.
+LI|Los spots entre estaciones a menos de 500 km (≥ 144 MHz: 650 km) se descartan de inmediato, porque a esa distancia el enlace es directo o troposférico y no meteor scatter: no aparecen en la consola y no se guardan. Si falta un locator, el spot se conserva. La distancia se cambia debajo de la casilla.
+LI|Los locators que faltan se toman del archivo CALL3; los spots aceptados van a data/spot_ms, un archivo por día, y al mapa de Tráfico en directo.
+LI|Base CALL3 con las reglas de LIVETROPOVHF. «Actualizar ahora» descarga CALL3.TXT de MMMonVHF (al menos 100.000 líneas válidas, el anterior queda en data/call3.bak); con «Actualizar solo cada 12 horas» lo hace al arrancar. Sobre el archivo valen, por orden: entradas manuales (data/CALL3-MANUALE.TXT), correcciones del clúster (el locator de 6 caracteres que el que spotea declara de sí mismo), archivos añadidos (data/CALL3-AGGIUNTE), luego CALL3.TXT y los locators de 6 caracteres aprendidos en directo (data/LOC6.TXT). Un locator recibido de 4 caracteres, o que acaba en LL o MM, se sustituye por el de 6 caracteres de la base; los portátiles (con barra) solo con la entrada exacta.
+LI|Última fuente, como en LIVETROPOVHF: para los indicativos sin locator de 6 caracteres en ninguna otra fuente, el programa consulta automáticamente cada 30 minutos la API pública de G7VRD (api.g7vrd.co.uk), en grupos de 40 indicativos; cada indicativo como máximo una vez al día. Solo se acepta un locator de 6 caracteres, no el centro del cuadrado (LL o MM), en el mismo cuadrado que el recibido. Los resultados están en data/CALL3-G7VRD.TXT y, como todas las correcciones, se escriben también en data/call3.txt.
+LI|Tras G7VRD viene la capa JTDX (data/grid_data.bin, unos 365.000 indicativos): solo vale para los indicativos sin locator de 6 caracteres en todas las demás fuentes, solo en el mismo cuadrado que el recibido, y nunca se escribe en data/call3.txt.
+H2|9.5 Verificación con los spots
+P|Spots de la recogida de datos en la banda elegida arriba, trayectos entre 300 y 2300 km. Observado: trayectos con spots divididos por las estaciones que transmiten en esa hora (quita el efecto de la actividad). Previsto: índice de los enjambres sobre los 60 trayectos más usados, con los ajustes actuales. Curvas llevadas a su propio máximo: cuenta la forma. Los meteoros esporádicos no están en la previsión.
+H1|10. Lluvias en directo y catálogo de lluvias
+H2|10.1 Lluvias en directo
+P|A la izquierda, el flujo y el ZHR medidos por la Global Meteor Network para las lluvias activas, con los recuentos del día de las cámaras GMN por lluvia (un recuento, no un flujo: depende de cuántas estaciones ven el cielo despejado); a la derecha, los mapas de radiantes del radar CMOR, incluidos los de las lluvias diurnas. Los archivos se vuelven a descargar solo si han cambiado, como mucho cada 30 minutos, o bien con Descargar ahora.
+H2|10.2 Lluvias
+P|El catálogo que usan todos los cálculos: las lluvias del calendario IMO 2026 y 2027 más la Fuente Antihelio. Las lluvias activas hoy aparecen resaltadas.
+LI|Código, nombre, periodo de actividad, longitud solar del máximo, próximo máximo (UTC) y su fuente (IMO o calculado), radiante, velocidad, índice de población r, ZHR, tipo (visual o radio diurna).
+LI|k: exponente del escalado en frecuencia a partir del índice de población (GMN si está disponible, si no IMO).
+LI|IAU MDC: soluciones, Δ radiante, Δλ, Δv: comparación con el catálogo del IAU Meteor Data Center (soluciones publicadas y diferencias del catálogo del programa respecto a su mediana).
+LI|El catálogo IAU MDC ya va dentro de los paquetes (data/cataloghi), así que la comparación funciona desde el primer arranque incluso sin fuentes en directo; con las fuentes en directo activadas se vuelve a descargar en silencio como mucho una vez al mes.
+LI|GMN hoy: trayectorias confirmadas en el último archivo diario de la Global Meteor Network.
+TAG|NOTA|El catálogo es el archivo data/sciami.csv y los máximos IMO están en data/massimi_imo.csv: se pueden modificar con un editor de texto. Una fila errónea se señala al arrancar y se ignora.
+H1|11. Mapa de cuadrículas
+P|Las cuadrículas Maidenhead trabajadas (naranja) y confirmadas (verde, QSL o LoTW), leídas del archivo ADIF de tu log, sobre un mapa de Europa, con una subpestaña por banda: 50, 70, 144, 222 y 432 MHz.
+LI|Cargar archivo ADIF: lee un archivo .adi o .adif; un archivo nuevo sustituye al anterior. Borrar memoria: borra las cuadrículas cargadas.
+LI|Rueda del ratón = zoom, arrastrar = desplazar, ratón sobre una cuadrícula = los QSO de esa cuadrícula.
+TAG|NOTA|YA-MS no se conecta a LoTW: exporta el ADIF desde tu programa de log o desde LoTW y cárgalo aquí.
+H1|12. Documentos técnicos
+LI|Manual de uso: este documento.
+LI|Fuentes: todas las fuentes del programa, con las referencias.
+LI|Mapa de los radares europeos: dónde se encuentran Collm, Sodankylä, GRAVES y CMOR respecto a tu estación, con el cielo visto por cada radar.
+LI|Explicación del cálculo de la eficiencia: cómo se calcula la eficiencia, paso a paso, con las etiquetas FUENTE, COMPROBACIÓN y ELECCIÓN.
+LI|Créditos: autor, contacto, licencia (PolyForm Noncommercial 1.0.0) y las fichas de quienes hicieron posible YA-MS: artículos, programas, datos, servicios y bibliotecas, con su licencia.
+P|Los documentos siguen el idioma de la interfaz cuando existe la traducción; si no, están en italiano. "Exportar a Word (.docx)" guarda una copia donde quieras; "Abrir en Word" lo abre con el programa predeterminado. El Manual de cálculos, con todas las ecuaciones, está en la carpeta doc (italiano) y en doc/manuali (los demás idiomas).
+H1|13. La carpeta data y los ajustes
+H2|13.1 Los archivos principales
+LI|config.ini: todos los ajustes (texto, clave=valor).
+LI|lingue/: las traducciones de la interfaz; mappa/: el mapa de Europa.
+LI|sciami.csv, massimi_imo.csv, ant_radiante.csv: el catálogo de las lluvias y la posición de la Fuente Antihelio; regole_sperimentali.csv: las reglas entre bandas.
+LI|flusso_collm.csv, quote_collm.csv: archivos históricos del radar de Collm; radar/: últimas imágenes, archivos RMOB y datos de las fuentes en directo; fonti_radar.csv: direcciones de las fuentes, que se pueden activar una por una.
+LI|cataloghi/: catálogo IAU MDC; radar/diretta/: datos GMN y CMOR.
+LI|call3.txt: archivo de locators; spot_ms/: spots de meteor scatter recogidos; adif_quadrati.csv: cuadrículas del ADIF.
+LI|radar/rmoj/: archivos mensuales RMOJ de Japón; radar/hro_ogaki_*.csv: conteos de Ogaki de los últimos 3 días; radar/gfs_*.json: perfiles GFS para la refracción (válidos 3 horas).
+LI|efficienza_spiegazione.*, spiegazione/, manuale_uso.*, manuale_uso/: los documentos técnicos.
+LI|backup/: copias de los archivos sustituidos por una actualización; aggiornamento/: paquete descargado (se borra al reiniciar).
+H2|13.3 La pestaña Ajustes
+P|La pestaña Ajustes reúne el funcionamiento general del programa: Aspecto (letra, tema e idioma), Actualizaciones del programa (comprobación en GitHub al arrancar y cada 30 minutos, actualizaciones automáticas y silenciosas, Comprobar ahora), Fuentes en directo (actualización automática cada 5 minutos), RMOB (observador, descarga inmediata y recogida automática) y Programa (filas de mandos y carpeta de datos). Los parámetros del cálculo siguen en las filas de mandos sobre las pestañas.
+H2|13.2 Algunas claves de config.ini
+LI|controlla_aggiornamenti=0: no comprobar las versiones nuevas; aggiornamenti_salta: versión omitida.
+LI|lobo_diagramma, angolo_beta, lunghezza_scie, giudizio_classico: las casillas del cálculo.
+LI|raggio_iniziale (0 = doble del ITU, 1 = ITU, 2 = excluido), durata_ping (0 = λ², 1 = observada).
+LI|rmob_osservatore, rmob_automatico, rmob_url: RMOB.
+LI|rifrazione_gfs (0 = desmarcada, 1 = marcada), prev_fonte (collm, toyokawa, otsu), rmoj_osservatore: refracción y fuentes de Japón.
+LI|psk_rimando=0: apaga el reenvío a PSKReporter de las decodificaciones MS (MSK144, FSK441, PSK2K, JTMS) recibidas por UDP. Está activado de serie y funciona solo: si su indicativo falta desde hace más de 20 minutos entre las estaciones que envían informes a PSKReporter (el programa digital no envía), YA-MS envía cada 5 minutos las estaciones MS que usted decodifica, con usted como receptor; en cuanto el programa digital vuelve a enviar, YA-MS se detiene. Una línea en la consola UDP indica cuándo empieza y cuándo se detiene. Si en WSJT-X.ini (o JTDX.ini) el envío a PSKReporter está apagado, YA-MS reenvía enseguida, sin esperar 20 minutos.
+TAG|ATTENZIONE|Modifica config.ini solo con el programa cerrado: al cerrarse, YA-MS lo vuelve a escribir.
+H1|14. Procedimientos típicos
+H2|14.1 Preparar un sked en una lluvia
+TAG|PROCEDURA|1) Configura las dos estaciones y pulsa Calcular. 2) En Lluvias comprueba el próximo máximo de la lluvia. 3) Pon esa fecha en Fecha del cálculo. 4) En Cálculo de la eficiencia mira la fila de la lluvia y la fila Σ: elige las horas con la eficiencia más alta. 5) Anota el lado (A o B) y gira la antena 10-30° hacia ese lado. 6) En Geometría y atenuación comprueba el margen del balance.
+H2|14.2 Seguir una sesión en directo
+TAG|PROCEDURA|1) Pulsa Tiempo real. 2) En Cálculo de previsión sigue el Hot recomendado y las zonas PREV, que se actualizan cada minuto. 3) En Flujo radar comprueba que el radar de Collm está contando meteoros. 4) En Tráfico en directo mira quién está trabajando y dónde caen sus estelas.
+H2|14.3 Probar la estación con GRAVES
+TAG|PROCEDURA|1) En Radar GRAVES comprueba la ficha ZONA ÚTIL EN EL HAZ. 2) Apunta la antena como indica la ficha TRAYECTO. 3) Escucha en USB en 143,049 MHz en las ventanas del próximo paso del haz. 4) Compara los pings con los ecos esperados y con los observadores RMOB.
+H2|14.4 Calibrar la previsión con RMOB
+TAG|PROCEDURA|1) En Previsiones experimentales carga un archivo RMOB mensual de un observador en tu banda. 2) Pulsa Obtener el exponente del archivo RMOB y acepta k si hay suficientes horas en común. 3) Ajusta el factor de estación K al valor sugerido.
+H1|15. Problemas frecuentes
+LI|Todas las eficiencias valen 0: lee el aviso NINGUNA ZONA COMÚN. Con "diagrama de antena" desactivado, baja la elevación del lóbulo; de lo contrario, el trayecto está más allá del horizonte a la altura de las estelas.
+LI|Los valores son mucho más bajos que los de DH9GCD o los de una versión antigua: comprueba la casilla del ángulo β (capítulo 7.2).
+LI|"Locator de la estación no válido": escribe un locator de 4, 6 u 8 caracteres (por ejemplo JN70CN o JN70CN83).
+LI|Hot A y Hot B están en gris: con la antena hacia el corresponsal ya están dentro del lóbulo; no hace falta girar la antena.
+LI|Falta el mapa de Europa: hace falta conexión en el primer arranque; el programa vuelve a intentarlo por sí solo.
+LI|El texto es demasiado pequeño o los gráficos no tienen espacio: usa Fuente de letra y el botón Controles.
+LI|El paso del haz de GRAVES parece desplazado: sincroniza el reloj del PC con un servidor NTP; a veces la estación de control desplaza la secuencia del haz.
+LI|Linux, texto chino o japonés con cuadraditos: instala las fuentes Noto CJK.
+H1|16. Contacto
+P|YA-MS es un programa gratuito para radioaficionados, a cargo de Costantino IC8TEM (Capri). Los informes de errores, las propuestas y los datos de comparación son bienvenidos: indica el sistema operativo, la versión de YA-MS y qué has hecho. Código y releases: github.com/ic8tem/YA-MS. Contacto: ccerrotta@gmail.com, ic8tem@gmail.com, www.qrz.com/db/ic8tem. Quien quiera apoyar el trabajo puede hacerlo en ko-fi.com/ic8tem.

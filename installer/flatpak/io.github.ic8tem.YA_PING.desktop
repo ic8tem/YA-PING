@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=YA-PING
+Comment=Meteor scatter MSK144 FSK441 JTMS ISCAT JT6M (ham radio)
+Comment[it]=Meteor scatter MSK144 FSK441 JTMS ISCAT JT6M
+Exec=ya-ping
+Icon=io.github.ic8tem.YA_PING
+Terminal=false
+Categories=HamRadio;Science;Utility;
