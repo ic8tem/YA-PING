@@ -3,7 +3,7 @@
 # NBMODES-IC8TEM) sugli stessi WAV. I file tests/attesi/*.txt sono stati scritti con tools/mshv_ms/ms_ndecode di NBMODES.
 # Uso: bash tests/prova_decoder.sh <eseguibile di YA-PING>
 set -u
-EXE="${1:-./YA-PING}"
+EXE="${1:-./YA-PING}"; case "$EXE" in /*) ;; *) EXE="$PWD/$EXE" ;; esac
 cd "$(dirname "$0")"
 fail=0
 for f in attesi/*.txt; do
