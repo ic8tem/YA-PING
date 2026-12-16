@@ -223,6 +223,19 @@ namespace YAPING.Dsp.Msk144
         {
             for (int i = 0; i < e_a - b_a; i++) a[i + b_a] = b[i + b_b] * mp;
         }
+        // YA-PING, proposta 1 (WSJT-X 3.3, commit 591214b0, lib/msk_spectrum.f90): interpolazione parabolica del picco
+        // solo dentro lo spettro e con curvatura valida; altrimenti 0 (nessuna correzione sotto il bin), mai NaN o Inf.
+        static double PeakOffset(Complex[] s, int pk, int nfft)
+        {
+            if (pk <= 0 || pk >= nfft - 1) return 0.0;
+            Complex cur = Scale(s[pk], 2.0) - s[pk - 1] - s[pk + 1];
+            double scale = Math.Max(Cabs(s[pk - 1]), Math.Max(Cabs(s[pk]), Cabs(s[pk + 1])));
+            if (!(scale > 0.0)) return 0.0;
+            if (!(Cabs(cur) > 1.1920929e-7 * scale)) return 0.0;   // epsilon del real di Fortran
+            double v = -CDiv(s[pk - 1] - s[pk + 1], cur).Real;
+            return double.IsFinite(v) ? v : 0.0;
+        }
+
         void dftool_msk144(int ntol, double nrxfreq, double df)
         {
             if (last_ntol_msk144 == ntol && last_df_msk144 == df && last_rx_msk144 == nrxfreq) return;
@@ -317,7 +330,7 @@ namespace YAPING.Dsp.Msk144
 
             int istp_real = 0;
             int nstepsize = 216;
-            int nstep = (n - NPTS) / nstepsize;
+            int nstep = Math.Min(MAXSTEPS, (n - NPTS) / nstepsize); // YA-PING: mai oltre gli array (WSJT-X 3.3)
             for (int i = 0; i < MAXSTEPS; i++) detfer[i] = -999.99;
 
             for (int istp = 0; istp < nstep; ++istp)
@@ -334,7 +347,7 @@ namespace YAPING.Dsp.Msk144
                 for (int i = 0; i < NFFT144; i++) { double a = Cabs(ctmp[i]); tonespec[i] = a * a; }
 
                 int ihpk = maxloc_da_beg_to_end(tonespec, ihlo_msk144, ihhi_msk144);
-                double deltah = -CDiv(ctmp[ihpk - 1] - ctmp[ihpk + 1], Scale(ctmp[ihpk], 2.0) - ctmp[ihpk - 1] - ctmp[ihpk + 1]).Real;
+                double deltah = PeakOffset(ctmp, ihpk, NFFT144);
                 double ah = tonespec[ihpk];
                 double ahavp = 0.0;
                 for (int i = ihlo_msk144; i < ihhi_msk144; i++) ahavp += tonespec[i];
@@ -342,7 +355,7 @@ namespace YAPING.Dsp.Msk144
                 double trath = ah / (ahavp + 0.01);
 
                 int ilpk = maxloc_da_end_to_beg(tonespec, illo_msk144, ilhi_msk144);
-                double deltal = -CDiv(ctmp[ilpk - 1] - ctmp[ilpk + 1], Scale(ctmp[ilpk], 2.0) - ctmp[ilpk - 1] - ctmp[ilpk + 1]).Real;
+                double deltal = PeakOffset(ctmp, ilpk, NFFT144);
                 double al = tonespec[ilpk];
                 double alavp = 0.0;
                 for (int i = illo_msk144; i < ilhi_msk144; i++) alavp += tonespec[i];
@@ -782,7 +795,7 @@ namespace YAPING.Dsp.Msk144
             if (!dfok_msk40) return;
 
             int istp_real = 0, nstepsize = 60;
-            int nstep = (n - NPTS40) / nstepsize;
+            int nstep = Math.Min(MAXSTEPS40, (n - NPTS40) / nstepsize); // YA-PING: mai oltre gli array (WSJT-X 3.3)
             for (int i = 0; i < MAXSTEPS40; i++) detfer[i] = -999.99;
             for (int istp = 0; istp < nstep; ++istp)
             {
@@ -795,13 +808,13 @@ namespace YAPING.Dsp.Msk144
                 four2a_c2c(ctmp, NFFT40, -1);
                 for (int i = 0; i < NFFT40; i++) { double a = Cabs(ctmp[i]); tonespec[i] = a * a; }
                 int ihpk = maxloc_da_beg_to_end(tonespec, ihlo_msk40, ihhi_msk40);
-                double deltah = -CDiv(ctmp[ihpk - 1] - ctmp[ihpk + 1], Scale(ctmp[ihpk], 2.0) - ctmp[ihpk - 1] - ctmp[ihpk + 1]).Real;
+                double deltah = PeakOffset(ctmp, ihpk, NFFT40);
                 double ah = tonespec[ihpk], ahavp = 0.0;
                 for (int i = ihlo_msk40; i < ihhi_msk40; i++) ahavp += tonespec[i];
                 ahavp = (ahavp - ah) / (double)(ihhi_msk40 - ihlo_msk40);
                 double trath = ah / (ahavp + 0.01);
                 int ilpk = maxloc_da_end_to_beg(tonespec, illo_msk40, ilhi_msk40);
-                double deltal = -CDiv(ctmp[ilpk - 1] - ctmp[ilpk + 1], Scale(ctmp[ilpk], 2.0) - ctmp[ilpk - 1] - ctmp[ilpk + 1]).Real;
+                double deltal = PeakOffset(ctmp, ilpk, NFFT40);
                 double al = tonespec[ilpk], alavp = 0.0;
                 for (int i = illo_msk40; i < ilhi_msk40; i++) alavp += tonespec[i];
                 alavp = (alavp - al) / (double)(ilhi_msk40 - illo_msk40);

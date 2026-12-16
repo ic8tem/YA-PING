@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>YA-PING - bozzetto del decoder MSK144</title>
+<style>
+  :root{--back:#161230;--panel:#1C1740;--head:#221C47;--line:#2A2454;--edge:#3A3270;--key:#2B2160;
+        --fore:#EEEBFA;--muted:#B3ADD6;--west:#38BDF8;--east:#FB923C;--ok:#86EFAC;--ink:#0E0B22}
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0920;color:var(--fore);font:13px Inter,system-ui,sans-serif;padding:16px}
+  h1{font-size:16px;margin:0 0 4px} p.n{color:var(--muted);margin:0 0 12px;max-width:1024px}
+  .win{width:1024px;height:768px;background:var(--back);border:1px solid var(--edge);display:grid;
+       grid-template-rows:40px 38px 236px 1fr 118px;overflow:hidden}
+  .row{display:flex;align-items:center;gap:8px;padding:0 8px;border-bottom:1px solid var(--line)}
+  .f{font-size:20px;font-weight:700;margin-right:6px}
+  .seg{white-space:nowrap;padding:4px 7px;color:var(--muted)} .seg.on{background:var(--key);color:#fff;font-weight:700}
+  .sp{flex:1} .clk{font-weight:700;font-size:16px}
+  .dx b{font-size:16px} .hot{color:var(--west)} .hotb{color:var(--east)}
+  .ping{position:relative;border-bottom:1px solid var(--line)}
+  .tools{position:absolute;left:8px;top:6px;display:flex;gap:8px;align-items:center;z-index:2}
+  .chk{width:14px;height:14px;border:1px solid var(--edge);display:inline-block;vertical-align:middle;margin-right:4px}
+  .chk.on{background:var(--ok);border-color:var(--ok)}
+  .btn{background:var(--key);padding:3px 8px}
+  .lvl{display:flex;gap:2px;align-items:center;color:var(--muted)} .lvl i{width:5px;height:10px;background:var(--ok);display:inline-block}
+  .lvl i.o{background:var(--line)}
+  svg{display:block}
+  .bot{display:grid;grid-template-columns:1fr 380px;min-height:0}
+  .dec{border-right:1px solid var(--line);overflow:hidden;font:13px "Cascadia Mono",Consolas,monospace}
+  .dec .h,.dec .r{display:grid;grid-template-columns:62px 40px 44px 40px 46px 1fr 34px 46px 46px;padding:2px 8px;gap:4px}
+  .dec .h{color:var(--muted);border-bottom:1px solid var(--line);font:12px Inter,system-ui,sans-serif}
+  .dec .r.me{background:#3a1f2a} .dec .r.sel{background:var(--key)}
+  .dec .r .m{white-space:nowrap}
+  .tag{font:11px Inter,sans-serif;padding:0 4px;border-radius:2px}
+  .tA{color:var(--ink);background:var(--west)} .tB{color:var(--ink);background:var(--east)}
+  .qso{padding:8px;font:13px "Cascadia Mono",Consolas,monospace}
+  .steps{display:flex;gap:0;font:12px Inter,sans-serif;border-bottom:1px solid var(--line);margin-bottom:6px}
+  .steps span{padding:4px 7px;color:var(--muted)} .steps span.on{color:#fff;font-weight:700;border-bottom:2px solid var(--west)}
+  .qso div{padding:2px 0} .qso .cur{color:var(--west)}
+  .det{margin-top:8px;border-top:1px solid var(--line);padding-top:6px;font:12px Inter,sans-serif;color:var(--muted)}
+  .det b{color:var(--fore);font-weight:600}
+  .eye{display:flex;gap:10px;margin-top:4px}
+  .day{position:relative;padding:4px 8px}
+  .legend{display:flex;gap:16px;margin-top:14px;max-width:1024px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+  .legend b{color:var(--fore)}
+  .num{display:inline-block;width:18px;height:18px;border-radius:9px;background:#fde047;color:#000;text-align:center;font:700 11px/18px Inter,sans-serif;margin-right:4px}
+  .pin{position:absolute;z-index:5}
+</style>
+</head>
+<body>
+<h1>Bozzetto: decoder MSK144 nella finestra di YA-PING (1024x768, tema scuro)</h1>
+<p class="n">Stessa finestra A dei bozzetti approvati del 13/12: cambia solo quello che serve al modo MSK144. I numeri gialli rimandano alle note sotto. Dati di esempio dal WAV 181211_120800 (CQ W4IMD a 4,4 s, CQ KD9VV a 12,1 s).</p>
+
+<div class="win">
+  <!-- riga 1 -->
+  <div class="row">
+    <span class="f">144.360</span>
+    <span class="seg">28</span><span class="seg">40</span><span class="seg">50</span><span class="seg">70</span><span class="seg on">144</span><span class="seg">222</span><span class="seg">432</span>
+    <span style="width:8px"></span>
+    <span class="seg on">MSK144</span><span class="seg">FSK441</span><span class="seg">JTMS</span><span class="seg">ISCAT</span><span class="seg">JT6M</span>
+    <span class="seg on">15 s</span><span class="seg">TX 1°</span>
+    <span class="sp"></span>
+    <span class="seg">Tratta</span><span class="seg">Opzioni</span><span class="clk">12:08:14</span>
+  </div>
+  <!-- riga 2 -->
+  <div class="row dx">
+    <b>KD9VV</b><span style="color:var(--muted)">EN71</span>
+    <span>7612 km · diretta 304°</span>
+    <span class="hot">HOT A 289° consigliato, 62%</span>
+    <span class="hotb">HOT B 318°</span>
+    <span class="sp"></span><span style="color:var(--muted)">radiante Geminidi az 72° el 18°</span>
+  </div>
+  <!-- riga 3: ping -->
+  <div class="ping">
+    <div class="tools">
+      <span><span class="chk on"></span>ZAP</span><span><span class="chk"></span>NB2</span>
+      <span class="btn">Apri WAV</span><span class="btn">Ascolta</span>
+      <span class="lvl">audio <i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i> 42 dB</span>
+    </div>
+    <span class="pin" style="left:930px;top:6px"><span class="num">1</span></span>
+    <svg width="1024" height="236" viewBox="0 0 1024 236">
+      <defs>
+        <linearGradient id="wf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14124a"/><stop offset="1" stop-color="#0f0d36"/></linearGradient>
+        <pattern id="nz" width="6" height="4" patternUnits="userSpaceOnUse"><rect width="6" height="4" fill="url(#wf)"/><rect x="1" y="1" width="2" height="1" fill="#22306f"/><rect x="4" y="3" width="1" height="1" fill="#1d3a7a"/></pattern>
+      </defs>
+      <!-- traccia potenza -->
+      <polyline fill="none" stroke="#86EFAC" stroke-width="1.2" points="0,60 60,59 120,61 200,60 270,58 290,44 298,40 306,50 320,59 400,60 500,61 590,59 600,54 610,60 700,60 800,59 815,42 822,38 832,48 850,59 950,60 1024,60"/>
+      <text x="312" y="50" fill="#EEEBFA" font-size="12">0 dB · 280 ms</text>
+      <text x="826" y="32" fill="#EEEBFA" font-size="12">0 dB · 280 ms</text>
+      <!-- cascata -->
+      <rect x="0" y="66" width="1024" height="150" fill="url(#nz)"/>
+      <!-- banda di ricezione MSK144: 1500 ± tolleranza -->
+      <rect x="0" y="113" width="1024" height="56" fill="#38BDF8" opacity=".06"/>
+      <line x1="0" y1="141" x2="1024" y2="141" stroke="#38BDF8" stroke-dasharray="3 4" opacity=".45"/>
+      <text x="1020" y="138" fill="#38BDF8" font-size="10" text-anchor="end">Rx 1500 Hz ±400</text>
+      <!-- ping 1 -->
+      <rect x="288" y="120" width="18" height="40" fill="#38BDF8" opacity=".55"/>
+      <rect x="292" y="132" width="9" height="18" fill="#c8f560" opacity=".9"/>
+      <!-- ping 2 -->
+      <rect x="812" y="118" width="20" height="44" fill="#38BDF8" opacity=".6"/>
+      <rect x="816" y="128" width="11" height="24" fill="#fde047" opacity=".9"/>
+      <!-- portante tolta da ZAP -->
+      <line x1="0" y1="98" x2="1024" y2="98" stroke="#FB923C" stroke-width="1" stroke-dasharray="1 5" opacity=".7"/>
+      <text x="4" y="94" fill="#FB923C" font-size="10">ZAP 2120 Hz</text>
+      <!-- marcatori decodifica -->
+      <g font-size="11" fill="#0E0B22">
+        <rect x="282" y="168" width="30" height="15" fill="#86EFAC"/><text x="286" y="179">1</text>
+        <rect x="806" y="168" width="30" height="15" fill="#fde047"/><text x="810" y="179">2 ★</text>
+      </g>
+      <!-- asse -->
+      <g fill="#B3ADD6" font-size="11">
+        <text x="4" y="230">0 s</text><text x="134" y="230">2 s</text><text x="268" y="230">4 s</text><text x="403" y="230">6 s</text>
+        <text x="537" y="230">8 s</text><text x="671" y="230">10 s</text><text x="806" y="230">12 s</text><text x="940" y="230">14 s</text>
+      </g>
+      <line x1="0" y1="216" x2="1024" y2="216" stroke="#2A2454"/>
+    </svg>
+    <span class="pin" style="left:262px;top:176px"><span class="num">2</span></span>
+    <span class="pin" style="left:2px;top:104px"><span class="num">3</span></span>
+  </div>
+  <!-- riga 4 -->
+  <div class="bot">
+    <div class="dec">
+      <div class="h"><span>UTC</span><span>T</span><span>ms</span><span>dB</span><span>DF</span><span>Messaggio</span><span>Av</span><span>Occhio</span><span>Lato <span class="num">5</span></span></div>
+      <div class="r"><span>120800</span><span>4.4</span><span>280</span><span>0</span><span>-45</span><span class="m">CQ W4IMD EM84</span><span>2</span><span>-1.0</span><span><span class="tag tA">A</span></span></div>
+      <div class="r sel"><span>120800</span><span>12.1</span><span>280</span><span>0</span><span>-5</span><span class="m">CQ KD9VV EN71</span><span>1</span><span>0.2</span><span><span class="tag tA">A</span></span></div>
+      <div class="r me"><span>120815</span><span>6.3</span><span>120</span><span>+3</span><span>+12</span><span class="m">IC8TEM KD9VV R-02</span><span>1</span><span>0.6</span><span><span class="tag tA">A</span></span></div>
+      <div class="r"><span>120830</span><span>9.7</span><span>40</span><span>-2</span><span>+8</span><span class="m">&lt;IC8TEM KD9VV&gt; RRR</span><span>1</span><span>0.1</span><span><span class="tag tB">B</span></span></div>
+    </div>
+    <div class="qso">
+      <div class="steps"><span>Chiamata</span><span>Rapporto</span><span class="on">R+rapporto</span><span>RR73</span><span>73</span></div>
+      <div>1 KD9VV IC8TEM JN70</div>
+      <div>2 KD9VV IC8TEM +02</div>
+      <div class="cur">3 KD9VV IC8TEM R+02</div>
+      <div>4 KD9VV IC8TEM RR73</div>
+      <div>5 KD9VV IC8TEM 73</div>
+      <div>6 CQ IC8TEM JN70</div>
+      <div class="det">
+        Riga scelta: <b>CQ KD9VV EN71</b> a 12,1 s<br>
+        <div class="eye"><span>trame mediate <b>1</b></span><span>errori corretti <b>0</b></span><span>apertura occhio <b>0,2</b></span><span>freq. <b>1495 Hz</b></span></div>
+        <div class="eye"><span>durata ping <b>280 ms</b></span><span>Sh (MSK40) <b>spento</b></span><span>NB <b>—</b> · ZAP <b>1 portante</b></span></div>
+      </div>
+    </div>
+  </div>
+  <!-- riga 5 -->
+  <div class="day">
+    <svg width="1008" height="108" viewBox="0 0 1008 108">
+      <g>
+        <!-- 24 barre: lato A su, lato B giu -->
+        <g fill="#38BDF8" opacity=".85">
+          <rect x="10" y="38" width="30" height="16"/><rect x="52" y="34" width="30" height="20"/><rect x="94" y="30" width="30" height="24"/><rect x="136" y="26" width="30" height="28"/>
+          <rect x="178" y="22" width="30" height="32"/><rect x="220" y="18" width="30" height="36"/><rect x="262" y="14" width="30" height="40"/><rect x="304" y="12" width="30" height="42"/>
+          <rect x="346" y="16" width="30" height="38"/><rect x="388" y="22" width="30" height="32"/><rect x="430" y="28" width="30" height="26"/><rect x="472" y="34" width="30" height="20"/>
+        </g>
+        <g fill="#FB923C" opacity=".85">
+          <rect x="10" y="54" width="30" height="8"/><rect x="52" y="54" width="30" height="10"/><rect x="94" y="54" width="30" height="12"/><rect x="136" y="54" width="30" height="12"/>
+          <rect x="514" y="54" width="30" height="20"/><rect x="556" y="54" width="30" height="26"/><rect x="598" y="54" width="30" height="30"/><rect x="640" y="54" width="30" height="34"/>
+        </g>
+        <line x1="0" y1="54" x2="1008" y2="54" stroke="#3A3270"/>
+        <line x1="96" y1="4" x2="96" y2="100" stroke="#EEEBFA" stroke-width="1.5"/><text x="100" y="12" fill="#EEEBFA" font-size="11">ora</text>
+        <!-- ping decodificati in MSK144 sul giorno -->
+        <g fill="#86EFAC"><circle cx="99" cy="44" r="3"/><circle cx="102" cy="40" r="3"/><circle cx="104" cy="66" r="3" fill="#fde047"/></g>
+        <text x="120" y="104" fill="#B3ADD6" font-size="11">● ping decodificati nell'ultima ora (verde lato A, giallo lato B) sopra la previsione di YA-MS</text>
+      </g>
+    </svg>
+    <span class="pin" style="left:76px;top:6px"><span class="num">4</span></span>
+  </div>
+</div>
+
+<div class="legend">
+  <span><span class="num">1</span><b>Barra degli strumenti sul display</b>: ZAP, NB2, Apri WAV, Ascolta e livello audio, come ora. Con ZAP acceso, la portante tolta si vede come una linea arancione tratteggiata con la sua frequenza.</span>
+  <span><span class="num">2</span><b>Marcatori sotto i ping</b>: il numero della riga decodificata, nello stesso colore della riga. ★ indica la riga scelta nella tabella (clic sul marcatore = seleziona la riga).</span>
+  <span><span class="num">3</span><b>Banda di ricezione</b>: fascia azzurra Rx ± tolleranza sulla cascata, perché in MSK144 il decoder cerca solo lì.</span>
+  <span><span class="num">4</span><b>Legame con YA-MS</b>: i ping decodificati compaiono come puntini sulla fascia delle 24 ore, sopra la barra del lato (A o B). Così si confronta la previsione con quello che arriva davvero.</span>
+  <span><span class="num">5</span><b>Colonne MSK144</b> come MSHV (T, durata in ms, dB, DF, Av = trame mediate, Occhio), più la colonna <b>Lato</b> (A/B dall'azimut della tratta e dall'orario di YA-MS). Il riquadro sotto i messaggi mostra i dettagli della riga scelta.</span>
+</div>
+</body>
+</html>
