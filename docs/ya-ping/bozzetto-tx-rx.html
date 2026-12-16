@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>YA-PING - bozzetto RX / TX e YA-MS</title>
+<style>
+  :root{--back:#161230;--panel:#1C1740;--head:#221C47;--line:#2A2454;--edge:#3A3270;--key:#2B2160;
+        --fore:#EEEBFA;--muted:#B3ADD6;--west:#38BDF8;--east:#FB923C;--ok:#86EFAC;--ink:#0E0B22;--red:#FF6B6B}
+  *{box-sizing:border-box}
+  body{margin:0;background:#0b0920;color:var(--fore);font:13px Inter,system-ui,sans-serif;padding:16px}
+  h1{font-size:16px;margin:0 0 4px} h2{font-size:14px;margin:18px 0 6px}
+  p.n{color:var(--muted);margin:0 0 10px;max-width:1024px}
+  .win{position:relative;width:1024px;height:768px;background:var(--back);border:1px solid var(--edge);display:grid;
+       grid-template-rows:40px 38px 236px 1fr 118px;overflow:hidden}
+  .row{display:flex;align-items:center;gap:6px;white-space:nowrap;padding:0 8px;border-bottom:1px solid var(--line)}
+  .f{font-size:20px;font-weight:700;margin-right:6px} .f.red{color:var(--red)}
+  .seg{white-space:nowrap;padding:4px 6px;color:var(--muted)} .seg.on{background:var(--key);color:#fff;font-weight:700}
+  .sp{flex:1} .clk{font-weight:700;font-size:16px}
+  .per{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);white-space:nowrap}
+  .bar{width:56px;height:6px;background:var(--line);position:relative}
+  .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--ok)} .bar.tx i{background:var(--red)}
+  .dx b{font-size:16px} .hot{color:var(--west)} .hotb{color:var(--east)}
+  .ping{position:relative;border-bottom:1px solid var(--line)}
+  .tools{position:absolute;left:8px;top:6px;display:flex;gap:8px;align-items:center;z-index:2}
+  .chk{width:14px;height:14px;border:1px solid var(--edge);display:inline-block;vertical-align:middle;margin-right:4px}
+  .chk.on{background:var(--ok);border-color:var(--ok)}
+  .btn{background:var(--key);padding:3px 8px}
+  .lvl{display:flex;gap:2px;align-items:center;color:var(--muted)} .lvl i{width:5px;height:10px;background:var(--ok);display:inline-block}
+  .lvl i.o{background:var(--line)}
+  svg{display:block}
+  .txt{position:absolute;left:0;right:0;top:0;height:236px;background:rgba(11,9,32,.78);color:#fff;display:flex;flex-direction:column;
+       align-items:center;justify-content:center;font-size:20px;gap:6px;z-index:3}
+  .txt small{font-size:13px;color:var(--muted)} .txt .mono{font:22px "Cascadia Mono",Consolas,monospace}
+  .bot{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:0}
+  .dec{border-right:1px solid var(--line);overflow:hidden;font:13px "Cascadia Mono",Consolas,monospace}
+  .dec .h,.dec .r{display:grid;grid-template-columns:62px 40px 44px 40px 46px 1fr 34px;padding:2px 8px;gap:4px}
+  .dec .h{color:var(--muted);border-bottom:1px solid var(--line);font:12px Inter,system-ui,sans-serif}
+  .dec .r.me{background:#3a1f2a} .dec .r.old{color:var(--muted)}
+  .dec .sep{color:var(--red);font:11px Inter,sans-serif;padding:2px 8px;border-top:1px dashed #5a2a3a}
+  .tag{font:11px Inter,sans-serif;padding:0 4px;border-radius:2px}
+  .tA{color:var(--ink);background:var(--west)} .tB{color:var(--ink);background:var(--east)}
+  .qso{padding:8px;font:13px "Cascadia Mono",Consolas,monospace}
+  .steps{display:flex;font:12px Inter,sans-serif;border-bottom:1px solid var(--line);margin-bottom:6px}
+  .steps span{padding:4px 7px;color:var(--muted)} .steps span.on{color:#fff;font-weight:700;border-bottom:2px solid var(--west)}
+  .qso .l{display:grid;grid-template-columns:16px 1fr 64px;padding:1px 0} .qso .cur{color:var(--west);font-weight:700}
+  .qso .tx{color:var(--red);font-weight:700}
+  .bt{display:flex;gap:8px;margin-top:8px;font:12px Inter,sans-serif}
+  .bt i{font-style:normal;padding:5px 10px;background:var(--key)} .bt .go{background:var(--ok);color:var(--ink)}
+  .bt .stop{background:#C4161C;color:#fff;font-weight:600} .bt .dis{color:#6b6599}
+  .stat{margin-top:8px;border-top:1px solid var(--line);padding-top:6px;font:12px Inter,sans-serif;color:var(--muted)}
+  .stat b{color:var(--fore);font-weight:600}
+  .day{position:relative;padding:4px 8px}
+  .num{display:inline-block;width:18px;height:18px;border-radius:9px;background:#fde047;color:#000;text-align:center;font:700 11px/18px Inter,sans-serif}
+  .pin{position:absolute;z-index:9}
+  table{border-collapse:collapse;max-width:1024px;margin-top:6px}
+  td,th{border:1px solid var(--line);padding:5px 8px;vertical-align:top;text-align:left}
+  th{background:var(--head);font-weight:600} td:first-child{color:var(--muted);white-space:nowrap}
+  .rx{color:var(--ok)} .txc{color:var(--red)}
+  .legend{max-width:1024px;color:var(--muted);font-size:12px} .legend div{margin:5px 0} .legend b{color:var(--fore)}
+</style>
+</head>
+<body>
+<h1>Bozzetto: il decoder in ricezione e in trasmissione, e cosa fa intanto la parte di YA-MS</h1>
+<p class="n">Stessa finestra A dei bozzetti approvati (1024x768, tema scuro). Esempio: QSO MSK144 a 15 s con SM7XXX su 144.360, io trasmetto nel 1° periodo. La vista «In trasmissione» segue quella approvata il 13/12 (#tx): frequenza rossa, display velato con il messaggio e il conto alla rovescia, Ferma rosso. I numeri gialli rimandano alle note.</p>
+
+<h2><span class="rx">●</span> Ricezione (2° periodo, 12:41:52)</h2>
+<div id="rx"></div>
+
+<h2><span class="txc">●</span> Trasmissione (1° periodo, 12:42:07)</h2>
+<div id="tx"></div>
+
+<h2>Cosa cambia tra ricezione e trasmissione</h2>
+<table>
+  <tr><th></th><th class="rx">Ricezione</th><th class="txc">Trasmissione</th></tr>
+  <tr><td>Display dei ping</td><td>scorre, la cascata si riempie, i ping hanno il marcatore della riga</td><td>resta l'ultimo periodo ricevuto, velato, con «In trasmissione», il messaggio e i secondi che mancano; l'audio della radio non entra</td></tr>
+  <tr><td>Decoder</td><td>decodifica a fine periodo, in un thread a priorità bassa</td><td>fermo; finisce solo la decodifica del periodo appena chiuso, se è ancora in corso</td></tr>
+  <tr><td>Lista delle decodifiche</td><td>righe nuove in fondo</td><td>resta com'è; una riga rossa «TX 12:42:00 SM7XXX IC8TEM RR73» segna quello che ho mandato</td></tr>
+  <tr><td>Frequenza, Ferma</td><td>frequenza bianca, Ferma normale</td><td>frequenza rossa, Ferma rosso: un clic toglie il PTT subito</td></tr>
+  <tr><td>Indicatore del periodo</td><td>barra verde «RX 2° · 8 s»</td><td>barra rossa «TX 1° · 8 s»</td></tr>
+  <tr><td>Calcoli di YA-MS (HOT, sciami, 24 ore)</td><td>mai durante la decodifica: se tocca, si rimandano a dopo</td><td>si fanno qui, nel periodo di TX, quando il decoder è fermo (ogni 5 minuti, priorità minima)</td></tr>
+  <tr><td>Rotore</td><td>gira solo dopo la conferma, verso il lato HOT consigliato</td><td>non gira mai: la richiesta aspetta la ricezione</td></tr>
+  <tr><td>Fascia delle 24 ore</td><td>puntini dei ping decodificati sul lato A o B</td><td>la colonna dell'ora mostra i periodi TX in rosso sotto la barra</td></tr>
+  <tr><td>Finestra «Tratta» di YA-MS</td><td colspan="2">resta aperta e si aggiorna con gli stessi calcoli; in TX mostra solo «calcolo durante la trasmissione»</td></tr>
+</table>
+
+<div class="legend">
+  <div><span class="num">1</span> <b>Indicatore del periodo</b> accanto all'ora: RX o TX, 1° o 2°, secondi che mancano. Verde in ricezione, rosso in trasmissione.</div>
+  <div><span class="num">2</span> <b>Display in TX</b>: il velo copre solo il display dei ping, come nel bozzetto approvato; HOT, decodifiche e QSO restano leggibili.</div>
+  <div><span class="num">3</span> <b>Riga TX nella lista</b>: rossa, separata da una linea tratteggiata, così il QSO si legge in ordine (ricevuto, mandato, ricevuto).</div>
+  <div><span class="num">4</span> <b>Messaggio in onda</b> in rosso nel riquadro del QSO; il passo successivo resta azzurro.</div>
+  <div><span class="num">5</span> <b>Stato di YA-MS</b> sotto i pulsanti: quando ha calcolato l'ultima volta, e che in TX calcola e il rotore aspetta.</div>
+  <div><span class="num">6</span> <b>Fascia delle 24 ore</b>: in RX i puntini dei ping sul lato A/B; in TX i periodi trasmessi in rosso sotto la colonna dell'ora.</div>
+</div>
+
+<script>
+function win(tx){
+  const clk = tx ? '12:42:07' : '12:41:52';
+  const per = tx ? '<span class="bar tx"><i style="width:47%"></i></span><b style="color:var(--red)">TX 1°</b> · 8 s'
+                 : '<span class="bar"><i style="width:47%"></i></span><b style="color:var(--ok)">RX 2°</b> · 8 s';
+  const pingSvg = `
+    <svg width="1024" height="236" viewBox="0 0 1024 236">
+      <defs><linearGradient id="wf${tx}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14124a"/><stop offset="1" stop-color="#0f0d36"/></linearGradient>
+      <pattern id="nz${tx}" width="6" height="4" patternUnits="userSpaceOnUse"><rect width="6" height="4" fill="url(#wf${tx})"/><rect x="1" y="1" width="2" height="1" fill="#22306f"/><rect x="4" y="3" width="1" height="1" fill="#1d3a7a"/></pattern></defs>
+      <polyline fill="none" stroke="#86EFAC" stroke-width="1.2" points="0,60 120,61 250,60 400,59 520,58 535,44 543,40 552,50 566,59 700,60 1024,60"/>
+      <text x="555" y="36" fill="#EEEBFA" font-size="12">+2 dB · 120 ms</text>
+      <rect x="0" y="66" width="1024" height="150" fill="url(#nz${tx})"/>
+      <rect x="0" y="113" width="1024" height="56" fill="#38BDF8" opacity=".06"/>
+      <rect x="534" y="122" width="16" height="36" fill="#38BDF8" opacity=".55"/><rect x="538" y="132" width="8" height="16" fill="#fde047" opacity=".9"/>
+      <g font-size="11" fill="#0E0B22"><rect x="528" y="168" width="26" height="15" fill="#fde047"/><text x="532" y="179">3 ★</text></g>
+      ${tx ? '' : '<rect x="0" y="66" width="1024" height="150" fill="#161230" opacity="0" />'}
+      <g fill="#B3ADD6" font-size="11"><text x="4" y="230">0 s</text><text x="134" y="230">2 s</text><text x="268" y="230">4 s</text><text x="403" y="230">6 s</text><text x="537" y="230">8 s</text><text x="671" y="230">10 s</text><text x="806" y="230">12 s</text><text x="940" y="230">14 s</text></g>
+      ${tx ? '' : '<line x1="940" y1="66" x2="940" y2="216" stroke="#EEEBFA" opacity=".5"/>'}
+    </svg>`;
+  const overlay = tx ? `<div class="txt"><b style="color:var(--red)">In trasmissione</b><span class="mono">SM7XXX IC8TEM RR73</span><small>ancora 8 s, poi ricezione · display del periodo 12:41:45</small></div>` : '';
+  const rows = `
+    <div class="r old"><span>124115</span><span>4.4</span><span>280</span><span>0</span><span>-12</span><span>IC8TEM SM7XXX JO65</span><span><span class="tag tA">A</span></span></div>
+    <div class="sep">TX 12:41:30  SM7XXX IC8TEM +02</div>
+    <div class="r me"><span>124145</span><span>8.2</span><span>120</span><span>+2</span><span>+6</span><span>IC8TEM SM7XXX R+01</span><span><span class="tag tA">A</span></span></div>
+    ${tx ? '<div class="sep" style="background:#3a1420">TX 12:42:00  SM7XXX IC8TEM RR73   ← in onda</div>' : ''}`;
+  const qso = (i,txt,cls,ora)=>`<div class="l ${cls}"><span>${i}</span><span>${txt}</span><span style="font:11px Inter,sans-serif">${ora||''}</span></div>`;
+  const q = tx
+    ? qso(1,'SM7XXX IC8TEM JN70','')+qso(2,'SM7XXX IC8TEM +02','')+qso(3,'SM7XXX IC8TEM R+02','')+qso(4,'SM7XXX IC8TEM RR73','tx','in onda')+qso(5,'SM7XXX IC8TEM 73','cur','poi')+qso(6,'CQ IC8TEM JN70','')
+    : qso(1,'SM7XXX IC8TEM JN70','')+qso(2,'SM7XXX IC8TEM +02','')+qso(3,'SM7XXX IC8TEM R+02','')+qso(4,'SM7XXX IC8TEM RR73','cur','prossimo')+qso(5,'SM7XXX IC8TEM 73','')+qso(6,'CQ IC8TEM JN70','');
+  const stat = tx
+    ? 'YA-MS: <b>calcolo in corso</b> (periodo TX, decoder fermo) · rotore: <b>aspetta la ricezione</b>'
+    : 'YA-MS: ultimo calcolo <b>12:40:07</b>, il prossimo nel primo periodo TX · rotore: <b>fermo su 289°</b>';
+  const daySvg = `
+    <svg width="1008" height="108" viewBox="0 0 1008 108">
+      <g fill="#38BDF8" opacity=".85"><rect x="10" y="38" width="30" height="16"/><rect x="52" y="34" width="30" height="20"/><rect x="94" y="30" width="30" height="24"/><rect x="136" y="26" width="30" height="28"/><rect x="178" y="22" width="30" height="32"/><rect x="220" y="18" width="30" height="36"/><rect x="262" y="14" width="30" height="40"/><rect x="304" y="12" width="30" height="42"/><rect x="346" y="16" width="30" height="38"/><rect x="388" y="22" width="30" height="32"/><rect x="430" y="28" width="30" height="26"/><rect x="472" y="34" width="30" height="20"/></g>
+      <g fill="#FB923C" opacity=".85"><rect x="10" y="54" width="30" height="8"/><rect x="52" y="54" width="30" height="10"/><rect x="94" y="54" width="30" height="12"/><rect x="136" y="54" width="30" height="12"/><rect x="514" y="54" width="30" height="20"/><rect x="556" y="54" width="30" height="26"/><rect x="598" y="54" width="30" height="30"/><rect x="640" y="54" width="30" height="34"/></g>
+      <line x1="0" y1="54" x2="1008" y2="54" stroke="#3A3270"/>
+      <line x1="112" y1="4" x2="112" y2="100" stroke="#EEEBFA" stroke-width="1.5"/><text x="116" y="12" fill="#EEEBFA" font-size="11">ora</text>
+      ${tx
+        ? '<g fill="#FF6B6B"><rect x="96" y="90" width="3" height="8"/><rect x="101" y="90" width="3" height="8"/><rect x="106" y="90" width="3" height="8"/><rect x="111" y="90" width="3" height="8"/></g><text x="124" y="104" fill="#FF6B6B" font-size="11">▮ periodi trasmessi in quest\'ora</text>'
+        : '<g fill="#86EFAC"><circle cx="100" cy="44" r="3"/><circle cx="104" cy="40" r="3"/><circle cx="109" cy="46" r="3"/></g><text x="124" y="104" fill="#B3ADD6" font-size="11">● ping decodificati in quest\'ora, sul lato A</text>'}
+    </svg>`;
+  return `<div class="win">
+  <div class="row">
+    <span class="f ${tx?'red':''}">144.360</span>
+    <span class="seg">50</span><span class="seg">70</span><span class="seg on">144</span><span class="seg">432</span>
+    <span class="seg on">MSK144</span><span class="seg">FSK441</span><span class="seg">JTMS</span><span class="seg">ISCAT</span><span class="seg">JT6M</span>
+    <span class="seg on">15 s</span><span class="seg">TX 1°</span>
+    <span class="sp"></span>
+    <span class="per">${per}</span><span class="pin" style="left:700px;top:24px"><span class="num">1</span></span>
+    <span class="seg">Tratta</span><span class="seg">Opzioni</span><span class="clk">${clk}</span>
+  </div>
+  <div class="row dx"><b>SM7XXX</b><span style="color:var(--muted)">JO65</span><span>1336 km · diretta 349°</span>
+    <span class="hot">HOT A 337° consigliato, 58%</span><span class="hotb">HOT B 3°</span><span class="sp"></span><span style="color:var(--muted)">Geminidi 72°/18°</span></div>
+  <div class="ping">
+    <div class="tools"><span><span class="chk on"></span>ZAP</span><span><span class="chk"></span>NB2</span><span class="btn">Apri WAV</span><span class="btn">Ascolta</span>
+      <span class="lvl">audio ${tx?'<i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i> —':'<i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i> 42 dB'}</span></div>
+    ${pingSvg}${overlay}
+    ${tx?'<span class="pin" style="left:330px;top:70px"><span class="num">2</span></span>':''}
+  </div>
+  <div class="bot">
+    <div class="dec" style="position:relative">
+      <div class="h"><span>UTC</span><span>T</span><span>ms</span><span>dB</span><span>DF</span><span>Messaggio</span><span>Lato</span></div>
+      ${rows}
+      ${tx?'<span class="pin" style="left:600px;top:96px"><span class="num">3</span></span>':''}
+    </div>
+    <div class="qso" style="position:relative">
+      <div class="steps"><span>Chiamata</span><span>Rapporto</span><span>R+rapporto</span><span class="on">RR73</span><span>73</span></div>
+      ${q}
+      ${tx?'<span class="pin" style="left:-10px;top:104px"><span class="num">4</span></span>':''}
+      <div class="bt"><i class="${tx?'dis':'go'}">${tx?'TX abilitato':'Abilita TX'}</i><i class="${tx?'stop':''}">Ferma</i><i>Log QSO</i><i>Rientro CQ</i></div>
+      <div class="stat">${stat}</div>
+      <span class="pin" style="left:340px;top:238px"><span class="num">5</span></span>
+    </div>
+  </div>
+  <div class="day">${daySvg}<span class="pin" style="left:20px;top:80px"><span class="num">6</span></span></div>
+</div>`;
+}
+document.getElementById('rx').innerHTML = win(false);
+document.getElementById('tx').innerHTML = win(true);
+</script>
+</body>
+</html>
