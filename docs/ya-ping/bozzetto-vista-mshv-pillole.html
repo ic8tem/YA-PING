@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>YA-PING - bozzetto: Vista MSHV all'avvio e pillola YA-MS</title>
+<style>
+  :root{--bg:#1b2030;--bar:#151a27;--card:#222a3d;--edge:#3a4560;--fore:#e8ecf5;--muted:#9aa6c0;--btn:#2c3550;
+        --blue:#1f3fbf;--ok:#1f8a3c;--red:#d32f2f;--yel:#ffd21f;--pill:#2563eb}
+  *{box-sizing:border-box}
+  body{margin:0;background:#0d1018;color:var(--fore);font:13px Inter,"Segoe UI",system-ui,sans-serif;padding:16px}
+  h1{font-size:16px;margin:0 0 4px} h2{font-size:14px;margin:22px 0 6px}
+  p.n{color:var(--muted);margin:0 0 10px;max-width:1024px}
+  .win{position:relative;width:1024px;height:768px;background:var(--bg);border:1px solid var(--edge);overflow:hidden;display:flex;flex-direction:column}
+  /* fascia */
+  .fascia{height:40px;flex:none;background:var(--bar);display:flex;align-items:center;gap:6px;padding:0 6px;border-bottom:1px solid var(--edge);white-space:nowrap}
+  .dd{background:var(--btn);padding:3px 8px;border-radius:3px}
+  .freq{font:600 19px "Cascadia Mono",Consolas,monospace;background:#0b0e16;padding:2px 8px;border:1px solid var(--edge);border-radius:3px}
+  .clk{font:600 19px "Cascadia Mono",Consolas,monospace;color:#7dd3fc;background:#0b0e16;padding:2px 8px;border:1px solid var(--edge);border-radius:3px}
+  .trx{padding:3px 8px;border-radius:3px;font-weight:700}
+  .trx.rx{background:#14532d;color:#bbf7d0} .trx.tx{background:var(--red);color:#fff}
+  .pills{display:flex;border:1px solid var(--edge);border-radius:14px;overflow:hidden;margin-left:4px}
+  .pills span{padding:3px 12px;color:var(--muted)} .pills span.on{background:var(--pill);color:#fff;font-weight:700}
+  .pills span.alert{background:var(--red);color:#fff;font-weight:700}
+  .badge{display:inline-block;background:var(--yel);color:#000 !important;border-radius:8px;padding:0 5px;font-size:11px;font-weight:700;margin-left:4px}
+  .sp{flex:1} .st{color:var(--muted);font-size:12px}
+  /* display MS */
+  .disp{display:flex;flex:none;height:248px;border-bottom:1px solid var(--edge)}
+  .panels{flex:1;display:flex;flex-direction:column}
+  .pan{flex:1;display:flex;flex-direction:column;border-bottom:1px solid #0b0e16}
+  .pan .t{font-size:11px;color:var(--muted);padding:1px 6px;height:16px}
+  .pan svg{display:block;flex:1}
+  .side{width:84px;padding:6px;font-size:11px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:6px;border-left:1px solid var(--edge)}
+  .sl{display:flex;gap:8px} .sl i{width:14px;height:70px;background:var(--btn);border-radius:3px;display:block;position:relative}
+  .sl i:after{content:"";position:absolute;left:-2px;right:-2px;top:30px;height:6px;background:var(--muted);border-radius:2px}
+  .sb{display:flex;gap:4px} .sb b{background:var(--btn);padding:2px 6px;border-radius:3px;font-weight:400;color:var(--fore)} .sb b.on{background:var(--ok)}
+  /* righe comandi */
+  .row{display:flex;align-items:center;gap:6px;padding:3px 6px;flex:none;white-space:nowrap;font-size:12px}
+  .lab{color:var(--muted)} .box{background:var(--card);border:1px solid var(--edge);padding:1px 7px;border-radius:3px}
+  .b{background:var(--btn);padding:3px 8px;border-radius:3px} .b.on{background:var(--ok)} .b.red{background:var(--red)} .b.dis{color:#6b7591}
+  .chk{display:inline-block;width:12px;height:12px;border:1px solid var(--muted);vertical-align:-1px;margin-right:3px} .chk.on{background:#22c55e;border-color:#22c55e}
+  .lvl{display:inline-flex;gap:1px} .lvl i{width:5px;height:11px;background:#e8ecf5;display:block} .lvl i.o{background:#4b5675}
+  .slider{display:inline-block;width:90px;height:3px;background:var(--muted);position:relative;vertical-align:middle}
+  .slider:after{content:"";position:absolute;left:40px;top:-4px;width:10px;height:10px;border-radius:5px;background:#fff}
+  /* decodifiche */
+  .dec{display:grid;grid-template-columns:45% 55%;gap:6px;padding:0 6px;flex:1;min-height:0}
+  .pane{display:flex;flex-direction:column;min-height:0}
+  .pane .t{font-size:11px;color:var(--muted);height:15px}
+  .txt{flex:1;background:#000;font:12px/15px "Courier New",Consolas,monospace;padding:2px 4px;overflow:hidden;white-space:pre}
+  .g{background:#22e000;color:#000} .y{background:#ffff3c;color:#000} .r{background:#ff4a3c;color:#000} .dim{color:#bfbfbf}
+  /* scheda */
+  .card{display:grid;grid-template-columns:330px 1fr 230px;gap:8px;padding:4px 6px 6px;flex:none;height:150px}
+  .txg{display:grid;grid-template-columns:1fr 30px 1fr 30px;gap:3px 4px;align-content:start}
+  .txm{background:var(--card);border:1px solid var(--edge);border-radius:3px;font:12px "Courier New",Consolas,monospace;padding:2px 5px;white-space:nowrap;overflow:hidden}
+  .txb{background:var(--btn);border-radius:3px;text-align:center;font-size:11px;padding:2px 0}
+  .grp{border:1px solid var(--edge);border-radius:4px;padding:5px 8px;font-size:12px}
+  .grp h4{margin:0 0 4px;font-size:12px}
+  .vol div{display:flex;align-items:center;gap:6px;margin:3px 0;white-space:nowrap}
+  .vol .slider{width:70px}
+  /* vista YA-MS */
+  .yams{flex:1;position:relative;background:#f3f5f9;overflow:hidden;display:flex;align-items:flex-start}
+  .yams img{width:1024px;display:block}
+  .num{display:inline-block;width:18px;height:18px;border-radius:9px;background:var(--yel);color:#000;text-align:center;font:700 11px/18px Inter,sans-serif}
+  .pin{position:absolute;z-index:9}
+  .legend{max-width:1024px;color:var(--muted);font-size:12px} .legend div{margin:6px 0} .legend b{color:var(--fore)}
+  table{border-collapse:collapse;max-width:1024px;margin-top:6px;font-size:12px}
+  td,th{border:1px solid var(--edge);padding:5px 8px;vertical-align:top;text-align:left} th{background:var(--card)}
+</style>
+</head>
+<body>
+<h1>Bozzetto: all'avvio la Vista MSHV, con le pillole «MSHV | YA-MS» per passare alla grafica di YA-MS</h1>
+<p class="n">Finestra unica 1024x768. La Vista MSHV segue il disegno approvato in NBMODES (1.5.0, 8/12) con le correzioni della 1.10.0 (voce 335: niente righe di pillole Modo e Banda, cascata 75% e curva 25%, decodifiche al 45%, ZAP e NB2 sotto il display). Solo modi MS: MSK144, FSK441, JTMS, ISCAT, JT6M. I numeri gialli rimandano alle note in fondo.</p>
+
+<h2>1. All'avvio: Vista MSHV (ricezione)</h2>
+<div class="win" id="mshv">
+  <div class="fascia">
+    <span class="dd">☰ ▾</span><span class="dd">2 m ▾</span><span class="dd">MSK144 ▾</span>
+    <span class="freq">144,360 000</span><span class="clk">10:52:36</span>
+    <span class="trx rx">RX 2° · 8 s</span><span class="dd">TX 1° periodo</span>
+    <span class="pills"><span class="on">MSHV</span><span>YA-MS</span></span>
+    <span class="sp"></span><span class="st">audio 42 dB · radio collegata</span>
+  </div>
+  <span class="pin" style="left:520px;top:30px"><span class="num">1</span></span>
+
+  <div class="disp">
+    <div class="panels">
+      <div class="pan"><div class="t">Periodo corrente · 105245</div>
+        <svg viewBox="0 0 940 100" preserveAspectRatio="none">
+          <rect width="940" height="75" fill="#1f3fbf"/><rect y="75" width="940" height="25" fill="#000"/>
+          <g fill="#7fb2ff" opacity=".5"><rect x="120" y="20" width="3" height="30"/><rect x="640" y="12" width="4" height="40"/></g>
+          <g fill="#ffd21f"><rect x="138" y="10" width="5" height="55"/><rect x="640" y="8" width="6" height="60"/></g>
+          <polyline fill="none" stroke="#fff" stroke-width="1" points="0,96 130,96 138,80 146,90 170,95 630,96 640,78 650,86 700,95 940,96"/>
+          <g stroke="#ff4a3c" stroke-dasharray="3 3"><line x1="138" y1="0" x2="138" y2="100"/><line x1="640" y1="0" x2="640" y2="100"/></g>
+          <g font-size="9" fill="#fff"><text x="141" y="9">Dec 1</text><text x="643" y="9">Dec 2</text></g>
+        </svg></div>
+      <div class="pan"><div class="t">Periodo precedente · 105215</div>
+        <svg viewBox="0 0 940 100" preserveAspectRatio="none">
+          <rect width="940" height="75" fill="#1f3fbf"/><rect y="75" width="940" height="25" fill="#000"/>
+          <g fill="#ffd21f"><rect x="330" y="10" width="6" height="58"/></g>
+          <polyline fill="none" stroke="#fff" stroke-width="1" points="0,96 320,96 330,79 340,88 380,95 940,96"/>
+          <line x1="330" y1="0" x2="330" y2="100" stroke="#ff4a3c" stroke-dasharray="3 3"/>
+          <text x="333" y="9" font-size="9" fill="#fff">Dec 1</text>
+        </svg></div>
+    </div>
+    <div class="side">Tono · Contrasto<div class="sl"><i></i><i></i></div><div class="sb"><b>2D</b><b>1D</b></div><div class="sb"><b class="on">D1</b><b>D2</b></div></div>
+  </div>
+  <span class="pin" style="left:480px;top:120px"><span class="num">2</span></span>
+
+  <div class="row"><span class="lab">Velocità</span><span class="box">1</span><span class="lab">Inizio</span><span class="box">200 Hz</span><span class="lab">Banda</span><span class="box">2500 Hz</span>
+    <span class="b">Salva 1</span><span class="b">Salva 2</span><span class="lab">Livello<br>riga bianca</span><span class="slider"></span><span class="b">+2 dB</span>
+    <span class="sp"></span><span><span class="chk on"></span>ZAP portanti</span><span><span class="chk"></span>NB2</span></div>
+  <span class="pin" style="left:880px;top:296px"><span class="num">3</span></span>
+  <div class="row"><span class="b">MSK144</span><span class="b on">Decodifica tutto</span><span class="b">Tempo reale</span><span class="lab">TX:</span><span class="box" style="font-family:Consolas,monospace">DM5KM IC8TEM JN70</span>
+    <span class="sp"></span><span class="lab">S</span><span class="lvl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i></span><span class="b">Menu</span><span class="b">Watchdog TX</span></div>
+
+  <div class="dec">
+    <div class="pane"><div class="t">Attività di banda</div>
+<div class="txt"><span class="dim">------ 2026-12-16  10:51:45 UTC - 2m - MSK144 ------</span>
+<span class="g">105145  -2   3.3 1489 &amp; CQ DM5KM JO43          DL ●</span>
+105215   1   0.2 1502 &amp; IK0NHT IZ7NLJ JN81       I
+105215   0   8.9 1488 &amp; CQ OK1TEH JO70           OK
+105245   3   1.1 1500 &amp; IC8TEM DM5KM 26          DL</div></div>
+    <div class="pane"><div class="t">Frequenza RX</div>
+<div class="txt"><span class="g">105145   1 10.1 1493 &amp; CQ DM5KM JO43            DL ●</span>
+<span class="y">105200  Tx       1500 &amp; DM5KM IC8TEM JN70           </span>
+<span class="r">105245   3  1.1 1500 &amp; IC8TEM DM5KM 26            </span></div></div>
+  </div>
+
+  <div class="row" style="padding-top:5px"><span class="b on">Monitor</span><span class="b">Ferma RX</span><span class="b">Cancella 1</span><span class="b">Cancella 2</span><span class="b">Decodifica</span><span class="b">Reset QSO</span><span class="b">Ferma TX</span><span class="b">Accorda</span><span class="b">Abilita TX</span>
+    <span class="sp"></span><span class="lab">F Tol</span><span class="box">200</span><span class="lab">Rx</span><span class="box">1500</span><span class="lab">Rapp.</span><span class="box">26</span><span class="lab">T/R</span><span class="box">15 s</span></div>
+
+  <div class="card">
+    <div class="txg">
+      <span class="txm">DM5KM IC8TEM JN70</span><span class="txb">Tx1</span><span class="txm">IC8TEM DM5KM R26</span><span class="txb">Tx3</span>
+      <span class="txm">DM5KM IC8TEM 26</span><span class="txb">Tx2</span><span class="txm">DM5KM IC8TEM RRR</span><span class="txb">Tx4</span>
+      <span class="txm">DM5KM IC8TEM 73</span><span class="txb">Tx5</span><span class="txm">CQ IC8TEM JN70</span><span class="txb">Tx6</span>
+      <span style="grid-column:1/5;font-size:12px;color:var(--muted);margin-top:4px"><span class="chk"></span>Tx CQ &nbsp; <span class="chk on"></span>Tx 1° &nbsp; <span class="chk"></span>Blocca &nbsp; <span class="chk"></span>SWL &nbsp; <span class="chk"></span>Sh</span>
+    </div>
+    <div class="grp"><h4>Corrispondente</h4>
+      <div style="display:flex;gap:6px;align-items:center"><span class="box" style="font-weight:700">DM5KM</span><span class="box">JO43</span><span class="b">Cerca</span><span class="b">Aggiungi</span></div>
+      <div style="margin-top:6px">az 345° · 1342 km</div>
+      <div style="margin-top:6px"><span class="b on">Auto Seq</span> <span class="b">Rientro CQ</span> <span class="b">Log QSO</span></div></div>
+    <div class="grp vol"><h4>Volumi</h4>
+      <div>Vol RX <span class="slider"></span> 0 dB</div><div>AGC <span class="slider"></span></div><div>Vol TX <span class="slider"></span> −3 dB</div><div>Livello <span class="slider"></span></div></div>
+  </div>
+  <span class="pin" style="left:996px;top:614px"><span class="num">4</span></span>
+</div>
+
+<h2>2. Clic sulla pillola «YA-MS»: stessa finestra, grafica di YA-MS</h2>
+<div class="win">
+  <div class="fascia">
+    <span class="dd">☰ ▾</span><span class="dd">2 m ▾</span><span class="dd">MSK144 ▾</span>
+    <span class="freq">144,360 000</span><span class="clk">10:53:02</span>
+    <span class="trx rx">RX 2° · 13 s</span><span class="dd">TX 1° periodo</span>
+    <span class="pills"><span>MSHV<span class="badge">2 nuovi</span></span><span class="on">YA-MS</span></span>
+    <span class="sp"></span><span class="st">audio 42 dB</span>
+  </div>
+  <span class="pin" style="left:604px;top:30px"><span class="num">5</span></span>
+  <div class="yams"><img src="foto/yams-calcolo-previsionale.png" alt="YA-MS, Calcolo previsionale"></div>
+  <span class="pin" style="left:500px;top:300px"><span class="num">6</span></span>
+</div>
+
+<h2>3. La fascia mentre si guarda YA-MS e si trasmette</h2>
+<div class="win" style="height:42px">
+  <div class="fascia">
+    <span class="dd">☰ ▾</span><span class="dd">2 m ▾</span><span class="dd">MSK144 ▾</span>
+    <span class="freq" style="color:#ff6b6b">144,360 000</span><span class="clk">10:53:08</span>
+    <span class="trx tx">TX 1° · 7 s</span><span class="dd">TX 1° periodo</span>
+    <span class="pills"><span class="alert">MSHV · in onda</span><span class="on">YA-MS</span></span>
+    <span class="sp"></span><span class="b red">Ferma TX</span>
+  </div>
+</div>
+<p class="n" style="margin-top:6px"><span class="num">7</span> In trasmissione la pillola MSHV diventa rossa e compare «Ferma TX» nella fascia: si ferma la trasmissione anche senza tornare alla Vista MSHV.</p>
+
+<h2>Note</h2>
+<div class="legend">
+  <div><span class="num">1</span> <b>Pillole «MSHV | YA-MS»</b> nella fascia, sempre visibili, accanto a frequenza, ora e periodo. Scorciatoia da tastiera F2. Il programma riparte con la vista lasciata alla chiusura; la prima volta con MSHV.</div>
+  <div><span class="num">2</span> <b>Display meteor scatter</b> come MSHV e NBMODES: periodo corrente e precedente, cascata 75% e curva 25%, linee rosse «Dec n» sulle decodifiche, clic sinistro (finestra stretta) o destro (doppia) per decodificare un ping. A destra tono, contrasto, 2D/1D, D1/D2.</div>
+  <div><span class="num">3</span> <b>ZAP e NB2</b> nella riga sotto il display, come nella 1.10.0 di NBMODES.</div>
+  <div><span class="num">4</span> <b>Comandi come MSHV</b>: Tx1–Tx6 in griglia 2x3, Corrispondente con azimut e distanza, Volumi con etichetta e valore sulla stessa riga. Niente FT8, Multi Answer, WSPR, bande sopra 432 MHz: solo meteor scatter.</div>
+  <div><span class="num">5</span> <b>Con YA-MS davanti la ricezione continua</b>: la pillola MSHV conta le decodifiche nuove arrivate nel frattempo (giallo; rosso se una è rivolta a me).</div>
+  <div><span class="num">6</span> <b>Grafica di YA-MS completa</b> dentro la stessa finestra, con tutte le sue linguette (qui «Calcolo previsionale», foto vera di YA-MS 1.8.35 nella nostra compilazione, rimpicciolita). Il corrispondente arriva dalla Vista MSHV: scrivere DM5KM/JO43 di qua lo mette anche di là.</div>
+</div>
+
+<h2>Cosa cambia rispetto alla finestra A di oggi</h2>
+<table>
+  <tr><th>Oggi (finestra A, bozzetti del 13/12)</th><th>Con questo bozzetto</th></tr>
+  <tr><td>All'avvio la finestra A, con HOT, lato A/B e fascia delle 24 ore dentro</td><td>All'avvio la Vista MSHV pura; HOT, lato, 24 ore e tutto il resto stanno nella vista YA-MS</td></tr>
+  <tr><td>YA-MS in una seconda finestra (pulsante «Tratta»)</td><td>YA-MS nella stessa finestra, con la pillola</td></tr>
+  <tr><td>Un solo display dei ping</td><td>Due pannelli (periodo corrente e precedente), decodifica del ping con un clic</td></tr>
+  <tr><td>Decodifiche in una lista, messaggi del QSO a destra</td><td>Attività di banda e Frequenza RX affiancate, Tx1–Tx6 sotto, come MSHV</td></tr>
+  <tr><td>Colori dei bozzetti del 13/12</td><td>Colori della Vista MSHV di NBMODES (cascata blu, decodifiche su nero con righe verdi, gialle, rosse)</td></tr>
+</table>
+</body>
+</html>
