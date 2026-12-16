@@ -225,6 +225,8 @@ jobs:
           for D in 1024x768 1024x600 1366x768; do
             timeout 120 xvfb-run -a -s "-screen 0 ${D}x24" ./run/YA-PING --wav tests/wav/181211_120800.wav --modo MSK144 --foto-ping "$PWD/shots/ping_$D.png" --secondi 10 || true
           done
+          # vista in trasmissione: solo la grafica (--prova-tx non apre audio e non tocca il PTT)
+          timeout 120 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/181211_120800.wav --modo MSK144 --prova-tx --foto-ping "$PWD/shots/ping_tx_1024x768.png" --secondi 10 || true
           echo "tema_chiaro=true" >> run/data/ya-ping.ini
           timeout 120 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/m2_s3.wav --modo FSK441 --foto-ping "$PWD/shots/ping_chiaro_fsk441.png" --secondi 10 || true
           timeout 180 xvfb-run -a -s "-screen 0 1600x1000x24" ./run/YA-PING --screenshot "$PWD/shots/ya-ms" --dx IN78UO --ore 0 || true

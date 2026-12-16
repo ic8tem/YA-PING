@@ -2,6 +2,7 @@
 // e il prossimo sked. Valori dalla previsione di YA-MS (somma di ZHR x efficienza degli sciami attivi, per lato).
 // Licenza GNU GPL v3 o successiva.
 using System;
+using System.Collections.Generic;
 using System.Globalization;
 using Avalonia;
 using Avalonia.Controls;
@@ -14,6 +15,10 @@ namespace YAPING
         public PathForecast Forecast;
         public DateTime? Sked; public string SkedText = "";
         public string Hint = "";
+        // bozzetto RX/TX: ping decodificati del corrispondente (puntini sul lato A o B) e periodi trasmessi (tacche rosse)
+        public readonly List<(DateTime t, bool a)> Pings = new List<(DateTime, bool)>();
+        public readonly List<DateTime> TxPeriods = new List<DateTime>();
+        public bool TxNow;
 
         public override void Render(DrawingContext dc)
         {
@@ -56,6 +61,24 @@ namespace YAPING
             double xn = left + (now - f.From).TotalHours * bw;
             dc.DrawLine(new Pen(PingTheme.B(PingTheme.Fore), 2), new Point(xn, 4), new Point(xn, h - 2));
             Txt(dc, tf, "ora", 11, PingTheme.Fore, xn + 4, 2);
+            // puntini dei ping e tacche dei periodi TX, solo nella finestra delle 24 ore
+            var ok = PingTheme.B(PingTheme.Ok); var red = PingTheme.B(PingTheme.Red);
+            int k = 0;
+            foreach (var p in Pings)
+            {
+                double xp = left + (p.t - f.From).TotalHours * bw;
+                if (xp < left || xp > right) continue;
+                double yp = p.a ? mid - 16 - (k % 3) * 5 : mid + 16 + (k % 3) * 5; k++;
+                dc.DrawEllipse(ok, null, new Point(xp, yp), 3, 3);
+            }
+            foreach (var tp in TxPeriods)
+            {
+                double xt = left + (tp - f.From).TotalHours * bw;
+                if (xt < left || xt > right) continue;
+                dc.FillRectangle(red, new Rect(xt, h - 12, 2, 8));
+            }
+            if (TxNow && TxPeriods.Count > 0) Txt(dc, tf, "▮ periodi trasmessi in quest'ora", 11, PingTheme.Red, xn + 8, h - 16);
+            else if (Pings.Count > 0) Txt(dc, tf, "● ping del corrispondente decodificati, sul lato A o B", 11, PingTheme.Muted, xn + 8, h - 16);
             if (Sked.HasValue)
             {
                 double xs = left + (Sked.Value - f.From).TotalHours * bw;

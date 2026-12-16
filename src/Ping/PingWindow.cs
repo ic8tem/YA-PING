@@ -30,6 +30,8 @@ namespace YAPING
     {
         public string Utc, Db, T, Hz, Msg, Width;
         public bool ToMe;
+        public bool IsTx, OnAir;          // riga del messaggio trasmesso (rossa); OnAir: in onda adesso
+        public string Side = "";           // lato HOT (A/B) per le righe del corrispondente
         public double TSec;
         public string Text => $"{Utc,-6}  {Db,3}  {T,4}  {Hz,4}  {Msg}";
 
@@ -88,6 +90,16 @@ namespace YAPING
         readonly List<SpecColumn> pendingCols = new List<SpecColumn>();
         DateTime shownPeriod = DateTime.MinValue;
         bool wavMode;
+        // stato ricezione/trasmissione (bozzetto RX/TX): in questa versione la trasmissione non esiste, si vede solo con --prova-tx
+        TextBlock lblPerState, lblYams;
+        Border perFill;
+        StackPanel toolsPanel;
+        Button bTx, bStop;
+        readonly TextBlock[] txNote = new TextBlock[6];
+        int curStep;
+        bool txEnabled, txNow;
+        DateTime lastTxPeriod = DateTime.MinValue;
+        readonly DateTime openedAt = DateTime.UtcNow;
 
         public PingWindow()
         {
@@ -230,6 +242,14 @@ namespace YAPING
             topL.Children.Add(lblPeriod); topL.Children.Add(lblTxPer);
 
             var topR = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 2, Margin = new Thickness(0, 0, 8, 0), HorizontalAlignment = HorizontalAlignment.Right };
+            // sotto l'ora: barra del periodo e stato (RX/TX, 1° o 2°, secondi che mancano); verde in ricezione, rosso in trasmissione
+            var perBox = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 3, HorizontalAlignment = HorizontalAlignment.Right };
+            var perBar = new Border { Width = 18, Height = 4, Background = PingTheme.B(PingTheme.Line), VerticalAlignment = VerticalAlignment.Center };
+            perFill = new Border { Width = 0, HorizontalAlignment = HorizontalAlignment.Left, Background = PingTheme.B(PingTheme.Ok) };
+            perBar.Child = perFill;
+            lblPerState = T("", PingTheme.B(PingTheme.Ok), 10, FontWeight.SemiBold);
+            ToolTip.SetTip(perBox, "Periodo in corso: ricezione (verde) o trasmissione (rosso), primo o secondo, secondi che mancano");
+            perBox.Children.Add(perBar); perBox.Children.Add(lblPerState);
             var bTratta = SegLink("Tratta", "Tratta e sciami: la finestra completa di YA-MS (previsioni, radar, efficienza)");
             bTratta.Click += (s, e) => OpenPathWindow();
             var bKst = SegLink("KST", "Chat KST: tappa 5 del piano, non ancora disponibile"); bKst.IsEnabled = false;
@@ -238,7 +258,10 @@ namespace YAPING
             var bOpt = SegLink("Opzioni", "Stazione, audio, modi e frequenze, tratta e sciami");
             bOpt.Click += async (s, e) => await OpenOptions();
             lblClock = T("00:00:00", null, 18, FontWeight.SemiBold); lblClock.Margin = new Thickness(10, 0, 0, 0);
-            foreach (var c in new Control[] { bTratta, bKst, bSked, bLog, bOpt, lblClock }) topR.Children.Add(c);
+            var clockBox = new StackPanel { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(10, 0, 0, 0) };
+            lblClock.Margin = new Thickness(0); lblClock.HorizontalAlignment = HorizontalAlignment.Right;
+            clockBox.Children.Add(lblClock); clockBox.Children.Add(perBox);
+            foreach (var c in new Control[] { bTratta, bKst, bSked, bLog, bOpt, clockBox }) topR.Children.Add(c);
             DockPanel.SetDock(topR, Dock.Right);
             top.Children.Add(topR);
             top.Children.Add(new ScrollViewer { Content = topL, HorizontalScrollBarVisibility = ScrollBarVisibility.Hidden, VerticalScrollBarVisibility = ScrollBarVisibility.Disabled });
@@ -271,7 +294,7 @@ namespace YAPING
             var pingHost = new Grid();
             ping = new PingDisplay();
             pingHost.Children.Add(ping);
-            var tools = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 10, HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top, Margin = new Thickness(8, 2, 0, 0) };
+            var tools = toolsPanel = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 10, HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top, Margin = new Thickness(8, 2, 0, 0) };
             chkZap = new CheckBox { Content = "ZAP", IsChecked = set.GetB("zap", false) }; chkZap.Classes.Add("yp");
             ToolTip.SetTip(chkZap, "ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio degli ultimi secondi e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.");
             chkNb2 = new CheckBox { Content = "NB2", IsChecked = set.GetB("nb2", false) }; chkNb2.Classes.Add("yp");
@@ -301,10 +324,31 @@ namespace YAPING
             decList.ItemTemplate = new Avalonia.Controls.Templates.FuncDataTemplate<DecodeRow>((r, ns) =>
             {
                 var b = new Border { Padding = new Thickness(0), Margin = new Thickness(-8, 0), };
+                var g = new DockPanel();
                 var t = new TextBlock { FontFamily = new FontFamily(PingTheme.Mono), FontSize = 14, Padding = new Thickness(8, 2), TextTrimming = TextTrimming.CharacterEllipsis };
-                if (r != null) { t.Text = Fmt(r.Utc, r.Db, r.T, r.Hz, r.Msg); if (r.ToMe) b.Background = PingTheme.B(PingTheme.Me); }
                 t.Foreground = PingTheme.B(PingTheme.Fore);
-                b.Child = t;
+                if (r != null && r.IsTx)
+                {
+                    // messaggio trasmesso: rosso, sopra una riga tratteggiata, cosi' il QSO si legge in ordine
+                    t.Text = "TX " + r.Utc + "  " + r.Msg + (r.OnAir ? "   ← in onda" : "");
+                    t.FontFamily = new FontFamily(PingTheme.Font); t.FontSize = 12; t.Foreground = PingTheme.B(PingTheme.Red);
+                    b.BorderBrush = PingTheme.B(PingTheme.Mix(PingTheme.Red, PingTheme.Panel, 0.5)); b.BorderThickness = new Thickness(0, 1, 0, 0);
+                    if (r.OnAir) b.Background = PingTheme.B(PingTheme.TxRow);
+                }
+                else if (r != null)
+                {
+                    t.Text = Fmt(r.Utc, r.Db, r.T, r.Hz, r.Msg);
+                    if (r.ToMe) b.Background = PingTheme.B(PingTheme.Me);
+                    if (r.Side != "")
+                    {
+                        var tag = new Border { Background = PingTheme.B(r.Side == "A" ? PingTheme.West : PingTheme.East), CornerRadius = new CornerRadius(2), Padding = new Thickness(4, 0), Margin = new Thickness(4, 0, 12, 0), VerticalAlignment = VerticalAlignment.Center,
+                            Child = new TextBlock { Text = r.Side, FontSize = 11, Foreground = PingTheme.B(PingTheme.Ink) } };
+                        ToolTip.SetTip(tag, "Lato HOT " + r.Side + " (dalla previsione di YA-MS per quell'ora)");
+                        DockPanel.SetDock(tag, Dock.Right); g.Children.Add(tag);
+                    }
+                }
+                g.Children.Add(t);
+                b.Child = g;
                 return b;
             });
             decList.DoubleTapped += (s, e) => { if (decList.SelectedItem is DecodeRow r) TakeDx(r); };
@@ -326,24 +370,28 @@ namespace YAPING
                 stepGrid.Children.Add(steps[i]);
             }
             qso.Children.Add(stepGrid);
-            var txGrid = new Grid { ColumnDefinitions = new ColumnDefinitions("16,*,44"), RowDefinitions = new RowDefinitions("24,24,24,24,24,24") };
+            var txGrid = new Grid { ColumnDefinitions = new ColumnDefinitions("16,*,64"), RowDefinitions = new RowDefinitions("24,24,24,24,24,24") };
             for (int i = 0; i < 6; i++)
             {
                 var n = T((i + 1).ToString(), PingTheme.B(PingTheme.West), 14, FontWeight.Bold); n.FontFamily = new FontFamily(PingTheme.Mono);
                 txMsg[i] = T("", null, 14); txMsg[i].FontFamily = new FontFamily(PingTheme.Mono);
                 Grid.SetRow(n, i); Grid.SetRow(txMsg[i], i); Grid.SetColumn(txMsg[i], 1);
-                txGrid.Children.Add(n); txGrid.Children.Add(txMsg[i]);
+                txNote[i] = T("", PingTheme.B(PingTheme.West), 11); Grid.SetRow(txNote[i], i); Grid.SetColumn(txNote[i], 2);
+                txGrid.Children.Add(n); txGrid.Children.Add(txMsg[i]); txGrid.Children.Add(txNote[i]);
             }
             qso.Children.Add(txGrid);
             var btns = new WrapPanel { Orientation = Orientation.Horizontal };
-            var bTx = Btn("Abilita TX", "La trasmissione arriva con la tappa 2 (CAT, sequenza, log). In questa versione YA-PING solo riceve e decodifica: non trasmette mai.", true);
+            bTx = Btn("Abilita TX", "La trasmissione arriva con la tappa 2 (CAT, sequenza, log). In questa versione YA-PING solo riceve e decodifica: non trasmette mai.", true);
             bTx.IsEnabled = false;
-            var bStop = Btn("Ferma", "Ferma la decodifica in corso e svuota l'elenco");
-            bStop.Click += (s, e) => { decodes.Clear(); };
+            bStop = Btn("Ferma", "Ferma la decodifica in corso e svuota l'elenco");
+            bStop.Click += (s, e) => { if (txNow) { txEnabled = false; return; } decodes.Clear(); bar24.Pings.Clear(); bar24.InvalidateVisual(); };
             var bLogQ = Btn("Log QSO", "Tappa 2 del piano"); bLogQ.IsEnabled = false;
             var bCq = Btn("Rientro CQ", "Tappa 2 del piano"); bCq.IsEnabled = false;
             foreach (var b in new[] { bTx, bStop, bLogQ, bCq }) { b.Margin = new Thickness(0, 0, 8, 4); btns.Children.Add(b); }
             qso.Children.Add(btns);
+            lblYams = T("", PingTheme.B(PingTheme.Muted), 12); lblYams.TextWrapping = TextWrapping.Wrap;
+            ToolTip.SetTip(lblYams, "I calcoli di YA-MS (HOT, sciami, fascia delle 24 ore) non si fanno mai durante una decodifica; quando c'e' la trasmissione si fanno nei periodi TX, col decoder fermo. Il rotore non gira mai in trasmissione.");
+            qso.Children.Add(lblYams);
             lblQsoInfo = T("", PingTheme.B(PingTheme.Muted)); lblQsoInfo.TextWrapping = TextWrapping.Wrap;
             qso.Children.Add(lblQsoInfo);
             lblStatus = T("", PingTheme.B(PingTheme.Muted), 12); lblStatus.TextWrapping = TextWrapping.Wrap;
@@ -495,11 +543,20 @@ namespace YAPING
         void SelectStep(int k)
         {
             for (int i = 0; i < 5; i++) steps[i].IsChecked = i == k;
+            curStep = k;
+            UpdateQsoLines();
+        }
+
+        // messaggio del passo scelto: azzurro «prossimo» in ricezione; in trasmissione rosso «in onda» e il seguente azzurro «poi»
+        void UpdateQsoLines()
+        {
             for (int i = 0; i < 6; i++)
             {
-                bool cur = i == (k == 0 ? 0 : k);
-                txMsg[i].Foreground = PingTheme.B(cur ? PingTheme.West : PingTheme.Fore);
-                txMsg[i].FontWeight = cur ? FontWeight.SemiBold : FontWeight.Normal;
+                var c = PingTheme.Fore; string note = ""; bool bold = false;
+                if (i == curStep) { c = txNow ? PingTheme.Red : PingTheme.West; note = txNow ? "in onda" : (txEnabled ? "prossimo" : ""); bold = true; }
+                else if (txNow && i == curStep + 1 && curStep < 4) { c = PingTheme.West; note = "poi"; bold = true; }
+                txMsg[i].Foreground = PingTheme.B(c); txMsg[i].FontWeight = bold ? FontWeight.SemiBold : FontWeight.Normal;
+                txNote[i].Text = note; txNote[i].Foreground = PingTheme.B(c);
             }
         }
 
@@ -718,6 +775,14 @@ namespace YAPING
                 var r = DecodeRow.From(m, d, me);
                 if (string.IsNullOrWhiteSpace(r.Msg)) continue;
                 if (r.Utc != null && r.Utc.Length == 6) r.Utc = r.Utc;   // hhmmss come MSHV
+                string dxc = (txtDxCall.Text ?? "").Trim().ToUpperInvariant();
+                var fc = forecast;
+                if (dxc.Length >= 3 && fc != null && fc.Valid && (" " + r.Msg.Replace("<", "").Replace(">", "") + " ").Contains(" " + dxc + " "))
+                {
+                    DateTime when = (wavMode ? DateTime.UtcNow : start).AddSeconds(wavMode ? 0 : r.TSec);
+                    int hi = (int)Math.Floor((when - fc.From).TotalHours);
+                    if (hi >= 0 && hi < 24) { r.Side = fc.HourA[hi] >= fc.HourB[hi] ? "A" : "B"; bar24.Pings.Add((when, r.Side == "A")); }
+                }
                 decodes.Add(r); n++;
                 if (start == shownPeriod || wavMode)
                 {
@@ -728,6 +793,8 @@ namespace YAPING
                 }
             }
             while (decodes.Count > 500) decodes.RemoveAt(0);
+            bar24.Pings.RemoveAll(p => (DateTime.UtcNow - p.t).TotalHours > 24);
+            bar24.InvalidateVisual();
             if (n > 0) decList.ScrollIntoView(decodes[decodes.Count - 1]);
             lblStatus.Text = m + " " + start.ToString("HH:mm:ss") + ": " + n + " righe in " + ms.ToString("F0") + " ms";
             int pings = decodes.Count(d => d.ToMe);
@@ -749,8 +816,82 @@ namespace YAPING
                 lblLevel.Text = audio != null && audio.Error == null ? "audio " + rx.Level.ToString("F0") + " dB" : "";
             }
             else lock (pendingCols) pendingCols.Clear();
-            // previsione ogni 5 minuti
-            if (forecast != null && (now - forecast.Computed).TotalMinutes >= 5) RecalcForecast();
+            UpdatePeriodState(now);
+            // previsione ogni 5 minuti: mai durante una decodifica; con la trasmissione accesa, nei periodi TX (decoder fermo)
+            if (forecast != null && (now - forecast.Computed).TotalMinutes >= 5 && (!txEnabled || txNow)) RecalcForecast();
+        }
+
+        // ------------------------------------------------------------------ periodo in corso: ricezione o trasmissione (bozzetto RX/TX)
+        void UpdatePeriodState(DateTime now)
+        {
+            int per = Math.Max(1, rx.PeriodSec);
+            int sec = (int)now.TimeOfDay.TotalSeconds;
+            int idx = (sec / per) % 2 + 1;                 // 1° o 2° periodo, come MSHV
+            int left = per - sec % per;
+            DateTime pStart = now.Date.AddSeconds(sec - sec % per);
+            // in questa versione non si trasmette mai: lo stato TX si vede solo con --prova-tx (nessun audio, nessun PTT)
+            if (Program.PingTxProva && (now - openedAt).TotalSeconds > 2.5 && !rx.Busy) { txEnabled = true; idx = txFirst; }
+            bool tx = txEnabled && idx == txFirst;
+            perFill.Width = 18.0 * (per - left) / per;
+            perFill.Background = PingTheme.B(tx ? PingTheme.Red : PingTheme.Ok);
+            lblPerState.Text = (tx ? "TX " : "RX ") + idx + "° " + left + "s";
+            lblPerState.Foreground = PingTheme.B(tx ? PingTheme.Red : PingTheme.Ok);
+            if (tx != txNow)
+            {
+                txNow = tx;
+                lblFreq.Foreground = PingTheme.B(tx ? PingTheme.Red : PingTheme.Fore);
+                toolsPanel.Opacity = tx ? 0.35 : 1;
+                if (tx) bStop.Classes.Add("stop"); else bStop.Classes.Remove("stop");
+                ToolTip.SetTip(bStop, tx ? "Ferma la trasmissione subito" : "Ferma la decodifica in corso e svuota l'elenco");
+                bTx.Content = txEnabled ? "TX abilitato" : "Abilita TX";
+                bar24.TxNow = tx;
+                if (!tx) { ping.TxMsg = null; MarkOnAir(null); }
+                UpdateQsoLines();
+                bar24.InvalidateVisual();
+            }
+            if (tx)
+            {
+                string msg = txMsg[Math.Min(curStep, 5)].Text;
+                if (pStart != lastTxPeriod || Program.PingTxProva && lastTxPeriod == DateTime.MinValue)
+                {
+                    lastTxPeriod = pStart;
+                    var row = new DecodeRow { IsTx = true, OnAir = true, Utc = pStart.ToString("HH:mm:ss"), Msg = msg };
+                    MarkOnAir(row);
+                    bar24.TxPeriods.Add(pStart); bar24.TxPeriods.RemoveAll(p => (now - p).TotalHours > 24);
+                    bar24.InvalidateVisual();
+                }
+                ping.TxMsg = msg;
+                ping.TxInfo = "ancora " + left + " s, poi ricezione" + (shownPeriod != DateTime.MinValue && !wavMode ? " · display del periodo " + shownPeriod.ToString("HH:mm:ss") : "");
+                ping.InvalidateVisual();
+            }
+            UpdateYamsStatus(now, tx);
+        }
+
+        // la riga «in onda» e' una sola: le altre righe TX tornano normali
+        void MarkOnAir(DecodeRow add)
+        {
+            for (int i = 0; i < decodes.Count; i++)
+                if (decodes[i].IsTx && decodes[i].OnAir)
+                {
+                    var o = decodes[i];
+                    decodes[i] = new DecodeRow { IsTx = true, OnAir = false, Utc = o.Utc, Msg = o.Msg };
+                }
+            if (add != null) { decodes.Add(add); decList.ScrollIntoView(add); }
+        }
+
+        void UpdateYamsStatus(DateTime now, bool tx)
+        {
+            var f = forecast;
+            string calc;
+            if (forecastRunning) calc = "YA-MS: calcolo in corso" + (tx ? " (periodo TX, decoder fermo)" : "");
+            else if (f == null || !f.Valid) calc = "YA-MS: nessuna previsione (servono i due locatori)";
+            else
+            {
+                DateTime next = f.Computed.AddMinutes(5);
+                calc = "YA-MS: ultimo calcolo " + f.Computed.ToString("HH:mm:ss") + ", il prossimo " + (txEnabled ? "nel primo periodo TX dopo le " + next.ToString("HH:mm") : "alle " + next.ToString("HH:mm") + ", mai durante una decodifica");
+            }
+            string text = calc + " · rotore: " + (tx ? "fermo in trasmissione" : "non collegato");
+            if (lblYams.Text != text) lblYams.Text = text;
         }
 
         // ------------------------------------------------------------------ opzioni

@@ -23,6 +23,16 @@
     <Setter Property="Foreground" Value="{DynamicResource PInk}"/>
     <Setter Property="FontWeight" Value="SemiBold"/>
   </Style>
+  <!-- Ferma in trasmissione: rosso pieno (bozzetto approvato, vista #tx) -->
+  <Style Selector="Button.stop">
+    <Setter Property="Background" Value="#C4161C"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="Button.stop:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#E0262D"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
   <!-- segmenti (bande, modi): testo semplice, quello scelto pieno -->
   <Style Selector="ToggleButton.seg">
     <Setter Property="Background" Value="Transparent"/>

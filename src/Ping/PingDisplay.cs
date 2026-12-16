@@ -7,6 +7,7 @@ using System.Globalization;
 using Avalonia;
 using Avalonia.Controls;
 using Avalonia.Media;
+using Avalonia.Media.Immutable;
 using Avalonia.Media.Imaging;
 using Avalonia.Platform;
 
@@ -24,6 +25,8 @@ namespace YAPING
         readonly List<(double t, string text)> labels = new List<(double, string)>();
         double floorDb = double.NaN;
         public string Caption = "";             // scritta in alto a sinistra (es. WAV aperto)
+        // in trasmissione (bozzetto approvato, vista #tx): display velato con il messaggio in onda e i secondi che mancano
+        public string TxMsg, TxInfo;
 
         public PingDisplay() { ClipToBounds = true; }
 
@@ -147,6 +150,18 @@ namespace YAPING
                 if (!lab) continue;
                 var ft = new FormattedText(s + " s", CultureInfo.CurrentCulture, FlowDirection.LeftToRight, lf, 11, tb);
                 dc.DrawText(ft, new Point(x + 3, traceH + specH + 2));
+            }
+            if (TxMsg != null)
+            {
+                dc.FillRectangle(new ImmutableSolidColorBrush(Color.FromArgb(200, 11, 9, 32)), new Rect(0, 0, w, h));
+                var bf = new Typeface(PingTheme.Font, FontStyle.Normal, FontWeight.SemiBold);
+                var t1 = new FormattedText("In trasmissione", CultureInfo.CurrentCulture, FlowDirection.LeftToRight, bf, h < 200 ? 17 : 20, PingTheme.B(Color.Parse("#FF6B6B")));
+                var t2 = new FormattedText(TxMsg, CultureInfo.CurrentCulture, FlowDirection.LeftToRight, new Typeface(PingTheme.Mono), h < 200 ? 19 : 22, Brushes.White);
+                var t3 = new FormattedText(TxInfo ?? "", CultureInfo.CurrentCulture, FlowDirection.LeftToRight, lf, 13, PingTheme.B(Color.Parse("#B3ADD6")));
+                double tot = t1.Height + t2.Height + t3.Height + 12, y0 = (h - tot) / 2;
+                dc.DrawText(t1, new Point((w - t1.Width) / 2, y0));
+                dc.DrawText(t2, new Point((w - t2.Width) / 2, y0 + t1.Height + 6));
+                dc.DrawText(t3, new Point((w - t3.Width) / 2, y0 + t1.Height + t2.Height + 12));
             }
         }
     }
