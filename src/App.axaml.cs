@@ -31,13 +31,14 @@ namespace YAMS
                 }
                 else if (Program.PingShot != null || Program.PingWav != null)
                 {
-                    // YA-PING: prova senza schermata di avvio (WAV e/o foto della finestra A)
-                    YAPING.PingWindow w = new YAPING.PingWindow();
+                    // YA-PING: prova senza schermata di avvio (WAV e/o foto della finestra)
+                    YAPING.MshvWindow w = new YAPING.MshvWindow();
                     desktop.MainWindow = w;
                     w.Opened += async (s, e) =>
                     {
                         if (Program.PingMode != null) w.SetMode(Program.PingMode);
                         if (Program.PingWav != null) w.DecodeWav(Program.PingWav);
+                        if (Program.PingVista == "yams") w.ShowYams();
                         if (Program.PingShot != null)
                         {
                             await System.Threading.Tasks.Task.Delay(System.TimeSpan.FromSeconds(Program.PingShotSec));
@@ -55,8 +56,8 @@ namespace YAMS
                     desktop.MainWindow = sp;
                     sp.Done += () =>
                     {
-                        // YA-PING: la finestra principale e' la A; YA-MS si apre da «Tratta»
-                        YAPING.PingWindow w = new YAPING.PingWindow();
+                        // YA-PING: all'avvio la Vista MSHV; la grafica di YA-MS con la pillola «YA-MS» nella stessa finestra
+                        YAPING.MshvWindow w = new YAPING.MshvWindow();
                         desktop.MainWindow = w;
                         w.Show();
                         sp.Close();

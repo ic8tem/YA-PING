@@ -15,6 +15,7 @@ namespace YAPING
         public float[] Db;        // dB per bin (FFT 1024 a 12000 Hz: 11,7 Hz per bin), bin 0..SpecBins-1
         public double PowerDb;    // potenza 300-2700 Hz sopra il rumore (dB)
         public double RawDb;      // potenza 300-2700 Hz (dB assoluti)
+        public DateTime Period;   // inizio del periodo a cui appartiene (audio dal vivo)
     }
 
     public sealed class RxEngine
@@ -23,11 +24,13 @@ namespace YAPING
         public MsMode Mode = MsMode.MSK144;
         public int PeriodSec = 30;
         public bool Zap, Nb2;
+        public bool Monitor = true;                                              // «Decodifica tutto»: decodifica a fine periodo
         public MsDecodeOptions Options = new MsDecodeOptions();
 
         public event Action<SpecColumn> Column;                                 // dal thread dell'audio
         public event Action<DateTime> PeriodStart;                               // dal thread dell'audio
-        public event Action<DateTime, MsMode, List<MsDecode>, double> Decoded;   // dal thread di decodifica (ms impiegati)
+        public event Action<DateTime, MsMode, List<MsDecode>, double, bool> Decoded;   // dal thread di decodifica (ms impiegati, clic su un ping)
+        public event Action<DateTime, short[]> PeriodDone;                       // dal thread dell'audio: campioni del periodo appena chiuso
         public event Action<string> Status;
 
         readonly MsCleaner cleaner = new MsCleaner();
@@ -54,7 +57,12 @@ namespace YAPING
             DateTime ps = PeriodOf(now);
             if (ps != periodStartUtc)
             {
-                if (periodStartUtc != DateTime.MinValue && count > Fs * 2) StartDecode(periodStartUtc, Snapshot(), Mode);
+                if (periodStartUtc != DateTime.MinValue && count > Fs * 2)
+                {
+                    var snap = Snapshot();
+                    PeriodDone?.Invoke(periodStartUtc, snap);
+                    if (Monitor) StartDecode(periodStartUtc, snap, Mode);
+                }
                 periodStartUtc = ps;
                 count = (int)Math.Min(Fs * PeriodSec, Math.Max(0, (now - ps).TotalSeconds * Fs - x.Length));
                 if (period.Length < Fs * PeriodSec) period = new short[Fs * PeriodSec];
@@ -78,6 +86,19 @@ namespace YAPING
             return DateTime.UnixEpoch.AddSeconds(t - t % PeriodSec);
         }
 
+        /// <summary>Clic su un ping (come MSHV): si decodifica solo la finestra attorno al clic, il resto del periodo a zero.</summary>
+        public void StartPick(DateTime start, short[] s12k, MsMode mode, double tSec, bool wide)
+        {
+            if (s12k == null || s12k.Length == 0) return;
+            double half = wide ? 1.2 : 0.6;
+            int a = Math.Max(0, (int)((tSec - half) * Fs)), b = Math.Min(s12k.Length, (int)((tSec + half) * Fs));
+            if (b - a < Fs / 4) return;
+            // come MSHV: al decoder va solo il pezzo attorno al clic; il tempo delle righe si riporta poi al periodo intero
+            var w = new short[b - a];
+            Array.Copy(s12k, a, w, 0, b - a);
+            StartDecode(start, w, mode, false, null, true, (double)a / Fs);
+        }
+
         short[] Snapshot() { var s = new short[count]; Array.Copy(period, s, count); return s; }
 
         void Spectrum(short[] y, double t0)
@@ -90,7 +111,7 @@ namespace YAPING
                 Array.Copy(hopBuf, k, hopBuf, 0, Nfft - k);
                 Array.Copy(y, i, hopBuf, Nfft - k, k);
                 i += k; hopFill += k;
-                if (hopFill >= Hop) { hopFill = 0; Column?.Invoke(MakeColumn(hopBuf, t0 + (double)i / Fs)); }
+                if (hopFill >= Hop) { hopFill = 0; var col = MakeColumn(hopBuf, t0 + (double)i / Fs); col.Period = periodStartUtc; Column?.Invoke(col); }
             }
         }
 
@@ -141,7 +162,7 @@ namespace YAPING
         }
 
         /// <summary>Decodifica in un thread a bassa priorita' (mai due insieme: un periodo in coda si salta se il precedente e' ancora in corso).</summary>
-        public void StartDecode(DateTime start, short[] s12k, MsMode mode, bool applyCleaning = false, short[] orig11025 = null)
+        public void StartDecode(DateTime start, short[] s12k, MsMode mode, bool applyCleaning = false, short[] orig11025 = null, bool pick = false, double tOffset = 0)
         {
             if (Busy) { Status?.Invoke("decodifica precedente ancora in corso: periodo saltato"); return; }
             Busy = true;
@@ -165,12 +186,20 @@ namespace YAPING
                         else if (d.SampleRate == 11025) raw = Wav.Resample12kTo11025(a, a.Length);
                         else { raw = new int[a.Length]; for (int i = 0; i < a.Length; i++) raw[i] = a[i]; }
                         if (mode == MsMode.JT6M) YAPING.Dsp.IscatJt6m.Jt6mLevel.Normalize(raw); // come NBMODES: livello JT6M sempre normalizzato
+                        if (d is YAPING.Dsp.Msk144.Msk144Decoder mk) { mk.ShortMessages = opt.MskShort; mk.Swl = opt.MskSwl; }
                         lock (decLock) res = d.Decode(raw, opt) ?? res;
+                        if (tOffset > 0)
+                        {
+                            int ti = mode == MsMode.ISCAT ? 3 : 1;   // colonna del tempo nelle righe di MSHV
+                            foreach (var x in res)
+                                if (x.Columns != null && ti < x.Columns.Length && double.TryParse(x.Columns[ti], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double tt))
+                                    x.Columns[ti] = (tt + tOffset).ToString("0.0", System.Globalization.CultureInfo.InvariantCulture);
+                        }
                     }
                 }
                 catch (Exception ex) { Status?.Invoke("errore del decoder " + mode + ": " + ex.Message); }
                 finally { Busy = false; }
-                Decoded?.Invoke(start, mode, res, sw.Elapsed.TotalMilliseconds);
+                Decoded?.Invoke(start, mode, res, sw.Elapsed.TotalMilliseconds, pick);
             })
             { IsBackground = true, Priority = ThreadPriority.BelowNormal, Name = "decodifica" };
             th.Start();

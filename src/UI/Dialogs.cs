@@ -74,8 +74,13 @@ namespace YAMS
             Process.Start(p);
         }
 
+        /// <summary>YA-PING: la grafica di YA-MS sta dentro la finestra unica; la sua finestra nascosta passa la mano a quella.</summary>
+        public static Window Owner(Window owner) =>
+            owner != null && !owner.IsVisible && MainWindow.HostWindow != null ? MainWindow.HostWindow : owner;
+
         static async Task ShowAsync(Window w, Window owner)
         {
+            owner = Owner(owner);
             w.Opened += (s, e) => UiScale.Apply(w);   // stessa scala del carattere della finestra principale
             if (owner != null && owner.IsVisible)
             {

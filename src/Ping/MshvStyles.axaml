@@ -1,0 +1,116 @@
+<!-- YA-PING - stili della Vista MSHV (bozzetto approvato da IC8TEM il 16/12/2026, dal disegno MSHV di NBMODES 1.5.0
+     con le correzioni della 1.10.0): fondo blu ardesia, pulsanti pieni senza contorno, bordi di 1 pixel.
+     Licenza GNU GPL v3 o successiva. -->
+<Styles xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <!-- pulsanti -->
+  <Style Selector="Button.m, ToggleButton.m">
+    <Setter Property="Background" Value="#2C3550"/>
+    <Setter Property="Foreground" Value="#E8ECF5"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="CornerRadius" Value="3"/>
+    <Setter Property="Padding" Value="8,3"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="Button.m:pointerover /template/ ContentPresenter#PART_ContentPresenter, ToggleButton.m:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#3A4560"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
+  <Style Selector="ToggleButton.m:checked /template/ ContentPresenter#PART_ContentPresenter, Button.m.on /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#1F8A3C"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
+  <Style Selector="Button.m.red /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#D32F2F"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
+  <Style Selector="Button.m:disabled /template/ ContentPresenter#PART_ContentPresenter, ToggleButton.m:disabled /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#262E45"/>
+    <Setter Property="Foreground" Value="#6B7591"/>
+  </Style>
+  <!-- pillole MSHV | YA-MS -->
+  <Style Selector="ToggleButton.pill">
+    <Setter Property="Background" Value="Transparent"/>
+    <Setter Property="Foreground" Value="#9AA6C0"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="CornerRadius" Value="12"/>
+    <Setter Property="Padding" Value="12,3"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="ToggleButton.pill:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#2C3550"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
+  <Style Selector="ToggleButton.pill:checked /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#2563EB"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
+  <Style Selector="ToggleButton.pill:checked"><Setter Property="FontWeight" Value="Bold"/></Style>
+  <Style Selector="ToggleButton.pill.alert /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#D32F2F"/>
+    <Setter Property="Foreground" Value="#FFFFFF"/>
+  </Style>
+  <!-- caselle -->
+  <Style Selector="TextBox.m">
+    <Setter Property="Background" Value="#222A3D"/>
+    <Setter Property="Foreground" Value="#E8ECF5"/>
+    <Setter Property="BorderBrush" Value="#3A4560"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="3"/>
+    <Setter Property="Padding" Value="5,2"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="TextBox.m:focus /template/ Border#PART_BorderElement, TextBox.m:pointerover /template/ Border#PART_BorderElement">
+    <Setter Property="Background" Value="#222A3D"/>
+    <Setter Property="BorderBrush" Value="#5B6B92"/>
+  </Style>
+  <Style Selector="TextBox.m:focus"><Setter Property="Foreground" Value="#FFFFFF"/></Style>
+  <Style Selector="NumericUpDown.m">
+    <Setter Property="Background" Value="#222A3D"/>
+    <Setter Property="Foreground" Value="#E8ECF5"/>
+    <Setter Property="BorderBrush" Value="#3A4560"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="Padding" Value="4,0"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="ComboBox.m">
+    <Setter Property="Background" Value="#2C3550"/>
+    <Setter Property="Foreground" Value="#E8ECF5"/>
+    <Setter Property="BorderThickness" Value="0"/>
+    <Setter Property="CornerRadius" Value="3"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="Padding" Value="8,3"/>
+    <Setter Property="FontSize" Value="13"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="CheckBox.m">
+    <Setter Property="Foreground" Value="#E8ECF5"/>
+    <Setter Property="FontSize" Value="12"/>
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="Padding" Value="4,0,0,0"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="Slider.m">
+    <Setter Property="MinHeight" Value="0"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <!-- decodifiche: righe su nero, carattere a passo fisso -->
+  <Style Selector="ListBox.dec">
+    <Setter Property="Background" Value="#000000"/>
+    <Setter Property="Padding" Value="0"/>
+    <Setter Property="BorderThickness" Value="0"/>
+  </Style>
+  <Style Selector="ListBox.dec ListBoxItem">
+    <Setter Property="Padding" Value="0"/>
+    <Setter Property="MinHeight" Value="0"/>
+  </Style>
+  <Style Selector="ListBox.dec ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter, ListBox.dec ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+    <Setter Property="Background" Value="#26324F"/>
+  </Style>
+</Styles>

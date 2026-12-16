@@ -7,12 +7,12 @@ A cura di Costantino Cerrotta **IC8TEM**. Licenza **GNU GPL v3 o successiva** (L
 Gira su Windows 10/11 e Windows 7 SP1 (4 GB, 2 core), Linux x86_64 e ARM (Raspberry Pi), Alpine, macOS.
 
 ## Da dove viene
-- tutto **YA-MS 1.8.35** (calcoli e finestra «Tratta e sciami»);
+- tutto **YA-MS 1.8.35** (calcoli e grafica completa, dietro la pillola «YA-MS»);
 - la parte MSK144, FSK441, JT6M, JTMS, ISCAT di **NBMODES-IC8TEM**: decoder di MSHV (LZ2HV) portati in C#, ZAP e NB2;
-- grafica unica sul modello di MSHV (bozzetti approvati in docs/ya-ping).
+- all'avvio la **Vista MSHV** di NBMODES 1.10.0 (bozzetti approvati in docs/ya-ping).
 
-## Versione 0.1 (tappa 1)
-Sola ricezione: audio dalla radio, display dei ping, decodifica a fine periodo (15/30 s), file WAV, previsioni.
+## Versione 0.2 (tappa 1)
+Sola ricezione: audio dalla radio, display meteor scatter, decodifica a fine periodo (15/30 s) o col clic su un ping, file WAV, previsioni di YA-MS.
 Non trasmette: la trasmissione non parte mai da sola, e CAT/PTT/sequenza arrivano con la tappa 2.
 
 ## Scaricare

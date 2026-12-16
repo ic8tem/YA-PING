@@ -140,7 +140,7 @@ namespace YAMS
             btnDl.Click += async (s, e) => await download();
 
             setMonths(Rmoj.OnDisk(dataDir));
-            Window owner = TopLevel.GetTopLevel(this) as Window;
+            Window owner = Dialogs.Owner(TopLevel.GetTopLevel(this) as Window);
             if (owner != null) w.Show(owner); else w.Show();
             if (months.Count == 0) await download();
         }

@@ -102,7 +102,7 @@ namespace YAPING
             });
             var p = new StackPanel { Spacing = 6 };
             p.Children.Add(Form(("Nominativo", call), ("Locatore (4 o 6 caratteri)", loc), ("", it), ("", light)));
-            p.Children.Add(Note("Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella finestra Tratta e sciami."));
+            p.Children.Add(Note("Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS."));
             return p;
         }
 
@@ -193,9 +193,9 @@ namespace YAPING
         {
             var p = new StackPanel { Spacing = 8 };
             p.Children.Add(Note("Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. " +
-                "Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella finestra Tratta e sciami, pagina delle previsioni."));
-            var b = new Button { Content = "Apri Tratta e sciami" }; b.Classes.Add("yp");
-            b.Click += (s, e) => { try { var w = YAMS.MainWindow.Current; if (w == null || !w.IsVisible) { w = new YAMS.MainWindow(); w.Show(); } else w.Activate(); } catch { } };
+                "Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale."));
+            var b = new Button { Content = "Mostra la grafica di YA-MS" }; b.Classes.Add("yp");
+            b.Click += (s, e) => { Close(); MshvWindow.Current?.ShowYams(); };
             p.Children.Add(b);
             return p;
         }

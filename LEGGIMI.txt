@@ -6,12 +6,13 @@ LICENZA
   GNU GPL versione 3 o successiva (file LICENSE), senza alcuna garanzia. Avvisi e crediti in NOTICE.md.
   Decoder portati da MSHV di LZ2HV (GPL v3); calcoli di previsione da YA-MS 1.8.35, concessi in GPL v3 dall'autore.
 
-QUESTA VERSIONE (0.1, tappa 1 del piano)
-  - Finestra A dei bozzetti approvati: frequenza, bande, modi, tratta con HOT e lato consigliato, display dei ping,
-    decodifiche, messaggi del QSO, fascia delle 24 ore. Si stringe sugli schermi piccoli (provata a 1024x768).
+QUESTA VERSIONE (0.2, tappa 1 del piano)
+  - All'avvio la Vista MSHV, come in NBMODES 1.10.0: display meteor scatter con periodo corrente e precedente,
+    Attività di banda e Frequenza RX, Tx1-Tx6, corrispondente. Clic su un ping per decodificarlo (destro: finestra doppia).
+    Si stringe sugli schermi piccoli (provata a 1024x768 e 1024x600).
+  - Pillole «MSHV | YA-MS» in alto (o F2): la grafica completa di YA-MS nella stessa finestra; la ricezione continua.
   - Ricezione dall'ingresso audio e decodifica a fine periodo dei cinque modi; apertura e decodifica dei file WAV.
   - ZAP delle portanti e NB2 che risparmia i ping (come NBMODES).
-  - Tratta e sciami: la finestra completa di YA-MS (previsioni, radar, efficienza, mappe).
   - Angolo beta di McKinley solo con il radiante basso: fino a 20 gradi di elevazione, valore che scegli tu.
   - NON trasmette: CAT, PTT, sequenza e log arrivano con la tappa 2. KST, sked, orizzonte e ionizzazione dopo.
 
@@ -22,11 +23,11 @@ INSTALLAZIONE
   Mac      YA-PING-x.y.z-mac-apple-silicon.dmg o -intel.dmg; al primo avvio il Mac chiede il permesso del microfono.
 
 USO
-  1. Opzioni > Stazione: nominativo e locatore. Opzioni > Radio e audio: l'ingresso audio della radio.
+  1. ☰ > Opzioni > Stazione: nominativo e locatore. Opzioni > Radio e audio: l'ingresso audio della radio.
   2. Scegli banda e modo in alto. La frequenza di serie viene dal foglio europeo V3 (20/3/2025); clic per cambiarla.
-  3. Scrivi nominativo e locatore del corrispondente (o doppio clic su una decodifica): compaiono distanza, HOT
-     e lato consigliato; in basso la fascia delle prossime ore.
-  4. ZAP e NB2 sopra il display dei ping. "Apri WAV" decodifica un file registrato.
+  3. Scrivi nominativo e locatore del corrispondente (o doppio clic su una decodifica): azimut e distanza.
+     Previsioni, HOT A/B e sciami nella grafica di YA-MS (pillola «YA-MS» o F2).
+  4. ZAP e NB2 sotto il display. ☰ > «Apri un WAV» decodifica un file registrato; «Salva 1/2» salva un periodo.
 
 PROVA SENZA FINESTRA
   YA-PING --decodifica MSK144 file.wav     (anche FSK441, JTMS, ISCAT-A, ISCAT-B, JT6M; --zap e --nb2)

@@ -88,6 +88,27 @@ namespace YAMS
 
         // YA-PING: la finestra di YA-MS si apre come «Tratta e sciami» dalla finestra principale A
         public static MainWindow Current;
+        // YA-PING: la grafica di YA-MS si mostra dentro la finestra unica (pillola «YA-MS»). La finestra resta nascosta e
+        // presta il suo contenuto; dialoghi, selettori di file e appunti passano alla finestra che la ospita.
+        public static Window HostWindow;
+        public static Action<MainWindow> Reembed;   // cambio di lingua o di tema: la finestra nuova prende il posto della vecchia
+        public new Avalonia.Platform.Storage.IStorageProvider StorageProvider => HostWindow?.StorageProvider ?? base.StorageProvider;
+
+        /// <summary>Toglie il contenuto dalla finestra (nascosta) per metterlo nella finestra unica di YA-PING.</summary>
+        public Control TakeContent() { var c = Content as Control; Content = null; return c; }
+        /// <summary>Quello che la finestra fa quando si apre, senza aprirla.</summary>
+        public void StartEmbedded() => OnOpened(this, EventArgs.Empty);
+        /// <summary>YA-PING: il corrispondente scelto nella Vista MSHV passa anche qui.</summary>
+        public void SetCorrespondent(string call, string grid)
+        {
+            if (txtDxCall == null || txtDx == null) return;
+            if ((txtDxCall.Text ?? "") == call && (txtDx.Text ?? "") == grid) return;
+            txtDxCall.Text = call ?? "";
+            if (!string.IsNullOrEmpty(grid)) txtDx.Text = grid;
+            Recalc();
+        }
+        /// <summary>Quello che la finestra fa quando si chiude (salva le impostazioni, chiude le sessioni).</summary>
+        public void ShutdownEmbedded() { timer.Stop(); if (!replaced) { SaveConfig(); MsCollector.Shutdown(); } }
 
         public MainWindow()
         {
@@ -248,6 +269,7 @@ namespace YAMS
             }
             replaced = true;
             timer.Stop();
+            if (HostWindow != null && Reembed != null) { SaveConfig(); Current = w; Reembed(w); return; }
             if (Application.Current != null && Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop && desktop.MainWindow == this)
                 desktop.MainWindow = w;
             Current = w;

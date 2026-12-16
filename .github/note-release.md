@@ -32,6 +32,12 @@ A cura di Costantino IC8TEM. Licenza GNU GPL v3.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-PING/releases/download/v@VER@/YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 0.2.0 (sola ricezione):
+- all'avvio la Vista MSHV come in NBMODES 1.10.0 (bozzetto approvato il 16/12): display meteor scatter con periodo corrente e precedente, Attività di banda e Frequenza RX, Tx1-Tx6, corrispondente con azimut e distanza;
+- clic su un ping del display per decodificarlo (sinistro: finestra stretta; destro: doppia), come MSHV; «Salva 1/2» salva il periodo in un WAV;
+- pillole «MSHV | YA-MS» nella fascia (o F2): la grafica completa di YA-MS nella stessa finestra, la ricezione continua e la pillola MSHV conta le decodifiche nuove;
+- MSK144: protezioni dei bordi dello spettro da WSJT-X 3.3; opzioni Sh (MSK40) e SWL come MSHV.
+
 Novità della 0.1.0 (tappa 1, sola ricezione):
 - finestra unica come nei bozzetti approvati del 13/12, che si stringe sugli schermi da 1024x768 e 1024x600;
 - decoder MSK144, FSK441, JTMS, ISCAT (A e B) e JT6M portati da MSHV (LZ2HV) con le modifiche di NBMODES, provati sugli stessi file WAV con gli stessi risultati;

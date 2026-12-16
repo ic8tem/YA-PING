@@ -566,7 +566,7 @@ namespace YAMS
                 UpdateCall3Label();
                 w.Close();
             };
-            Window owner = TopLevel.GetTopLevel(this) as Window;   // dentro E-LAYER ANALYZER il pannello non e' una finestra
+            Window owner = Dialogs.Owner(TopLevel.GetTopLevel(this) as Window);   // dentro E-LAYER ANALYZER il pannello non e' una finestra
             if (owner != null) await w.ShowDialog(owner); else w.Show();
         }
 

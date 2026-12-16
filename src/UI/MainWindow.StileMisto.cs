@@ -217,7 +217,7 @@ namespace YAMS
             w.Content = new Border { Padding = new Thickness(16), Child = new ScrollViewer { MaxHeight = 760, Content = root } };
             w.Opened += (s, e) => UiScale.Apply(w);
             // finestra principale (in E-LAYER ANALYZER questo pannello e' un UserControl dentro la finestra)
-            Window owner = TopLevel.GetTopLevel((Visual)this) as Window;
+            Window owner = Dialogs.Owner(TopLevel.GetTopLevel((Visual)this) as Window);
             if (owner != null) await w.ShowDialog(owner);
             else
             {

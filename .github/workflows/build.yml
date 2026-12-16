@@ -216,7 +216,7 @@ jobs:
         run: timeout 120 ./publish/linux-x64/YA-PING --prova-mqtt 60 || true
       - name: Prova dei decoder (righe uguali a quelle di MSHV, file tests/attesi)
         run: bash tests/prova_decoder.sh ./publish/linux-x64/YA-PING
-      - name: Fotografie della finestra A (1024x768, 1024x600, 1366x768, tema chiaro) e della finestra di YA-MS
+      - name: Fotografie della Vista MSHV (1024x768, 1024x600, 1366x768, TX, FSK441), della pillola YA-MS e della finestra di YA-MS
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq xvfb fonts-dejavu-core fonts-noto-core >/dev/null
@@ -227,8 +227,9 @@ jobs:
           done
           # vista in trasmissione: solo la grafica (--prova-tx non apre audio e non tocca il PTT)
           timeout 120 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/181211_120800.wav --modo MSK144 --prova-tx --foto-ping "$PWD/shots/ping_tx_1024x768.png" --secondi 10 || true
-          echo "tema_chiaro=true" >> run/data/ya-ping.ini
-          timeout 120 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/m2_s3.wav --modo FSK441 --foto-ping "$PWD/shots/ping_chiaro_fsk441.png" --secondi 10 || true
+          timeout 120 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/m2_s3.wav --modo FSK441 --foto-ping "$PWD/shots/ping_fsk441.png" --secondi 10 || true
+          # pillola «YA-MS»: la grafica di YA-MS nella stessa finestra
+          timeout 180 xvfb-run -a -s "-screen 0 1024x768x24" ./run/YA-PING --wav tests/wav/181211_120800.wav --modo MSK144 --vista yams --foto-ping "$PWD/shots/ping_yams_1024x768.png" --secondi 25 || true
           timeout 180 xvfb-run -a -s "-screen 0 1600x1000x24" ./run/YA-PING --screenshot "$PWD/shots/ya-ms" --dx IN78UO --ore 0 || true
           cp run/data/errore_avvio.txt shots/ 2>/dev/null || true
           ls -la shots

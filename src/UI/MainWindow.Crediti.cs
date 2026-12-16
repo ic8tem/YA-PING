@@ -157,7 +157,7 @@ namespace YAMS
 
         async void CopyText(string text)
         {
-            try { var cb = TopLevel.GetTopLevel(this)?.Clipboard; if (cb != null) await cb.SetTextAsync(text); } catch { }
+            try { var cb = (HostWindow ?? TopLevel.GetTopLevel(this))?.Clipboard; if (cb != null) await cb.SetTextAsync(text); } catch { }
         }
 
         void BuildCreditsTab()

@@ -20,6 +20,7 @@ Il 13/12/2026 IC8TEM ha deciso:
 - bordi sottili («vorrei bordi meno spessi», poi «Sì, vanno bene», 13/12): 1 pixel, pulsanti senza contorno, margini 8 pixel;
 - 16/12: IC8TEM passa YA-PING a una sessione in cloud; tutto esportato in NBMODES-build\YA-PING-export (con LEGGIMI-PASSAGGIO.md e zip);
 - piano a tappe: YA-PING-piano.md nella stessa cartella delle note.
+- 16/12 (sessione in cloud): all'avvio la **Vista MSHV** di NBMODES («voglio solo la vista MSHV»), solo modi MS, e pillole «MSHV | YA-MS» per passare nella stessa finestra alla grafica di YA-MS («Approvo il bozzetto»: bozzetto-vista-mshv-pillole.html). Sostituisce la finestra A del 13/12 come schermata iniziale; HOT, lato A/B e fascia delle 24 ore restano nella grafica di YA-MS.
 
 **Why:** YA-MS dalla 1.8.28 è PolyForm Noncommercial, che non si mescola con la GPLv3 di NBMODES/WSJT-X/MSHV: serviva il permesso dell'autore. Un programma basato su NBMODES deve essere GPLv3.
 
