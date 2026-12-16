@@ -41,9 +41,17 @@ jobs:
       mwin: ${{ steps.c.outputs.mwin }}
       mrpi: ${{ steps.c.outputs.mrpi }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout: VERSION
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       # Pacchetti poco usati (statistiche dei download, scelta dell'autore del 14/12/2026): Windows ARM64 e 32 bit
       # (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD si costruiscono solo nelle versioni
       # di tappa (x.y.0), con un tag o se richiesto a mano. Windows 7 (64 e 32 bit) si costruisce sempre.
@@ -84,7 +92,17 @@ jobs:
     strategy:
       matrix: ${{ fromJSON(needs.piano.outputs.mwin) }}
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: |
@@ -127,7 +145,17 @@ jobs:
     if: needs.piano.outputs.salta != 'true'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: |
@@ -208,7 +236,7 @@ jobs:
         run: |
           [ -d shots ] || exit 0
           cd shots
-          git init -q -b ci-screenshots
+          git init -q --object-format=sha256 -b ci-screenshots
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add -A && git commit -q -m "fotografie ${GITHUB_SHA::7}"
           # due compilazioni in parallelo possono pubblicare insieme: si riprova, e un errore qui non fa fallire la compilazione
@@ -232,7 +260,17 @@ jobs:
     if: needs.piano.outputs.salta != 'true'
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: |
@@ -308,7 +346,17 @@ jobs:
     if: needs.piano.outputs.salta != 'true' && (needs.piano.outputs.completa == 'true' || github.ref != 'refs/heads/release')
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: |
@@ -355,7 +403,17 @@ jobs:
         rid: [ osx-arm64, osx-x64 ]
         legacy: [ false, true ]   # true: .NET 8 per macOS 11-13
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: |
@@ -404,7 +462,17 @@ jobs:
     if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: |
@@ -469,7 +537,17 @@ jobs:
     needs: [ piano, windows, linux, raspberry, alpine, macos, extra ]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # il repository usa oggetti SHA-256: actions/checkout non lo sa scaricare, si fa a mano
+      - name: Checkout (SHA-256)
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git config http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf "x-access-token:%s" "$TOKEN" | base64 | tr -d "\n")"
+          for i in 1 2 3; do git fetch -q --depth=1 origin "$GITHUB_SHA" && break; sleep $((i * 10)); done
+          git checkout -q FETCH_HEAD
       - name: Versione
         run: echo "VER=$(tr -d ' \r\n' < VERSION)" >> $GITHUB_ENV
       - uses: actions/download-artifact@v4
