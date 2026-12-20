@@ -14,9 +14,10 @@ Gira su Windows 10/11 e Windows 7 SP1 (4 GB, 2 core), Linux x86_64 e ARM (Raspbe
 - la parte MSK144, FSK441, JT6M, JTMS, ISCAT di **NBMODES-IC8TEM**: decoder di MSHV (LZ2HV) portati in C#, ZAP e NB2;
 - all'avvio la **Vista MSHV** di NBMODES 1.10.0 (bozzetti approvati in docs/ya-ping).
 
-## Versione 0.2 (tappa 1)
-Sola ricezione: audio dalla radio, display meteor scatter, decodifica a fine periodo (15/30 s) o col clic su un ping, file WAV, previsioni di YA-MS.
-Non trasmette: la trasmissione non parte mai da sola, e CAT/PTT/sequenza arrivano con la tappa 2.
+## Versione 0.3
+Ricezione: audio dalla radio, display meteor scatter, decodifica a fine periodo (15/30 s) o col clic su un ping, file WAV, previsioni di YA-MS.
+Trasmissione nei cinque modi con i generatori di MSHV: PTT con VOX, RTS/DTR o CAT (Hamlib rigctld), Auto Seq, watchdog, log ADIF.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto dall'operatore.
 
 ## Scaricare
 Pagina [Releases](https://github.com/ic8tem/YA-PING/releases): installatori e archivi per ogni sistema.

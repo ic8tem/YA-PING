@@ -24,7 +24,8 @@ namespace YAPING
         public MsMode Mode = MsMode.MSK144;
         public int PeriodSec = 30;
         public bool Zap, Nb2;
-        public bool Monitor = true;                                              // «Decodifica tutto»: decodifica a fine periodo
+        public bool Monitor = true;
+        public DateTime SkipDecode = DateTime.MinValue;                          // periodo in cui si e' trasmesso: non si decodifica                                              // «Decodifica tutto»: decodifica a fine periodo
         public MsDecodeOptions Options = new MsDecodeOptions();
 
         public event Action<SpecColumn> Column;                                 // dal thread dell'audio
@@ -61,7 +62,7 @@ namespace YAPING
                 {
                     var snap = Snapshot();
                     PeriodDone?.Invoke(periodStartUtc, snap);
-                    if (Monitor) StartDecode(periodStartUtc, snap, Mode);
+                    if (Monitor && periodStartUtc != SkipDecode) StartDecode(periodStartUtc, snap, Mode);
                 }
                 periodStartUtc = ps;
                 count = (int)Math.Min(Fs * PeriodSec, Math.Max(0, (now - ps).TotalSeconds * Fs - x.Length));

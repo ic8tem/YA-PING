@@ -1,5 +1,5 @@
 // YA-PING - Opzioni (bozzetto «Opzioni»): pagine a sinistra, campi a destra, bordi di 1 pixel.
-// In questa versione: Stazione, Radio e audio (solo l'ingresso audio), Modi e frequenze, Tratta e sciami.
+// Stazione, Radio e audio (ingresso e uscita audio, PTT, CAT con rigctld), Modi e frequenze, Tratta e sciami.
 // Licenza GNU GPL v3 o successiva.
 using System;
 using System.Collections.Generic;
@@ -19,7 +19,7 @@ namespace YAPING
     public sealed class OptionsWindow : Window
     {
         readonly Config set;
-        public bool Changed, AudioChanged;
+        public bool Changed, AudioChanged, RigChanged;
         readonly ContentControl page = new ContentControl();
         readonly List<ToggleButton> nav = new List<ToggleButton>();
         readonly List<Action> commit = new List<Action>();
@@ -117,22 +117,47 @@ namespace YAPING
             string cur = set.Get("audio_ingresso", "predefinito");
             if (!devs.Contains(cur)) devs.Add(cur);
             var cb = new ComboBox { ItemsSource = devs, SelectedItem = cur, Width = 320 };
-            var radio = Box("", 230); radio.IsEnabled = false; radio.Watermark = "tappa 2: CAT";
-            var port = Box("", 230); port.IsEnabled = false; port.Watermark = "tappa 2";
-            var ptt = Box("", 230); ptt.IsEnabled = false; ptt.Watermark = "tappa 2";
-            var txa = Box("", 230); txa.IsEnabled = false; txa.Watermark = "tappa 2: trasmissione";
+            var outs = AudioOutput.Devices();
+            string curOut = set.Get("audio_uscita", "predefinito");
+            if (!outs.Contains(curOut)) outs.Add(curOut);
+            var cbOut = new ComboBox { ItemsSource = outs, SelectedItem = curOut, Width = 320 };
+            string[] pttNames = { "VOX (nessun comando)", "RTS sulla porta seriale", "DTR sulla porta seriale", "CAT con Hamlib rigctld" };
+            string[] pttKeys = { "Vox", "Rts", "Dtr", "Cat" };
+            var ptt = new ComboBox { ItemsSource = pttNames, Width = 320, SelectedIndex = Math.Max(0, Array.IndexOf(pttKeys, set.Get("ptt", "Vox"))) };
+            var ports = new System.Collections.Generic.List<string>(Rig.SerialPorts());
+            string curPort = set.Get("ptt_porta", "");
+            if (curPort != "" && !ports.Contains(curPort)) ports.Add(curPort);
+            var port = new ComboBox { ItemsSource = ports, SelectedItem = curPort == "" ? null : curPort, Width = 200, PlaceholderText = ports.Count == 0 ? "nessuna porta trovata" : "scegli" };
+            var cat = new CheckBox { Content = "Frequenza alla radio con CAT (Hamlib rigctld)", IsChecked = set.GetB("cat", false) }; cat.Classes.Add("yp");
+            var host = Box(set.Get("cat_host", "127.0.0.1"), 160);
+            var catPort = Box(set.Get("cat_porta", "4532"), 80);
+            var delay = Box(set.Get("ptt_ritardo", "50"), 80);
+            var wd = Box(set.Get("watchdog_min", "6"), 80);
             var agc = new CheckBox { Content = "Ricorda di spegnere AGC e noise blanker nei modi meteor scatter", IsChecked = set.GetB("ricorda_agc", true) }; agc.Classes.Add("yp");
             commit.Add(() =>
             {
                 string d = cb.SelectedItem as string ?? "predefinito";
                 if (d != set.Get("audio_ingresso", "predefinito")) AudioChanged = true;
                 set.Set("audio_ingresso", d);
+                set.Set("audio_uscita", cbOut.SelectedItem as string ?? "predefinito");
+                string pk = pttKeys[Math.Max(0, ptt.SelectedIndex)];
+                string pp = port.SelectedItem as string ?? "";
+                if (pk != set.Get("ptt", "Vox") || pp != set.Get("ptt_porta", "") || (cat.IsChecked == true) != set.GetB("cat", false)
+                    || (host.Text ?? "") != set.Get("cat_host", "127.0.0.1") || (catPort.Text ?? "") != set.Get("cat_porta", "4532")) RigChanged = true;
+                set.Set("ptt", pk); set.Set("ptt_porta", pp);
+                set.Set("cat", cat.IsChecked == true);
+                set.Set("cat_host", (host.Text ?? "127.0.0.1").Trim());
+                if (int.TryParse(catPort.Text, out int cp) && cp > 0 && cp < 65536) set.Set("cat_porta", cp);
+                if (int.TryParse(delay.Text, out int dl)) set.Set("ptt_ritardo", Math.Max(0, Math.Min(1000, dl)));
+                if (int.TryParse(wd.Text, out int w)) set.Set("watchdog_min", Math.Max(1, Math.Min(60, w)));
                 set.Set("ricorda_agc", agc.IsChecked == true);
             });
             var p = new StackPanel { Spacing = 6 };
-            p.Children.Add(Form(("Radio", radio), ("Porta", port), ("PTT", ptt), ("Audio in ricezione", cb), ("Audio in trasmissione", txa), ("", agc)));
-            p.Children.Add(Note("YA-PING cattura a 48000 Hz e lavora a 12000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn (anche Windows 7); Mac: ingresso di sistema. " +
-                                "CAT, PTT e trasmissione arrivano con la tappa 2: questa versione non trasmette mai."));
+            p.Children.Add(Form(("Audio in ricezione", cb), ("Audio in trasmissione", cbOut), ("PTT", ptt), ("Porta seriale (RTS/DTR)", port), ("", cat),
+                                ("Indirizzo di rigctld", host), ("Porta di rigctld", catPort), ("Ritardo PTT → audio (ms)", delay), ("Watchdog TX (minuti)", wd), ("", agc)));
+            p.Children.Add(Note("YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema."));
+            p.Children.Add(Note("CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT."));
+            p.Children.Add(Note("La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze)."));
             return p;
         }
 

@@ -71,7 +71,13 @@ namespace YAPING
         int bandMhz = 144;
         MsMode mode = MsMode.MSK144;
         int txFirst = 1, curStep;
-        bool wavMode, txEnabled, txNow;
+        bool wavMode, txEnabled, txNow, tuning;
+        Rig rig; readonly TxEngine tx = new TxEngine();
+        DateTime lastUserAction = DateTime.UtcNow;
+        string lastRcvdReport = "";
+        Button bTxEnable, bStopTx, bTune, bLogQso, bCq;
+        ToggleButton tglWatchdog, tglAutoSeq;
+        Slider sldTxLevel;
         DateTime lastTxPeriod = DateTime.MinValue, lastHeader = DateTime.MinValue;
         readonly DateTime openedAt = DateTime.UtcNow;
         readonly List<SpecColumn> pendingCols = new List<SpecColumn>();
@@ -170,6 +176,14 @@ namespace YAPING
                 catch { }
                 try { CallDb.StartLoad(dataDir); } catch { }
                 if (Program.PingWav == null) StartAudio();
+                ApplyTxSettings();
+                tx.Status += s => Dispatcher.UIThread.Post(() => { lblStatus.Text = s; UpdateTxButtons(); });
+                if (Program.TxWav != null)
+                {
+                    rig = new Rig { Ptt = PttMode.Vox }; tx.Rig = rig; tx.WavOut = Program.TxWav;
+                    wavMode = false; txEnabled = true; lastTxPeriod = DateTime.MinValue; UpdateTxButtons();
+                }
+                else if (NeedRig() && !Program.PingTxProva) EnsureRig();
                 if (string.IsNullOrWhiteSpace(set.Get("mio_nominativo", "")) || string.IsNullOrWhiteSpace(MyGrid()))
                     lblStatus.Text = "Scrivi nominativo e locatore in ☰ > Opzioni > Stazione";
                 if (set.Get("vista", "mshv") == "yams" && Program.PingShot == null) ShowYams();
@@ -177,6 +191,8 @@ namespace YAPING
             Closing += (s, e) =>
             {
                 timer.Stop();
+                try { tx.Stop(); } catch { }
+                try { rig?.Close(); } catch { }
                 audio?.Stop();
                 if (WindowState == WindowState.Normal) { set.Set("larghezza", Width); set.Set("altezza", Height); }
                 SaveSettings();
@@ -235,7 +251,7 @@ namespace YAPING
         }
         static Border Box(Control c, IBrush bg = null) => new Border { Background = bg ?? BoxBrush, BorderBrush = EdgeBrush, BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(3), Padding = new Thickness(8, 1), Child = c, VerticalAlignment = VerticalAlignment.Center };
         static StackPanel Row(double spacing = 6) => new StackPanel { Orientation = Orientation.Horizontal, Spacing = spacing, VerticalAlignment = VerticalAlignment.Center };
-        const string Tappa2 = "Arriva con la tappa 2 (CAT, PTT, sequenza, log): in questa versione YA-PING riceve e decodifica, non trasmette mai.";
+        const string Tappa2 = "Non ancora disponibile in questa versione.";
 
         static readonly (int mhz, string name)[] BandNames = { (28, "10 m"), (40, "8 m"), (50, "6 m"), (70, "4 m"), (144, "2 m"), (222, "1,25 m"), (432, "70 cm") };
         static string BandName(int mhz) { foreach (var b in BandNames) if (b.mhz == mhz) return b.name; return mhz + " MHz"; }
@@ -300,7 +316,7 @@ namespace YAPING
             var right = Row(8); right.Margin = new Thickness(0, 0, 8, 0);
             lblAudio = T("", MutedBrush, 12);
             bStopTxTop = B("Ferma TX", "Ferma la trasmissione subito"); bStopTxTop.Classes.Add("red"); bStopTxTop.IsVisible = false;
-            bStopTxTop.Click += (s, e) => txEnabled = false;
+            bStopTxTop.Click += (s, e) => StopTx("Trasmissione fermata");
             right.Children.Add(bStopTxTop); right.Children.Add(lblAudio);
             DockPanel.SetDock(right, Dock.Right);
             bar.Children.Add(right);
@@ -403,8 +419,10 @@ namespace YAPING
             for (int i = 0; i < 10; i++) { sCells[i] = new Border { Width = 5, Height = 11, Background = EdgeBrush }; sm.Children.Add(sCells[i]); }
             ToolTip.SetTip(sm, "Livello dell'audio in ingresso");
             r2r.Children.Add(sm);
-            var bWd = B("Watchdog TX", Tappa2, false);
-            r2r.Children.Add(bWd);
+            tglWatchdog = TB("Watchdog TX", "Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente");
+            tglWatchdog.IsChecked = set.GetB("watchdog", true);
+            tglWatchdog.IsCheckedChanged += (s, e) => set.Set("watchdog", tglWatchdog.IsChecked == true);
+            r2r.Children.Add(tglWatchdog);
             DockPanel.SetDock(r2r, Dock.Right); row2.Children.Add(r2r);
             Grid.SetRow(row2, 2); g.Children.Add(row2);
 
@@ -432,11 +450,14 @@ namespace YAPING
             var bClr2 = B("Cancella 2", "Svuota Frequenza RX"); bClr2.Click += (s, e) => rowsRx.Clear();
             var bDec = B("Decodifica", "Decodifica di nuovo il periodo precedente");
             bDec.Click += (s, e) => { var p = prev.Samples != null ? prev : cur; if (p.Samples != null) rx.StartDecode(p.Start, p.Samples, mode); else lblStatus.Text = "Nessun periodo da decodificare"; };
-            var bReset = B("Reset QSO", "Il QSO riparte da Tx1"); bReset.Click += (s, e) => SelectStep(0);
-            var bStopTx = B("Ferma TX", Tappa2, false);
-            var bTune = B("Accorda", Tappa2, false);
-            var bTx = B("Abilita TX", Tappa2, false);
-            foreach (var b in new[] { bMonitor, bClr1, bClr2, bDec, bReset, bStopTx, bTune, bTx }) { b.Margin = new Thickness(0, 0, 6, 0); r4l.Children.Add(b); }
+            var bReset = B("Reset QSO", "Il QSO riparte da Tx1"); bReset.Click += (s, e) => { SelectStep(0); lastRcvdReport = ""; };
+            bStopTx = B("Ferma TX", "Ferma subito la trasmissione e spegne «Abilita TX»");
+            bStopTx.Click += (s, e) => StopTx("Trasmissione fermata");
+            bTune = B("Accorda", "Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)");
+            bTune.Click += (s, e) => ToggleTune();
+            bTxEnable = B("Abilita TX", "Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.");
+            bTxEnable.Click += (s, e) => ToggleTxEnable();
+            foreach (var b in new[] { bMonitor, bClr1, bClr2, bDec, bReset, bStopTx, bTune, bTxEnable }) { b.Margin = new Thickness(0, 0, 6, 0); r4l.Children.Add(b); }
             row4.Children.Add(r4l);
             var r4r = Row(5);
             numFtol = Num(20, 1000, set.GetD("df_tolleranza", 400), 20, 54, "Tolleranza in frequenza del decoder (Hz)");
@@ -504,7 +525,14 @@ namespace YAPING
             lblDxInfo = T("", ForeBrush, 12);
             dx.Children.Add(lblDxInfo);
             var dxb = Row(6);
-            dxb.Children.Add(B("Auto Seq", Tappa2, false)); dxb.Children.Add(B("Rientro CQ", Tappa2, false)); dxb.Children.Add(B("Log QSO", Tappa2, false));
+            tglAutoSeq = TB("Auto Seq", "Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73)");
+            tglAutoSeq.IsChecked = set.GetB("auto_seq", true);
+            tglAutoSeq.IsCheckedChanged += (s, e) => set.Set("auto_seq", tglAutoSeq.IsChecked == true);
+            bCq = B("Rientro CQ", "Torna a chiamare CQ (Tx6) e svuota il corrispondente");
+            bCq.Click += (s, e) => { txtDxCall.Text = ""; txtDxGrid.Text = ""; OnDxChanged(true); SelectStep(5); lastRcvdReport = ""; };
+            bLogQso = B("Log QSO", "Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)");
+            bLogQso.Click += (s, e) => LogQso();
+            dxb.Children.Add(tglAutoSeq); dxb.Children.Add(bCq); dxb.Children.Add(bLogQso);
             dx.Children.Add(dxb);
             lblStatus = new TextBlock { FontSize = 11, Foreground = MutedBrush, TextWrapping = TextWrapping.Wrap, TextTrimming = TextTrimming.CharacterEllipsis, MaxLines = 2 };
             dx.Children.Add(lblStatus);
@@ -523,7 +551,15 @@ namespace YAPING
                 r.Children.Add(l); r.Children.Add(s); r.Children.Add(v);
                 return r;
             }
-            vol.Children.Add(VolRow("Vol RX", false)); vol.Children.Add(VolRow("AGC", false)); vol.Children.Add(VolRow("Vol TX", false));
+            vol.Children.Add(VolRow("Vol RX", false)); vol.Children.Add(VolRow("AGC", false));
+            var tvr = Row(6);
+            var tvl = T("Vol TX", MutedBrush, 12); tvl.Width = 50;
+            sldTxLevel = new Slider { Minimum = 0, Maximum = 100, Value = set.GetD("tx_livello", 50), Width = 100 }; sldTxLevel.Classes.Add("m");
+            var tvv = T(((int)sldTxLevel.Value) + " %", MutedBrush, 11);
+            ToolTip.SetTip(sldTxLevel, "Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)");
+            sldTxLevel.ValueChanged += (s, e) => { tx.Level = sldTxLevel.Value / 100.0; tvv.Text = ((int)sldTxLevel.Value) + " %"; set.Set("tx_livello", Math.Round(sldTxLevel.Value)); };
+            tvr.Children.Add(tvl); tvr.Children.Add(sldTxLevel); tvr.Children.Add(tvv);
+            vol.Children.Add(tvr);
             var lv = Row(6);
             var lvl = T("Livello", MutedBrush, 12); lvl.Width = 50;
             var lvBar = new Border { Width = 100, Height = 6, Background = EdgeBrush, CornerRadius = new CornerRadius(3), VerticalAlignment = VerticalAlignment.Center };
@@ -646,6 +682,9 @@ namespace YAPING
             SetTxFirst(txFirst);
             MakeTxMessages();
             chkSh.IsEnabled = chkSwl.IsEnabled = mode == MsMode.MSK144;
+            if (txEnabled && !BandTxAllowed()) StopTx("Trasmissione spenta su " + BandName(bandMhz) + " (Opzioni > Modi e frequenze)");
+            UpdateTxButtons();
+            SendCatFreq();
             if (save) { set.Set("banda", bandMhz); set.Set("modo", mode.ToString()); SaveSettings(); }
             YAMS.PathModel.FreqMHz = bandMhz;
         }
@@ -767,6 +806,7 @@ namespace YAPING
 
         void SelectStep(int k)
         {
+            lastUserAction = DateTime.UtcNow;
             curStep = Math.Max(0, Math.Min(5, k));
             for (int i = 0; i < 6; i++) { if (i == curStep) { if (!txButtons[i].Classes.Contains("on")) txButtons[i].Classes.Add("on"); } else txButtons[i].Classes.Remove("on"); }
             txtTxNow.Text = txBoxes[curStep].Text;
@@ -961,7 +1001,7 @@ namespace YAPING
                 }
                 rowsAll.Add(r); n++;
                 bool mine = r.ToMe || dx.Length >= 3 && (" " + r.Msg.Replace("<", "").Replace(">", "") + " ").Contains(" " + dx + " ");
-                if (mine) rowsRx.Add(r);
+                if (mine) { rowsRx.Add(r); if (r.ToMe && dx.Length >= 3) OnMessageFromDx(r.Msg); }
                 if (panel != null) panel.AddMark(r.TSec, panel.Marks.Count + 1);
                 if (yamsHost.IsVisible) { newWhileYams++; if (r.ToMe) toMeWhileYams = true; }
             }
@@ -1017,9 +1057,10 @@ namespace YAPING
             int idx = (sec / per) % 2 + 1;
             int left = per - sec % per;
             DateTime pStart = now.Date.AddSeconds(sec - sec % per);
-            // in questa versione non si trasmette mai: lo stato TX si vede solo con --prova-tx (nessun audio, nessun PTT)
-            if (Program.PingTxProva && (now - openedAt).TotalSeconds > 2.5 && !rx.Busy) { txEnabled = true; idx = txFirst; }
-            bool tx = txEnabled && idx == txFirst;
+            // --prova-tx: solo la grafica della trasmissione per le foto (nessun audio, nessun PTT)
+            bool prova = Program.PingTxProva;
+            if (prova && (now - openedAt).TotalSeconds > 2.5 && !rx.Busy) { txEnabled = true; idx = txFirst; }
+            bool tx = txEnabled && idx == txFirst || tuning;
             lblTrx.Text = (tx ? "TX " : "RX ") + idx + "° · " + left + " s";
             if (tx != txNow)
             {
@@ -1027,15 +1068,167 @@ namespace YAPING
                 trxBox.Background = tx ? TxBrush : RxBrush;
                 lblTrx.Foreground = tx ? Brushes.White : new SolidColorBrush(Color.Parse("#BBF7D0"));
                 lblFreq.Foreground = tx ? new SolidColorBrush(Color.Parse("#FF6B6B")) : ForeBrush;
-                bStopTxTop.IsVisible = tx;
+                bStopTxTop.IsVisible = tx; lblAudio.IsVisible = !tx;   // a 1024 px la fascia non ha posto per tutti e due
                 UpdatePills();
             }
-            if (tx && pStart != lastTxPeriod)
+            if (tuning && !this.tx.Busy) { tuning = false; UpdateTxButtons(); }
+            if (txEnabled && idx == txFirst && pStart != lastTxPeriod)
             {
                 lastTxPeriod = pStart;
+                if (!prova)
+                {
+                    double wdMin = set.GetD("watchdog_min", 6);
+                    if (tglWatchdog.IsChecked == true && (now - lastUserAction).TotalMinutes >= wdMin) { StopTx("Watchdog TX: nessuna azione da " + wdMin.ToString("0") + " minuti, «Abilita TX» spento"); return; }
+                    if (!StartTxPeriod(pStart, now)) return;
+                }
                 var row = new DecodeRow { Kind = RowKind.Tx, Line = string.Format(CultureInfo.InvariantCulture, "{0,-6} Tx        {1,5} & {2}", pStart.ToString("HHmmss"), (int)set.GetD("rx_hz", 1500), txBoxes[curStep].Text) };
                 rowsRx.Add(row); lstRx.ScrollIntoView(row);
             }
+        }
+
+        // ------------------------------------------------------------------ trasmissione
+        bool BandTxAllowed() => set.GetB("tx_" + bandMhz, Bands.TxDefault(bandMhz));
+        bool NeedRig() => set.Get("ptt", "Vox") != "Vox" || set.GetB("cat", false);
+
+        void ApplyTxSettings()
+        {
+            tx.Device = set.Get("audio_uscita", "predefinito");
+            tx.PttDelayMs = (int)set.GetD("ptt_ritardo", 50);
+            tx.Level = (sldTxLevel?.Value ?? set.GetD("tx_livello", 50)) / 100.0;
+        }
+
+        bool EnsureRig()
+        {
+            if (rig != null) return true;
+            var r = Rig.FromConfig(set);
+            if (!r.Open()) { lblStatus.Text = r.Error; return false; }
+            rig = r; tx.Rig = rig;
+            lblStatus.Text = "Radio: PTT " + rig.Ptt + (rig.UseCat ? ", CAT con rigctld" : "");
+            SendCatFreq();
+            return true;
+        }
+
+        void SendCatFreq()
+        {
+            var r = rig;
+            if (r == null || !r.UseCat) return;
+            double f = FreqFor(bandMhz, mode);
+            if (f <= 0) return;
+            Task.Run(() => { if (!r.SetFreq(f)) Dispatcher.UIThread.Post(() => lblStatus.Text = r.Error); });
+        }
+
+        void UpdateTxButtons()
+        {
+            if (bTxEnable == null) return;
+            bool ok = BandTxAllowed() && !Program.PingTxProva;
+            bTxEnable.IsEnabled = ok || txEnabled; bTune.IsEnabled = ok;
+            ToolTip.SetTip(bTxEnable, ok ? "Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo."
+                                         : "Trasmissione spenta su " + BandName(bandMhz) + ": si accende in ☰ > Opzioni > Modi e frequenze");
+            if (txEnabled) { if (!bTxEnable.Classes.Contains("red")) bTxEnable.Classes.Add("red"); } else bTxEnable.Classes.Remove("red");
+            if (tuning) { if (!bTune.Classes.Contains("red")) bTune.Classes.Add("red"); } else bTune.Classes.Remove("red");
+        }
+
+        void ToggleTxEnable()
+        {
+            lastUserAction = DateTime.UtcNow;
+            if (txEnabled) { StopTx("«Abilita TX» spento"); return; }
+            if (!BandTxAllowed()) { lblStatus.Text = "Trasmissione spenta su " + BandName(bandMhz) + " (Opzioni > Modi e frequenze)"; return; }
+            if (wavMode) { lblStatus.Text = "Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere"; return; }
+            if (!EnsureRig()) return;
+            if (tuning) { tx.Stop(); tuning = false; }
+            txEnabled = true; lastTxPeriod = DateTime.MinValue;
+            lblStatus.Text = "TX abilitata: si trasmette nel " + txFirst + "° periodo";
+            UpdateTxButtons();
+        }
+
+        /// <summary>Ferma la trasmissione in corso e spegne «Abilita TX» (e il tono di accordo).</summary>
+        void StopTx(string why)
+        {
+            txEnabled = false; tuning = false;
+            try { tx.Stop(); } catch { }
+            if (why != null) lblStatus.Text = why;
+            UpdateTxButtons();
+        }
+
+        void ToggleTune()
+        {
+            lastUserAction = DateTime.UtcNow;
+            if (tuning) { tx.Stop(); tuning = false; UpdateTxButtons(); return; }
+            if (txEnabled || tx.Busy) { lblStatus.Text = "Prima ferma la trasmissione (Ferma TX)"; return; }
+            if (!BandTxAllowed() || !EnsureRig()) return;
+            var w = YAPING.Dsp.Tx.MsTxGen.Tune(set.GetD("rx_hz", 1500), Audio.AudioOutput.Rate, 30);
+            tuning = tx.Send(w, "tono di accordo");
+            UpdateTxButtons();
+        }
+
+        /// <summary>Inizio di un periodo TX: genera il messaggio scelto e lo manda fino alla fine del periodo.</summary>
+        bool StartTxPeriod(DateTime pStart, DateTime now)
+        {
+            if (!EnsureRig()) { StopTx(null); return false; }
+            if (tx.Busy) return true;   // trasmissione precedente ancora in chiusura
+            string msg = (txBoxes[curStep].Text ?? "").Trim().ToUpperInvariant();
+            // tempi di MSHV: audio 0,25 s dopo l'inizio del periodo, fine 0,37 s prima del cambio; il PTT si accende all'inizio
+            var o = new YAPING.Dsp.Tx.MsTxOptions { MskShort = chkSh.IsChecked == true, MyCall = set.Get("mio_nominativo", "").ToUpperInvariant(), HisCall = (txtDxCall.Text ?? "").Trim().ToUpperInvariant(), StartDelaySec = 0, StopBeforeEndSec = 0 };
+            int rate = Audio.AudioOutput.Rate;
+            float[] w = YAPING.Dsp.Tx.MsTxGen.Generate(mode, IscatSub(), msg, rate, set.GetD("rx_hz", 1500), rx.PeriodSec, o, out string err);
+            if (w == null) { StopTx("Messaggio non trasmissibile in " + mode + ": " + (err ?? msg)); return false; }
+            DateTime audioStart = pStart.AddSeconds(0.25), stopAt = pStart.AddSeconds(rx.PeriodSec - 0.37);
+            DateTime earliest = now.AddMilliseconds(tx.PttDelayMs);
+            double pre = Math.Max(0, (audioStart - earliest).TotalSeconds);        // silenzio prima del segnale
+            double len = (stopAt - (earliest > audioStart ? earliest : audioStart)).TotalSeconds;
+            if (len < 1) { lblStatus.Text = "Periodo TX quasi finito: si trasmette dal prossimo"; return false; }
+            int npre = (int)(pre * rate), nsig = Math.Min(w.Length, (int)(len * rate));
+            if (tx.WavOut != null) npre += (int)(((now - pStart).TotalSeconds + tx.PttDelayMs / 1000.0) * rate);   // prova su file: il file parte dall'inizio del periodo, come lo vede chi riceve
+            var outw = new float[npre + nsig];
+            Array.Copy(w, 0, outw, npre, nsig);
+            w = outw;
+            rx.SkipDecode = pStart;   // il periodo in cui si trasmette non si decodifica
+            if (!tx.Send(w, msg)) return false;
+            return true;
+        }
+
+        // Auto Seq: dal messaggio del corrispondente rivolto a me si passa al passo successivo (mai indietro)
+        void OnMessageFromDx(string msg)
+        {
+            lastUserAction = DateTime.UtcNow;   // un QSO in corso non fa scattare il watchdog
+            string[] w = msg.Replace("<", "").Replace(">", "").Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+            int next = -1;
+            foreach (string x in w)
+            {
+                if (x == "73") next = Math.Max(next, 5);
+                else if (x == "RR73" || x == "RRR" || x == "RRRR") next = Math.Max(next, 4);
+                else if (System.Text.RegularExpressions.Regex.IsMatch(x, @"^R[+-]?dd$")) { next = Math.Max(next, 3); lastRcvdReport = x.Substring(1); }
+                else if (System.Text.RegularExpressions.Regex.IsMatch(x, @"^[+-]dd$|^dd$")) { next = Math.Max(next, 2); lastRcvdReport = x; }
+                else if (x.Length == 4 && char.IsLetter(x[0]) && char.IsLetter(x[1]) && char.IsDigit(x[2]) && char.IsDigit(x[3])) next = Math.Max(next, 1);
+            }
+            if (next < 0 || tglAutoSeq.IsChecked != true) return;
+            // ricevuto: locatore -> mando il rapporto (Tx2); rapporto -> R+rapporto (Tx3); R+rapporto -> RR73/RRR (Tx4); RR73/RRR -> 73 (Tx5); 73 -> fine
+            int step = next == 1 ? 1 : next == 2 ? 2 : next == 3 ? 3 : 4;
+            if (next == 5) { if (curStep >= 3) { lblStatus.Text = "73 ricevuto: QSO finito, scrivilo nel log"; if (curStep == 4 && txEnabled) StopTx("73 ricevuto: QSO finito, «Abilita TX» spento"); } return; }
+            if (step > curStep) { SelectStep(step); lblStatus.Text = "Auto Seq: ora Tx" + (step + 1); }
+        }
+
+        void LogQso()
+        {
+            string call = (txtDxCall.Text ?? "").Trim().ToUpperInvariant();
+            if (call.Length < 3) { lblStatus.Text = "Log: manca il nominativo del corrispondente"; return; }
+            string grid = (txtDxGrid.Text ?? "").Trim().ToUpperInvariant();
+            DateTime t = DateTime.UtcNow;
+            string band = bandMhz switch { 28 => "10m", 40 => "8m", 50 => "6m", 70 => "4m", 144 => "2m", 222 => "1.25m", 432 => "70cm", _ => "" };
+            string sent = (txtReport.Text ?? "").Trim();
+            string F(string k, string v) => string.IsNullOrEmpty(v) ? "" : "<" + k + ":" + System.Text.Encoding.UTF8.GetByteCount(v) + ">" + v + " ";
+            string rec = F("CALL", call) + F("GRIDSQUARE", grid) + F("MODE", mode.ToString()) + F("BAND", band)
+                       + F("FREQ", FreqFor(bandMhz, mode).ToString("0.000###", CultureInfo.InvariantCulture)) + F("QSO_DATE", t.ToString("yyyyMMdd")) + F("TIME_ON", t.ToString("HHmmss"))
+                       + F("RST_SENT", sent) + F("RST_RCVD", lastRcvdReport) + F("PROP_MODE", "MS")
+                       + F("STATION_CALLSIGN", set.Get("mio_nominativo", "").ToUpperInvariant()) + F("MY_GRIDSQUARE", MyGrid()) + "<EOR>\n";
+            try
+            {
+                string path = Path.Combine(dataDir, "ya-ping_log.adi");
+                if (!File.Exists(path)) File.WriteAllText(path, "YA-PING log\n<ADIF_VER:5>3.1.4 <PROGRAMID:7>YA-PING <EOH>\n");
+                File.AppendAllText(path, rec);
+                lblStatus.Text = "Log: " + call + " " + mode + " " + band + " scritto in " + path;
+            }
+            catch (Exception ex) { lblStatus.Text = "Log: " + ex.Message; }
         }
 
         // ------------------------------------------------------------------ opzioni
@@ -1049,6 +1242,8 @@ namespace YAPING
                 ApplyBandMode(false);
                 ShowDxInfo();
                 if (w.AudioChanged && !wavMode) StartAudio();
+                if (w.RigChanged) { StopTx(null); rig?.Close(); rig = null; if (NeedRig()) EnsureRig(); }
+                ApplyTxSettings();
             }
         }
 

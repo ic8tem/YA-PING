@@ -32,6 +32,14 @@ A cura di Costantino IC8TEM. Licenza GNU GPL v3.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-PING/releases/download/v@VER@/YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 0.3.0 (trasmissione):
+- trasmissione in MSK144 (anche messaggi brevi Sh), FSK441, JTMS, ISCAT e JT6M con i generatori di MSHV portati in C#, provati contro MSHV e ridecodificati;
+- Abilita TX nel periodo scelto (TX 1° o 2°), Ferma TX (anche nella fascia), Accorda, Watchdog TX, Auto Seq, Rientro CQ, Log QSO in ADIF;
+- PTT con VOX, RTS o DTR sulla porta seriale, oppure CAT con Hamlib rigctld, che porta anche la radio sulla frequenza scelta;
+- audio in trasmissione a 48000 Hz (Windows waveOut anche su Windows 7, Linux PulseAudio/ALSA, Mac) con Vol TX;
+- il periodo in cui si trasmette non si decodifica; su 40, 70 e 222 MHz la trasmissione resta spenta di serie.
+La trasmissione non è ancora stata provata in aria: prima di usarla, una prova con carico fittizio.
+
 Novità della 0.2.1: README corretto (foto della Vista MSHV; la grafica di YA-MS si apre nella stessa finestra con la pillola «YA-MS» o con F2). Il programma è lo stesso della 0.2.0.
 
 Novità della 0.2.0 (sola ricezione):

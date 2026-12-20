@@ -6,7 +6,7 @@ LICENZA
   GNU GPL versione 3 o successiva (file LICENSE), senza alcuna garanzia. Avvisi e crediti in NOTICE.md.
   Decoder portati da MSHV di LZ2HV (GPL v3); calcoli di previsione da YA-MS 1.8.35, concessi in GPL v3 dall'autore.
 
-QUESTA VERSIONE (0.2, tappa 1 del piano)
+QUESTA VERSIONE (0.3)
   - All'avvio la Vista MSHV, come in NBMODES 1.10.0: display meteor scatter con periodo corrente e precedente,
     Attività di banda e Frequenza RX, Tx1-Tx6, corrispondente. Clic su un ping per decodificarlo (destro: finestra doppia).
     Si stringe sugli schermi piccoli (provata a 1024x768 e 1024x600).
@@ -14,7 +14,10 @@ QUESTA VERSIONE (0.2, tappa 1 del piano)
   - Ricezione dall'ingresso audio e decodifica a fine periodo dei cinque modi; apertura e decodifica dei file WAV.
   - ZAP delle portanti e NB2 che risparmia i ping (come NBMODES).
   - Angolo beta di McKinley solo con il radiante basso: fino a 20 gradi di elevazione, valore che scegli tu.
-  - NON trasmette: CAT, PTT, sequenza e log arrivano con la tappa 2. KST, sked, orizzonte e ionizzazione dopo.
+  - Trasmissione nei cinque modi (generatori di MSHV): Abilita TX, Ferma TX, Accorda, Watchdog TX, Auto Seq, Rientro CQ,
+    Log QSO (ADIF in data/ya-ping_log.adi). PTT con VOX, RTS/DTR sulla porta seriale o CAT con Hamlib rigctld;
+    con CAT la radio va da sola sulla frequenza scelta. La trasmissione non parte mai da sola.
+  - Dopo: KST, sked, orizzonte e ionizzazione.
 
 INSTALLAZIONE
   Il programma e la sua cartella "data" stanno insieme nella cartella YA-PING (Windows C:\YA-PING, Linux ~/YA-PING).
@@ -28,6 +31,8 @@ USO
   3. Scrivi nominativo e locatore del corrispondente (o doppio clic su una decodifica): azimut e distanza.
      Previsioni, HOT A/B e sciami nella grafica di YA-MS (pillola «YA-MS» o F2).
   4. ZAP e NB2 sotto il display. ☰ > «Apri un WAV» decodifica un file registrato; «Salva 1/2» salva un periodo.
+  5. Trasmissione: ☰ > Opzioni > Radio e audio (audio in trasmissione, PTT, CAT). Regola «Vol TX» con «Accorda»,
+     scegli Tx1-Tx6 e il periodo (TX 1° o 2°), poi «Abilita TX». «Ferma TX» la interrompe subito.
 
 PROVA SENZA FINESTRA
   YA-PING --decodifica MSK144 file.wav     (anche FSK441, JTMS, ISCAT-A, ISCAT-B, JT6M; --zap e --nb2)
