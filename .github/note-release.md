@@ -32,6 +32,8 @@ A cura di Costantino IC8TEM. Licenza GNU GPL v3.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-PING/releases/download/v@VER@/YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 0.2.1: README corretto (foto della Vista MSHV; la grafica di YA-MS si apre nella stessa finestra con la pillola «YA-MS» o con F2). Il programma è lo stesso della 0.2.0.
+
 Novità della 0.2.0 (sola ricezione):
 - all'avvio la Vista MSHV come in NBMODES 1.10.0 (bozzetto approvato il 16/12): display meteor scatter con periodo corrente e precedente, Attività di banda e Frequenza RX, Tx1-Tx6, corrispondente con azimut e distanza;
 - clic su un ping del display per decodificarlo (sinistro: finestra stretta; destro: doppia), come MSHV; «Salva 1/2» salva il periodo in un WAV;
