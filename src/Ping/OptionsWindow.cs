@@ -13,6 +13,7 @@ using Avalonia.Media;
 using YAMS;
 using YAPING.Audio;
 using YAPING.Dsp;
+using YAPING.Seq;
 
 namespace YAPING
 {
@@ -24,7 +25,7 @@ namespace YAPING
         readonly List<ToggleButton> nav = new List<ToggleButton>();
         readonly List<Action> commit = new List<Action>();
 
-        public OptionsWindow(Config settings, IResourceDictionary res)
+        public OptionsWindow(Config settings, IResourceDictionary res, string pagina = null)
         {
             set = settings;
             foreach (var kv in res) Resources[kv.Key] = kv.Value;
@@ -38,8 +39,8 @@ namespace YAPING
             var g = new Grid { ColumnDefinitions = new ColumnDefinitions("180,*"), RowDefinitions = new RowDefinitions("*,Auto") };
             var left = new StackPanel { Margin = new Thickness(0, 8, 0, 0) };
             var leftB = new Border { BorderBrush = PingTheme.B(PingTheme.Line), BorderThickness = new Thickness(0, 0, 1, 0), Child = left };
-            string[] names = { "Stazione", "Radio e audio", "Modi e frequenze", "Tratta e sciami", "Rotore", "Log e rete" };
-            Func<Control>[] makers = { Station, RadioAudio, ModesFreq, PathShowers, Rotor, LogNet };
+            string[] names = { "Stazione", "Radio e audio", "Modi e frequenze", "Macro", "Tratta e sciami", "Rotore", "Log e rete" };
+            Func<Control>[] makers = { Station, RadioAudio, ModesFreq, Macros, PathShowers, Rotor, LogNet };
             var pages = new Control[names.Length];
             for (int i = 0; i < names.Length; i++)
             {
@@ -61,7 +62,7 @@ namespace YAPING
             var barB = new Border { BorderBrush = PingTheme.B(PingTheme.Line), BorderThickness = new Thickness(0, 1, 0, 0), Child = bar };
             Grid.SetRow(barB, 1); Grid.SetColumnSpan(barB, 2); g.Children.Add(barB);
             Content = g;
-            pages[0] = Station(); page.Content = pages[0]; nav[0].IsChecked = true;
+            int p0 = Math.Max(0, Array.IndexOf(names, pagina)); pages[p0] = makers[p0](); page.Content = pages[p0]; nav[p0].IsChecked = true;
         }
 
         static TextBlock L(string s) => new TextBlock { Text = s, VerticalAlignment = VerticalAlignment.Center, Foreground = PingTheme.B(PingTheme.Muted) };
@@ -211,6 +212,81 @@ namespace YAPING
             p.Children.Add(g);
             p.Children.Add(Note("Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu."));
             p.Children.Add(Form(("ISCAT (vuoto: A fino a 70 MHz, B sopra)", iscat), ("Frequenza di ricezione MSK144 (Hz)", rxhz), ("Tolleranza in frequenza (Hz)", dftol)));
+            return p;
+        }
+
+        // finestra Macros di MSHV (HvMakros): regione, tipo di scambio e due serie di sette messaggi (NBMODES, voci 148 e 427)
+        Control Macros()
+        {
+            var cur = MsMacros.Load(k => set.Get(k, ""));
+            ToggleButton[] Scelta(string[] nomi, int sel, Action cambia)
+            {
+                var l = new ToggleButton[nomi.Length];
+                for (int i = 0; i < l.Length; i++)
+                {
+                    int k = i; l[i] = new ToggleButton { Content = nomi[i], IsChecked = i == sel, Padding = new Thickness(10, 4) }; l[i].Classes.Add("seg");
+                    l[i].Click += (s, e) => { for (int j = 0; j < l.Length; j++) l[j].IsChecked = j == k; cambia(); };
+                }
+                return l;
+            }
+            int Sel(ToggleButton[] l) { for (int i = 0; i < l.Length; i++) if (l[i].IsChecked == true) return i; return 0; }
+            Control Riga(ToggleButton[] l) { var r = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 4 }; foreach (var b in l) r.Children.Add(b); return r; }
+
+            var a = new TextBox[7]; var bb = new TextBox[7];
+            ToggleButton[] reg = null, tipo = null;
+            void SerieA() { var d = MsMacros.DefaultA(Sel(reg), (MacroKind)Sel(tipo)); for (int i = 0; i < 7; i++) a[i].Text = d[i]; }
+            void SerieB() { var d = MsMacros.DefaultB(); for (int i = 0; i < 7; i++) bb[i].Text = d[i]; }
+            reg = Scelta(new[] { "Regione 1", "Regione 2", "Regione 3" }, cur.Region, SerieA);
+            tipo = Scelta(new[] { "Rapporto", "Locatore", "RSQ e numero" }, (int)cur.Kind, SerieA);
+            var rsq = Box(cur.Rsq, 60); rsq.MaxLength = 3; var num = Box(cur.Serial.ToString(), 60); num.MaxLength = 3; var qrg = Box(cur.Qrg, 60); qrg.MaxLength = 3; qrg.Watermark = "radio";
+            ToolTip.SetTip(rsq, "%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)");
+            ToolTip.SetTip(num, "%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»");
+            ToolTip.SetTip(qrg, "%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro");
+
+            Control Serie(string titolo, TextBox[] caselle, string[] testi, Action diSerie, bool msk)
+            {
+                var g = new StackPanel { Spacing = 3 };
+                g.Children.Add(new TextBlock { Text = titolo, FontWeight = FontWeight.SemiBold, Margin = new Thickness(0, 0, 0, 2) });
+                for (int i = 0; i < 7; i++)
+                {
+                    var r = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 6 };
+                    var l = L("Tx" + (i + 1)); l.Width = 26;
+                    var t = caselle[i] = Box(testi[i], 218); t.MaxLength = MsMacros.MaxLen; t.FontFamily = new FontFamily("Courier New, DejaVu Sans Mono, Consolas, Menlo, monospace");
+                    void Anteprima()
+                    {
+                        string my = set.Get("mio_nominativo", ""); if (my == "") my = "MIO1ABC";
+                        string loc = set.Get("mio_locatore", MyGridFromYams()); if (loc == "") loc = "JN70CN";
+                        string dx = set.Get("dx_nominativo", ""); if (dx == "") dx = "K1ABC";
+                        int.TryParse(num.Text, out int n);
+                        var f = new MacroFields { MyCall = my, HisCall = dx, MyGrid = loc, Grid6 = !msk, Report = msk ? "+02" : Sel(tipo) == 2 ? rsq.Text : "26", Serial = n.ToString("000"), Qrg = string.IsNullOrWhiteSpace(qrg.Text) ? "370" : qrg.Text };
+                        ToolTip.SetTip(t, "In onda: " + MsSeq.Expand(t.Text, f));
+                    }
+                    t.PointerEntered += (s, e) => Anteprima(); t.TextChanged += (s, e) => Anteprima();
+                    r.Children.Add(l); r.Children.Add(t); g.Children.Add(r);
+                }
+                var d = new Button { Content = "Rimetti quelle di serie", Margin = new Thickness(32, 4, 0, 0) }; d.Classes.Add("yp"); d.Click += (s, e) => diSerie();
+                g.Children.Add(d);
+                return g;
+            }
+            var due = new WrapPanel { Orientation = Orientation.Horizontal };
+            var sa = Serie("JTMS, FSK441, ISCAT, JT6M", a, cur.A, SerieA, false); sa.Margin = new Thickness(0, 0, 24, 8);
+            due.Children.Add(sa); due.Children.Add(Serie("MSK144", bb, cur.B, SerieB, true));
+
+            commit.Add(() =>
+            {
+                int.TryParse(num.Text, out int n);
+                var m = new MsMacros { Region = Sel(reg), Kind = (MacroKind)Sel(tipo), A = new string[7], B = new string[7], Rsq = (rsq.Text ?? "").Trim(), Serial = Math.Max(1, n), Qrg = (qrg.Text ?? "").Trim() };
+                string[] da = MsMacros.DefaultA(m.Region, m.Kind), db = MsMacros.DefaultB();
+                for (int i = 0; i < 7; i++) { m.A[i] = string.IsNullOrWhiteSpace(a[i].Text) ? da[i] : a[i].Text; m.B[i] = string.IsNullOrWhiteSpace(bb[i].Text) ? db[i] : bb[i].Text; }
+                m.Save((k, v) => set.Set(k, v));
+            });
+            var valori = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8 };
+            foreach (var c in new Control[] { L("TX RSQ"), rsq, L("Numero"), num, L("QRG (kHz)"), qrg }) valori.Children.Add(c);
+            var p = new StackPanel { Spacing = 8 };
+            p.Children.Add(Form(("Macro per regione", Riga(reg)), ("Scambio (non in MSK144)", Riga(tipo)), ("Valori", valori)));
+            p.Children.Add(due);
+            p.Children.Add(Note("%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra"));
+            p.Children.Add(Note("Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile."));
             return p;
         }
 

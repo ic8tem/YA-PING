@@ -17,6 +17,7 @@ namespace YAMS
         // YA-PING: --wav <file> [--modo MSK144] decodifica un WAV all'avvio; --foto-ping <file.png> [--secondi N] salva la foto della
         // finestra A e chiude (prove su schermi piccoli, anche in CI); --decodifica <modo> <wav...> stampa le righe senza finestra
         public static string PingVista;   // --vista yams: foto con la grafica di YA-MS davanti
+        public static string PingOpzioni; // --opzioni Macro (con --foto-ping): foto della pagina delle Opzioni
         public static bool PingTxProva;
         public static string TxWav;      // --prova-trasmissione file.wav: tutto il giro della trasmissione, ma il suono va nel file (PTT VOX)   // --prova-tx: solo la grafica della trasmissione (niente audio, niente PTT)
         public static string PingWav, PingMode, PingShot; public static double PingShotSec = 6;   // --carattere N: scala del carattere in % per le fotografie (0 = invariata)
@@ -30,6 +31,7 @@ namespace YAMS
                 if (args[i] == "--prova-trasmissione" && i + 1 < args.Length) TxWav = args[i + 1];
                 if (args[i] == "--vista" && i + 1 < args.Length) PingVista = args[i + 1];
                 if (args[i] == "--wav") PingWav = args[i + 1];
+                if (args[i] == "--opzioni") PingOpzioni = args[i + 1];
                 if (args[i] == "--modo") PingMode = args[i + 1];
                 if (args[i] == "--foto-ping") PingShot = args[i + 1];
                 if (args[i] == "--secondi") double.TryParse(args[i + 1], System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out PingShotSec);

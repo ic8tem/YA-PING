@@ -9,6 +9,8 @@ Distribuito senza alcuna garanzia. / Free software under the GNU GPL v3 or later
 - **Decoder MSK144, FSK441, JTMS, ISCAT, JT6M** (src/Dsp): porting in C# dei decoder di **MSHV** di Hrisimir Hristov
   **LZ2HV** (GNU GPL v3), dalla copia con le modifiche IC8TEM contenuta in NBMODES-IC8TEM (mshv/HvDecoderMs, MSHV 2.76.7).
   MSHV a sua volta deriva da WSJT/WSJT-X di Joe Taylor **K1JT** e del WSJT Development Group (GNU GPL v3).
+- **Macro Tx e sequenza dei modi a testo libero** (src/Seq/MsSeq.cs): porting di widgets/NbmFsk441Seq.cpp di NBMODES-IC8TEM
+  (IC8TEM, GPL v3); macro di serie e segnaposto da MSHV di LZ2HV (GPL v3).
 - **ZAP delle portanti e NB2** (src/Dsp/MsCleaner.cs): porting di lib/nbm_mscleaner.cpp di NBMODES-IC8TEM (IC8TEM, GPL v3).
 - **Calcoli di previsione, finestra Tratta e sciami** (src/Core, src/Controls, src/UI): da **YA-MS 1.8.35** di
   Costantino Cerrotta IC8TEM. YA-MS è distribuito con la PolyForm Noncommercial License 1.0.0; l'autore, titolare

@@ -1,6 +1,7 @@
 // YA-PING - ricezione: periodi allineati all'orologio UTC, ZAP e NB2, spettro per il display dei ping, decodifica a fine periodo
-// in un thread a bassa priorita'. Licenza GNU GPL v3 o successiva.
+// in un thread a bassa priorita' e, in MSK144, anche in tempo reale (blocchi di 0,6 s ogni 0,3 s, in un thread suo). Licenza GNU GPL v3 o successiva.
 using System;
+using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Numerics;
 using System.Threading;
@@ -25,6 +26,7 @@ namespace YAPING
         public int PeriodSec = 30;
         public bool Zap, Nb2;
         public bool Monitor = true;
+        public bool Realtime;                                                    // «Tempo reale» (solo MSK144)
         public DateTime SkipDecode = DateTime.MinValue;                          // periodo in cui si e' trasmesso: non si decodifica                                              // «Decodifica tutto»: decodifica a fine periodo
         public MsDecodeOptions Options = new MsDecodeOptions();
 
@@ -33,6 +35,7 @@ namespace YAPING
         public event Action<DateTime, MsMode, List<MsDecode>, double, bool> Decoded;   // dal thread di decodifica (ms impiegati, clic su un ping)
         public event Action<DateTime, short[]> PeriodDone;                       // dal thread dell'audio: campioni del periodo appena chiuso
         public event Action<string> Status;
+        public event Action<DateTime, List<MsDecode>> DecodedRealtime;           // dal thread del tempo reale: solo quando ci sono righe
 
         readonly MsCleaner cleaner = new MsCleaner();
         short[] period = new short[Fs * 30];
@@ -60,6 +63,7 @@ namespace YAPING
             {
                 if (periodStartUtc != DateTime.MinValue && count > Fs * 2)
                 {
+                    if (count > rtNext - Msk144Step && count >= Msk144Block) QueueRealtime(count - Msk144Block);   // coda del periodo
                     var snap = Snapshot();
                     PeriodDone?.Invoke(periodStartUtc, snap);
                     if (Monitor && periodStartUtc != SkipDecode) StartDecode(periodStartUtc, snap, Mode);
@@ -68,6 +72,9 @@ namespace YAPING
                 count = (int)Math.Min(Fs * PeriodSec, Math.Max(0, (now - ps).TotalSeconds * Fs - x.Length));
                 if (period.Length < Fs * PeriodSec) period = new short[Fs * PeriodSec];
                 Array.Clear(period, 0, count);
+                // primo blocco: tutto dentro l'audio vero (a programma avviato a meta' periodo l'inizio e' a zero)
+                rtNext = Msk144Block;
+                while (rtNext - Msk144Block < count - Fs / 10) rtNext += Msk144Step;
                 hopFill = 0;
                 PeriodStart?.Invoke(ps);
             }
@@ -78,7 +85,46 @@ namespace YAPING
             Level = 10 * Math.Log10(sq / Math.Max(1, y.Length) + 1e-3);
             int n = Math.Min(y.Length, period.Length - count);
             if (n > 0) { Array.Copy(y, 0, period, count, n); count += n; }
+            while (count >= rtNext) { QueueRealtime(rtNext - Msk144Block); rtNext += Msk144Step; }
             Spectrum(y, (double)(count - y.Length) / Fs);
+        }
+
+        // ------------------------------------------------------------------ MSK144 in tempo reale
+        const int Msk144Block = YAPING.Dsp.Msk144.Msk144Decoder.RtBlock, Msk144Step = YAPING.Dsp.Msk144.Msk144Decoder.RtStep;
+        int rtNext = Msk144Block;                                                // campione del periodo a cui parte il prossimo blocco
+        BlockingCollection<(DateTime Start, short[] S, double T, MsDecodeOptions Opt)> rtQueue;
+
+        void QueueRealtime(int a)
+        {
+            if (!Realtime || Mode != MsMode.MSK144 || periodStartUtc == SkipDecode) return;
+            if (rtQueue == null)
+            {
+                rtQueue = new BlockingCollection<(DateTime, short[], double, MsDecodeOptions)>(6);
+                new Thread(RealtimeLoop) { IsBackground = true, Priority = ThreadPriority.BelowNormal, Name = "tempo reale" }.Start();
+            }
+            var s = new short[Msk144Block];
+            Array.Copy(period, a, s, 0, s.Length);
+            var o = Options.Clone();
+            o.Time = periodStartUtc.ToString("HHmmss");
+            // PC lento: il blocco si salta (il periodo intero si decodifica comunque alla fine), l'audio non aspetta mai
+            if (!rtQueue.TryAdd((periodStartUtc, s, (double)a / Fs, o))) Status?.Invoke("Tempo reale: il PC non tiene il passo, blocco saltato");
+        }
+
+        void RealtimeLoop()
+        {
+            // decoder suo: la decodifica del periodo intero non lo ferma
+            var d = new YAPING.Dsp.Msk144.Msk144Decoder();
+            foreach (var b in rtQueue.GetConsumingEnumerable())
+            {
+                if (!Realtime || b.Start == SkipDecode) continue;
+                try
+                {
+                    d.ShortMessages = b.Opt.MskShort; d.Swl = b.Opt.MskSwl;
+                    var res = d.DecodeRealtime(b.S, b.T, b.Opt);
+                    if (res.Count > 0) DecodedRealtime?.Invoke(b.Start, res);
+                }
+                catch (Exception ex) { Status?.Invoke("errore del tempo reale: " + ex.Message); }
+            }
         }
 
         public DateTime PeriodOf(DateTime utc)

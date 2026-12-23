@@ -23,6 +23,7 @@ using Avalonia.Threading;
 using YAMS;
 using YAPING.Audio;
 using YAPING.Dsp;
+using YAPING.Seq;
 
 namespace YAPING
 {
@@ -100,7 +101,7 @@ namespace YAPING
         Slider sldWhite, sldTone, sldContrast;
         Button bWhite;
         CheckBox chkZap, chkNb2, chkTx1, chkSwl, chkSh;
-        ToggleButton tglDecAll;
+        ToggleButton tglDecAll, tglReal;
         TextBox txtTxNow, txtDxCall, txtDxGrid, txtReport;
         TextBlock lblModeBox, lblDxInfo;
         ComboBox cmbTr;
@@ -155,6 +156,7 @@ namespace YAPING
             rx.Column += c => { lock (pendingCols) pendingCols.Add(c); };
             rx.PeriodDone += (start, s) => Dispatcher.UIThread.Post(() => { if (cur.Start == start) cur.Samples = s; else if (prev.Start == start) prev.Samples = s; });
             rx.Decoded += (start, m, list, ms, pick) => Dispatcher.UIThread.Post(() => OnDecoded(start, m, list, ms, pick));
+            rx.DecodedRealtime += (start, list) => Dispatcher.UIThread.Post(() => OnDecoded(start, MsMode.MSK144, list, 0, false, true));
             rx.Status += s => Dispatcher.UIThread.Post(() => lblStatus.Text = s);
 
             timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(200) };
@@ -280,6 +282,7 @@ namespace YAPING
             var mf = new MenuFlyout();
             MenuItem MI(string h, Action a) { var m = new MenuItem { Header = h }; m.Click += (s, e) => a(); return m; }
             mf.Items.Add(MI("Opzioni…", async () => await OpenOptions()));
+            mf.Items.Add(MI("Macro dei messaggi Tx…", async () => await OpenOptions("Macro")));
             mf.Items.Add(MI("Apri un WAV…", async () => await OpenWav()));
             mf.Items.Add(MI("Torna all'audio dal vivo", () => { wavMode = false; StartAudio(); }));
             mf.Items.Add(new Separator());
@@ -407,7 +410,10 @@ namespace YAPING
             tglDecAll.IsChecked = set.GetB("decodifica_tutto", true);
             tglDecAll.IsCheckedChanged += (s, e) => { rx.Monitor = tglDecAll.IsChecked == true; set.Set("decodifica_tutto", rx.Monitor); };
             rx.Monitor = tglDecAll.IsChecked == true;
-            var tglReal = TB("Tempo reale", "Decodifica MSK144 mentre il ping arriva: non ancora portata da MSHV in questa versione"); tglReal.IsEnabled = false;
+            tglReal = TB("Tempo reale", "Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.");
+            tglReal.IsChecked = set.GetB("tempo_reale", true);
+            tglReal.IsCheckedChanged += (s, e) => { rx.Realtime = tglReal.IsChecked == true; set.Set("tempo_reale", rx.Realtime); };
+            rx.Realtime = tglReal.IsChecked == true;
             txtTxNow = new TextBox { IsReadOnly = true, Width = 210, FontFamily = new FontFamily(Mono) }; txtTxNow.Classes.Add("m");
             ToolTip.SetTip(txtTxNow, "Messaggio scelto per la trasmissione (Tx1–Tx6). " + Tappa2);
             r2l.Children.Add(Box(lblModeBox, new SolidColorBrush(Color.Parse("#2C3550")))); r2l.Children.Add(tglDecAll); r2l.Children.Add(tglReal);
@@ -525,7 +531,7 @@ namespace YAPING
             lblDxInfo = T("", ForeBrush, 12);
             dx.Children.Add(lblDxInfo);
             var dxb = Row(6);
-            tglAutoSeq = TB("Auto Seq", "Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73)");
+            tglAutoSeq = TB("Auto Seq", "Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.");
             tglAutoSeq.IsChecked = set.GetB("auto_seq", true);
             tglAutoSeq.IsCheckedChanged += (s, e) => set.Set("auto_seq", tglAutoSeq.IsChecked == true);
             bCq = B("Rientro CQ", "Torna a chiamare CQ (Tx6) e svuota il corrispondente");
@@ -681,7 +687,7 @@ namespace YAPING
             ApplyDecoderOptions();
             SetTxFirst(txFirst);
             MakeTxMessages();
-            chkSh.IsEnabled = chkSwl.IsEnabled = mode == MsMode.MSK144;
+            chkSh.IsEnabled = chkSwl.IsEnabled = tglReal.IsEnabled = mode == MsMode.MSK144;
             if (txEnabled && !BandTxAllowed()) StopTx("Trasmissione spenta su " + BandName(bandMhz) + " (Opzioni > Modi e frequenze)");
             UpdateTxButtons();
             SendCatFreq();
@@ -741,6 +747,7 @@ namespace YAPING
             o.IscatSubmode = IscatSub();
             o.MskZap = o.Zap = chkZap?.IsChecked == true;
             o.MskNoiseBlanker = chkNb2?.IsChecked == true ? 1 : 0;   // NB2: in MSK144 anche il blanker a impulsi del decoder MSHV
+            o.Deep = Math.Min(3, Math.Max(1, (int)set.GetD("msk_profondita", 1)));   // tempo reale: 1 ping brevi (come MSHV), 2 e 3 anche medie di 4-7 trame
             o.MskShort = chkSh?.IsChecked == true;
             o.MskSwl = chkSwl?.IsChecked == true;
         }
@@ -785,24 +792,21 @@ namespace YAPING
         // ------------------------------------------------------------------ messaggi Tx1-Tx6 (solo testo: niente trasmissione)
         void MakeTxMessages()
         {
-            string me = set.Get("mio_nominativo", "").ToUpperInvariant(); if (me == "") me = "MIO";
-            string dx = (txtDxCall?.Text ?? "").Trim().ToUpperInvariant(); if (dx == "") dx = "DX";
-            string g4 = MyGrid(); g4 = g4.Length >= 4 ? g4.Substring(0, 4) : "JN70";
+            string me = set.Get("mio_nominativo", "").ToUpperInvariant(), dx = (txtDxCall?.Text ?? "").Trim().ToUpperInvariant();
             string rep = (txtReport?.Text ?? "").Trim();
-            string[] m;
-            if (mode == MsMode.MSK144)
-            {
-                if (!System.Text.RegularExpressions.Regex.IsMatch(rep, @"^[+-]\d\d$")) rep = "+02";
-                m = new[] { $"{dx} {me} {g4}", $"{dx} {me} {rep}", $"{dx} {me} R{rep}", $"{dx} {me} RR73", $"{dx} {me} 73", $"CQ {me} {g4}" };
-            }
-            else   // procedura IARU per FSK441, JTMS, ISCAT e JT6M
-            {
-                if (!System.Text.RegularExpressions.Regex.IsMatch(rep, @"^\d\d$")) rep = "26";
-                m = new[] { $"{dx} {me} {g4}", $"{dx} {me} {rep}", $"{dx} {me} R{rep}", $"{dx} {me} RRR", $"{dx} {me} 73", $"CQ {me} {g4}" };
-            }
-            for (int i = 0; i < 6; i++) txBoxes[i].Text = m[i];
+            bool msk = mode == MsMode.MSK144;
+            if (msk) { if (!System.Text.RegularExpressions.Regex.IsMatch(rep, @"^[+-]\d\d$")) rep = "+02"; }
+            else if (!System.Text.RegularExpressions.Regex.IsMatch(rep, @"^\d\d$")) rep = "26";   // rapporto IARU
+            // le macro di Opzioni > Macro, come MSHV: serie A per i modi a testo libero, serie B per MSK144
+            macros = MsMacros.Load(k => set.Get(k, ""));
+            var f = MsSeq.Fields(macros, !msk, me, dx, MyGrid(), rep, FreqFor(bandMhz, mode));
+            sentReport = f.Report;
+            string[] m = msk ? macros.B : macros.A;
+            for (int i = 0; i < 6; i++) { string t = me == "" ? "" : MsSeq.Expand(m[i], f); txBoxes[i].Text = msk ? t : MsSeq.CleanTx(t, mode == MsMode.JTMS || mode == MsMode.ISCAT); }
             SelectStep(curStep);
         }
+
+        MsMacros macros = MsMacros.Load(k => ""); string sentReport = "";
 
         void SelectStep(int k)
         {
@@ -857,7 +861,14 @@ namespace YAPING
         {
             string me = set.Get("mio_nominativo", "").ToUpperInvariant();
             string[] w = r.Msg.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
-            string call = null, grid = null;
+            string call = null, grid = null; int passo = r.ToMe ? 1 : 0;
+            if (mode != MsMode.MSK144)   // testo ripetuto e rovinato: vince il nominativo che ricorre di più; il passo viene dal messaggio
+            {
+                var p = MsSeq.Pick(r.Msg, me, macros.Kind);
+                if (p.HisCall == "") return;
+                call = p.HisCall; passo = p.Ntx - 1;
+                if (p.ReportRcvd != "") lastRcvdReport = p.ReportRcvd;
+            }
             foreach (string x in w)
             {
                 string y = x.Trim('<', '>');
@@ -869,7 +880,7 @@ namespace YAPING
             txtDxCall.Text = call;
             txtDxGrid.Text = grid ?? (set.Get("dx_nominativo", "") == call ? set.Get("dx_locatore", "") : "");
             OnDxChanged();
-            SelectStep(r.ToMe ? 1 : 0);
+            SelectStep(passo);
         }
 
         static bool LooksLikeCall(string s)
@@ -981,8 +992,13 @@ namespace YAPING
 
         readonly Dictionary<DateTime, HashSet<string>> seen = new Dictionary<DateTime, HashSet<string>>();
 
-        void OnDecoded(DateTime start, MsMode m, List<MsDecode> list, double ms, bool pick)
+        readonly Dictionary<DateTime, List<(string Msg, double T)>> liveSeen = new Dictionary<DateTime, List<(string Msg, double T)>>();   // righe gia' date in tempo reale
+
+        void OnDecoded(DateTime start, MsMode m, List<MsDecode> list, double ms, bool pick, bool live = false)
         {
+            if (live && (wavMode || mode != m)) return;   // nel frattempo si e' aperto un WAV o cambiato modo
+            if (!liveSeen.TryGetValue(start, out var lv)) { lv = new List<(string Msg, double T)>(); liveSeen[start] = lv; if (liveSeen.Count > 6) liveSeen.Remove(liveSeen.Keys.Min()); }
+            int already = 0; seqNote = "";
             string me = set.Get("mio_nominativo", "");
             string dx = (txtDxCall.Text ?? "").Trim().ToUpperInvariant();
             MsPanel panel = cur.Start == start ? cur : prev.Start == start ? prev : null;
@@ -992,6 +1008,9 @@ namespace YAPING
             {
                 var r = DecodeRow.From(m, d, me);
                 if (string.IsNullOrWhiteSpace(r.Msg)) continue;
+                // a fine periodo non si ripete il ping gia' scritto in tempo reale (i due tempi possono differire di qualche decimo)
+                if (live) lv.Add((r.Msg, r.TSec));
+                else if (lv.Any(x => x.Msg == r.Msg && Math.Abs(x.T - r.TSec) <= 1.0)) { already++; continue; }
                 string key = r.Msg + "|" + Math.Round(r.TSec * 2);
                 if (!hs.Add(key)) continue;   // un clic che ritrova la stessa riga non la ripete
                 if (start != lastHeader)
@@ -1001,7 +1020,10 @@ namespace YAPING
                 }
                 rowsAll.Add(r); n++;
                 bool mine = r.ToMe || dx.Length >= 3 && (" " + r.Msg.Replace("<", "").Replace(">", "") + " ").Contains(" " + dx + " ");
-                if (mine) { rowsRx.Add(r); if (r.ToMe && dx.Length >= 3) OnMessageFromDx(r.Msg); }
+                bool auto = false;
+                if (mode == m) { if (m != MsMode.MSK144) auto = OnFreeTextLine(m, r.Msg); else if (r.ToMe && dx.Length >= 3) OnMessageFromDx(r.Msg); }
+                if (mine || auto) rowsRx.Add(r);
+                if (auto) dx = (txtDxCall.Text ?? "").Trim().ToUpperInvariant();   // può aver preso chi ha risposto al CQ
                 if (panel != null) panel.AddMark(r.TSec, panel.Marks.Count + 1);
                 if (yamsHost.IsVisible) { newWhileYams++; if (r.ToMe) toMeWhileYams = true; }
             }
@@ -1009,7 +1031,8 @@ namespace YAPING
             while (rowsRx.Count > 300) rowsRx.RemoveAt(0);
             if (n > 0) { lstAll.ScrollIntoView(rowsAll[rowsAll.Count - 1]); if (rowsRx.Count > 0) lstRx.ScrollIntoView(rowsRx[rowsRx.Count - 1]); }
             UpdatePills();
-            lblStatus.Text = (pick ? "Ping " : m + " ") + start.ToString("HH:mm:ss") + ": " + n + (n == 1 ? " riga" : " righe") + " in " + ms.ToString("F0") + " ms";
+            if (live) { if (n > 0) lblStatus.Text = "Tempo reale " + start.ToString("HH:mm:ss") + ": " + rowsAll[rowsAll.Count - 1].Msg; return; }
+            lblStatus.Text = (seqNote != "" ? seqNote + " · " : "") + (pick ? "Ping " : m + " ") + start.ToString("HH:mm:ss") + ": " + n + (n == 1 ? " riga" : " righe") + (already > 0 ? " (altre " + already + " già in tempo reale)" : "") + " in " + ms.ToString("F0") + " ms";
         }
 
         void Tick()
@@ -1167,6 +1190,7 @@ namespace YAPING
             if (!EnsureRig()) { StopTx(null); return false; }
             if (tx.Busy) return true;   // trasmissione precedente ancora in chiusura
             string msg = (txBoxes[curStep].Text ?? "").Trim().ToUpperInvariant();
+            if (msg == "") { StopTx("Tx" + (curStep + 1) + " è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)"); return false; }
             // tempi di MSHV: audio 0,25 s dopo l'inizio del periodo, fine 0,37 s prima del cambio; il PTT si accende all'inizio
             var o = new YAPING.Dsp.Tx.MsTxOptions { MskShort = chkSh.IsChecked == true, MyCall = set.Get("mio_nominativo", "").ToUpperInvariant(), HisCall = (txtDxCall.Text ?? "").Trim().ToUpperInvariant(), StartDelaySec = 0, StopBeforeEndSec = 0 };
             int rate = Audio.AudioOutput.Rate;
@@ -1197,8 +1221,8 @@ namespace YAPING
             {
                 if (x == "73") next = Math.Max(next, 5);
                 else if (x == "RR73" || x == "RRR" || x == "RRRR") next = Math.Max(next, 4);
-                else if (System.Text.RegularExpressions.Regex.IsMatch(x, @"^R[+-]?dd$")) { next = Math.Max(next, 3); lastRcvdReport = x.Substring(1); }
-                else if (System.Text.RegularExpressions.Regex.IsMatch(x, @"^[+-]dd$|^dd$")) { next = Math.Max(next, 2); lastRcvdReport = x; }
+                else if (System.Text.RegularExpressions.Regex.IsMatch(x, @"^R[+-]?\d\d$")) { next = Math.Max(next, 3); lastRcvdReport = x.Substring(1); }
+                else if (System.Text.RegularExpressions.Regex.IsMatch(x, @"^[+-]?\d\d$")) { next = Math.Max(next, 2); lastRcvdReport = x; }
                 else if (x.Length == 4 && char.IsLetter(x[0]) && char.IsLetter(x[1]) && char.IsDigit(x[2]) && char.IsDigit(x[3])) next = Math.Max(next, 1);
             }
             if (next < 0 || tglAutoSeq.IsChecked != true) return;
@@ -1208,6 +1232,29 @@ namespace YAPING
             if (step > curStep) { SelectStep(step); lblStatus.Text = "Auto Seq: ora Tx" + (step + 1); }
         }
 
+        // Auto Seq dei modi a testo libero (FSK441, JTMS, ISCAT, JT6M): prima le parole esatte (regole di NBMODES), poi, se
+        // il testo è rovinato, la rete neurale. true = la riga riguarda il QSO anche se non porta i nominativi interi
+        string seqNote = "";   // che cosa ha fatto Auto Seq: resta scritto dopo il conteggio delle righe
+        bool OnFreeTextLine(MsMode m, string msg)
+        {
+            if (tglAutoSeq.IsChecked != true) return false;
+            string me = set.Get("mio_nominativo", "").ToUpperInvariant(), dx = (txtDxCall.Text ?? "").Trim().ToUpperInvariant();
+            if (me.Length < 3) return false;
+            int cur = curStep + 1;
+            if (cur < 6 && dx.Length < 3) return false;
+            var s = MsSeq.Decide(cur, msg, me, cur == 6 ? "" : dx, macros.Kind, m);
+            if (!s.Any) { if (s.Why != "") seqNote = "Auto Seq: " + s.Why; return false; }
+            lastUserAction = DateTime.UtcNow;   // un QSO in corso non fa scattare il watchdog
+            if (s.HisCall != "" && !MsSeq.SameCall(s.HisCall, dx)) { txtDxCall.Text = s.HisCall; txtDxGrid.Text = ""; lastRcvdReport = ""; OnDxChanged(); }
+            if (s.ReportRcvd != "") lastRcvdReport = s.ReportRcvd;
+            if (s.Ntx != 0) SelectStep(s.Ntx - 1);
+            string fine = s.QsoDone ? ". QSO completo: scrivilo nel log" : "";
+            string chi = s.FromNet ? " (rete neurale)" : "";
+            if (s.StopTx) { if (txEnabled) StopTx(null); seqNote = "Auto Seq: " + s.Why + chi + fine; }
+            else seqNote = "Auto Seq: " + s.Why + chi + ", ora Tx" + s.Ntx + fine;
+            return true;
+        }
+
         void LogQso()
         {
             string call = (txtDxCall.Text ?? "").Trim().ToUpperInvariant();
@@ -1215,11 +1262,12 @@ namespace YAPING
             string grid = (txtDxGrid.Text ?? "").Trim().ToUpperInvariant();
             DateTime t = DateTime.UtcNow;
             string band = bandMhz switch { 28 => "10m", 40 => "8m", 50 => "6m", 70 => "4m", 144 => "2m", 222 => "1.25m", 432 => "70cm", _ => "" };
-            string sent = (txtReport.Text ?? "").Trim();
+            string sent = sentReport != "" ? sentReport : (txtReport.Text ?? "").Trim();   // quello mandato con le macro
+            bool contest = mode != MsMode.MSK144 && macros.Kind == MacroKind.Contest;
             string F(string k, string v) => string.IsNullOrEmpty(v) ? "" : "<" + k + ":" + System.Text.Encoding.UTF8.GetByteCount(v) + ">" + v + " ";
             string rec = F("CALL", call) + F("GRIDSQUARE", grid) + F("MODE", mode.ToString()) + F("BAND", band)
                        + F("FREQ", FreqFor(bandMhz, mode).ToString("0.000###", CultureInfo.InvariantCulture)) + F("QSO_DATE", t.ToString("yyyyMMdd")) + F("TIME_ON", t.ToString("HHmmss"))
-                       + F("RST_SENT", sent) + F("RST_RCVD", lastRcvdReport) + F("PROP_MODE", "MS")
+                       + F("RST_SENT", sent) + F("RST_RCVD", lastRcvdReport) + (contest ? F("STX", macros.Serial.ToString()) : "") + F("PROP_MODE", "MS")
                        + F("STATION_CALLSIGN", set.Get("mio_nominativo", "").ToUpperInvariant()) + F("MY_GRIDSQUARE", MyGrid()) + "<EOR>\n";
             try
             {
@@ -1227,14 +1275,15 @@ namespace YAPING
                 if (!File.Exists(path)) File.WriteAllText(path, "YA-PING log\n<ADIF_VER:5>3.1.4 <PROGRAMID:7>YA-PING <EOH>\n");
                 File.AppendAllText(path, rec);
                 lblStatus.Text = "Log: " + call + " " + mode + " " + band + " scritto in " + path;
+                if (contest) { set.Set("macro_numero", Math.Min(999, macros.Serial + 1).ToString()); MakeTxMessages(); }   // numero progressivo del prossimo QSO
             }
             catch (Exception ex) { lblStatus.Text = "Log: " + ex.Message; }
         }
 
         // ------------------------------------------------------------------ opzioni
-        async Task OpenOptions()
+        async Task OpenOptions(string pagina = null)
         {
-            var w = new OptionsWindow(set, Resources);
+            var w = new OptionsWindow(set, Resources, pagina);
             await w.ShowDialog(this);
             if (w.Changed)
             {
@@ -1253,13 +1302,23 @@ namespace YAPING
         }
 
         // ------------------------------------------------------------------ foto per le prove (anche in CI)
-        public async Task SaveShot(string file)
+        public async Task SaveShot(string file, Window w = null)
         {
+            w ??= this;
             await Task.Delay(300);
-            var px = new PixelSize((int)Bounds.Width, (int)Bounds.Height);
+            var px = new PixelSize((int)w.Bounds.Width, (int)w.Bounds.Height);
             using var bmp = new RenderTargetBitmap(px, new Vector(96, 96));
-            bmp.Render(this);
+            bmp.Render(w);
             bmp.Save(file);
+        }
+
+        /// <summary>Foto di una pagina delle Opzioni (--opzioni Macro --foto-ping file.png).</summary>
+        public async Task SaveOptionsShot(string pagina, string file)
+        {
+            var w = new OptionsWindow(set, Resources, pagina);
+            w.Show(this);
+            await SaveShot(file, w);
+            w.Close();
         }
     }
 }

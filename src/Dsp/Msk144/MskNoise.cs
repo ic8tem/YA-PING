@@ -309,11 +309,32 @@ namespace YAPING.Dsp.Msk144
             return ns;
         }
 
-        /// <summary>Righe strette e costanti (Hz) del periodo intero (in MSHV-IC8TEM st = 0).</summary>
-        public static int ZapFindLines(double[] x, int n, double fs, double[] lines)
+        /// <summary>Tempo reale: spettri delle ultime 32 fette (circa 5,5 s), per riconoscere le portanti da un blocco all'altro.</summary>
+        public sealed class ZapState
+        {
+            public const int Ring = 32;
+            public double[] Spec, Tone;
+            public int Nbin, Nsl, Pos;
+        }
+
+        /// <summary>Righe strette e costanti (Hz): del periodo intero, oppure (st) delle ultime fette in tempo reale.</summary>
+        public static int ZapFindLines(double[] x, int n, double fs, double[] lines, ZapState st = null)
         {
             int ns = ZapSlices(x, n, fs, out double[] src, out double[] tones, out int kb0, out int nbin);
             int nsl = ns;
+            if (st != null)
+            {
+                if (st.Nbin != nbin) { st.Nbin = nbin; st.Nsl = st.Pos = 0; st.Spec = new double[ZapState.Ring * nbin]; st.Tone = new double[ZapState.Ring]; }
+                for (int s = 0; s < ns; ++s)
+                {
+                    Array.Copy(src, s * nbin, st.Spec, st.Pos * nbin, nbin);
+                    st.Tone[st.Pos] = tones[s];
+                    st.Pos = (st.Pos + 1) % ZapState.Ring;
+                    if (st.Nsl < ZapState.Ring) st.Nsl++;
+                }
+                src = st.Spec; nsl = st.Nsl;
+                tones = new double[nsl]; Array.Copy(st.Tone, tones, nsl);
+            }
             if (nsl < 12 || nbin < 40) return 0;
             double[] tc = (double[])tones.Clone();
             if (Median(tc, tc.Length) > ZAP_TONE) return 0;   // segnale MSK quasi sempre presente: nessun notch

@@ -3,7 +3,7 @@
 // Licenza GNU GPL v3 o successiva.
 // Decodifica del periodo intero (non in tempo reale) di MSK144 (77 bit, LDPC 128,90) e, con ShortMessages, dei
 // messaggi brevi MSK40 "<CALL1 CALL2> R+06". Strumenti anti-disturbo IC8TEM: blanker 1-3 e ZAP delle portanti.
-// Omessi: decodifica in tempo reale, MSKMS, opdetmsk144 (solo clic del mouse), equalizzazione Rx, colori e segnali Qt.
+// La decodifica in tempo reale e' in Msk144Realtime.cs. Omessi: MSKMS, opdetmsk144 (solo clic del mouse), equalizzazione Rx, colori e segnali Qt.
 using System;
 using System.Collections.Generic;
 using System.Numerics;
@@ -11,7 +11,7 @@ using static YAPING.Dsp.Msk144.MskMath;
 
 namespace YAPING.Dsp.Msk144
 {
-    public sealed class Msk144Decoder : IMsDecoder
+    public sealed partial class Msk144Decoder : IMsDecoder
     {
         public MsMode Mode => MsMode.MSK144;
         public int SampleRate => 12000;
@@ -86,23 +86,28 @@ namespace YAPING.Dsp.Msk144
             {
                 outList.Clear();
                 o = o ?? new MsDecodeOptions();
-                G_DfTolerance = Math.Max(0, o.DfTolerance);
-                G_RxFreq = Math.Min(2500.0, Math.Max(500.0, (double)o.RxFreq));
-                s_msk_nb_mode = o.MskNoiseBlanker;
-                s_msk_zap = o.MskZap;
-                s_time = o.Time ?? "000000";
-                // messaggi brevi del mio QSO: hash <MIO SUO> e <SUO MIO> (nbm_SetMsk40Qso di NBMODES)
-                string my = ShortMessages ? (o.MyCall ?? "").Trim().ToUpperInvariant() : "";
-                string his = ShortMessages ? (o.HisCall ?? "").Trim().ToUpperInvariant() : "";
-                if (my != qsoMy || his != qsoHis)
-                {
-                    qsoMy = my; qsoHis = his;
-                    bool qso = my.Length > 0 && his.Length > 0;
-                    hash_msk40_all_calls(0, qso ? my + " " + his : " ");
-                    hash_msk40_all_calls(1, qso ? his + " " + my : " ");
-                }
+                ApplyOptions(o);
                 SetDecode(samples, samples?.Length ?? 0);
                 return new List<MsDecode>(outList);
+            }
+        }
+
+        void ApplyOptions(MsDecodeOptions o)
+        {
+            G_DfTolerance = Math.Max(0, o.DfTolerance);
+            G_RxFreq = Math.Min(2500.0, Math.Max(500.0, (double)o.RxFreq));
+            s_msk_nb_mode = o.MskNoiseBlanker;
+            s_msk_zap = o.MskZap;
+            s_time = o.Time ?? "000000";
+            // messaggi brevi del mio QSO: hash <MIO SUO> e <SUO MIO> (nbm_SetMsk40Qso di NBMODES)
+            string my = ShortMessages ? (o.MyCall ?? "").Trim().ToUpperInvariant() : "";
+            string his = ShortMessages ? (o.HisCall ?? "").Trim().ToUpperInvariant() : "";
+            if (my != qsoMy || his != qsoHis)
+            {
+                qsoMy = my; qsoHis = his;
+                bool qso = my.Length > 0 && his.Length > 0;
+                hash_msk40_all_calls(0, qso ? my + " " + his : " ");
+                hash_msk40_all_calls(1, qso ? his + " " + my : " ");
             }
         }
 
@@ -150,7 +155,7 @@ namespace YAPING.Dsp.Msk144
         }
 
         // ================================================================ segnale analitico + anti-disturbo IC8TEM
-        void analytic_msk144_2(double[] d, int npts, int nfft, Complex[] c, bool fclean)
+        void analytic_msk144_2(double[] d, int npts, int nfft, Complex[] c, bool fclean, MskNoise.ZapState zapState = null)
         {
             double fac = 2.0 / nfft;
             int nh = nfft / 2;
@@ -183,7 +188,7 @@ namespace YAPING.Dsp.Msk144
                     MskNoise.LpcBlank(xr, npts);
                     for (int i = 0; i < npts; i++) c[i] = new Complex(fac * xr[i], 0.0);
                 }
-                if (s_msk_zap) zap_nl = MskNoise.ZapFindLines(xr, npts, DEC_SAMPLE_RATE, zap_lines);
+                if (s_msk_zap) zap_nl = MskNoise.ZapFindLines(xr, npts, DEC_SAMPLE_RATE, zap_lines, zapState);
             }
             for (int j = npts; j < nfft; j++) c[j] = Complex.Zero;
             four2a_c2c(c, nfft, -1);

@@ -15,8 +15,8 @@ Gira su Windows 10/11 e Windows 7 SP1 (4 GB, 2 core), Linux x86_64 e ARM (Raspbe
 - all'avvio la **Vista MSHV** di NBMODES 1.10.0 (bozzetti approvati in docs/ya-ping).
 
 ## Versione 0.3
-Ricezione: audio dalla radio, display meteor scatter, decodifica a fine periodo (15/30 s) o col clic su un ping, file WAV, previsioni di YA-MS.
-Trasmissione nei cinque modi con i generatori di MSHV: PTT con VOX, RTS/DTR o CAT (Hamlib rigctld), Auto Seq, watchdog, log ADIF.
+Ricezione: audio dalla radio, display meteor scatter, decodifica a fine periodo (15/30 s), in tempo reale per MSK144, o col clic su un ping, file WAV, previsioni di YA-MS.
+Trasmissione nei cinque modi con i generatori di MSHV: PTT con VOX, RTS/DTR o CAT (Hamlib rigctld), macro Tx come MSHV, Auto Seq (nei modi a testo libero con una piccola rete neurale che riconosce i messaggi rovinati), watchdog, log ADIF.
 La trasmissione non parte mai da sola: serve «Abilita TX» premuto dall'operatore.
 
 ## Scaricare

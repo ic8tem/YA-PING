@@ -11,12 +11,17 @@ QUESTA VERSIONE (0.3)
     Attività di banda e Frequenza RX, Tx1-Tx6, corrispondente. Clic su un ping per decodificarlo (destro: finestra doppia).
     Si stringe sugli schermi piccoli (provata a 1024x768 e 1024x600).
   - Pillole «MSHV | YA-MS» in alto (o F2): la grafica completa di YA-MS nella stessa finestra; la ricezione continua.
-  - Ricezione dall'ingresso audio e decodifica a fine periodo dei cinque modi; apertura e decodifica dei file WAV.
+  - Ricezione dall'ingresso audio e decodifica a fine periodo dei cinque modi, MSK144 anche in tempo reale (pulsante «Tempo reale»); apertura e decodifica dei file WAV.
   - ZAP delle portanti e NB2 che risparmia i ping (come NBMODES).
   - Angolo beta di McKinley solo con il radiante basso: fino a 20 gradi di elevazione, valore che scegli tu.
   - Trasmissione nei cinque modi (generatori di MSHV): Abilita TX, Ferma TX, Accorda, Watchdog TX, Auto Seq, Rientro CQ,
     Log QSO (ADIF in data/ya-ping_log.adi). PTT con VOX, RTS/DTR sulla porta seriale o CAT con Hamlib rigctld;
     con CAT la radio va da sola sulla frequenza scelta. La trasmissione non parte mai da sola.
+  - Macro dei messaggi come MSHV (☰ > «Macro dei messaggi Tx…»): sette per FSK441, JTMS, ISCAT e JT6M (regione 1, 2 o 3;
+    rapporto, locatore, RSQ e numero) e sette per MSK144, con i segnaposto %M %T %R %G4 %G6 %QRG %N %O %H %SO %SH.
+  - Auto Seq in FSK441, JTMS, ISCAT e JT6M: legge il messaggio del corrispondente e sceglie il successivo. Se il testo è
+    rovinato lo riconosce una piccola rete neurale, che ferma anche le righe dei QSO altrui. Un rapporto non leggibile non
+    si conferma mai: si aspetta il ping dopo. La rete è addestrata con segnali simulati, non ancora con registrazioni in aria.
   - Dopo: KST, sked, orizzonte e ionizzazione.
 
 INSTALLAZIONE

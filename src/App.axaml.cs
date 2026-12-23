@@ -42,7 +42,7 @@ namespace YAMS
                         if (Program.PingShot != null)
                         {
                             await System.Threading.Tasks.Task.Delay(System.TimeSpan.FromSeconds(Program.PingShotSec));
-                            try { await w.SaveShot(Program.PingShot); } catch (System.Exception ex) { System.Console.Error.WriteLine(ex); }
+                            try { if (Program.PingOpzioni != null) await w.SaveOptionsShot(Program.PingOpzioni, Program.PingShot); else await w.SaveShot(Program.PingShot); } catch (System.Exception ex) { System.Console.Error.WriteLine(ex); }
                             desktop.Shutdown();
                         }
                     };

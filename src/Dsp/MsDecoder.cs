@@ -21,6 +21,7 @@ namespace YAPING.Dsp
         public int Deep = 1;                // profondita' (MSHV SetDecoderDeep)
         public int Period = 30;             // durata del periodo in secondi
         public char IscatSubmode = 'A';     // ISCAT-A (MSHV modo 4) o ISCAT-B (MSHV modo 5)
+        public MsDecodeOptions Clone() => (MsDecodeOptions)MemberwiseClone();
         public bool MskShort, MskSwl;       // MSK144: messaggi brevi MSK40 («Sh») e ascolto dei QSO altrui («SWL»), come MSHV
     }
 
