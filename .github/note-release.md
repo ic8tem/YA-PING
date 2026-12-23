@@ -32,6 +32,8 @@ A cura di Costantino IC8TEM. Licenza GNU GPL v3.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-PING/releases/download/v@VER@/YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 0.3.1: lingua slovena (Slovenščina) nelle linguette riprese da YA-MS; la finestra principale resta in italiano. *New: Slovenian in the tabs shared with YA-MS; the main window is still in Italian.*
+
 Novità della 0.3.0 (trasmissione):
 - trasmissione in MSK144 (anche messaggi brevi Sh), FSK441, JTMS, ISCAT e JT6M con i generatori di MSHV portati in C#, provati contro MSHV e ridecodificati;
 - Abilita TX nel periodo scelto (TX 1° o 2°), Ferma TX (anche nella fascia), Accorda, Watchdog TX, Auto Seq, Rientro CQ, Log QSO in ADIF;
