@@ -55,7 +55,8 @@ namespace YAMS
             new[] { "zh-tw", "中文 (繁體)" },
             new[] { "ja", "日本語" },
             new[] { "ko", "한국어" },
-            new[] { "sk", "Slovenčina" }   // la 37a lingua, come YAEC, YA-NEC e LIVETROPOVHF (armonizzazione del 27/11/2026)
+            new[] { "sk", "Slovenčina" },   // la 37a lingua, come YAEC, YA-NEC e LIVETROPOVHF (armonizzazione del 27/11/2026)
+            new[] { "sl", "Slovenščina" }   // la 38a lingua, come YA-NEC e YA-PROP (23/12/2026)
         };
 
         // cultura per numeri e date di ogni lingua
@@ -97,7 +98,8 @@ namespace YAMS
             new[] { "zh-tw", "zh-TW" },
             new[] { "ja", "ja-JP" },
             new[] { "ko", "ko-KR" },
-            new[] { "sk", "sk-SK" }
+            new[] { "sk", "sk-SK" },
+            new[] { "sl", "sl-SI" }
         };
 
         // il dizionario viene sostituito per intero (lettura sicura anche dai thread secondari)
