@@ -32,6 +32,8 @@ A cura di Costantino IC8TEM. Licenza GNU GPL v3.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-PING/releases/download/v@VER@/YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 0.3.2: pulsanti GitHub (la pagina del programma) e Ko-fi nella finestra principale. *New: GitHub and Ko-fi buttons in the main window.*
+
 Novità della 0.3.1: lingua slovena (Slovenščina) nelle linguette riprese da YA-MS; la finestra principale resta in italiano. *New: Slovenian in the tabs shared with YA-MS; the main window is still in Italian.*
 
 Novità della 0.3.0 (trasmissione):

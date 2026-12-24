@@ -395,6 +395,13 @@ namespace YAPING
             chkNb2 = Chk("NB2", set.GetB("nb2", false), "NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).");
             chkZap.IsCheckedChanged += (s, e) => { rx.Zap = chkZap.IsChecked == true; rx.ResetCleaner(); ApplyDecoderOptions(); set.Set("zap", rx.Zap); };
             chkNb2.IsCheckedChanged += (s, e) => { rx.Nb2 = chkNb2.IsChecked == true; rx.ResetCleaner(); ApplyDecoderOptions(); set.Set("nb2", rx.Nb2); };
+            // pulsanti GitHub e Ko-fi: aprono la pagina nel browser
+            foreach (var (testo, url) in new[] { ("GitHub", "https://github.com/" + Updater.Repo), ("♥ Ko-fi", "https://ko-fi.com/ic8tem") })
+            {
+                var bl = B(testo, url);
+                bl.Click += (s, e) => { try { Dialogs.OpenWithDefaultApp(url); } catch { } };
+                r1r.Children.Add(bl);
+            }
             r1r.Children.Add(chkZap); r1r.Children.Add(chkNb2);
             DockPanel.SetDock(r1r, Dock.Right); row1.Children.Add(r1r);
             Grid.SetRow(row1, 1); g.Children.Add(row1);
