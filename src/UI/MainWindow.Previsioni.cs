@@ -48,21 +48,21 @@ namespace YAMS
 
         void BuildPrevTab()
         {
-            DockPanel p = Page(Lang.T("Attuazione sperimentale previsioni"));
+            DockPanel p = Page(It("Sperimentale", "Attuazione sperimentale previsioni"));
             numPrevFreq = N(28, 1300, Dm(cfg.GetD("prev_frequenza_MHz", 144)), 0, 1, 65);
             numPrevK = N(1, 4, Dm(cfg.GetD("prev_esponente", 3)), 2, 0.05m, 60);
             numPrevStation = N(0.01m, 100, Dm(cfg.GetD("prev_fattore_stazione", 1)), 2, 0.1m, 60);
-            Button btnRmob = B(Lang.T("Carica file RMOB dal disco..."));
+            Button btnRmob = B(It("RMOB dal disco…", "Carica file RMOB dal disco..."));
             btnRmob.Click += async (s, e) => await LoadRmobFile();
-            Button btnK = B(Lang.T("Ricava l'esponente dal file RMOB"));
+            Button btnK = B(It("Esponente da RMOB", "Ricava l'esponente dal file RMOB"));
             btnK.Click += async (s, e) => await FitExponentFromRmob();
-            Button btnKr = B(Lang.T("k dagli indici di popolazione"));
+            Button btnKr = B(It("k dagli indici", "k dagli indici di popolazione"));
             ToolTip.SetTip(btnKr, Lang.T("Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\n" +
                 "Teoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\n" +
                 "Il valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\n" +
                 "Attenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r."));
             btnKr.Click += async (s, e) => await ExponentFromPopIndex();
-            Button btnJp = B(Lang.T("Giappone: conteggi HRO mensili (IPRMO)..."));
+            Button btnJp = B(It("Giappone HRO…", "Giappone: conteggi HRO mensili (IPRMO)..."));
             ToolTip.SetTip(btnJp, Lang.T("Conteggi orari degli osservatori giapponesi sui fari HAM a 53 MHz (JA2SDA, JE3AKE, JJ1RLQ), dai file mensili di IPRMO: media per ora UTC traslata alla frequenza di arrivo e totali giornalieri."));
             btnJp.Click += async (s, e) => await ShowJapanHro();
             numPrevFreq.ValueChanged += (s, e) => UpdatePrevTab();
@@ -73,8 +73,9 @@ namespace YAMS
             ToolTip.SetTip(cmbPrevSrc, Lang.T("Conteggi di partenza della previsione. Le voci del Giappone (conteggio automatico di HROFFT a Ogaki sui fari HAM a 53 MHz, ogni 10 minuti) compaiono solo se il QTH è entro 3500 km dal Giappone."));
             RefreshPrevSources();
             cmbPrevSrc.SelectionChanged += (s, e) => { cfg.Set("prev_fonte", PrevSrcKey); UpdatePrevTab(); if (PrevSrcIndex > 0) StartHroUpdate(); };
-            DockTop(p, Row(L(Lang.T("Fonte dei conteggi")), cmbPrevSrc, L(Lang.T("Frequenza di arrivo MHz")), numPrevFreq, L(Lang.T("Esponente λ^k")), numPrevK,
-                           L(Lang.T("Fattore di stazione K")), numPrevStation, btnRmob, btnK, btnKr, btnJp, lblRmob));
+            Cx(numPrevFreq, 50); Cx(numPrevK, 46); Cx(numPrevStation, 50); cmbPrevSrc.MinWidth = 180;
+            DockTop(p, RowC(L(It("Conteggi", "Fonte dei conteggi")), cmbPrevSrc, L(It("Frequenza, MHz", "Frequenza di arrivo MHz")), numPrevFreq, L(Lang.T("Esponente λ^k")), numPrevK,
+                           L(It("Fattore K", "Fattore di stazione K")), numPrevStation, btnRmob, btnK, btnKr, btnJp, lblRmob));
 
             txtRmobObs = T(cfg.Get("rmob_osservatore", ""), 170, false);
             chkRmobAuto = C(Lang.T("prelievo automatico ogni 5 minuti (attivare solo con il permesso di RMOB)"), cfg.GetB("rmob_automatico", false));
@@ -91,14 +92,25 @@ namespace YAMS
             // impostazioni di RMOB: nella linguetta Impostazioni (richiesta dell'autore, 14/11/2026)
             rmobRow = Row(L(Lang.T("Osservatore RMOB")), txtRmobObs, btnRmobNow, chkRmobAuto);
 
-            lblPrevNote = new TextBlock { Foreground = Pal.B(Pal.OrangeText), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(6, 4, 6, 4) };
+            lblPrevNote = new TextBlock { Foreground = Pal.B(Pal.OrangeText), FontSize = 11, MaxLines = 1, TextTrimming = TextTrimming.CharacterEllipsis, Margin = new Thickness(8, 3, 8, 3) };
+            WhenChanged(lblPrevNote, TextBlock.TextProperty, () => ToolTip.SetTip(lblPrevNote, new TextBlock { Text = lblPrevNote.Text, TextWrapping = TextWrapping.Wrap, MaxWidth = 560 }));
             DockTop(p, lblPrevNote);
 
-            Grid tl = new Grid { ColumnDefinitions = new ColumnDefinitions("60*,40*"), RowDefinitions = new RowDefinitions("50*,50*") };
+            Grid tl = new Grid { ColumnDefinitions = new ColumnDefinitions("57*,43*"), RowDefinitions = new RowDefinitions("50*,50*") };
             chartPrev48 = new SimpleChart();
             chartPrev24 = new SimpleChart();
             gridPrev = MakeTable(new[] { Lang.T("Ora UTC"), Lang.T("Collm stessa ora"), Lang.T("Traslato"), Lang.T("Indice sciami tratta"), Lang.T("Previsione /ora"), Lang.T("Giudizio") },
-                                 new double[] { 110, 120, 100, 140, 130, 80 });
+                                 new double[] { 74, 62, 58, 56, 62, 40, 58 });
+            gridPrev.CellPad = 4; gridPrev.HeaderLines = false; gridPrev.HeaderHeight = 22; gridPrev.HeaderFontSize = 11;
+            // le 24 ore tutte in vista: righe piu' basse quando la finestra e' bassa; colonne larghe quanto lo spazio
+            gridPrev.SizeChanged += (s, e) =>
+            {
+                double k = Math.Max(0.5, UiScale.Font), kw = Math.Max(1, e.NewSize.Width / k / 410);
+                double[] bw = { 74, 62, 58, 56, 62, 40, 58 };
+                for (int i = 0; i < bw.Length; i++) gridPrev.ColumnWidths[i] = bw[i] * kw;
+                gridPrev.RowHeight = Math.Max(14, Math.Min(22, (e.NewSize.Height / k - gridPrev.HeaderHeight - 1) / 24));
+                gridPrev.Refresh();
+            };
             gridPrev.Selectable = false;
             Grid.SetColumn(chartPrev48, 0); Grid.SetRow(chartPrev48, 0);
             Grid.SetColumn(chartPrev24, 0); Grid.SetRow(chartPrev24, 1);
@@ -228,7 +240,10 @@ namespace YAMS
                     Lang.F("Fonte: {0}. Conteggio automatico di HROFFT ogni 10 minuti, un po' più alto di quello a mano: valore relativo, da tarare con i file mensili RMOJ (pulsante Giappone).",
                            HroOgaki.Stations[PrevSrcIndex - 1].Status.Length > 0 ? srcName + " - " + HroOgaki.Stations[PrevSrcIndex - 1].Status : srcName);
             chartPrev48.Series.Clear(); chartPrev24.Series.Clear();
-            gridPrev.Columns = new List<string> { Lang.T("Ora UTC"), Lang.T("Collm stessa ora").Replace("Collm", srcName), Lang.F("Traslato {0}", f.ToString("F0")), Lang.T("Indice sciami tratta"), Lang.F("Previsione {0} /ora", f.ToString("F0")), Lang.T("± √N"), Lang.T("Giudizio") };
+            List<string> pieno = new List<string> { Lang.T("Ora UTC"), Lang.T("Collm stessa ora").Replace("Collm", srcName), Lang.F("Traslato {0}", f.ToString("F0")), Lang.T("Indice sciami tratta"), Lang.F("Previsione {0} /ora", f.ToString("F0")), Lang.T("± √N"), Lang.T("Giudizio") };
+            // intestazioni corte come nel bozzetto approvato; il testo intero nel fumetto
+            gridPrev.Columns = Lang.Code == "it" ? new List<string> { "Ora UTC", srcName, "Traslato", "Indice", "Prev./ora", "± √N", "Giudizio" } : pieno;
+            gridPrev.HeaderTips = pieno.ToArray();
             gridPrev.Rows = new List<TableRow>();
             if (collm == null)
             {

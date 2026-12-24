@@ -22,6 +22,8 @@ namespace YAMS
                 try { cfg = new Config(System.IO.Path.Combine(AppPaths.DataDir, "config.ini")); } catch { }
                 try { Lang.Init(Program.ScreenshotLang ?? (cfg != null ? cfg.Get("lingua", "") : "")); } catch { }
                 // schema di colori (chiave "tema" di config.ini, oppure --tema per le fotografie) prima di costruire la finestra
+                // i colori della Vista MSHV una volta sola anche per la grafica di YA-MS; poi vale la scelta in Impostazioni > Aspetto
+                try { if (cfg != null && Program.ScreenshotTheme == null && cfg.Get("tema_mshv", "") == "") { cfg.Set("tema", "mshv"); cfg.Set("tema_mshv", "1"); cfg.Save(); } } catch { }
                 try { Tema.Imposta(Tema.DaChiave(Program.ScreenshotTheme ?? (cfg != null ? cfg.Get("tema", "chiaro") : "chiaro"))); } catch { }
                 if (Program.ScreenshotDir != null)
                 {
@@ -39,6 +41,7 @@ namespace YAMS
                         if (Program.PingMode != null) w.SetMode(Program.PingMode);
                         if (Program.PingWav != null) w.DecodeWav(Program.PingWav);
                         if (Program.PingVista == "yams") w.ShowYams();
+                        if (Program.ProvaRotore > 0) { try { System.Environment.ExitCode = await w.ProvaRotore(Program.ProvaRotore); } catch (System.Exception ex) { System.Console.Error.WriteLine(ex); System.Environment.ExitCode = 1; } }
                         if (Program.PingShot != null)
                         {
                             await System.Threading.Tasks.Task.Delay(System.TimeSpan.FromSeconds(Program.PingShotSec));

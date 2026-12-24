@@ -98,7 +98,7 @@ namespace YAMS
                 Detach(rmobRow)));
 
             // --- Righe dei comandi e cartella dei dati
-            CheckBox chkRows = C(Lang.T("Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)"), topRows == null || topRows[0].IsVisible);
+            CheckBox chkRows = C(It("Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)", "Mostra le righe dei comandi sopra le linguette (lo stesso del pulsante «Comandi»)"), topRows == null || topRows[0].IsVisible);
             chkRows.IsCheckedChanged += (s, e) => SetRowsVisible(chkRows.IsChecked == true, true);
             SelectableTextBlock dir = new SelectableTextBlock { Text = dataDir, Foreground = Pal.B(Pal.Fore), FontFamily = Pal.Mono, FontSize = 12.5, TextWrapping = TextWrapping.Wrap };
             col.Children.Add(SettingsSection(Lang.T("Programma"), Pal.Muted, null,

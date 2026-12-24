@@ -54,7 +54,9 @@ namespace YAMS
 
         double scrollY = 0;
         const double DefaultColumnWidth = 80;
-        const double CellPad = 5;
+        public double CellPad = 5;
+        public int MarkColumn = -1;        // intestazione in evidenza (l'ora del calcolo)
+        public bool HeaderLines = true;    // righe verticali fra le intestazioni
 
         // intestazione: colori dello schema scelto (Pal.TableHead*), letti a ogni disegno
         static Color HeaderBack { get { return Pal.TableHead; } }
@@ -290,8 +292,8 @@ namespace YAMS
                     Rect cell = new Rect(x, 0, w[c], hh);
                     x += w[c];
                     if (Columns != null && c < Columns.Count && !string.IsNullOrEmpty(Columns[c]))
-                        DrawCellText(ctx, Ft(Columns[c], HeaderFontSize * k, HeaderFore, false, false), cell, Align(c));
-                    if (c < n - 1) ctx.DrawLine(hl, new Point(Math.Round(x) - 0.5, 4), new Point(Math.Round(x) - 0.5, hh - 4));
+                        DrawCellText(ctx, Ft(Columns[c], HeaderFontSize * k, c == MarkColumn ? Pal.Fore : HeaderFore, c == MarkColumn, false), cell, Align(c));
+                    if (HeaderLines && c < n - 1) ctx.DrawLine(hl, new Point(Math.Round(x) - 0.5, 4), new Point(Math.Round(x) - 0.5, hh - 4));
                 }
                 ctx.DrawLine(hl, new Point(0, hh - 0.5), new Point(Wd, hh - 0.5));
             }

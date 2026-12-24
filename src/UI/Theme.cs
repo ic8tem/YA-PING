@@ -98,6 +98,11 @@ namespace YAMS
         public static Color HeatBack(double eff)
         {
             int a = (int)(Math.Max(0, Math.Min(100, eff)) * 1.6);
+            if (Tema.Schema == Tema.SchemaMshv)
+            {
+                double e = Math.Max(0, Math.Min(100, eff));   // dal blu del fondo al giallo
+                return e < 1 ? Rgb(20, 26, 41) : Rgb((int)(20 + e * 2.3), (int)(60 + e * 1.5), (int)(90 - e * 0.6));
+            }
             if (Tema.Scuro) return Rgb(30 + a / 2, 30 + a / 3, 34);   // come nello schema originale
             double t = a / 160.0;   // schemi chiari: dal bianco carta all'ambra
             return Rgb((int)(Panel.R + (250 - Panel.R) * t), (int)(Panel.G + (196 - Panel.G) * t), (int)(Panel.B + (90 - Panel.B) * t));
@@ -106,6 +111,7 @@ namespace YAMS
         // testo delle celle con efficienza alta (null = colore della riga)
         public static Color? HeatFore(double eff)
         {
+            if (Tema.Schema == Tema.SchemaMshv) return eff > 55 ? Rgb(0, 0, 0) : (Color?)null;
             if (eff < 50) return null;
             return Tema.Scuro ? Yellow : Rgb(90, 40, 0);
         }
@@ -124,6 +130,27 @@ namespace YAMS
             HotPink = Rgb(240, 120, 240);
             HotGrey = Rgb(150, 150, 150);
             Silver = Rgb(192, 192, 192);
+            if (schema == Tema.SchemaMshv)
+            {
+                // "MSHV": gli stessi colori della Vista MSHV (bozzetti approvati da IC8TEM il 24/12/2026)
+                Back = Rgb(27, 32, 48); Panel = Rgb(31, 37, 55); Panel2 = Rgb(27, 32, 48); Panel3 = Rgb(44, 53, 80);
+                Track = Rgb(21, 26, 39); Border = Rgb(42, 50, 71);
+                Fore = Rgb(232, 236, 245); Muted = Rgb(163, 174, 198);
+                Azure = Rgb(125, 211, 252); AzureDark = Rgb(24, 40, 62); Violet = Rgb(192, 132, 252); Green = Rgb(134, 239, 172);
+                Yellow = Rgb(255, 210, 31); Orange = Rgb(251, 146, 60); OrangeDark = Rgb(58, 42, 18); OrangeText = Rgb(254, 215, 170);
+                Pink = Rgb(240, 171, 252); Red = Rgb(255, 123, 123);
+                Card = Panel; Field = Rgb(11, 14, 22); FieldFore = Fore;
+                ChartBg = Back; ChartGrid = Border; ChartText = Muted;
+                OkBg = Rgb(20, 50, 31); WarnBg = OrangeDark;
+                BarFore = Fore; BarMuted = Muted; BarHover = Rgb(34, 42, 61);
+                AccentFore = Rgb(255, 255, 255); AccentHover = Rgb(59, 116, 240);
+                Pill = Panel3; PillFore = Fore; PillBorder = Panel3; PillHover = Rgb(58, 69, 96);
+                Select = Rgb(38, 50, 79);
+                TableHead = Back; TableHeadFore = Muted; TableHeadLine = Border;
+                CodeBack = Field; CodeHead = Yellow; CodeLabel = Azure; CodeText = Fore;
+                Desk = Track;
+                return;
+            }
             if (schema == Tema.SchemaScia)
             {
                 // "Scia meteorica": la tavolozza originale di YA-MS
@@ -247,14 +274,14 @@ namespace YAMS
     {
         public static int Schema;
         public static bool Scuro;
-        public const int SchemaScia = 11;
+        public const int SchemaScia = 11, SchemaMshv = 12;
         public static readonly string[] PastelloChiave = { "azzurro", "arancione", "acquamarina", "verde", "rosa", "lilla", "indaco", "marrone" };
         public static readonly string[] PastelloNome = { "Pastello azzurro", "Pastello arancione", "Pastello acquamarina", "Pastello verde", "Pastello rosa", "Pastello lilla", "Pastello indaco", "Pastello marrone" };
         public static readonly Color[] PastelloTinta = {
             Color.FromRgb(70, 150, 230), Color.FromRgb(240, 140, 50), Color.FromRgb(40, 180, 170), Color.FromRgb(80, 170, 90),
             Color.FromRgb(230, 110, 160), Color.FromRgb(160, 120, 210), Color.FromRgb(80, 90, 190), Color.FromRgb(150, 105, 70) };
 
-        public static int Count { get { return SchemaScia + 1; } }
+        public static int Count { get { return SchemaMshv + 1; } }
 
         // nomi italiani (da tradurre con Lang.T) nell'ordine degli indici
         public static string[] Names
@@ -265,6 +292,7 @@ namespace YAMS
                 n[0] = "Chiaro"; n[1] = "Notte"; n[2] = "Nero";
                 for (int i = 0; i < PastelloNome.Length; i++) n[3 + i] = PastelloNome[i];
                 n[SchemaScia] = "Scia meteorica";
+                n[SchemaMshv] = "MSHV";
                 return n;
             }
         }
@@ -275,6 +303,7 @@ namespace YAMS
             get
             {
                 if (Schema == SchemaScia) return "scia";
+                if (Schema == SchemaMshv) return "mshv";
                 if (Schema == 2) return "nero";
                 if (Schema == 1) return "scuro";
                 if (Schema >= 3 && Schema < 3 + PastelloChiave.Length) return "pastello-" + PastelloChiave[Schema - 3];
@@ -286,6 +315,7 @@ namespace YAMS
         {
             k = (k ?? "").Trim().ToLowerInvariant();
             if (k == "scia") return SchemaScia;
+            if (k == "mshv") return SchemaMshv;
             if (k == "nero") return 2;
             if (k == "scuro") return 1;
             if (k.StartsWith("pastello-")) { int i = Array.IndexOf(PastelloChiave, k.Substring(9)); if (i >= 0) return 3 + i; }
@@ -294,8 +324,8 @@ namespace YAMS
 
         public static void Imposta(int schema)
         {
-            Schema = Math.Max(0, Math.Min(SchemaScia, schema));
-            Scuro = Schema == 1 || Schema == 2 || Schema == SchemaScia;
+            Schema = Math.Max(0, Math.Min(SchemaMshv, schema));
+            Scuro = Schema == 1 || Schema == 2 || Schema == SchemaScia || Schema == SchemaMshv;
             Pal.Load(Schema);
             ApplicaStili();
         }
@@ -317,11 +347,21 @@ namespace YAMS
             Res("YamsPillFore", Pal.PillFore);
             Res("YamsPillBorder", Pal.PillBorder);
             Res("YamsPillHover", Pal.PillHover);
-            Res("YamsAccent", Pal.Azure);
+            bool mshv = Schema == SchemaMshv;   // pulsanti pieni blu, linguette ardesia, niente contorni
+            Res("YamsAccent", mshv ? Color.FromRgb(37, 99, 235) : Pal.Azure);
+            Res("YamsTabOn", mshv ? Pal.Panel3 : Pal.Azure);
+            Res("YamsTabOnFore", mshv ? Colors.White : Pal.AccentFore);
+            Res("YamsSubFore", mshv ? Colors.White : Pal.Azure);
+            Res("YamsSubLine", mshv ? Pal.Panel3 : Pal.Azure);
             Res("YamsAccentFore", Pal.AccentFore);
             Res("YamsAccentHover", Pal.AccentHover);
             Res("YamsTabFore", Pal.BarFore);
             Res("YamsTabHover", Pal.BarHover);
+            // nello schema MSHV caselle ed elenchi hanno il bordo sottile e scuro della Vista MSHV, non quello chiaro del tema
+            foreach (string k in new[] { "TextControlBorderBrush", "ComboBoxBorderBrush", "CalendarDatePickerBorderBrush", "TextControlBorderBrushDisabled", "ComboBoxBorderBrushDisabled" })
+                if (mshv) Res(k, Pal.Border); else Application.Current.Resources.Remove(k);
+            foreach (string k in new[] { "TextControlBorderBrushPointerOver", "ComboBoxBorderBrushPointerOver", "CalendarDatePickerBorderBrushPointerOver" })
+                if (mshv) Res(k, Color.FromRgb(91, 107, 146)); else Application.Current.Resources.Remove(k);
         }
     }
 

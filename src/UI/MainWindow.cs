@@ -105,6 +105,7 @@ namespace YAMS
             if ((txtDxCall.Text ?? "") == call && (txtDx.Text ?? "") == grid) return;
             txtDxCall.Text = call ?? "";
             if (!string.IsNullOrEmpty(grid)) txtDx.Text = grid;
+            else if (string.IsNullOrEmpty(call)) { txtDx.Text = ""; return; }   // corrispondente cancellato nella Vista MSHV
             Recalc();
         }
         /// <summary>Quello che la finestra fa quando si chiude (salva le impostazioni, chiude le sessioni).</summary>
@@ -137,14 +138,15 @@ namespace YAMS
             tabs = new PillTabs();
             // pulsante "Comandi": ripiega le tre righe dei comandi per lasciare spazio ai grafici (utile con caratteri grandi)
             btnRows = new Button { Content = Lang.T("Comandi") + " ▴", VerticalAlignment = VerticalAlignment.Center };
-            btnRows.Classes.Add("pill");
+            btnRows.Classes.Add("pill"); Cx(btnRows);
             btnRows.Click += (s, e) => SetRowsVisible(!topRows[0].IsVisible, true);
             DockPanel.SetDock(btnRows, Dock.Right);
             tabs.Line.Children.Insert(0, btnRows);
             // scelta della lingua, in alto a destra (a destra del pulsante "Comandi")
             List<string> langNames = new List<string>();
             foreach (string[] lg in Lang.Languages) langNames.Add(lg[1]);
-            cmbLang = new ComboBox { ItemsSource = langNames, MinWidth = 120, Margin = new Thickness(6, 1, 0, 1), VerticalAlignment = VerticalAlignment.Center };
+            cmbLang = new ComboBox { ItemsSource = langNames, Margin = new Thickness(6, 1, 0, 1), VerticalAlignment = VerticalAlignment.Center };
+            Cx(cmbLang);
             cmbLang.SelectedIndex = Math.Max(0, Lang.IndexOf(Lang.Code));
             ToolTip.SetTip(cmbLang, Lang.T("Lingua dell'interfaccia"));
             cmbLang.SelectionChanged += (s, e) =>
@@ -170,9 +172,10 @@ namespace YAMS
             };
             // il tema si sceglie solo in Impostazioni > Aspetto; nella barra in alto resta solo la lingua (richiesta
             // dell'autore, IC8TEM, 16/11/2026). cmbTheme resta la casella "vera" che la copia in Impostazioni comanda.
-            DockTop(root, BuildHorizonBand());   // fascia sempre visibile sotto la riga dell'orario, sopra le linguette
             DockTop(root, tabs.Bar);
-            SetRowsVisible(cfg.GetD("comandi_visibili", 1) != 0, false);
+            DockTop(root, subBars);              // sottolinguette, poi la fascia sempre visibile degli orizzonti
+            DockTop(root, BuildHorizonBand());
+            SetRowsVisible(cfg.GetD("colonna_comandi", 1) != 0, false);
             status = new TextBlock { Text = Lang.T("Pronto"), Foreground = Pal.B(Pal.BarMuted), TextTrimming = TextTrimming.CharacterEllipsis };
             DockPanel sbLine = new DockPanel();
             btnUpdate = new Button { Content = Lang.T("Aggiornamenti"), Padding = new Thickness(8, 0), Margin = new Thickness(8, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center, FontSize = 11 };
@@ -187,6 +190,8 @@ namespace YAMS
             root.Children.Add(sb);
             BuildTabs();
             root.Children.Add(tabs.Host);   // riempie lo spazio restante
+            tabs.Changed = UpdateRowsButton; foreach (PillTabs st in tabs.Subs) if (st != null) st.Changed = UpdateRowsButton;
+            UpdateRowsButton();
             Content = root;
             InitCompact(root);   // modalita' compatta per schermi bassi (MainWindow.Compatta.cs)
 
@@ -320,10 +325,11 @@ namespace YAMS
             {
                 Line.Children.Add(strip);
                 Bar = sub ? new Border { Background = Pal.B(Pal.Panel2), BorderBrush = Pal.B(Pal.Border), BorderThickness = new Thickness(0, 0, 0, 1), Padding = new Thickness(8, 3), Child = Line }
-                          : new Border { Background = Pal.B(Pal.Track), Padding = new Thickness(8, 5), Child = Line };
+                          : new Border { Background = Pal.B(Pal.Track), Padding = new Thickness(8, 3), Child = Line };
                 IsSub = sub;
             }
             public readonly bool IsSub;
+            public Action Changed;
 
             public void Add(string title, Control page) { Add(title, page, null); }
 
@@ -337,6 +343,7 @@ namespace YAMS
                 buttons.Add(b);
                 strip.Children.Add(b);
                 page.IsVisible = false;
+                if (sub != null) sub.Bar.IsVisible = false;
                 pages.Add(page);
                 Host.Children.Add(page);
                 if (idx == 0) Select(0);
@@ -349,7 +356,9 @@ namespace YAMS
                 {
                     buttons[k].IsChecked = k == i;   // sempre esattamente una linguetta attiva
                     pages[k].IsVisible = k == i;
+                    if (Subs[k] != null) Subs[k].Bar.IsVisible = k == i;
                 }
+                Changed?.Invoke();
             }
         }
 
@@ -392,7 +401,7 @@ namespace YAMS
                 VerticalAlignment = VerticalAlignment.Center,
                 Background = Pal.B(Pal.Field),
                 Foreground = Pal.B(Pal.FieldFore),
-                CornerRadius = new CornerRadius(12)
+                CornerRadius = new CornerRadius(3)
             };
             n.Value = Math.Max(min, Math.Min(max, val));
             return n;
@@ -408,7 +417,7 @@ namespace YAMS
                 VerticalAlignment = VerticalAlignment.Center,
                 Background = Pal.B(Pal.Field),
                 Foreground = Pal.B(Pal.FieldFore),
-                CornerRadius = new CornerRadius(12)
+                CornerRadius = new CornerRadius(3)
             };
             if (upper)
                 t.LostFocus += (s, e) => { string u = (t.Text ?? "").ToUpperInvariant(); if (u != t.Text) t.Text = u; };
@@ -590,12 +599,7 @@ namespace YAMS
                 if (model != null) Recalc();
             });
 
-            // riga 2: strato E, lobo e antenna
             BuildRefrCheck();
-            Border row2 = Row(L(Lang.T("Quota scie km")), numLayer, chkLayerRadar,
-                              L(Lang.T("Elevazione lobo °")), numElev, OrangeBox(chkLobe),   // riquadro arancione come l'angolo beta
-                              L(Lang.T("Antenna Yagi: boom m")), numBoom, lblAnt);
-
             // riga 3: orologio, ora della volta celeste, giorno della tabella 24 h
             lblClock = L("--:--:-- UTC"); lblClock.FontFamily = Pal.Mono; lblClock.FontSize = 15; lblClock.FontWeight = FontWeight.Bold; lblClock.Foreground = Pal.B(Pal.Yellow);
             trackTime = new Slider { Minimum = -48, Maximum = 144, Value = 0, SmallChange = 1, LargeChange = 4, TickFrequency = 12, Width = 240, Margin = new Thickness(4, 0) };
@@ -607,7 +611,7 @@ namespace YAMS
             });
             lblSkyTime = L(Lang.T("Calcolo per: adesso")); lblSkyTime.Foreground = Pal.B(Pal.Azure);
             btnReal = B(Lang.T("Tempo reale"));
-            btnReal.Background = Brushes.Transparent; btnReal.BorderBrush = Pal.B(Pal.Violet); btnReal.Foreground = Pal.B(Pal.Violet);
+            if (Tema.Schema != Tema.SchemaMshv) { btnReal.Background = Brushes.Transparent; btnReal.BorderBrush = Pal.B(Pal.Violet); btnReal.Foreground = Pal.B(Pal.Violet); }
             btnReal.Click += (s, e) => ResetCalcTime();
             // data del calcolo: con l'ora attuale e lo spostamento del cursore (da -12 a +36 h) da' il momento del calcolo
             dtCalc = new CalendarDatePicker { SelectedDate = DateTime.UtcNow.Date, Width = 150, Margin = new Thickness(2, 3), FlowDirection = FlowDirection.LeftToRight };   // date sempre da sinistra a destra (arabo, ebraico, urdu)
@@ -620,20 +624,21 @@ namespace YAMS
                                    IsSnapToTickEnabled = true, Width = 160, Margin = new Thickness(4, 0) };
             UiScale.Set(pct0 / 100.0);
             WhenChanged(sldFont, RangeBase.ValueProperty, () => SetFontPercent(sldFont.Value));
-            Border row3 = Row(L(Lang.T("Ora")), lblClock, L(Lang.T("Data del calcolo (UTC)")), dtCalc, chkRefr,
-                              L(Lang.T("Hot spot dal punto medio km")), numHotKm, chkHotAuto);   // rifrazione e hot spot qui: la riga 2 resta su una riga
             // la linea del tempo (ore da -12 a +36, Tempo reale) vale solo per il Calcolo previsionale: sta in cima a quella
             // linguetta (richiesta dell'autore, 14/11/2026)
-            calcTimeRow = Row(L(Lang.T("Ore (da −12 a +36 h)")), trackTime, btnReal, lblSkyTime);
+            trackTime.Width = 140; trackTime.Margin = new Thickness(4, -10);   // il cursore non alza la riga delle sottolinguette
+            StackPanel timeLine = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 4 };
+            foreach (Control c in new Control[] { L(It("Ore da −12 a +36", "Ore (da −12 a +36 h)")), trackTime, Cx(btnReal), lblSkyTime }) { c.VerticalAlignment = VerticalAlignment.Center; timeLine.Children.Add(c); }
+            calcTimeRow = new Border { Child = timeLine };
             // la mia stazione (locator, quota, banda, Calcola): non piu' nella prima riga ma in cima alla colonna destra del
             // Traffico in diretta (richiesta dell'autore, 14/11/2026): BuildMyStationBox() in MainWindow.Traffico.cs.
             // Il puntamento sta nel riquadro del corrispondente, il carattere nella linguetta Impostazioni.
             // il corrispondente (nominativo, locator, quota) sta nel Calcolo previsionale, accanto alla mappa
             // (bozzetto B scelto dall'autore, 13/11/2026): BuildDxPanel()
 
-            DockTop(root, row2);
-            DockTop(root, row3);
-            topRows = new[] { row2, row3 };
+            // i comandi del calcolo stanno in una colonna a sinistra del Calcolo previsionale: MainWindow.Colonna.cs (24/12/2026)
+            colBox = new Border { Width = ColWidth, BorderBrush = Pal.B(Pal.Border), BorderThickness = new Thickness(0, 0, 1, 0) };
+            topRows = new[] { colBox };
         }
 
         Border[] topRows;
@@ -644,9 +649,12 @@ namespace YAMS
         {
             if (topRows == null) return;
             foreach (Border b in topRows) b.IsVisible = v;
-            if (btnRows != null) btnRows.Content = Lang.T("Comandi") + (v ? " ▴" : " ▾");
-            if (save) { cfg.Set("comandi_visibili", v); try { cfg.Save(); } catch { } }
+            if (btnRows != null) btnRows.Content = Lang.T("Comandi") + (v ? " ◂" : " ▸");
+            if (save) { cfg.Set("colonna_comandi", v); try { cfg.Save(); } catch { } }
         }
+
+        // il pulsante «Comandi» serve solo dove c'e' la colonna
+        void UpdateRowsButton() { if (btnRows != null && calcPage != null) btnRows.IsVisible = calcPage.IsVisible && tabs.Selected == 1; }
 
         // cursore "Carattere": nuova scala, poi controlli standard e testi costruiti con dimensioni proprie
         void SetFontPercent(double pct)
@@ -684,7 +692,7 @@ namespace YAMS
         {
             PillTabs g = new PillTabs(true);
             DockPanel p = new DockPanel { Background = Pal.B(Pal.Back) };
-            DockTop(p, g.Bar);
+            subBars.Children.Add(g.Bar);
             p.Children.Add(g.Host);
             tabs.Add(t, p, g);
             curGroup = g;
@@ -695,7 +703,7 @@ namespace YAMS
         void BuildTabs()
         {
             // ===== 1. Live e dati real-time: traffico in diretta, flusso radar, radar GRAVES, raccolta dati
-            Group(Lang.T("Live e dati real-time"));
+            Group(It("Diretta", "Live e dati real-time"));
 
             // --- Traffico in diretta: spot MS della raccolta dati sulla mappa azimutale (MainWindow.Traffico.cs)
             BuildTrafficTab();
@@ -735,42 +743,21 @@ namespace YAMS
 
             // ===== 2. Calcolo previsionale: volta celeste e calcolo, geometria e attenuazione, calcolo dell'efficienza,
             //          attuazione sperimentale previsioni
-            Group(Lang.T("Calcolo previsionale"));
+            Group(It("Previsioni", "Calcolo previsionale"));
 
             // --- Calcolo previsionale (ex "Volta celeste")
-            DockPanel p1 = Page(Lang.T("Calcolo previsionale"));   // ex linguetta "Volta celeste"
-            DockTop(p1, calcTimeRow);   // linea del tempo del calcolo
-            Grid sc = new Grid { ColumnDefinitions = new ColumnDefinitions("60*,40*") };
-            p1.Children.Add(sc);
+            DockPanel p1 = Page(It("Calcolo", "Calcolo previsionale"));   // ex linguetta "Volta celeste"
+            // linea del tempo del calcolo: accanto alle sottolinguette, solo in questa pagina
+            DockPanel.SetDock(calcTimeRow, Dock.Right);
+            curGroup.Line.Children.Insert(0, calcTimeRow);
+            WhenChanged(p1, Visual.IsVisibleProperty, () => calcTimeRow.IsVisible = p1.IsVisible);
             // pianta: mappa con tratta, Hot, lobo, zone PREV, linea di scorrimento dello sciame e scala dei gradi
-            // la legenda non e' piu' disegnata dentro la mappa: sta nella colonna a destra, sotto il corrispondente
+            // la legenda non e' disegnata dentro la mappa: tre voci in basso a sinistra, il resto con «Legenda»
             sky = new SkyView { ShowRadiants = false, ShowSkyRings = false, ShowDial = true, DrawCaption = false, ShowLegend = false };
             EventHandler<PointerReleasedEventArgs> onSky = (s, e) => OnSkyClick(e);
             sky.AddHandler(InputElement.PointerReleasedEvent, onSky, RoutingStrategies.Bubble, true);
-            // didascalia sotto la pianta (non piu' disegnata dentro la mappa), va a capo
             lblMapCaption = new TextBlock { Foreground = Pal.B(Pal.Muted), FontSize = 11.3, TextWrapping = TextWrapping.Wrap };
-            Border capBox = new Border { Background = Pal.B(Pal.Panel), Padding = new Thickness(8, 5), Child = lblMapCaption };
-            DockPanel skyCol = new DockPanel();
-            // fascia sopra la pianta: i dati di efficienza del momento di calcolo scelto con il cursore
-            lblEffStrip = new TextBlock { Foreground = Pal.B(Pal.Fore), FontSize = 13, FontWeight = FontWeight.SemiBold, TextWrapping = TextWrapping.Wrap };
-            Border effStrip = new Border
-            {
-                Background = Pal.B(Pal.Panel3), BorderBrush = Pal.B(Pal.Azure), BorderThickness = new Thickness(0, 0, 0, 2),
-                Padding = new Thickness(10, 6), Child = lblEffStrip
-            };
-            DockPanel.SetDock(effStrip, Dock.Top);
-            skyCol.Children.Add(effStrip);
-            DockPanel.SetDock(capBox, Dock.Bottom);
-            skyCol.Children.Add(capBox);
-            // accanto alla pianta: i dati del corrispondente (nominativo dal CALL3, locator, quota)
-            Grid skyRow = new Grid { ColumnDefinitions = new ColumnDefinitions("*,Auto") };
-            Grid.SetColumn(sky, 0);
-            Control dxPanel = BuildDxPanel();
-            Grid.SetColumn(dxPanel, 1);
-            skyRow.Children.Add(sky); skyRow.Children.Add(dxPanel);
-            skyCol.Children.Add(skyRow);   // riempie lo spazio restante
-            Grid.SetColumn(skyCol, 0);
-            sc.Children.Add(skyCol);
+            lblEffStrip = new TextBlock { Foreground = Pal.B(Pal.Fore) };   // dati di efficienza del momento scelto con il cursore
             // volta celeste piccola: radianti e percorsi (clic su un radiante = selezione)
             skySmall = new SkyView { ShowMap = false, ShowLegend = false };
             skySmall.Marks = sky.Marks;
@@ -783,16 +770,15 @@ namespace YAMS
             skySmall.AddHandler(InputElement.PointerReleasedEvent, onSmall, RoutingStrategies.Bubble, true);
             section = new SectionView();
             section.Note = Lang.T("segmenti = scie (±10 km attorno alla quota) orientate verso il radiante; più spessi = più probabili");
-            lvSky = MakeTable(new[] { Lang.T("Sciame"), Lang.T("Sigla"), Lang.T("ZHR ora"), Lang.T("Azimut"), Lang.T("Elev."), Lang.T("Effic. %"), Lang.T("Lato"), Lang.T("Punt. migliore"), Lang.T("Sorge"), Lang.T("Tramonta") },
-                              new double[] { 118, 42, 54, 52, 46, 54, 62, 98, 48, 56 });
+            lvSky = MakeSkyTable();
             lvSky.RowClicked += i => { if (i >= 0 && i < lvSky.Rows.Count) SelectShower(lvSky.Rows[i].Cells[1]); };
-            chkHot = C(Lang.T("Direzioni Hot A / Hot B"), true);
+            chkHot = C(It("HOT A e B", "Direzioni Hot A / Hot B"), true);
             WhenChanged(chkHot, ToggleButton.IsCheckedProperty, () =>
             {
                 sky.ShowHot = chkHot.IsChecked == true; skySmall.ShowHot = chkHot.IsChecked == true;
                 sky.InvalidateVisual(); skySmall.InvalidateVisual();
             });
-            chkMap = C(Lang.T("Mappa d'Europa"), cfg.GetB("mostra_mappa", true));
+            chkMap = C(It("Mappa", "Mappa d'Europa"), cfg.GetB("mostra_mappa", true));
             WhenChanged(chkMap, ToggleButton.IsCheckedProperty, () =>
             {
                 sky.ShowMap = chkMap.IsChecked == true;
@@ -800,7 +786,7 @@ namespace YAMS
                 UpdateMapLegend();
                 sky.InvalidateVisual();
             });
-            chkTopView = C(Lang.T("Vista dall'alto (E a destra)"), cfg.GetB("vista_alto", true));
+            chkTopView = C(It("Vista dall'alto", "Vista dall'alto (E a destra)"), cfg.GetB("vista_alto", true));
             WhenChanged(chkTopView, ToggleButton.IsCheckedProperty, () =>
             {
                 sky.TopView = chkTopView.IsChecked == true; skySmall.TopView = chkTopView.IsChecked == true;
@@ -808,7 +794,6 @@ namespace YAMS
                 UpdateMapLegend();
                 sky.InvalidateHeat(); skySmall.InvalidateVisual();
             });
-            Border opt = Row(chkHot, chkMap, chkTopView);
             lblPathInfo = new TextBlock { FontFamily = Pal.Mono, FontSize = 11, Foreground = Pal.B(Pal.Fore), Padding = new Thickness(6), TextWrapping = TextWrapping.Wrap, ClipToBounds = true };
             boxLobeWarn = Warn(Pal.OrangeDark, Pal.OrangeText, out lblLobeWarn);
             // avviso radiante troppo alto (sopra 70°, DF5HC / DH9GCD)
@@ -818,27 +803,16 @@ namespace YAMS
             // avviso tratta oltre l'orizzonte della scia (punto medio sotto l'orizzonte alla quota delle scie)
             boxHorizon = Warn(Pal.OrangeDark, Pal.OrangeText, out lblHorizon);
             boxNoZoneSky = Warn(Pal.OrangeDark, Pal.OrangeText, out lblNoZoneSky);
-            // lato destro: in alto elenco degli sciami, al centro volta celeste + testo del calcolo, in basso la sezione
-            Grid rt = new Grid { RowDefinitions = new RowDefinitions("31*,37*,32*") };
-            DockPanel rTop = new DockPanel();
-            DockTop(rTop, opt); DockTop(rTop, boxLobeWarn); DockTop(rTop, boxNoZoneSky); DockTop(rTop, boxHorizon); DockTop(rTop, boxHighRad); DockTop(rTop, boxLowAlong);
-            rTop.Children.Add(lvSky);
-            Grid rMid = new Grid { ColumnDefinitions = new ColumnDefinitions("42*,58*") };
-            Grid.SetColumn(skySmall, 0); Grid.SetColumn(lblPathInfo, 1);
-            rMid.Children.Add(skySmall); rMid.Children.Add(lblPathInfo);
-            section.Margin = new Thickness(0, 4, 0, 0);
-            Grid.SetRow(rTop, 0); Grid.SetRow(rMid, 1); Grid.SetRow(section, 2);
-            rt.Children.Add(rTop); rt.Children.Add(rMid); rt.Children.Add(section);
-            Grid.SetColumn(rt, 1);
-            sc.Children.Add(rt);
+            BuildCalcPage(p1);
 
             // --- Geometria e attenuazione
-            DockPanel p4 = Page(Lang.T("Geometria e attenuazione"));
+            DockPanel p4 = Page(It("Geometria", "Geometria e attenuazione"));
             numPower = N(1, 2000, Dm(cfg.GetD("potenza_W", 400)), 0, 10, 65);
             numGain = N(0, 40, Dm(cfg.GetD("guadagno_dBi", 14)), 1, 0.5m, 55);
             numSens = N(-160, -90, Dm(cfg.GetD("sensibilita_dBm", -130)), 0, 1, 60);
             numQ = N(12, 16, Dm(cfg.GetD("densita_esponente_q", 14)), 1, 0.5m, 50);
-            DockTop(p4, Row(L(Lang.T("Potenza W")), numPower, L(Lang.T("Guadagno antenna dBi (tx = rx)")), numGain,
+            Cx(numPower, 58); Cx(numGain, 50); Cx(numSens, 54); Cx(numQ, 50);
+            DockTop(p4, RowC(L(Lang.T("Potenza W")), numPower, L(It("Guadagno antenna dBi", "Guadagno antenna dBi (tx = rx)")), numGain,
                             L(Lang.T("Segnale minimo dBm")), numSens, L(Lang.T("Densita' scia q = 10^")), numQ, L(Lang.T("elettroni/m"))));
             numPower.ValueChanged += (s, e) => UpdateGeometry();
             numGain.ValueChanged += (s, e) => UpdateGeometry();
@@ -882,8 +856,7 @@ namespace YAMS
                 UpdateGeometry();
                 UpdatePrevTab();
             };
-            DockTop(p4, Row(L(Lang.T("Raggio iniziale della scia")), cmbR0, L(Lang.T("Durata dei ping tra le bande")), cmbDur));
-            Grid sg = new Grid { ColumnDefinitions = new ColumnDefinitions("55*,45*") };
+            DockTop(p4, RowC(L(It("Raggio della scia", "Raggio iniziale della scia")), cmbR0, L(It("Durata tra le bande", "Durata dei ping tra le bande")), cmbDur, ReportToggle()));
             txtGeo = new SelectableTextBlock { FontFamily = Pal.Mono, FontSize = 12.5, Foreground = Pal.B(Pal.CodeText), TextWrapping = TextWrapping.Wrap };
             ScrollViewer geoScroll = new ScrollViewer
             {
@@ -893,12 +866,10 @@ namespace YAMS
             };
             Border geoBox = Framed(geoScroll, Pal.CodeBack);
             chartElev = new SimpleChart();
-            Grid.SetColumn(geoBox, 0); Grid.SetColumn(chartElev, 1);
-            sg.Children.Add(geoBox); sg.Children.Add(chartElev);
-            p4.Children.Add(sg);
+            p4.Children.Add(BuildGeoBody(geoBox));   // profilo e bande in vista, resoconto intero a richiesta
 
             // --- Calcolo dell'efficienza (ex "Efficienza 24 h")
-            DockPanel p2 = Page(Lang.T("Calcolo dell'efficienza"));
+            DockPanel p2 = Page(It("Efficienza", "Calcolo dell'efficienza"));
             // i riquadri del colpo d'occhio stanno nella fascia sopra le linguette (BuildHorizonBand, MainWindow.Orizzonti.cs)
             boxNoZone = Warn(Pal.OrangeDark, Pal.OrangeText, out lblNoZone);
             boxNoZone.Margin = new Thickness(6, 0, 6, 4);
@@ -912,9 +883,15 @@ namespace YAMS
                        "Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. " +
                        "Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).")
             };
-            DockTop(p2, new Border { Background = Pal.B(Pal.Panel3), Padding = new Thickness(8, 5, 8, 4), Child = lblAB });
+            // una riga in fondo alla pagina, la spiegazione intera nel fumetto
+            ToolTip.SetTip(lblAB, lblAB.Text);
+            if (Lang.Code == "it") lblAB.Text = "Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.";
+            lblAB.FontSize = 11; lblAB.TextWrapping = TextWrapping.NoWrap; lblAB.TextTrimming = TextTrimming.CharacterEllipsis;
+            Border abBox = new Border { Padding = new Thickness(8, 3), Child = lblAB };
+            DockPanel.SetDock(abBox, Dock.Bottom);
+            p2.Children.Add(abBox);
             // opzione: lunghezza delle scie con il radiante basso (DJ5HG 2004), spenta di partenza (calcolo prudente)
-            chkTrailLen = C(Lang.T("Scie più lunghe con il radiante basso (DJ5HG)"), cfg.GetB("lunghezza_scie", false));
+            chkTrailLen = C(It("Scie più lunghe (DJ5HG)", "Scie più lunghe con il radiante basso (DJ5HG)"), cfg.GetB("lunghezza_scie", false));
             PathModel.TrailLength = chkTrailLen.IsChecked == true;
             ToolTip.SetTip(chkTrailLen, Lang.T("Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\n" +
                 "Accesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) " +
@@ -926,7 +903,7 @@ namespace YAMS
                 if (!applyingProfile && model != null) Recalc();
             });
             // opzione: angolo beta tra la scia e il piano della tratta (McKinley completo, ITU-R P.843)
-            chkBeta = C(Lang.T("Angolo β tra scia e tratta (McKinley completo)"), cfg.GetB("angolo_beta", true));
+            chkBeta = C(It("Angolo β", "Angolo β tra scia e tratta (McKinley completo)"), cfg.GetB("angolo_beta", true));
             PathModel.BetaFactor = chkBeta.IsChecked == true;
             ToolTip.SetTip(chkBeta, Lang.T("Due tesi sulla geometria, con fonti diverse.\n" +
                 "Accesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. " +
@@ -949,13 +926,13 @@ namespace YAMS
                 "Soglie come in meteor-mcp (qso-graph, 2026); stessa idea della formula di DH9GCD e delle regole di SM6FHZ. Non cambia il calcolo: serve a confrontare le due tesi sull'angolo β."));
             WhenChanged(chkClassic, ToggleButton.IsCheckedProperty, () => { cfg.Set("giudizio_classico", chkClassic.IsChecked == true); if (model != null) Recalc(); });
             // nuove opzioni del calcolo (1.8.32): premio di durata ai punti radenti, radiante sotto l'orizzonte del punto medio, soglia con l'indice di massa
-            chkGrazing = C(Lang.T("Ping più lunghi nei punti radenti (sec²φ)"), cfg.GetB("durata_radente", false));
+            chkGrazing = C(It("Ping più lunghi radenti (sec²φ)", "Ping più lunghi nei punti radenti (sec²φ)"), cfg.GetB("durata_radente", false));
             PathModel.GrazingDuration = chkGrazing.IsChecked == true;
             ToolTip.SetTip(chkGrazing, Lang.T("Spenta (prudente): ogni punto pesa con la potenza ricevuta.\nAccesa: pesa con l'energia dell'eco, potenza per durata. Secondo McKinley (1961) e l'ITU-R P.843 la durata cresce con sec²φ, quindi i punti radenti, lontani dal punto medio, contano di più."));
-            chkBelow = C(Lang.T("Radiante fino a −20° sotto l'orizzonte del punto medio"), cfg.GetB("radiante_sotto_orizzonte", false));
+            chkBelow = C(It("Radiante fino a −20°", "Radiante fino a −20° sotto l'orizzonte del punto medio"), cfg.GetB("radiante_sotto_orizzonte", false));
             PathModel.BelowHorizon = chkBelow.IsChecked == true;
             ToolTip.SetTip(chkBelow, Lang.T("Spenta (prudente): efficienza zero quando il radiante è sotto l'orizzonte del punto medio.\nAccesa: i punti di riflessione lontani dal punto medio hanno un'altra verticale (circa 17° su una tratta di 2000 km), quindi un radiante appena tramontato al punto medio è ancora alto per loro. Ogni punto usa la sua elevazione, fino a −20° al punto medio."));
-            chkMass = C(Lang.T("Soglia di decodifica con l'indice di massa"), cfg.GetB("soglia_indice_massa", false));
+            chkMass = C(It("Soglia con indice di massa", "Soglia di decodifica con l'indice di massa"), cfg.GetB("soglia_indice_massa", false));
             ToolTip.SetTip(chkMass, Lang.T("Spenta: ogni punto pesa con la potenza ricevuta (come un indice di massa s = 2).\nAccesa (prova): il numero di scie sopra la soglia di decodifica cresce come potenza^(s−1), con s = 1 + 2,5 log10 r dalla media degli indici di popolazione r degli sciami attivi pesata con lo ZHR. Con r alto (molte meteore deboli) i punti più forti contano un po' meno."));
             foreach (CheckBox cb in new CheckBox[] { chkGrazing, chkBelow, chkMass })
             {
@@ -993,13 +970,13 @@ namespace YAMS
             // casella dell'angolo beta in evidenza: bordino in rilievo (cambia molto i valori sulle tratte lunghe)
             chkBeta.FontWeight = FontWeight.SemiBold;
             StackPanel betaInner = new StackPanel { Orientation = Orientation.Horizontal };
-            betaInner.Children.Add(chkBeta);
+            betaInner.Children.Add(Cx(chkBeta));
             // YA-PING (IC8TEM 16/12/2026): beta solo con il radiante basso, fino all'elevazione scelta (20 gradi di partenza)
             PathModel.BetaMaxElevDeg = cfg.GetD("angolo_beta_fino_a", 20);
             numBetaEl = N(0, 90, Dm(PathModel.BetaMaxElevDeg), 0, 1, 40);
             numBetaEl.IsEnabled = chkBeta.IsChecked == true;
-            betaInner.Children.Add(L(Lang.T("con il radiante fino a")));
-            betaInner.Children.Add(numBetaEl);
+            betaInner.Children.Add(L(It("fino a", "con il radiante fino a")));
+            betaInner.Children.Add(Cx(numBetaEl, 40));
             betaInner.Children.Add(L("°"));
             ToolTip.SetTip(numBetaEl, Lang.T("La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS."));
             numBetaEl.ValueChanged += (s, e) =>
@@ -1011,15 +988,15 @@ namespace YAMS
             chkBeta.IsCheckedChanged += (s, e) => numBetaEl.IsEnabled = chkBeta.IsChecked == true;
             betaInner.Children.Add(new TextBlock
             {
-                Text = "⚠ " + Lang.T("la scelta che pesa di più"), Foreground = Pal.B(Pal.OrangeText), FontWeight = FontWeight.Bold,
+                Text = "⚠ " + It("pesa di più", "la scelta che pesa di più"), Foreground = Pal.B(Pal.OrangeText), FontWeight = FontWeight.Bold,
                 VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(6, 0, 0, 0)
             });
             Border betaBox = OrangeBox(betaInner);
             ToolTip.SetTip(betaInner, ToolTip.GetTip(chkBeta));
-            DockTop(p2, Row(L(Lang.T("Stile di previsione:")), rbProfPrud, rbProfDj, rbProfPers, lblCoherence, chkTrailLen, betaBox, chkClassic));
-            DockTop(p2, Row(chkGrazing, chkBelow, chkMass));
+            DockTop(p2, RowC(L(It("Stile", "Stile di previsione:")), rbProfPrud, rbProfDj, rbProfPers, lblCoherence, chkTrailLen, betaBox, chkClassic));
+            DockTop(p2, RowC(chkGrazing, chkBelow, chkMass));
             chart24 = new SimpleChart { Height = Chart24Height };
-            DockTop(p2, chart24);
+            bars24 = new IndexBars { MinHeight = 90 };   // indice della tratta ora per ora; le curve sono nei numeri della tabella
             List<string> cols24 = new List<string> { Lang.T("Sigla"), Lang.T("Sciame"), "ZHR" };
             // tabella oraria con caratteri al 150 % (richiesta dell'autore) e giustificata sulla larghezza della finestra:
             // larghezze di base compatte, poi colonne, righe e caratteri crescono insieme fino a riempire la larghezza
@@ -1028,14 +1005,18 @@ namespace YAMS
             grid24 = MakeTable(cols24.ToArray(), w24.ToArray());
             grid24.Selectable = false;
             grid24.FitWidth = true;
-            grid24.RowHeight = 22 * Grid24Scale;
-            grid24.HeaderHeight = 24 * Grid24Scale;
+            grid24.RowHeight = 17 * Grid24Scale;
+            grid24.HeaderHeight = 19 * Grid24Scale;
             grid24.HeaderFontSize = 12 * Grid24Scale;
             grid24.StretchLastColumn = false;
             List<int> al24 = new List<int> { 0, 0, 1 };
             for (int h = 0; h < 24; h++) al24.Add(1);   // ore centrate come nell'anteprima
             grid24.ColumnAlign = al24;
+            DockTop(p2, new TextBlock { Text = It("Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B", "Indice tratta (ZHR×eff.)"), FontSize = 11, Foreground = Pal.B(Pal.Muted), Margin = new Thickness(8, 4, 8, 2) });
+            DockPanel.SetDock(grid24, Dock.Bottom);
             p2.Children.Add(grid24);   // nessuno scorrimento orizzontale: la tabella e' giustificata
+            p2.Children.Add(bars24);   // riempie lo spazio che resta
+            p2.SizeChanged += (s, e) => grid24.MaxHeight = Math.Max(120, e.NewSize.Height * 0.62);
 
             // --- Attuazione sperimentale previsioni (MainWindow.Previsioni.cs)
             BuildPrevTab();
@@ -1189,17 +1170,6 @@ namespace YAMS
             UpdateSky();
         }
 
-        // riquadro del corrispondente accanto alla mappa del Calcolo previsionale
-        // colonna unica accanto alla mappa (richiesta dell'autore, 14/11/2026): in alto il corrispondente con il
-        // puntamento dell'antenna, in basso la legenda dei simboli della mappa
-        Control BuildDxPanel()
-        {
-            StackPanel col = new StackPanel { Spacing = 0, Width = 200 };
-            col.Children.Add(BuildDxBox());
-            col.Children.Add(BuildMapLegend());
-            return new ScrollViewer { Content = col, VerticalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Auto, HorizontalScrollBarVisibility = Avalonia.Controls.Primitives.ScrollBarVisibility.Disabled };
-        }
-
         StackPanel legendRadiants;
 
         Control BuildMapLegend()
@@ -1251,42 +1221,6 @@ namespace YAMS
         void UpdateMapLegend()
         {
             if (legendRadiants != null) legendRadiants.IsVisible = true;   // colori dei radianti sempre visibili (richiesta dell'autore, 14/11/2026)
-        }
-
-        Control BuildDxBox()
-        {
-            StackPanel sp = new StackPanel { Spacing = 4, Margin = new Thickness(10, 8) };
-            sp.Children.Add(new TextBlock { Text = Lang.T("Corrispondente"), FontWeight = FontWeight.SemiBold, Foreground = Pal.B(Pal.Azure), FontSize = 14 });
-            // puntamento dell'antenna verso il corrispondente (prima era nella prima riga dei comandi)
-            lblAntAz.TextWrapping = TextWrapping.Wrap; lblAntAz.MaxWidth = 175; lblAntAz.FontWeight = FontWeight.SemiBold; lblAntAz.Margin = new Thickness(0, 0, 0, 4);
-            sp.Children.Add(lblAntAz);
-            sp.Children.Add(L(Lang.T("nominativo")));
-            sp.Children.Add(txtDxCall);
-            sp.Children.Add(L(Lang.T("locator")));
-            // pulsante accanto al locator: un locatore diverso da quello del CALL3 diventa voce a mano e si scrive
-            // subito dentro data/call3.txt (richiesta dell'autore, IC8TEM, 14/11/2026)
-            btnDxSave = new Button { Content = Lang.T("Memorizza"), FontSize = 12, Padding = new Thickness(8, 4), Margin = new Thickness(6, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center, IsEnabled = false };
-            ToolTip.SetTip(btnDxSave, Lang.T("Il locator scritto è diverso da quello dell'archivio CALL3: premi per aggiornarlo e memorizzarlo (voce a mano, scritta subito anche dentro call3.txt)."));
-            btnDxSave.Click += (s, e) => SaveDxLocator();
-            Detach(txtDx);
-            StackPanel locRow = new StackPanel { Orientation = Orientation.Horizontal };
-            locRow.Children.Add(txtDx); locRow.Children.Add(btnDxSave);
-            sp.Children.Add(locRow);
-            txtDx.TextChanged += (s, e) => UpdateDxSaveButton();
-            txtDxCall.TextChanged += (s, e) => UpdateDxSaveButton();
-            UpdateDxSaveButton();
-            sp.Children.Add(L(Lang.T("quota m")));
-            sp.Children.Add(numDxAlt);
-            lblDxCall3.TextWrapping = TextWrapping.Wrap;
-            lblDxCall3.MaxWidth = 170;
-            lblDxCall3.Margin = new Thickness(0, 4, 0, 0);
-            sp.Children.Add(lblDxCall3);
-            foreach (Control c in sp.Children) c.HorizontalAlignment = HorizontalAlignment.Left;
-            return new Border
-            {
-                Background = Pal.B(Pal.Panel2), BorderBrush = Pal.B(Pal.Azure), BorderThickness = new Thickness(1),
-                CornerRadius = new CornerRadius(8), Margin = new Thickness(6, 8, 8, 8), Child = sp
-            };
         }
 
         string lastDxCall = null;
@@ -1356,6 +1290,7 @@ namespace YAMS
             if (PathModel.HotSpotAuto && model.Valid) numHotKm.Value = (decimal)Math.Round(Math.Max(30, Math.Min(400, model.HotOffsetKm)));   // mostra la distanza calcolata
             StartGravesModel();   // tratta GRAVES -> stazione, in un thread secondario
             sky.Model = model; sky.Station = home; sky.InvalidateHeat();
+            SetAimModel();
             skySmall.Model = model; skySmall.Station = home; section.Model = model;
             ApplyAntenna();
             status.Text = model.Valid
@@ -1403,6 +1338,7 @@ namespace YAMS
                 status.Text = lblLobeWarn.Text;
             }
             else boxLobeWarn.IsVisible = false;
+            UpdateBriefs();
             sky.InvalidateVisual(); skySmall.InvalidateVisual(); section.InvalidateVisual();
         }
 
@@ -1499,29 +1435,14 @@ namespace YAMS
                     }
                     prevEl = el;
                 }
-                if (!anyDown) { rise = Lang.T("circumpolare"); set = ""; }
-                if (!anyUp) { rise = Lang.T("sempre sotto"); set = ""; }
+                if (!anyDown) { rise = It("sempre", "circumpolare"); set = Lang.Code == "it" ? "sempre" : ""; }
+                if (!anyUp) { rise = It("mai", "sempre sotto"); set = ""; }
                 sky.Marks.Add(m);
-                string[] cells = new string[10];
-                cells[0] = Lang.T(s.Name);
-                cells[1] = s.Code;
-                cells[2] = zhr >= 10 ? zhr.ToString("F0") : zhr.ToString("F1");
-                cells[3] = m.Az.ToString("F0");
-                cells[4] = m.El.ToString("F0") + (m.El > HighRadiantDeg ? " ↑" : "");
                 if (m.El > HighRadiantDeg && zhr >= 1) high.Add(s.Code + " " + m.El.ToString("F0") + "°");
-                cells[5] = m.El > 0 ? m.Eff.ToString("F0") : "-";
-                cells[6] = m.El > 0 && m.Eff > 1 ? (lf >= 0.5 ? "A" : "B") + " " + (100 * Math.Max(lf, 1 - lf)).ToString("F0") + "%" : "-";
-                // miglior puntamento: ortogonale alla direzione di arrivo dello sciame (azimut del radiante +-90°)
-                cells[7] = m.El > 0 ? Astro.Norm360(m.Az + 90).ToString("F0") + "° / " + Astro.Norm360(m.Az - 90).ToString("F0") + "°" : "-";
-                cells[8] = rise; cells[9] = set;
-                TableRow row = new TableRow { Cells = cells, Tag = s.Code };
-                if (m.El > 0 && m.Eff >= 50 && zhr >= 2) row.Fore = Pal.Yellow;
-                else if (m.El <= 0 || zhr < 1) row.Fore = Pal.Rgb(128, 128, 128);
+                TableRow row = SkyRow(s, t, m, mv, rise, set);
                 rows.Add(row);
             }
-            lvSky.Rows = rows;
-            lvSky.SelectedIndex = -1;
-            lvSky.Refresh();
+            ShowSkyRows(rows, t);
             // zone PREV in pianta: punti di riflessione con almeno il 3 % del massimo
             sky.Prev.Clear();
             if (mv)
@@ -1622,6 +1543,7 @@ namespace YAMS
                                  "Clic su un radiante: percorso con le ore UTC"));
                 lblPathInfo.Text = sb.ToString();
             }
+            UpdateBriefs();
             if (sky.Selected != null) SelectInList(sky.Selected);
             UpdateGravesSky();
         }
@@ -1964,13 +1886,15 @@ namespace YAMS
                 : act.Count == 0 ? Lang.T("nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)")
                 : Lang.F("nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)", act.Count);
             lblNoZone.Text = noZone ?? ""; boxNoZone.IsVisible = noZone != null;
-            glBest.Text = index[hb] > 0
+            bestFull = index[hb] > 0
                 ? Lang.F("{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)", hb, index[hb], wA[hb] >= wB[hb] ? "A" : "B", 100 * Math.Max(wA[hb], wB[hb]) / Math.Max(1e-9, wA[hb] + wB[hb]))
                 : why;
-            glShower.Text = bestScore > 0 ? bestShower : why;
+            showerFull = bestScore > 0 ? bestShower : why;
+            bestShort = index[hb] > 0 && Lang.Code == "it" ? hb.ToString("00") + ":00-" + hb.ToString("00") + ":59 UTC\nindice " + index[hb].ToString("F1") + ", lato " + (wA[hb] >= wB[hb] ? "A" : "B") : bestFull;
+            ShowBest();
             string tipWhy = index[hb] > 0 ? "" : "\n\n" + (noZone ?? why);
-            ToolTip.SetTip(cardBest, Lang.T("L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.") + tipWhy);
-            ToolTip.SetTip(cardShower, Lang.T("Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.") + (bestScore > 0 ? "" : "\n\n" + (noZone ?? why)));
+            ToolTip.SetTip(cardBest, bestFull + "\n\n" + Lang.T("L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.") + tipWhy);
+            ToolTip.SetTip(cardShower, showerFull + "\n\n" + Lang.T("Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.") + (bestScore > 0 ? "" : "\n\n" + (noZone ?? why)));
             UpdateHorizons();   // fascia degli orizzonti (adesso, +1, +3, +6, +12, +24 h)
             ChartSeries ix = new ChartSeries(); ix.Name = Lang.T("indice tratta"); ix.Color = Pal.Ink(Pal.Rgb(90, 110, 200)); ix.Values = index; ix.Bars = true; ix.RightAxis = true;
             chart24.Series.Insert(0, ix);
@@ -1981,6 +1905,7 @@ namespace YAMS
             SetLocalRow(chart24, day.Date, 24);
             chart24.MarkIndex = day.Date == DateTime.UtcNow.Date ? DateTime.UtcNow.Hour : -1;
             chart24Day = day.Date;
+            bars24.Set(index, wA, wB, chart24.MarkIndex);
             SetCalcMark();
         }
 
@@ -2105,6 +2030,8 @@ namespace YAMS
                 MsGeometry.ObservedDurationMs(f), f, MsGeometry.ObservedDurationMs(f) / MsGeometry.ObservedDurationMs(144),
                 f > 144.15 ? " " + Lang.T("(sopra 144 MHz nessuna misura: λ²)") : ""));
             StyleReport(txtGeo, sb.ToString(), heads);
+
+            UpdateGeoSummary(q);
 
             // curve dell'elevazione (come Immagine 8 dell'articolo)
             chartElev.Series.Clear();

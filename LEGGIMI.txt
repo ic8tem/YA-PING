@@ -22,6 +22,11 @@ QUESTA VERSIONE (0.3)
   - Auto Seq in FSK441, JTMS, ISCAT e JT6M: legge il messaggio del corrispondente e sceglie il successivo. Se il testo è
     rovinato lo riconosce una piccola rete neurale, che ferma anche le righe dei QSO altrui. Un rapporto non leggibile non
     si conferma mai: si aspetta il ping dopo. La rete è addestrata con segnali simulati, non ancora con registrazioni in aria.
+  - HOT A e HOT B del corrispondente nella Vista MSHV: clic e la direzione va a YA-ROT o PstRotator (☰ > Opzioni > Rotore).
+    A è a sinistra, B a destra guardando verso il corrispondente. L'antenna non gira mai da sola né in trasmissione.
+  - Pillola «YA-MS» > Previsioni > Calcolo: comandi in una colonna a sinistra, mappa, volta celeste, sezione e, per ogni
+    sciame, le 24 ore colorate. A 1024x768 si vede tutto. I pulsanti Diretta, HOT A e HOT B ci sono anche qui.
+  - «Cancella» accanto al corrispondente ne svuota i dati e torna a Tx1.
   - Dopo: KST, sked, orizzonte e ionizzazione.
 
 INSTALLAZIONE
@@ -34,7 +39,7 @@ USO
   1. ☰ > Opzioni > Stazione: nominativo e locatore. Opzioni > Radio e audio: l'ingresso audio della radio.
   2. Scegli banda e modo in alto. La frequenza di serie viene dal foglio europeo V3 (20/3/2025); clic per cambiarla.
   3. Scrivi nominativo e locatore del corrispondente (o doppio clic su una decodifica): azimut e distanza.
-     Previsioni, HOT A/B e sciami nella grafica di YA-MS (pillola «YA-MS» o F2).
+     Previsioni, lato consigliato e sciami nella grafica di YA-MS (pillola «YA-MS» o F2).
   4. ZAP e NB2 sotto il display. ☰ > «Apri un WAV» decodifica un file registrato; «Salva 1/2» salva un periodo.
   5. Trasmissione: ☰ > Opzioni > Radio e audio (audio in trasmissione, PTT, CAT). Regola «Vol TX» con «Accorda»,
      scegli Tx1-Tx6 e il periodo (TX 1° o 2°), poi «Abilita TX». «Ferma TX» la interrompe subito.

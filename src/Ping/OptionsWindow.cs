@@ -301,7 +301,27 @@ namespace YAPING
             return p;
         }
 
-        Control Rotor() => Note("Rotore: in una prossima versione. YA-PING chiederà sempre conferma e non girerà mai l'antenna durante la trasmissione.");
+        Control Rotor()
+        {
+            var prog = new ComboBox { ItemsSource = RotorLink.Names, Width = 200, SelectedIndex = Math.Max(0, Array.IndexOf(RotorLink.Keys, set.Get("rotore", ""))) };
+            var host = Box(set.Get("rotore_host", "127.0.0.1"), 160);
+            var port = Box(set.Get("rotore_porta", RotorLink.DefaultPort.ToString()), 80);
+            var ask = new CheckBox { Content = "Chiedi conferma prima di girare l'antenna", IsChecked = set.GetB("rotore_conferma", true) }; ask.Classes.Add("yp");
+            commit.Add(() =>
+            {
+                set.Set("rotore", RotorLink.Keys[Math.Max(0, prog.SelectedIndex)]);
+                string h = (host.Text ?? "").Trim();
+                set.Set("rotore_host", h == "" ? "127.0.0.1" : h);
+                if (int.TryParse(port.Text, out int n) && n > 0 && n < 65536) set.Set("rotore_porta", n);
+                set.Set("rotore_conferma", ask.IsChecked == true);
+            });
+            var p = new StackPanel { Spacing = 6 };
+            p.Children.Add(Form(("Programma del rotore", prog), ("Indirizzo", host), ("Porta UDP", port), ("", ask)));
+            p.Children.Add(Note("Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B."));
+            p.Children.Add(Note("YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse."));
+            p.Children.Add(Note("L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito."));
+            return p;
+        }
         Control LogNet() => Note("Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).");
     }
 }

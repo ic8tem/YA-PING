@@ -4,7 +4,7 @@
 // 15/11/2026: su 1366x768 righe dei comandi, riga dell'orario e fascia degli orizzonti prendevano quasi 300 pixel).
 // Impostazioni > Aspetto > "Modalita' compatta": automatica (default), sempre, mai.
 //  - automatica: si accende quando l'area della finestra e' alta meno di 850 pixel e si spegne sopra 900 (isteresi);
-//  - all'avvio in modalita' compatta le righe dei comandi partono ripiegate (si riaprono con "Comandi");
+//  - i comandi del calcolo non si ripiegano piu': stanno in una colonna a sinistra (24/12/2026);
 //  - fascia degli orizzonti su due righe brevi (ora e indice; lato, sciame, riflessioni/ora), il testo completo nel
 //    fumetto; "ora migliore" e "sciame piu' favorevole" al massimo due righe;
 //  - Traffico in diretta: le descrizioni lunghe della colonna destra spariscono (restano nel fumetto del titolo), cosi'
@@ -40,7 +40,6 @@ namespace YAMS
             bool on = m == 1 ? true : m == 2 ? false : (compact ? h < CompactOff : h < CompactOn);
             bool first = !compactDecided;
             compactDecided = true;
-            if (first && on && m != 2) SetRowsVisible(false, false);   // solo all'avvio: poi decide "Comandi"
             if (on != compact || first) Dispatcher.UIThread.Post(() => ApplyCompact(on));
         }
 
@@ -50,6 +49,7 @@ namespace YAMS
             foreach (Control c in compactHidden) c.IsVisible = !on;
             foreach (TextBlock t in new[] { glBest, glShower })
                 if (t != null) { t.MaxLines = on ? 2 : 0; t.TextTrimming = on ? TextTrimming.CharacterEllipsis : TextTrimming.None; }
+            ShowBest();
             UpdateHorizons();
         }
     }

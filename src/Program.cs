@@ -18,6 +18,7 @@ namespace YAMS
         // finestra A e chiude (prove su schermi piccoli, anche in CI); --decodifica <modo> <wav...> stampa le righe senza finestra
         public static string PingVista;   // --vista yams: foto con la grafica di YA-MS davanti
         public static string PingOpzioni; // --opzioni Macro (con --foto-ping): foto della pagina delle Opzioni
+        public static int ProvaRotore;   // --prova-rotore PORTA (con --foto-ping): HOT, Cancella e comandi verso un finto rotore interno, solo su 127.0.0.1
         public static bool PingTxProva;
         public static string TxWav;      // --prova-trasmissione file.wav: tutto il giro della trasmissione, ma il suono va nel file (PTT VOX)   // --prova-tx: solo la grafica della trasmissione (niente audio, niente PTT)
         public static string PingWav, PingMode, PingShot; public static double PingShotSec = 6;   // --carattere N: scala del carattere in % per le fotografie (0 = invariata)
@@ -31,6 +32,8 @@ namespace YAMS
                 if (args[i] == "--prova-trasmissione" && i + 1 < args.Length) TxWav = args[i + 1];
                 if (args[i] == "--vista" && i + 1 < args.Length) PingVista = args[i + 1];
                 if (args[i] == "--wav") PingWav = args[i + 1];
+                if (args[i] == "--prova-hot" && int.TryParse(args[i + 1], out int ph)) Environment.Exit(YAPING.RotorLink.Prova(ph));
+                if (args[i] == "--prova-rotore") int.TryParse(args[i + 1], out ProvaRotore);
                 if (args[i] == "--opzioni") PingOpzioni = args[i + 1];
                 if (args[i] == "--modo") PingMode = args[i + 1];
                 if (args[i] == "--foto-ping") PingShot = args[i + 1];

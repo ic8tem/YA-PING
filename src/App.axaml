@@ -15,6 +15,10 @@
     <SolidColorBrush x:Key="YamsAccent" Color="#1F6FD1"/>
     <SolidColorBrush x:Key="YamsAccentFore" Color="#FFFFFF"/>
     <SolidColorBrush x:Key="YamsAccentHover" Color="#3B86E2"/>
+    <SolidColorBrush x:Key="YamsTabOn" Color="#1F6FD1"/>
+    <SolidColorBrush x:Key="YamsTabOnFore" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="YamsSubFore" Color="#1F6FD1"/>
+    <SolidColorBrush x:Key="YamsSubLine" Color="#1F6FD1"/>
     <SolidColorBrush x:Key="YamsTabFore" Color="#E2E8F0"/>
     <SolidColorBrush x:Key="YamsTabHover" Color="#2C384E"/>
   </Application.Resources>
@@ -26,8 +30,8 @@
       <Setter Property="Foreground" Value="{DynamicResource YamsFore}"/>
     </Style>
     <Style Selector="Button.pill">
-      <Setter Property="CornerRadius" Value="14"/>
-      <Setter Property="Padding" Value="12,4"/>
+      <Setter Property="CornerRadius" Value="3"/>
+      <Setter Property="Padding" Value="10,4"/>
       <Setter Property="Background" Value="{DynamicResource YamsPill}"/>
       <Setter Property="Foreground" Value="{DynamicResource YamsPillFore}"/>
       <Setter Property="BorderBrush" Value="{DynamicResource YamsPillBorder}"/>
@@ -48,8 +52,8 @@
       <Setter Property="Foreground" Value="{DynamicResource YamsAccentFore}"/>
     </Style>
     <Style Selector="ToggleButton.tab">
-      <Setter Property="CornerRadius" Value="14"/>
-      <Setter Property="Padding" Value="14,4"/>
+      <Setter Property="CornerRadius" Value="3"/>
+      <Setter Property="Padding" Value="9,3"/>
       <Setter Property="Background" Value="Transparent"/>
       <Setter Property="Foreground" Value="{DynamicResource YamsTabFore}"/>
       <Setter Property="BorderThickness" Value="0"/>
@@ -59,16 +63,16 @@
       <Setter Property="Foreground" Value="{DynamicResource YamsTabFore}"/>
     </Style>
     <Style Selector="ToggleButton.tab:checked /template/ ContentPresenter#PART_ContentPresenter">
-      <Setter Property="Background" Value="{DynamicResource YamsAccent}"/>
-      <Setter Property="Foreground" Value="{DynamicResource YamsAccentFore}"/>
+      <Setter Property="Background" Value="{DynamicResource YamsTabOn}"/>
+      <Setter Property="Foreground" Value="{DynamicResource YamsTabOnFore}"/>
     </Style>
     <Style Selector="ToggleButton.tab:checked">
       <Setter Property="FontWeight" Value="SemiBold"/>
     </Style>
     <!-- sottolinguette (barra chiara sotto quella principale) -->
     <Style Selector="ToggleButton.subtab">
-      <Setter Property="CornerRadius" Value="12"/>
-      <Setter Property="Padding" Value="12,3"/>
+      <Setter Property="CornerRadius" Value="3"/>
+      <Setter Property="Padding" Value="9,3"/>
       <Setter Property="Background" Value="Transparent"/>
       <Setter Property="Foreground" Value="{DynamicResource YamsFore}"/>
       <Setter Property="BorderThickness" Value="0"/>
@@ -79,12 +83,48 @@
     </Style>
     <Style Selector="ToggleButton.subtab:checked /template/ ContentPresenter#PART_ContentPresenter">
       <Setter Property="Background" Value="{DynamicResource YamsPill}"/>
-      <Setter Property="BorderBrush" Value="{DynamicResource YamsAccent}"/>
-      <Setter Property="BorderThickness" Value="1.5"/>
-      <Setter Property="Foreground" Value="{DynamicResource YamsAccent}"/>
+      <Setter Property="BorderBrush" Value="{DynamicResource YamsSubLine}"/>
+      <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="Foreground" Value="{DynamicResource YamsSubFore}"/>
     </Style>
     <Style Selector="ToggleButton.subtab:checked">
       <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+    <!-- comandi bassi delle pagine previsionali (classe c) e pulsanti di direzione (classe aim) -->
+    <Style Selector="CheckBox.c, RadioButton.c">
+      <Setter Property="MinHeight" Value="0"/>
+      <Setter Property="Padding" Value="4,0,0,0"/>
+      <Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+    <Style Selector="TextBox.c, ComboBox.c, Button.c, NumericUpDown.c, CalendarDatePicker.c">
+      <Setter Property="MinHeight" Value="0"/>
+      <Setter Property="MinWidth" Value="0"/>
+    </Style>
+    <!-- il disegno della casella e' alto 32 nel tema: qui segue la riga, senza tagli -->
+    <Style Selector="CheckBox.c /template/ Grid#RootGrid > Grid, RadioButton.c /template/ Grid#RootGrid > Grid"><Setter Property="Height" Value="20"/></Style>
+    <Style Selector="CheckBox.c /template/ Border#NormalRectangle"><Setter Property="Width" Value="16"/><Setter Property="Height" Value="16"/></Style>
+    <Style Selector="CheckBox.c /template/ Viewbox"><Setter Property="Width" Value="16"/><Setter Property="Height" Value="16"/></Style>
+    <Style Selector="TextBox.c"><Setter Property="Padding" Value="5,2"/><Setter Property="VerticalContentAlignment" Value="Center"/></Style>
+    <Style Selector="NumericUpDown.c"><Setter Property="Padding" Value="4,0"/></Style>
+    <Style Selector="ComboBox.c, Button.c"><Setter Property="Padding" Value="8,2"/></Style>
+    <Style Selector="NumericUpDown.c /template/ TextBox#PART_TextBox"><Setter Property="MinHeight" Value="0"/><Setter Property="MinWidth" Value="0"/><Setter Property="Padding" Value="4,2"/></Style>
+    <Style Selector="NumericUpDown.c /template/ ButtonSpinner#PART_Spinner"><Setter Property="MinHeight" Value="0"/><Setter Property="MinWidth" Value="0"/></Style>
+    <Style Selector="CalendarDatePicker.c /template/ TextBox#PART_TextBox"><Setter Property="MinHeight" Value="0"/><Setter Property="MinWidth" Value="0"/><Setter Property="Padding" Value="5,2"/></Style>
+    <Style Selector="CalendarDatePicker.c /template/ Button#PART_Button"><Setter Property="Margin" Value="0,-8"/><Setter Property="RenderTransform" Value="scale(0.7)"/></Style>
+    <Style Selector="ToggleButton.aim">
+      <Setter Property="CornerRadius" Value="3"/>
+      <Setter Property="Padding" Value="8,3"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="Background" Value="{DynamicResource YamsPill}"/>
+      <Setter Property="Foreground" Value="{DynamicResource YamsPillFore}"/>
+    </Style>
+    <Style Selector="ToggleButton.aim:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="{DynamicResource YamsPillHover}"/>
+      <Setter Property="Foreground" Value="{DynamicResource YamsPillFore}"/>
+    </Style>
+    <Style Selector="ToggleButton.aim:checked /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="#1F8A3C"/>
+      <Setter Property="Foreground" Value="#FFFFFF"/>
     </Style>
     <Style Selector="TextBlock.label">
       <Setter Property="Foreground" Value="{DynamicResource YamsMuted}"/>
@@ -102,10 +142,10 @@
       <Setter Property="CornerRadius" Value="0"/>
     </Style>
     <Style Selector="ButtonSpinner /template/ RepeatButton#PART_DecreaseButton:not(:disabled)">
-      <Setter Property="CornerRadius" Value="0,11,11,0"/>
+      <Setter Property="CornerRadius" Value="0,2,2,0"/>
     </Style>
     <Style Selector="ButtonSpinner /template/ RepeatButton#PART_DecreaseButton:disabled">
-      <Setter Property="CornerRadius" Value="0,11,11,0"/>
+      <Setter Property="CornerRadius" Value="0,2,2,0"/>
     </Style>
   </Application.Styles>
 </Application>

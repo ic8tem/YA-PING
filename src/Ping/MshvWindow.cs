@@ -1,7 +1,7 @@
 // YA-PING - finestra unica: all'avvio la Vista MSHV (disegno MSHV di NBMODES 1.5.0 con le correzioni della 1.10.0, voce 335),
 // solo meteor scatter; le pillole «MSHV | YA-MS» della fascia mostrano nella stessa finestra la grafica completa di YA-MS.
-// Bozzetto approvato da IC8TEM il 16/12/2026 (docs/ya-ping/bozzetto-vista-mshv-pillole.html).
-// La trasmissione arriva con la tappa 2: qui i comandi di TX ci sono ma sono spenti, e il programma non trasmette mai.
+// Bozzetti approvati da IC8TEM: 16/12/2026 (bozzetto-vista-mshv-pillole.html) e 24/12/2026 (versione «A rifinita»:
+// una riga di comandi sotto il display, linee sottili al posto dei riquadri, margini di 8 pixel).
 // Licenza GNU GPL v3 o successiva.
 using System;
 using System.Collections.Generic;
@@ -88,13 +88,14 @@ namespace YAPING
         // fascia
         ComboBox cmbBand, cmbMode;
         TextBlock lblFreq, lblClock, lblTrx, lblTxPer, lblAudio;
-        Border trxBox;
+        Border trxBox, trxFill, frame;
+        StackPanel rxInfo;   // livello S e audio, a destra nella fascia: in trasmissione lasciano il posto a «Ferma TX»
         ToggleButton pillMshv, pillYams;
         Button bStopTxTop;
         // vista MSHV
         Grid body, mshvView;
         ContentControl yamsHost;
-        RowDefinition dispRow, cardRow;
+        RowDefinition dispRow;
         MsPanel cur, prev;
         TextBlock lblCur, lblPrev, lblStatus;
         NumericUpDown numStart, numBand, numFtol, numRx;
@@ -102,9 +103,11 @@ namespace YAPING
         Button bWhite;
         CheckBox chkZap, chkNb2, chkTx1, chkSwl, chkSh;
         ToggleButton tglDecAll, tglReal;
-        TextBox txtTxNow, txtDxCall, txtDxGrid, txtReport;
+        TextBox txtDxCall, txtDxGrid, txtReport;
         TextBlock lblModeBox, lblDxInfo;
         ComboBox cmbTr;
+        readonly ToggleButton[] aimButtons = new ToggleButton[3];   // Diretta, HOT A, HOT B
+        HotSpots hot; Aim aim = Aim.None; string aimKey = "";
         readonly Border[] sCells = new Border[10];
         Border levelFill;
         Button bMonitor;
@@ -124,6 +127,9 @@ namespace YAPING
         static readonly IBrush BoxBrush = new SolidColorBrush(Color.Parse("#0B0E16"));
         static readonly IBrush RxBrush = new SolidColorBrush(Color.Parse("#14532D"));
         static readonly IBrush TxBrush = new SolidColorBrush(Color.Parse("#D32F2F"));
+        static readonly IBrush LineBrush = new SolidColorBrush(Color.Parse("#2A3247"));      // linee fra le zone
+        static readonly IBrush RxFill = new SolidColorBrush(Color.Parse("#1F8A3C")), TxBack = new SolidColorBrush(Color.Parse("#7F1D1D"));
+        const double TrxWidth = 104;
         const string Mono = "Courier New, DejaVu Sans Mono, Consolas, Menlo, monospace";
 
         public MshvWindow()
@@ -239,7 +245,7 @@ namespace YAPING
         }
         static NumericUpDown Num(double min, double max, double val, double step, double width, string tip)
         {
-            var n = new NumericUpDown { Minimum = (decimal)min, Maximum = (decimal)max, Value = (decimal)Math.Max(min, Math.Min(max, val)), Increment = (decimal)step, Width = width, FormatString = "0", ShowButtonSpinner = false, HorizontalContentAlignment = HorizontalAlignment.Right };
+            var n = new NumericUpDown { Minimum = (decimal)min, Maximum = (decimal)max, Value = (decimal)Math.Max(min, Math.Min(max, val)), Increment = (decimal)step, Width = width, FormatString = "0", ShowButtonSpinner = false, TextAlignment = TextAlignment.Right };
             n.Classes.Add("m");
             ToolTip.SetTip(n, tip);
             return n;
@@ -253,6 +259,8 @@ namespace YAPING
         }
         static Border Box(Control c, IBrush bg = null) => new Border { Background = bg ?? BoxBrush, BorderBrush = EdgeBrush, BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(3), Padding = new Thickness(8, 1), Child = c, VerticalAlignment = VerticalAlignment.Center };
         static StackPanel Row(double spacing = 6) => new StackPanel { Orientation = Orientation.Horizontal, Spacing = spacing, VerticalAlignment = VerticalAlignment.Center };
+        static Border Sep() => new Border { Width = 1, Height = 18, Background = EdgeBrush, VerticalAlignment = VerticalAlignment.Center };
+        const double LevelWidth = 88;
         const string Tappa2 = "Non ancora disponibile in questa versione.";
 
         static readonly (int mhz, string name)[] BandNames = { (28, "10 m"), (40, "8 m"), (50, "6 m"), (70, "4 m"), (144, "2 m"), (222, "1,25 m"), (432, "70 cm") };
@@ -271,13 +279,14 @@ namespace YAPING
             body.Children.Add(mshvView);
             body.Children.Add(yamsHost);
             root.Children.Add(body);
-            Content = root;
+            frame = new Border { BorderThickness = new Thickness(1), BorderBrush = LineBrush, Child = root };   // rosso in trasmissione
+            Content = frame;
         }
 
         Control BuildFascia()
         {
             var bar = new DockPanel { Background = BarBrush, Height = 40, LastChildFill = true };
-            var left = Row(6); left.Margin = new Thickness(6, 0, 0, 0);
+            var left = Row(6); left.Margin = new Thickness(8, 0, 0, 0);
             var menu = B("☰ ▾", "Opzioni, file WAV, audio dal vivo");
             var mf = new MenuFlyout();
             MenuItem MI(string h, Action a) { var m = new MenuItem { Header = h }; m.Click += (s, e) => a(); return m; }
@@ -302,7 +311,9 @@ namespace YAPING
             freqBox.PointerPressed += async (s, e) => await EditFreq();
             lblClock = T("00:00:00", new SolidColorBrush(Color.Parse("#7DD3FC")), 19, FontWeight.SemiBold); lblClock.FontFamily = new FontFamily(Mono);
             lblTrx = T("RX", new SolidColorBrush(Color.Parse("#BBF7D0")), 13, FontWeight.Bold);
-            trxBox = new Border { Background = RxBrush, CornerRadius = new CornerRadius(3), Padding = new Thickness(8, 3), Child = lblTrx, VerticalAlignment = VerticalAlignment.Center };
+            lblTrx.HorizontalAlignment = HorizontalAlignment.Center;
+            trxFill = new Border { Width = 0, HorizontalAlignment = HorizontalAlignment.Left, Background = RxFill };
+            trxBox = new Border { Background = RxBrush, CornerRadius = new CornerRadius(3), ClipToBounds = true, Width = TrxWidth, Height = 24, Child = new Grid { Children = { trxFill, lblTrx } }, VerticalAlignment = VerticalAlignment.Center };
             ToolTip.SetTip(trxBox, "Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano");
             lblTxPer = T("TX 1° periodo");
             var txPerBtn = new Button { Content = lblTxPer }; txPerBtn.Classes.Add("m");
@@ -320,30 +331,41 @@ namespace YAPING
             lblAudio = T("", MutedBrush, 12);
             bStopTxTop = B("Ferma TX", "Ferma la trasmissione subito"); bStopTxTop.Classes.Add("red"); bStopTxTop.IsVisible = false;
             bStopTxTop.Click += (s, e) => StopTx("Trasmissione fermata");
-            right.Children.Add(bStopTxTop); right.Children.Add(lblAudio);
+            var sm = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 1, VerticalAlignment = VerticalAlignment.Center };
+            for (int i = 0; i < 10; i++) { sCells[i] = new Border { Width = 5, Height = 11, Background = EdgeBrush }; sm.Children.Add(sCells[i]); }
+            ToolTip.SetTip(sm, "Livello dell'audio in ingresso");
+            rxInfo = Row(6);
+            foreach (var c in new Control[] { T("S", MutedBrush, 12), sm, lblAudio }) rxInfo.Children.Add(c);
+            right.Children.Add(bStopTxTop); right.Children.Add(rxInfo);
             DockPanel.SetDock(right, Dock.Right);
             bar.Children.Add(right);
             bar.Children.Add(new ScrollViewer { Content = left, HorizontalScrollBarVisibility = ScrollBarVisibility.Hidden, VerticalScrollBarVisibility = ScrollBarVisibility.Disabled });
-            return new Border { BorderBrush = EdgeBrush, BorderThickness = new Thickness(0, 0, 0, 1), Child = bar };
+            return new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(0, 0, 0, 1), Child = bar };
         }
 
         Grid BuildMshv()
         {
-            var g = new Grid { RowDefinitions = new RowDefinitions("248,Auto,Auto,*,Auto,150") };
-            dispRow = g.RowDefinitions[0]; cardRow = g.RowDefinitions[5];
+            var g = new Grid { RowDefinitions = new RowDefinitions("256,Auto,*,Auto,152") };
+            // cursori sottili come nel bozzetto approvato; solo qui, la grafica di YA-MS tiene i suoi
+            foreach (var k in new[] { "SliderHorizontalThumbWidth", "SliderHorizontalThumbHeight", "SliderVerticalThumbWidth", "SliderVerticalThumbHeight" }) g.Resources[k] = 12.0;
+            g.Resources["SliderThumbCornerRadius"] = new CornerRadius(6);
+            g.Resources["SliderPreContentMargin"] = g.Resources["SliderPostContentMargin"] = new GridLength(5);
+            g.Resources["SliderHorizontalHeight"] = g.Resources["SliderVerticalWidth"] = 14.0;
+            foreach (var k in new[] { "SliderThumbBackground", "SliderThumbBackgroundPointerOver", "SliderThumbBackgroundPressed", "SliderTrackValueFill", "SliderTrackValueFillPointerOver", "SliderTrackValueFillPressed" }) g.Resources[k] = new SolidColorBrush(Color.Parse("#7DD3FC"));
+            foreach (var k in new[] { "SliderTrackFill", "SliderTrackFillPointerOver", "SliderTrackFillPressed" }) g.Resources[k] = EdgeBrush;
+            dispRow = g.RowDefinitions[0];
 
             // ---- display meteor scatter: periodo corrente e precedente, a destra tono e contrasto
-            var disp = new Grid { ColumnDefinitions = new ColumnDefinitions("*,84") };
+            var disp = new Grid { ColumnDefinitions = new ColumnDefinitions("*,88") };
             var panels = new Grid { RowDefinitions = new RowDefinitions("*,*") };
             cur = new MsPanel(); prev = new MsPanel();
-            lblCur = T("Periodo corrente", MutedBrush, 11); lblPrev = T("Periodo precedente", MutedBrush, 11);
+            lblCur = T("Periodo corrente", Brushes.White, 11); lblPrev = T("Periodo precedente", Brushes.White, 11);
             Control Pan(TextBlock l, MsPanel p, int r)
             {
-                var d = new DockPanel();
-                l.Margin = new Thickness(6, 0); l.Height = 16; DockPanel.SetDock(l, Dock.Top);
-                d.Children.Add(l); d.Children.Add(p);
+                // il titolo sta sopra la cascata: non toglie altezza al display e lascia passare i clic
+                var tag = new Border { Background = new SolidColorBrush(Color.Parse("#9E0B0E16")), CornerRadius = new CornerRadius(3), Padding = new Thickness(6, 0), Margin = new Thickness(8, 3, 0, 0), HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top, IsHitTestVisible = false, Child = l };
                 p.Pick += OnPick;
-                var bd = new Border { BorderBrush = BoxBrush, BorderThickness = new Thickness(0, 0, 0, 1), Child = d };
+                var bd = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(0, r, 0, 0), Child = new Grid { Children = { p, tag } } };
                 Grid.SetRow(bd, r);
                 return bd;
             }
@@ -367,45 +389,14 @@ namespace YAPING
             var d2 = TB("D2", "Profondità 2: non ancora"); d2.IsEnabled = false;
             r3.Children.Add(d1); r3.Children.Add(d2);
             side.Children.Add(r2); side.Children.Add(r3);
-            var sideB = new Border { BorderBrush = EdgeBrush, BorderThickness = new Thickness(1, 0, 0, 0), Child = side };
+            var sideB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(1, 0, 0, 0), Child = side };
             Grid.SetColumn(sideB, 1); disp.Children.Add(sideB);
-            var dispB = new Border { BorderBrush = EdgeBrush, BorderThickness = new Thickness(0, 0, 0, 1), Child = disp };
+            var dispB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(0, 0, 0, 1), Child = disp };
             Grid.SetRow(dispB, 0); g.Children.Add(dispB);
 
-            // ---- riga sotto il display: inizio, banda, salva, livello della riga bianca, ZAP e NB2
-            var row1 = new DockPanel { Margin = new Thickness(6, 4, 6, 0), LastChildFill = false };
+            // ---- riga sotto il display: decodifica, ZAP e NB2, cascata, salvataggi, watchdog
+            var row1 = new DockPanel { Margin = new Thickness(8, 6, 8, 4), LastChildFill = false };
             var r1l = Row(6);
-            numStart = Num(0, 1000, set.GetD("ms_inizio", 200), 50, 62, "Frequenza più bassa della cascata (Hz)");
-            numBand = Num(1000, 2800, set.GetD("ms_banda", 2500), 100, 62, "Larghezza della cascata (Hz)");
-            numStart.ValueChanged += (s, e) => ApplyWaterfallRange();
-            numBand.ValueChanged += (s, e) => ApplyWaterfallRange();
-            var bSave1 = B("Salva 1", "Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)");
-            var bSave2 = B("Salva 2", "Salva il periodo precedente in un WAV");
-            bSave1.Click += async (s, e) => await SaveWav(cur);
-            bSave2.Click += async (s, e) => await SaveWav(prev);
-            sldWhite = new Slider { Minimum = -10, Maximum = 10, Value = set.GetD("ms_riga_bianca", 0), Width = 110 }; sldWhite.Classes.Add("m");
-            bWhite = B("0 dB", "Livello della riga bianca (curva di potenza); clic: torna a 0 dB");
-            sldWhite.ValueChanged += (s, e) => ApplyWhite();
-            bWhite.Click += (s, e) => sldWhite.Value = 0;
-            r1l.Children.Add(T("Inizio", MutedBrush, 12)); r1l.Children.Add(numStart);
-            r1l.Children.Add(T("Banda", MutedBrush, 12)); r1l.Children.Add(numBand);
-            r1l.Children.Add(bSave1); r1l.Children.Add(bSave2);
-            r1l.Children.Add(new TextBlock { Text = "Livello\nriga bianca", FontSize = 11, Foreground = MutedBrush, VerticalAlignment = VerticalAlignment.Center, LineHeight = 12 });
-            r1l.Children.Add(sldWhite); r1l.Children.Add(bWhite);
-            row1.Children.Add(r1l);
-            var r1r = Row(10);
-            chkZap = Chk("ZAP portanti", set.GetB("zap", false), "ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.");
-            chkNb2 = Chk("NB2", set.GetB("nb2", false), "NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).");
-            chkZap.IsCheckedChanged += (s, e) => { rx.Zap = chkZap.IsChecked == true; rx.ResetCleaner(); ApplyDecoderOptions(); set.Set("zap", rx.Zap); };
-            chkNb2.IsCheckedChanged += (s, e) => { rx.Nb2 = chkNb2.IsChecked == true; rx.ResetCleaner(); ApplyDecoderOptions(); set.Set("nb2", rx.Nb2); };
-            r1r.Children.Add(chkZap); r1r.Children.Add(chkNb2);
-            DockPanel.SetDock(r1r, Dock.Right); row1.Children.Add(r1r);
-            Grid.SetRow(row1, 1); g.Children.Add(row1);
-
-            // ---- riga del modo: Decodifica tutto, Tempo reale, messaggio TX, livello S
-            var row2 = new DockPanel { Margin = new Thickness(6, 4, 6, 2), LastChildFill = false };
-            var r2l = Row(6);
-            lblModeBox = T("MSK144", ForeBrush, 12);
             tglDecAll = TB("Decodifica tutto", "Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.");
             tglDecAll.IsChecked = set.GetB("decodifica_tutto", true);
             tglDecAll.IsCheckedChanged += (s, e) => { rx.Monitor = tglDecAll.IsChecked == true; set.Set("decodifica_tutto", rx.Monitor); };
@@ -414,41 +405,51 @@ namespace YAPING
             tglReal.IsChecked = set.GetB("tempo_reale", true);
             tglReal.IsCheckedChanged += (s, e) => { rx.Realtime = tglReal.IsChecked == true; set.Set("tempo_reale", rx.Realtime); };
             rx.Realtime = tglReal.IsChecked == true;
-            txtTxNow = new TextBox { IsReadOnly = true, Width = 210, FontFamily = new FontFamily(Mono) }; txtTxNow.Classes.Add("m");
-            ToolTip.SetTip(txtTxNow, "Messaggio scelto per la trasmissione (Tx1–Tx6). " + Tappa2);
-            r2l.Children.Add(Box(lblModeBox, new SolidColorBrush(Color.Parse("#2C3550")))); r2l.Children.Add(tglDecAll); r2l.Children.Add(tglReal);
-            r2l.Children.Add(T("TX:", MutedBrush, 12)); r2l.Children.Add(txtTxNow);
-            row2.Children.Add(r2l);
-            var r2r = Row(6);
-            r2r.Children.Add(T("S", MutedBrush, 12));
-            var sm = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 1, VerticalAlignment = VerticalAlignment.Center };
-            for (int i = 0; i < 10; i++) { sCells[i] = new Border { Width = 5, Height = 11, Background = EdgeBrush }; sm.Children.Add(sCells[i]); }
-            ToolTip.SetTip(sm, "Livello dell'audio in ingresso");
-            r2r.Children.Add(sm);
+            chkZap = Chk("ZAP portanti", set.GetB("zap", false), "ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.");
+            chkNb2 = Chk("NB2", set.GetB("nb2", false), "NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).");
+            chkZap.IsCheckedChanged += (s, e) => { rx.Zap = chkZap.IsChecked == true; rx.ResetCleaner(); ApplyDecoderOptions(); set.Set("zap", rx.Zap); };
+            chkNb2.IsCheckedChanged += (s, e) => { rx.Nb2 = chkNb2.IsChecked == true; rx.ResetCleaner(); ApplyDecoderOptions(); set.Set("nb2", rx.Nb2); };
+            numStart = Num(0, 1000, set.GetD("ms_inizio", 200), 50, 46, "Frequenza più bassa della cascata (Hz)");
+            numBand = Num(1000, 2800, set.GetD("ms_banda", 2500), 100, 50, "Larghezza della cascata (Hz)");
+            numStart.ValueChanged += (s, e) => ApplyWaterfallRange();
+            numBand.ValueChanged += (s, e) => ApplyWaterfallRange();
+            sldWhite = new Slider { Minimum = -10, Maximum = 10, Value = set.GetD("ms_riga_bianca", 0), Width = 72 }; sldWhite.Classes.Add("m");
+            ToolTip.SetTip(sldWhite, "Livello della riga bianca (curva di potenza)");
+            bWhite = B("0 dB", "Livello della riga bianca (curva di potenza); clic: torna a 0 dB");
+            sldWhite.ValueChanged += (s, e) => ApplyWhite();
+            bWhite.Click += (s, e) => sldWhite.Value = 0;
+            foreach (var c in new Control[] { tglDecAll, tglReal, chkZap, chkNb2, Sep(), T("Inizio", MutedBrush, 12), numStart, T("Banda", MutedBrush, 12), numBand, Sep(), T("Riga bianca", MutedBrush, 12), sldWhite, bWhite }) r1l.Children.Add(c);
+            row1.Children.Add(r1l);
+            var r1r = Row(6);
+            var bSave1 = B("Salva 1", "Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)");
+            var bSave2 = B("Salva 2", "Salva il periodo precedente in un WAV");
+            bSave1.Click += async (s, e) => await SaveWav(cur);
+            bSave2.Click += async (s, e) => await SaveWav(prev);
             tglWatchdog = TB("Watchdog TX", "Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente");
             tglWatchdog.IsChecked = set.GetB("watchdog", true);
             tglWatchdog.IsCheckedChanged += (s, e) => set.Set("watchdog", tglWatchdog.IsChecked == true);
-            r2r.Children.Add(tglWatchdog);
-            DockPanel.SetDock(r2r, Dock.Right); row2.Children.Add(r2r);
-            Grid.SetRow(row2, 2); g.Children.Add(row2);
+            r1r.Children.Add(bSave1); r1r.Children.Add(bSave2); r1r.Children.Add(tglWatchdog);
+            DockPanel.SetDock(r1r, Dock.Right); row1.Children.Add(r1r);
+            Grid.SetRow(row1, 1); g.Children.Add(row1);
 
             // ---- decodifiche: Attivita' di banda (45%) e Frequenza RX (55%)
-            var dec = new Grid { ColumnDefinitions = new ColumnDefinitions("45*,55*"), Margin = new Thickness(6, 0, 6, 0) };
+            var dec = new Grid { ColumnDefinitions = new ColumnDefinitions("45*,55*"), Margin = new Thickness(8, 0, 8, 0) };
+            lblModeBox = T("MSK144", MutedBrush, 11);   // modo e sottomodo (ISCAT-A o B) accanto al titolo
             lstAll = DecList(rowsAll); lstRx = DecList(rowsRx);
             Control Pane(string title, ListBox l, int c)
             {
-                var d = new DockPanel { Margin = new Thickness(c == 0 ? 0 : 3, 0, c == 0 ? 3 : 0, 0) };
-                var t = T(title, MutedBrush, 11); t.Height = 16; DockPanel.SetDock(t, Dock.Top);
+                var d = new DockPanel { Margin = new Thickness(c == 0 ? 0 : 4, 0, c == 0 ? 4 : 0, 0) };
+                var t = Row(8); t.Height = 16; t.Children.Add(T(title, MutedBrush, 11)); if (c == 0) t.Children.Add(lblModeBox); DockPanel.SetDock(t, Dock.Top);
                 d.Children.Add(t); d.Children.Add(l);
                 Grid.SetColumn(d, c);
                 return d;
             }
             dec.Children.Add(Pane("Attività di banda", lstAll, 0));
             dec.Children.Add(Pane("Frequenza RX", lstRx, 1));
-            Grid.SetRow(dec, 3); g.Children.Add(dec);
+            Grid.SetRow(dec, 2); g.Children.Add(dec);
 
             // ---- pulsanti grandi, poi F Tol, Rx, Rapporto, T/R
-            var row4 = new DockPanel { Margin = new Thickness(6, 6, 6, 2), LastChildFill = false };
+            var row4 = new DockPanel { Margin = new Thickness(8, 6, 8, 6), LastChildFill = false };
             var r4l = new WrapPanel { Orientation = Orientation.Horizontal };
             bMonitor = B("Monitor", "Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.");
             bMonitor.Click += (s, e) => { if (audio != null && !wavMode) { audio.Stop(); audio = null; UpdateMonitor(); lblStatus.Text = "Ascolto fermo"; } else { wavMode = false; StartAudio(); } };
@@ -463,7 +464,8 @@ namespace YAPING
             bTune.Click += (s, e) => ToggleTune();
             bTxEnable = B("Abilita TX", "Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.");
             bTxEnable.Click += (s, e) => ToggleTxEnable();
-            foreach (var b in new[] { bMonitor, bClr1, bClr2, bDec, bReset, bStopTx, bTune, bTxEnable }) { b.Margin = new Thickness(0, 0, 6, 0); r4l.Children.Add(b); }
+            bTxEnable.Classes.Add("go");
+            foreach (var b in new Control[] { bMonitor, bDec, bClr1, bClr2, bReset, Sep(), bTxEnable, bStopTx, bTune }) { b.Margin = new Thickness(0, 0, 6, 0); r4l.Children.Add(b); }
             row4.Children.Add(r4l);
             var r4r = Row(5);
             numFtol = Num(20, 1000, set.GetD("df_tolleranza", 400), 20, 54, "Tolleranza in frequenza del decoder (Hz)");
@@ -480,11 +482,11 @@ namespace YAPING
             r4r.Children.Add(T("Rx", MutedBrush, 12)); r4r.Children.Add(numRx);
             r4r.Children.Add(T("T/R", MutedBrush, 12)); r4r.Children.Add(cmbTr);
             DockPanel.SetDock(r4r, Dock.Right); row4.Children.Add(r4r);
-            Grid.SetRow(row4, 4); g.Children.Add(row4);
+            Grid.SetRow(row4, 3); g.Children.Add(row4);
 
             // ---- scheda: Tx1-Tx6 in griglia 2x3, Corrispondente, Volumi
-            var card = new Grid { ColumnDefinitions = new ColumnDefinitions("Auto,*,230"), Margin = new Thickness(6, 4, 6, 6) };
-            var txg = new Grid { ColumnDefinitions = new ColumnDefinitions("170,34,170,34"), RowDefinitions = new RowDefinitions("Auto,Auto,Auto,Auto"), Margin = new Thickness(0, 0, 8, 0) };
+            var card = new Grid { ColumnDefinitions = new ColumnDefinitions("Auto,*,204") };
+            var txg = new Grid { ColumnDefinitions = new ColumnDefinitions("170,34,170,34"), RowDefinitions = new RowDefinitions("Auto,Auto,Auto,Auto"), Margin = new Thickness(8, 8, 2, 4) };
             int[] order = { 0, 2, 1, 3, 4, 5 };   // Tx1 Tx3 / Tx2 Tx4 / Tx5 Tx6, come il bozzetto
             for (int k = 0; k < 6; k++)
             {
@@ -494,12 +496,11 @@ namespace YAPING
                 txButtons[i].Margin = new Thickness(0, 0, 6, 3); txButtons[i].HorizontalAlignment = HorizontalAlignment.Stretch; txButtons[i].HorizontalContentAlignment = HorizontalAlignment.Center; txButtons[i].Padding = new Thickness(2, 3);
                 int ii = i;
                 txButtons[i].Click += (s, e) => SelectStep(ii);
-                txBoxes[i].TextChanged += (s, e) => { if (curStep == ii) txtTxNow.Text = txBoxes[ii].Text; };
                 Grid.SetRow(txBoxes[i], k / 2); Grid.SetColumn(txBoxes[i], (k % 2) * 2);
                 Grid.SetRow(txButtons[i], k / 2); Grid.SetColumn(txButtons[i], (k % 2) * 2 + 1);
                 txg.Children.Add(txBoxes[i]); txg.Children.Add(txButtons[i]);
             }
-            var opts = Row(8);
+            var opts = Row(5);
             var chkTxCq = Chk("Tx CQ", false, Tappa2, false);
             chkTx1 = Chk("Tx 1°", txFirst == 1, "Trasmissione nel primo periodo (spento: nel secondo)");
             chkTx1.IsCheckedChanged += (s, e) => SetTxFirst(chkTx1.IsChecked == true ? 1 : 2);
@@ -508,16 +509,15 @@ namespace YAPING
             chkSh = Chk("Sh", set.GetB("msk_sh", false), "MSK144: messaggi brevi MSK40 (Sh), come MSHV");
             chkSwl.IsCheckedChanged += (s, e) => { set.Set("msk_swl", chkSwl.IsChecked == true); ApplyDecoderOptions(); };
             chkSh.IsCheckedChanged += (s, e) => { set.Set("msk_sh", chkSh.IsChecked == true); ApplyDecoderOptions(); };
-            foreach (var c in new Control[] { chkTxCq, chkTx1, chkLock, chkSwl, chkSh, T("Rapporto", MutedBrush, 12), txtReport }) opts.Children.Add(c);
+            foreach (var c in new Control[] { chkTxCq, chkTx1, chkLock, chkSwl, chkSh, T("Rapp.", MutedBrush, 12), txtReport }) opts.Children.Add(c);
             opts.Margin = new Thickness(0, 2, 0, 0);
             Grid.SetRow(opts, 3); Grid.SetColumnSpan(opts, 4); txg.Children.Add(opts);
             card.Children.Add(txg);
 
-            var dx = new StackPanel { Spacing = 6 };
-            dx.Children.Add(T("Corrispondente", ForeBrush, 12, FontWeight.SemiBold));
+            var dx = new StackPanel { Spacing = 5 };
             var dxr = Row(6);
-            txtDxCall = new TextBox { Width = 96, FontWeight = FontWeight.Bold, Watermark = "nominativo" }; txtDxCall.Classes.Add("m");
-            txtDxGrid = new TextBox { Width = 70, Watermark = "locatore" }; txtDxGrid.Classes.Add("m");
+            txtDxCall = new TextBox { Width = 92, FontWeight = FontWeight.Bold, Watermark = "nominativo" }; txtDxCall.Classes.Add("m");
+            txtDxGrid = new TextBox { Width = 66, Watermark = "locatore" }; txtDxGrid.Classes.Add("m");
             ToolTip.SetTip(txtDxCall, "Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)");
             ToolTip.SetTip(txtDxGrid, "Locatore del corrispondente");
             txtDxCall.LostFocus += (s, e) => OnDxChanged(); txtDxGrid.LostFocus += (s, e) => OnDxChanged();
@@ -526,32 +526,43 @@ namespace YAPING
             var bLook = B("Cerca", "Cerca il locatore del nominativo nell'archivio CALL3");
             bLook.Click += (s, e) => { txtDxGrid.Text = ""; OnDxChanged(true); };
             var bAdd = B("Aggiungi", "Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)", false);
-            foreach (var c in new Control[] { txtDxCall, txtDxGrid, bLook, bAdd }) dxr.Children.Add(c);
+            var bDxClear = B("Cancella", "Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.");
+            bDxClear.Click += (s, e) => ClearDx(0);
+            foreach (var c in new Control[] { txtDxCall, txtDxGrid, bLook, bAdd, bDxClear }) dxr.Children.Add(c);
             dx.Children.Add(dxr);
             lblDxInfo = T("", ForeBrush, 12);
             dx.Children.Add(lblDxInfo);
+            var aims = Row(6);
+            string[] aimTips = { "Azimut diretto verso il corrispondente", "HOT A: a sinistra guardando verso il corrispondente (per lui è la B)", "HOT B: a destra guardando verso il corrispondente (per lui è la A)" };
+            for (int i = 0; i < 3; i++)
+            {
+                Aim a = (Aim)i;
+                aimButtons[i] = TB(HotSpots.Name(a), aimTips[i] + ". Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.");
+                aimButtons[i].Click += async (s, e) => await ChooseAim(a);
+                aims.Children.Add(aimButtons[i]);
+            }
+            dx.Children.Add(aims);
             var dxb = Row(6);
             tglAutoSeq = TB("Auto Seq", "Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.");
             tglAutoSeq.IsChecked = set.GetB("auto_seq", true);
             tglAutoSeq.IsCheckedChanged += (s, e) => set.Set("auto_seq", tglAutoSeq.IsChecked == true);
             bCq = B("Rientro CQ", "Torna a chiamare CQ (Tx6) e svuota il corrispondente");
-            bCq.Click += (s, e) => { txtDxCall.Text = ""; txtDxGrid.Text = ""; OnDxChanged(true); SelectStep(5); lastRcvdReport = ""; };
+            bCq.Click += (s, e) => ClearDx(5);
             bLogQso = B("Log QSO", "Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)");
             bLogQso.Click += (s, e) => LogQso();
             dxb.Children.Add(tglAutoSeq); dxb.Children.Add(bCq); dxb.Children.Add(bLogQso);
             dx.Children.Add(dxb);
             lblStatus = new TextBlock { FontSize = 11, Foreground = MutedBrush, TextWrapping = TextWrapping.Wrap, TextTrimming = TextTrimming.CharacterEllipsis, MaxLines = 2 };
             dx.Children.Add(lblStatus);
-            var dxB = new Border { BorderBrush = EdgeBrush, BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(4), Padding = new Thickness(8, 5), Child = dx, Margin = new Thickness(0, 0, 8, 0) };
+            var dxB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(1, 0, 0, 0), Padding = new Thickness(8, 8, 8, 4), Child = dx };
             Grid.SetColumn(dxB, 1); card.Children.Add(dxB);
 
-            var vol = new StackPanel { Spacing = 3 };
-            vol.Children.Add(T("Volumi", ForeBrush, 12, FontWeight.SemiBold));
+            var vol = new StackPanel { Spacing = 10 };
             Control VolRow(string name, bool on)
             {
                 var r = Row(6);
                 var l = T(name, MutedBrush, 12); l.Width = 50;
-                var s = new Border { Width = 100, Height = 4, Background = EdgeBrush, CornerRadius = new CornerRadius(2), VerticalAlignment = VerticalAlignment.Center, Opacity = 0.6 };
+                var s = new Border { Width = LevelWidth, Height = 4, Background = EdgeBrush, CornerRadius = new CornerRadius(2), VerticalAlignment = VerticalAlignment.Center, Opacity = 0.6 };
                 var v = T("—", MutedBrush, 11);
                 ToolTip.SetTip(r, Tappa2 + " Il volume di ricezione si regola sulla radio o sul mixer del sistema.");
                 r.Children.Add(l); r.Children.Add(s); r.Children.Add(v);
@@ -560,7 +571,7 @@ namespace YAPING
             vol.Children.Add(VolRow("Vol RX", false)); vol.Children.Add(VolRow("AGC", false));
             var tvr = Row(6);
             var tvl = T("Vol TX", MutedBrush, 12); tvl.Width = 50;
-            sldTxLevel = new Slider { Minimum = 0, Maximum = 100, Value = set.GetD("tx_livello", 50), Width = 100 }; sldTxLevel.Classes.Add("m");
+            sldTxLevel = new Slider { Minimum = 0, Maximum = 100, Value = set.GetD("tx_livello", 50), Width = LevelWidth }; sldTxLevel.Classes.Add("m");
             var tvv = T(((int)sldTxLevel.Value) + " %", MutedBrush, 11);
             ToolTip.SetTip(sldTxLevel, "Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)");
             sldTxLevel.ValueChanged += (s, e) => { tx.Level = sldTxLevel.Value / 100.0; tvv.Text = ((int)sldTxLevel.Value) + " %"; set.Set("tx_livello", Math.Round(sldTxLevel.Value)); };
@@ -568,15 +579,16 @@ namespace YAPING
             vol.Children.Add(tvr);
             var lv = Row(6);
             var lvl = T("Livello", MutedBrush, 12); lvl.Width = 50;
-            var lvBar = new Border { Width = 100, Height = 6, Background = EdgeBrush, CornerRadius = new CornerRadius(3), VerticalAlignment = VerticalAlignment.Center };
+            var lvBar = new Border { Width = LevelWidth, Height = 6, Background = EdgeBrush, CornerRadius = new CornerRadius(3), VerticalAlignment = VerticalAlignment.Center };
             levelFill = new Border { Width = 0, HorizontalAlignment = HorizontalAlignment.Left, Background = new SolidColorBrush(Color.Parse("#22C55E")), CornerRadius = new CornerRadius(3) };
             lvBar.Child = levelFill;
             ToolTip.SetTip(lvBar, "Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)");
             lv.Children.Add(lvl); lv.Children.Add(lvBar);
             vol.Children.Add(lv);
-            var volB = new Border { BorderBrush = EdgeBrush, BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(4), Padding = new Thickness(8, 5), Child = vol };
+            var volB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(1, 0, 0, 0), Padding = new Thickness(8, 10, 8, 4), Child = vol };
             Grid.SetColumn(volB, 2); card.Children.Add(volB);
-            Grid.SetRow(card, 5); g.Children.Add(card);
+            var cardB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(0, 1, 0, 0), Child = card };
+            Grid.SetRow(cardB, 4); g.Children.Add(cardB);
             return g;
         }
 
@@ -610,8 +622,8 @@ namespace YAPING
         {
             double h = Bounds.Height;
             if (h <= 0) return;
-            dispRow.Height = new GridLength(h >= 760 ? 248 : h >= 680 ? 210 : 170);
-            cardRow.Height = new GridLength(h >= 680 ? 150 : 140);
+            dispRow.Height = new GridLength(h >= 760 ? 256 : h >= 680 ? 216 : 176);
+            sldTone.Height = sldContrast.Height = h >= 760 ? 110 : h >= 680 ? 90 : 62;
         }
 
         // ------------------------------------------------------------------ pillole MSHV | YA-MS
@@ -620,6 +632,7 @@ namespace YAPING
             mshvView.IsVisible = true; yamsHost.IsVisible = false;
             pillMshv.IsChecked = true; pillYams.IsChecked = false;
             newWhileYams = 0; toMeWhileYams = false; UpdatePills();
+            ShowDxInfo();   // la distanza dei punti HOT può essere cambiata nella grafica di YA-MS
             set.Set("vista", "mshv");
         }
 
@@ -630,6 +643,8 @@ namespace YAPING
                 if (yams == null)
                 {
                     YAMS.MainWindow.HostWindow = this;
+                    YAMS.MainWindow.Rotor = TurnTo;
+                    YAMS.MainWindow.AimChosen = (k, a) => { if (k == aimKey) { aim = a; UpdateAims(); } };
                     YAMS.MainWindow.Reembed = w => { yams = w; yamsHost.Content = w.TakeContent(); w.StartEmbedded(); SyncYamsDx(); };
                     yams = new YAMS.MainWindow();
                     yamsHost.Content = yams.TakeContent();
@@ -646,6 +661,8 @@ namespace YAPING
 
         void SyncYamsDx()
         {
+            try { yams?.SetBand(bandMhz); } catch { }
+            try { if (aim != Aim.None) Avalonia.Threading.Dispatcher.UIThread.Post(() => yams?.SetAim(aimKey, aim)); } catch { }
             try { yams?.SetCorrespondent((txtDxCall.Text ?? "").Trim().ToUpperInvariant(), (txtDxGrid.Text ?? "").Trim().ToUpperInvariant()); } catch { }
         }
 
@@ -693,6 +710,7 @@ namespace YAPING
             SendCatFreq();
             if (save) { set.Set("banda", bandMhz); set.Set("modo", mode.ToString()); SaveSettings(); }
             YAMS.PathModel.FreqMHz = bandMhz;
+            try { yams?.SetBand(bandMhz); } catch { }
         }
 
         static string FormatFreq(double mhz)
@@ -813,7 +831,6 @@ namespace YAPING
             lastUserAction = DateTime.UtcNow;
             curStep = Math.Max(0, Math.Min(5, k));
             for (int i = 0; i < 6; i++) { if (i == curStep) { if (!txButtons[i].Classes.Contains("on")) txButtons[i].Classes.Add("on"); } else txButtons[i].Classes.Remove("on"); }
-            txtTxNow.Text = txBoxes[curStep].Text;
         }
 
         // ------------------------------------------------------------------ corrispondente
@@ -828,6 +845,7 @@ namespace YAPING
         {
             txtDxCall.Text = set.Get("dx_nominativo", "");
             txtDxGrid.Text = set.Get("dx_locatore", "");
+            LoadHotSettings();
             ShowDxInfo();
             ApplyDecoderOptions();
             MakeTxMessages();
@@ -849,12 +867,93 @@ namespace YAPING
             SyncYamsDx();
         }
 
+        /// <summary>«Cancella» (passo 0) e «Rientro CQ» (passo 5): svuota il corrispondente. L'antenna non si muove.</summary>
+        void ClearDx(int step)
+        {
+            if (step != 5 && txEnabled) StopTx("Corrispondente cancellato: «Abilita TX» spento");   // niente messaggi senza nominativo in onda
+            else if (step != 5) lblStatus.Text = "Corrispondente cancellato";
+            txtDxCall.Text = ""; txtDxGrid.Text = ""; lastRcvdReport = ""; seqNote = "";
+            aim = Aim.None; aimKey = "";
+            SelectStep(step);
+            OnDxChanged(true);
+        }
+
+        // ------------------------------------------------------------------ direzione d'antenna: diretta, HOT A, HOT B
+        // La scelta vale per il corrispondente (nominativo e quadrato): se cambia si toglie, e l'antenna non gira mai da sola
+        void UpdateAims()
+        {
+            string key = HotSpots.Key(txtDxCall.Text, txtDxGrid.Text);
+            if (key != aimKey || hot == null || aim != Aim.None && !hot.Has(aim)) aim = Aim.None;
+            aimKey = key;
+            for (int i = 0; i < 3; i++)
+            {
+                Aim a = (Aim)i; bool ok = hot != null && hot.Has(a);
+                aimButtons[i].Content = HotSpots.Name(a) + (ok ? " " + hot.Az(a) + "°" : "");
+                aimButtons[i].IsEnabled = ok; aimButtons[i].IsChecked = ok && aim == a;
+            }
+        }
+
+        // in trasmissione, e con «Abilita TX» acceso (può partire mentre l'antenna gira), al rotore non si manda niente
+        string RotorBlock() => txEnabled || tuning || tx.Busy ? "Rotore fermo: spegni «Abilita TX» prima di girare l'antenna" : null;
+
+        bool aimBusy;
+        async Task ChooseAim(Aim a)
+        {
+            var h = hot;
+            if (h == null || !h.Has(a)) { UpdateAims(); return; }
+            string key = aimKey;
+            bool keep = await TurnTo(txtDxCall.Text, a, h, () => key == aimKey && ReferenceEquals(h, hot), s => lblStatus.Text = s);
+            if (keep && key == aimKey) { aim = a; yams?.SetAim(key, a); }
+            UpdateAims();
+        }
+
+        // stessa strada per la Vista MSHV e per la colonna di YA-MS; vero se la direzione resta scelta
+        async Task<bool> TurnTo(string call, Aim a, HotSpots h, Func<bool> same, Action<string> say)
+        {
+            if (aimBusy) return false;
+            aimBusy = true;
+            try
+            {
+                string prog = RotorLink.Program(set), dove = HotSpots.Name(a) + " " + h.Az(a) + "°";
+                if (prog == "") { say(dove + " scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore"); return true; }
+                string no = RotorBlock();
+                if (no != null) { say(no); return false; }
+                if (set.GetB("rotore_conferma", true))
+                {
+                    var w = SmallDialog("Girare l'antenna?", T(call + "  " + dove + "  con " + prog), out var ok);
+                    await w.ShowDialog(this);
+                    if (!ok()) { say("Rotore: niente inviato"); return false; }
+                    no = RotorBlock();
+                    if (no != null) { say(no); return false; }
+                    if (!same()) { say("Rotore: il corrispondente è cambiato, niente inviato"); return false; }
+                }
+                string host = set.Get("rotore_host", "127.0.0.1"); int port = (int)set.GetD("rotore_porta", RotorLink.DefaultPort), az = h.Az(a);
+                string err = await Task.Run(() => RotorLink.Send(host, port, az));
+                if (err != null) { say("Rotore: " + err); return false; }
+                say("Rotore: " + dove + " inviato a " + prog);
+                return true;
+            }
+            finally { aimBusy = false; }
+        }
+
+        // distanza dei punti HOT scelta nella grafica di YA-MS: finché non è aperta si legge dalle sue impostazioni
+        void LoadHotSettings()
+        {
+            if (yams != null) return;
+            try { var c = new Config(Path.Combine(dataDir, "config.ini")); PathModel.HotSpotAuto = c.GetB("hot_spot_auto", true); PathModel.HotSpotOffsetKm = Math.Max(30, Math.Min(400, c.GetD("hot_spot_km", 150))); } catch { }
+        }
+
         void ShowDxInfo()
         {
+            hot = null;
             string g1 = MyGrid(), g2 = (txtDxGrid.Text ?? "").Trim().ToUpperInvariant();
             if (Astro.TryLocator(g1, out LatLon a) && Astro.TryLocator(g2, out LatLon b))
+            {
+                hot = HotSpots.Compute(a, b);
                 lblDxInfo.Text = (txtDxCall.Text ?? "") + " · " + g2 + " · az " + Astro.Bearing(a, b).ToString("F0") + "° · " + Astro.DistanceKm(a, b).ToString("F0") + " km";
-            else lblDxInfo.Text = g2 == "" ? "scrivi nominativo e locatore" : "locatore non valido";
+            }
+            else lblDxInfo.Text = g2 == "" ? "scrivi nominativo e locatore" : !Astro.TryLocator(g2, out _) ? "locatore non valido" : "scrivi il tuo locatore in Opzioni > Stazione";
+            UpdateAims();
         }
 
         void TakeDx(DecodeRow r)
@@ -1068,7 +1167,7 @@ namespace YAPING
             double f = Math.Max(0, Math.Min(1, (db - 20) / 70));
             int lit = (int)Math.Round(f * 10);
             for (int i = 0; i < 10; i++) sCells[i].Background = i < lit ? (i >= 8 ? TxBrush : Brushes.White) : EdgeBrush;
-            levelFill.Width = 100 * f;
+            levelFill.Width = LevelWidth * f;
             lblAudio.Text = audio != null && audio.Error == null && !wavMode ? "audio " + db.ToString("F0") + " dB" : wavMode ? "file WAV" : "audio spento";
         }
 
@@ -1085,13 +1184,15 @@ namespace YAPING
             if (prova && (now - openedAt).TotalSeconds > 2.5 && !rx.Busy) { txEnabled = true; idx = txFirst; }
             bool tx = txEnabled && idx == txFirst || tuning;
             lblTrx.Text = (tx ? "TX " : "RX ") + idx + "° · " + left + " s";
+            trxFill.Width = TrxWidth * (per - left) / per;
             if (tx != txNow)
             {
                 txNow = tx;
-                trxBox.Background = tx ? TxBrush : RxBrush;
+                trxBox.Background = tx ? TxBack : RxBrush; trxFill.Background = tx ? TxBrush : RxFill;
+                frame.BorderBrush = tx ? TxBrush : LineBrush;
                 lblTrx.Foreground = tx ? Brushes.White : new SolidColorBrush(Color.Parse("#BBF7D0"));
                 lblFreq.Foreground = tx ? new SolidColorBrush(Color.Parse("#FF6B6B")) : ForeBrush;
-                bStopTxTop.IsVisible = tx; lblAudio.IsVisible = !tx;   // a 1024 px la fascia non ha posto per tutti e due
+                bStopTxTop.IsVisible = tx; rxInfo.IsVisible = !tx;   // a 1024 px la fascia non ha posto per tutti e due
                 UpdatePills();
             }
             if (tuning && !this.tx.Busy) { tuning = false; UpdateTxButtons(); }
@@ -1299,6 +1400,51 @@ namespace YAPING
         void SaveSettings()
         {
             try { set.Set("tx_periodo", txFirst); set.Save(); } catch { }
+        }
+
+        // ------------------------------------------------------------------ prova di HOT, Cancella e rotore (finto, su 127.0.0.1)
+        public async Task<int> ProvaRotore(int porta)
+        {
+            int bad = 0;
+            void Ok(bool c, string s) { if (!c) bad++; Console.WriteLine((c ? "ok   " : "NO   ") + s); }
+            using var finto = new System.Net.Sockets.UdpClient(new System.Net.IPEndPoint(System.Net.IPAddress.Loopback, porta));
+            async Task<string> Arriva() { for (int i = 0; i < 20; i++) { if (finto.Available > 0) return System.Text.Encoding.ASCII.GetString((await finto.ReceiveAsync()).Buffer); await Task.Delay(25); } return ""; }
+            void Clic(Button b) => b.RaiseEvent(new Avalonia.Interactivity.RoutedEventArgs(Button.ClickEvent));
+            set.Set("mio_locatore", "JN70CN"); set.Set("rotore_host", "127.0.0.1"); set.Set("rotore_porta", porta);
+            void Dx() { txtDxCall.Text = "DM5KM"; txtDxGrid.Text = "JO43"; OnDxChanged(true); }
+            Dx();
+            set.Set("rotore", ""); Clic(aimButtons[1]);
+            Ok(await Arriva() == "" && aim == Aim.HotA, "rotore «Nessuno»: scelta segnata, niente inviato");
+            set.Set("rotore_conferma", false);
+            foreach (string prog in new[] { "yarot", "pst" })
+                for (int i = 0; i < 3; i++)
+                {
+                    set.Set("rotore", prog); Clic(aimButtons[i]);
+                    string r = await Arriva(); await Task.Delay(50);
+                    Ok(r == RotorLink.Message(hot.Az((Aim)i)) && aim == (Aim)i && aimButtons[i].IsChecked == true && aimButtons.Count(x => x.IsChecked == true) == 1, prog + " " + aimButtons[i].Content + ": " + r);
+                }
+            set.Set("rotore_conferma", true);
+            foreach (bool si in new[] { false, true })
+            {
+                Clic(aimButtons[1]); await Task.Delay(400);
+                var d = OwnedWindows.FirstOrDefault();
+                var bt = d == null ? null : Avalonia.LogicalTree.LogicalExtensions.GetLogicalDescendants(d).OfType<Button>().FirstOrDefault(x => (x.Content as string) == (si ? "OK" : "Annulla"));
+                bool prima = finto.Available == 0;
+                if (bt != null) Clic(bt);
+                string r = await Arriva();
+                Ok(bt != null && prima && (si ? r == RotorLink.Message(hot.Az(Aim.HotA)) : r == ""), "conferma, " + (si ? "OK: inviato" : "Annulla: niente inviato"));
+            }
+            set.Set("rotore_conferma", false);
+            tuning = true; Clic(aimButtons[2]); tuning = false;   // tutto prima del prossimo giro: qui non si trasmette
+            Ok(await Arriva() == "", "in trasmissione: niente inviato");
+            txtDxCall.Text = "OH5K"; txtDxGrid.Text = "KP20"; OnDxChanged();
+            Ok(await Arriva() == "" && aim == Aim.None, "cambio di corrispondente: niente inviato, scelta tolta");
+            lastRcvdReport = "27"; SelectStep(2); txEnabled = true; ClearDx(0);
+            Ok(!txEnabled && txtDxCall.Text == "" && txtDxGrid.Text == "" && lastRcvdReport == "" && curStep == 0 && hot == null && aimButtons.All(x => !x.IsEnabled) && set.Get("dx_nominativo", "x") == "", "Cancella: dati vuoti, Tx1, «Abilita TX» spento");
+            Ok(await Arriva() == "", "Cancella: niente inviato al rotore");
+            Dx(); Clic(aimButtons[1]); await Arriva(); await Task.Delay(100);   // per la foto
+            Console.WriteLine(bad == 0 ? "prova rotore: tutto giusto" : "prova rotore: " + bad + " errori");
+            return bad == 0 ? 0 : 1;
         }
 
         // ------------------------------------------------------------------ foto per le prove (anche in CI)
