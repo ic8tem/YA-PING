@@ -184,6 +184,17 @@ namespace YAMS
             btnUpdate.Click += (s, e) => CheckUpdatesManual();
             DockPanel.SetDock(btnUpdate, Dock.Right);
             sbLine.Children.Add(btnUpdate);
+            // pulsanti Ko-fi e GitHub, accanto ad Aggiornamenti
+            foreach (string[] lk in new[] { new[] { "♥ Ko-fi", "https://ko-fi.com/ic8tem" }, new[] { "GitHub", "https://github.com/" + Updater.Repo } })
+            {
+                Button bl = new Button { Content = lk[0], Padding = new Thickness(8, 0), Margin = new Thickness(8, 0, 0, 0), VerticalAlignment = VerticalAlignment.Center, FontSize = 11 };
+                bl.Classes.Add("pill");
+                string url = lk[1];
+                ToolTip.SetTip(bl, url);
+                bl.Click += (s, e) => OpenUrl(url);
+                DockPanel.SetDock(bl, Dock.Right);
+                sbLine.Children.Add(bl);
+            }
             sbLine.Children.Add(status);
             Border sb = new Border { Background = Pal.B(Pal.Track), Padding = new Thickness(8, 3), Child = sbLine };
             DockPanel.SetDock(sb, Dock.Bottom);

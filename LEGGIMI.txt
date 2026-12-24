@@ -6,7 +6,7 @@ LICENZA
   GNU GPL versione 3 o successiva (file LICENSE), senza alcuna garanzia. Avvisi e crediti in NOTICE.md.
   Decoder portati da MSHV di LZ2HV (GPL v3); calcoli di previsione da YA-MS 1.8.35, concessi in GPL v3 dall'autore.
 
-QUESTA VERSIONE (0.3)
+QUESTA VERSIONE (0.4)
   - All'avvio la Vista MSHV, come in NBMODES 1.10.0: display meteor scatter con periodo corrente e precedente,
     Attività di banda e Frequenza RX, Tx1-Tx6, corrispondente. Clic su un ping per decodificarlo (destro: finestra doppia).
     Si stringe sugli schermi piccoli (provata a 1024x768 e 1024x600).

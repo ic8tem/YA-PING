@@ -557,7 +557,7 @@ namespace YAPING
             var dxB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(1, 0, 0, 0), Padding = new Thickness(8, 8, 8, 4), Child = dx };
             Grid.SetColumn(dxB, 1); card.Children.Add(dxB);
 
-            var vol = new StackPanel { Spacing = 10 };
+            var vol = new StackPanel { Spacing = 8 };
             Control VolRow(string name, bool on)
             {
                 var r = Row(6);
@@ -585,6 +585,15 @@ namespace YAPING
             ToolTip.SetTip(lvBar, "Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)");
             lv.Children.Add(lvl); lv.Children.Add(lvBar);
             vol.Children.Add(lv);
+            // pulsanti GitHub e Ko-fi: aprono la pagina nel browser
+            var web = Row(6);
+            foreach (var (testo, url) in new[] { ("GitHub", "https://github.com/" + Updater.Repo), ("♥ Ko-fi", "https://ko-fi.com/ic8tem") })
+            {
+                var bl = B(testo, url);
+                bl.Click += (s, e) => { try { Dialogs.OpenWithDefaultApp(url); } catch { } };
+                web.Children.Add(bl);
+            }
+            vol.Children.Add(web);
             var volB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(1, 0, 0, 0), Padding = new Thickness(8, 10, 8, 4), Child = vol };
             Grid.SetColumn(volB, 2); card.Children.Add(volB);
             var cardB = new Border { BorderBrush = LineBrush, BorderThickness = new Thickness(0, 1, 0, 0), Child = card };

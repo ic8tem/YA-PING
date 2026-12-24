@@ -32,6 +32,20 @@ A cura di Costantino IC8TEM. Licenza GNU GPL v3.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-PING/releases/download/v@VER@/YA-PING-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 0.4.0:
+- Vista MSHV ridisegnata, leggibile anche a 1024x600;
+- MSK144 in tempo reale: il ping si decodifica appena arriva, come MSHV;
+- macro dei messaggi come MSHV, sette per FSK441, JTMS, ISCAT e JT6M e sette per MSK144;
+- Auto Seq anche in FSK441, JTMS, ISCAT e JT6M: una piccola rete neurale riconosce i messaggi rovinati (addestrata con segnali simulati, non ancora con registrazioni in aria);
+- HOT A e HOT B del corrispondente: con un clic la direzione va a YA-ROT o PstRotator; l'antenna non gira mai da sola né in trasmissione;
+- «Cancella» toglie i dati del corrispondente;
+- previsioni con i comandi a sinistra e le 24 ore di ogni sciame, tutte visibili a 1024x768;
+- il pacchetto per Arch esce con ogni versione: l'installazione da AUR funziona di nuovo.
+
+*New in 0.4.0: redesigned MSHV view; real-time MSK144; MSHV-style message macros; Auto Seq in FSK441, JTMS, ISCAT and JT6M; HOT A/B headings sent to YA-ROT or PstRotator; forecasts with a 24-hour view; the Arch package now ships with every release (AUR works again).*
+
+Novità della 0.3.2: pulsanti GitHub (la pagina del programma) e Ko-fi nella finestra principale. *New: GitHub and Ko-fi buttons in the main window.*
+
 Novità della 0.3.1: lingua slovena (Slovenščina) nelle linguette riprese da YA-MS; la finestra principale resta in italiano. *New: Slovenian in the tabs shared with YA-MS; the main window is still in Italian.*
 
 Novità della 0.3.0 (trasmissione):
