@@ -401,7 +401,10 @@ jobs:
     needs: piano
     runs-on: macos-latest
     if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
+    # 25/12/2026, approvata dall'autore: se GitHub non assegna un Mac, Windows e Linux escono lo stesso; i file Mac si aggiungono dopo
+    continue-on-error: true
     strategy:
+      fail-fast: false
       matrix:
         rid: [ osx-arm64, osx-x64 ]
         legacy: [ false, true ]   # true: .NET 8 per macOS 11-13
@@ -535,8 +538,8 @@ jobs:
           path: dist/*
 
   release:
-    # alpine puo' essere saltato (pacchetti completi solo nelle versioni di tappa): si pubblica se nessun job e' fallito
-    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release') }}
+    # alpine puo' essere saltato (pacchetti completi solo nelle versioni di tappa); i Mac possono mancare (si aggiungono dopo)
+    if: ${{ !cancelled() && needs.piano.result == 'success' && needs.windows.result == 'success' && needs.linux.result == 'success' && needs.raspberry.result == 'success' && needs.extra.result == 'success' && (needs.alpine.result == 'success' || needs.alpine.result == 'skipped') && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release') }}
     needs: [ piano, windows, linux, raspberry, alpine, macos, extra ]
     runs-on: ubuntu-latest
     steps:
@@ -569,8 +572,9 @@ jobs:
           fi
       - name: Copie senza versione per Homebrew (brew install --cask ic8tem/tap/ya-ping)
         run: |
-          cp dist/YA-PING-$VER-mac-apple-silicon-app.zip dist/YA-PING-mac-apple-silicon-app.zip
-          cp dist/YA-PING-$VER-mac-intel-app.zip dist/YA-PING-mac-intel-app.zip
+          for a in apple-silicon intel; do
+            if [ -f "dist/YA-PING-$VER-mac-$a-app.zip" ]; then cp "dist/YA-PING-$VER-mac-$a-app.zip" "dist/YA-PING-mac-$a-app.zip"; else echo "::warning::manca il pacchetto Mac $a"; fi
+          done
       - name: Manifesti winget (per la richiesta a microsoft/winget-pkgs)
         run: |
           W=winget/manifests/i/ic8tem/YA-PING/$VER; mkdir -p $W
@@ -606,9 +610,11 @@ jobs:
           # righe della tabella dei pacchetti non costruiti in questa versione: si tolgono (script in node)
           node -e '
           const fs=require("fs"); const righe=fs.readFileSync("note-release.md","utf8").split("\n"); const out=[]; let tolte=0;
+          let mac=0;
           for (const r of righe) { const nomi=[...r.matchAll(/releases\/download\/v[^/]+\/([^)\s]+)/g)].map(m=>m[1]);
-            if (r.startsWith("|") && nomi.length && !nomi.every(n=>fs.existsSync("dist/"+n))) { tolte++; continue; } out.push(r); }
+            if (r.startsWith("|") && nomi.length && !nomi.every(n=>fs.existsSync("dist/"+n))) { if (nomi.some(n=>n.includes("-mac-"))) mac++; else tolte++; continue; } out.push(r); }
           if (tolte) { out.push(""); out.push("I pacchetti per Windows ARM64 e 32 bit (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD escono con le versioni di tappa (x.y.0). / Packages for Windows ARM64 and 32-bit, Raspberry Pi 32-bit, Alpine, Arch, Slackware and FreeBSD come with milestone versions (x.y.0)."); }
+          if (mac) { out.push(""); out.push("Alcuni pacchetti per Mac di questa versione arrivano piu tardi. / Some Mac packages for this version will follow later."); }
           fs.writeFileSync("note-release.md", out.join("\n")); console.log("righe tolte dalla tabella:", tolte);'
       - uses: softprops/action-gh-release@v2
         with:
