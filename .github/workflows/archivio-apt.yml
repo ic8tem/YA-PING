@@ -1,6 +1,6 @@
 # Archivio APT firmato (come IP-DESK-CTRL): ramo «apt» con i .deb dell'ultima release, cosi' le versioni nuove arrivano
 # con «sudo apt upgrade» e con gli aggiornamenti della distribuzione (Debian, Ubuntu, Mint, Raspberry Pi OS).
-# Parte da solo dopo ogni compilazione riuscita. Serve il segreto APT_GPG_KEY (la chiave privata GPG dell'archivio, la stessa di
+# Parte da solo dopo ogni compilazione, anche se mancano i Mac (la release esce lo stesso); se la release non e' nuova non fa niente. Serve il segreto APT_GPG_KEY (la chiave privata GPG dell'archivio, la stessa di
 # IP-DESK-CTRL): senza, non fa niente. La chiave privata non va mai nel repository.
 name: archivio-apt
 
@@ -17,7 +17,7 @@ concurrency: archivio-apt
 
 jobs:
   apt:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' || github.event.workflow_run.conclusion == 'failure'
     runs-on: ubuntu-latest
     steps:
       - name: Archivio APT
