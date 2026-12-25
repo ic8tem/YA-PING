@@ -21,7 +21,6 @@ ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d
 ATTENZIONE: {0}	주의: {0}
 ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	주의: {0}와(과) {1}이(가) 안테나 로브({3}° 중심 -3 dB 폭 {2}°) 안에 들어갑니다: 이 지향으로 이미 커버됩니다. 지도에 회색으로 표시됩니다.
 ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	주의: {0}이(가) 안테나 로브({2}° 중심 -3 dB 폭 {1}°) 안에 들어갑니다: 이 지향으로 이미 커버됩니다. 지도에 회색으로 표시됩니다.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	켬 (신중, 시작 설정): 각 흔적의 전력은 McKinley와 ITU-R P.843의 완전식 1 / (1 − cos²β sin²φ)을 따릅니다: 경로 평면을 가로지르는 흔적은 평면 안에 놓인 흔적보다 10-15 dB 약하며, 과대평가되는 흔적은 없습니다.\n효과: 수직인 복사점이 아니라 경로를 따라 정렬된 복사점이 우세합니다; DJ5HG 곡선의 시간별 변화를 더 잘 따르며, 복사점이 낮을 때 깊은 극소가 나타납니다.\n끔: 모든 흔적을 경로 평면 안에 있는 것처럼 가중합니다 (β = 0, 버전 1.6까지와 동일): 경로에 수직인 복사점 규칙(SM6FHZ, DH9GCD)을 따르지만, 평면을 가로지르는 흔적을 과대평가합니다.
 Adesso	지금
 Aggiornamento automatico di tutte le fonti ogni 5 minuti	모든 소스를 5분마다 자동 업데이트
 Aggiungi	추가
@@ -73,7 +72,6 @@ Catalogo sciami	유성우 목록
 Che cosa fare	할 일
 Chiaro	밝게
 Chiuso	닫힘
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	지도의 경로나 표의 행을 클릭하면 교신과 그 구름의 세부 정보를 볼 수 있습니다.
 Cluster con PSKReporter	PSKReporter 클러스터
 Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	PSKReporter 스폿을 제공하는 DM4X 클러스터 (dm4x.ddns.net, 포트 8500): WSJT-X와 MSHV의 MSK144 디코드가 여기로 들어옵니다. 대안으로 HamAlert (hamalert.org 7300, 트리거가 설정된 계정 필요).
 Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	사용자가 선택한 클러스터. ON0DXK에서는 VHF 밴드가 필터링됩니다: set/filter dxbm/pass 6 (이어서 4, 2...)으로 활성화하세요. 다른 예: hamqth.com 7300.
@@ -81,7 +79,6 @@ Collm stessa ora	Collm 같은 시각
 Collm {0} MHz (validi)	Collm {0} MHz (유효)
 Comae Berenicidi	머리털자리 유성우
 Comandi	조작
-Come DJ5HG	DJ5HG 방식
 Commento	코멘트
 Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	OH5IY의 평균 경로 손실(144 MHz에서 200 dB, λ³로 환산: {1:F0} MHz에서 {0:F1} dB)을 쓰면 마진은 {2:+0.0;-0.0} dB
 Connessione a {0}...	{0}에 연결 중...
@@ -122,7 +119,6 @@ Draconidi di ottobre	10월 용자리 유성우
 E	E
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	지금 GRAVES → 내 경로의 효율
 Effic. %	효율 %
-Efficienza - spiegazione	효율 - 설명
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	{1} {0}의 시간별 효율 (UTC, 매시 30분 값)
 Efficienza tratta GRAVES → te	GRAVES → 내 경로 효율
 Elev.	앙각
@@ -168,7 +164,6 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	{0} U
 GRAVES in linea diretta: az {0:F0}°	GRAVES 직선 방향: 방위각 {0:F0}°
 Geminidi	쌍둥이자리 유성우
 Geometria e attenuazione	기하와 경로 손실
-Giorno per la tabella 24 h (UTC)	24 h 표의 날짜 (UTC)
 Giudizio	평가
 Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	수락된 스폿은 data/spot_ms에 하루 하나의 CSV 파일로 저장됩니다. 없는 로케이터는 CALL3 아카이브(data/call3.txt)에서 가져옵니다.
 Global Meteor Network (GMN)	Global Meteor Network (GMN)
@@ -195,7 +190,6 @@ Il mio locator	내 로케이터
 Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (유성우 효율 개념), www.kolumbus.fi/oh5iy (과거 사이트)
 Importa CALL3.TXT...	CALL3.TXT 가져오기...
 Impossibile leggere {0}: {1}	{0}을(를) 읽을 수 없습니다: {1}
-Impostazione del calcolo:	계산 설정:
 In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	forward scatter에서는 지속 시간이 sec²φ에 따라서도 늘어납니다 (경로 중간점에서 φ = {0:F0}°; Collm은 backscatter로 측정, φ = 0): x {1:F1}, 따라서 Collm에서 1 s인 에코는 경로에서 약 {2:F0} ms 지속됩니다.
 Indice della tratta Σ ZHR×η: {0}	경로 지수 Σ ZHR×η: {0}
 Indice sciami tratta	경로 유성우 지수
@@ -253,7 +247,6 @@ Monocerotidi di dicembre	12월 외뿔소자리 유성우
 N	N
 N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  반사 지속 시간 x ({1:F1}/{0:F0})^2 = x {5:F4}: {1:F1} MHz에서 1 s인 에코는 {0:F0} MHz에서 약 {6:F0} ms (IARU {0:F0} MHz 최대 핑: {7:F0} ms).\nSM6FHZ의 경험 규칙(VUSHF 2025). 계수 K는 수신국(출력, 안테나)을 반영하며, 같은 밴드의 RMOB 관측자와 비교하여 구합니다.
 Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - 1:5천만 해안선과 국경, 퍼블릭 도메인, www.naturalearthdata.com (유럽 지도)
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	손실 내역 (β = 90°, 신중): 흔적의 초기 반경 {0:F1} dB ({3:F0} MHz에서 ITU 평균 고도 {2:F1} km일 때 r0 = {1:F2} m). 흔적이 경로 평면 안에 있으면 (β = 0°, 최선의 경우) 손실이 {4:F1} dB로 줄고 ({5:F1} dB) 마진은 {6:+0.0;-0.0} dB로 늘어남
 Nero	검정
 Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	권장 Hot 없음: 현재 활동 중인 유성우가 거의 없음
 Nessun dato GMN: premi "Scarica adesso".	GMN 데이터 없음: "지금 다운로드"를 누르세요.
@@ -277,17 +270,14 @@ Notte	야간
 Nuovo locator del corrispondente dalla mappa: {0}	지도에서 지정한 새 상대국 로케이터: {0}
 Nuovo locator della stazione dalla mappa: {0}	지도에서 지정한 새 내 국 로케이터: {0}
 Nuovo tentativo tra 30 s	30 s 후 재시도
-Nuvola	구름
 O	W
 ORA MIGLIORE DEL GIORNO	하루 중 최적 시각
-Ora	시각
 Ora UTC	UTC 시각
 Ore (da −12 a +36 h)	시간 (−12 ~ +36 h)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	공통 시간: {0}. RMOB/Collm 비의 중앙값 = {1:F4}.\n경험 지수(K = 1): k = {2:F2}  (SM6FHZ 규칙: 3).\n\n이 지수를 적용할까요? (대신 k = 3을 유지하고 계수 K = {3:F2}로 조정할 수도 있습니다.)
 Orionidi	오리온자리 유성우
 Orionidi di novembre	11월 오리온자리 유성우
 Osservatore RMOB	RMOB 관측자
-PREVISIONE SPERIMENTALE	실험적 예보
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	해당 영역의 다음 빔 통과
 PSKReporter MQTT	PSKReporter MQTT
 Passo	스텝
@@ -301,7 +291,6 @@ Pastello rosa	파스텔 분홍
 Pastello verde	파스텔 초록
 Pegasidi di luglio	7월 페가수스자리 유성우
 Perseidi	페르세우스자리 유성우
-Personalizzata	사용자 정의
 Phoenicidi	봉황새자리 유성우
 Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	평면도: 노란 선 = 선택한(또는 가장 유리한) 유성우의 이동, PREV 타원 = 지금 가장 가능성 높은 흔적이 생기는 곳. 오른쪽 하늘 보기({0}의 뜨는/지는 시각, UTC): 노랑 = 효율 >= 50 % 및 ZHR >= 2, 주황 >= 20 %, 회색 = 거의 비활동.
 Piscidi di aprile diurne	주간 4월 물고기자리 유성우
@@ -329,8 +318,6 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°	중간점 {0}, {1:F1} km에 대�
 Puppidi-Velidi	고물자리-돛자리 유성우
 Quadrantidi	사분의자리 유성우
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	위상 배열 안테나 4개가 남쪽 하늘을 방위각 90°에서 270°까지 45° 섹터 4개(D, C, B, A)로 덮습니다. 각 섹터는 7.5° 스텝 6개로 나뉘어 차례로 조사되며, 네 섹터 모두 동시에 진행됩니다(스텝 번호는 가장 낮은 방위각부터 1-6). 빔의 앙각 폭은 약 25°로, 흔적 고도에서 두 점선 원 사이의 색칠된 고리를 덮습니다. 주황/분홍 점 = GRAVES → 내 경로의 PREV 영역, 초록 선 = 내 국 방향, 빨간 선 = 내 국에서 권장 핫스폿까지 (PE1ITR).
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	흔적 고도와 옵션을 수동으로 선택. 고도, "레이더에서" 확인란, 긴 흔적 또는 각 β를 바꾸면 자동으로 선택됩니다.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	고정 고도 102 km, 낮은 복사점에서 더 긴 흔적과 각 β. DJ5HG의 "Die Geometrie von Meteorscatterverbindungen" (2004)와 같습니다.\n그 곡선과의 비교: 평균 2 dB 낮음, 일반적 편차 5 dB; 경로를 따라 정렬된 복사점이 우세합니다.
 Quota scie      {0:F1} km (strato E){1}	흔적 고도       {0:F1} km (E층){1}
 Quota scie km	흔적 고도 km
 Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	흔적 고도 (Collm): 최빈 {0:F1} km, 평균 {1:F1}, 중앙값 {2:F1}, 표준편차 {3:F1} km
@@ -395,7 +382,6 @@ Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti d
 Sorge	뜨는 시각
 Sorgente Antielio	반태양점 복사원
 Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	끔 (신중): 각 흔적을 복사점 앙각의 사인으로 가중합니다. 복사점이 낮으면 km²당 떨어지는 유성이 적기 때문입니다.\n켬: DJ5HG (2004)처럼, 복사점이 낮으면 흔적이 더 길어지고 (층의 유효 두께 15 km를 앙각의 사인으로 나눈 값, 최대 100 km) 반사 법칙을 더 자주 만족합니다. 두 효과는 앙각 약 9° 이상에서 상쇄됩니다: 낮은 복사점의 효율은 올라가고, 높은 복사점에서는 변하지 않습니다.
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	"데이터 수집" 탭의 MS 스폿. 각 교신에 대해 구름은 그 경로와 그 시간에 가장 가능성 높은 흔적이 모이는 곳을 보여 줍니다 (정반사, 활동 중인 유성우의 합). 파선 구름 = 산발 유성만. 국 하나가 지도 밖에 있는 스폿은 그리지 않으며, 방금 도착한 스폿(3분 미만)은 1분 동안 깜박입니다.
 Spot MS raccolti	수집된 MS 스폿
 Spot da mostrare	표시할 스폿
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	MQTT를 통한 PSKReporter 실시간 스폿(mqtt.pskreporter.info, M0LTE의 서비스): 로그인이 필요 없으며, 송신국과 수신국의 로케이터가 포함된 채로 도착합니다. 토픽은 한 줄에 하나씩 또는 ;로 구분  형식 pskr/filter/v2/밴드/모드/송신 호출부호/수신 호출부호/... (+ = 임의, # = 나머지).
@@ -432,13 +418,11 @@ Univ. Lipsia / IAP Kühlungsborn	라이프치히 대학 / IAP Kühlungsborn
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	이 창 안의 스폿은 모드 이름이 없어도 수락됩니다. 단, 코멘트에 다음 태그 중 하나로 다른 전파 모드가 표시된 경우는 제외합니다:
 Ursidi	작은곰자리 유성우
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	창 밖의 스폿과 다른 전파 모드 태그가 있는 스폿에 적용됩니다: 활성화된 단어 중 하나를 포함하면 남깁니다(대문자, 소문자, 혼합 모두 가능). MSK144, FSK441, PSK2K, JTMS, JT6M은 유성 산란에만 쓰이는 디지털 모드이므로 해당 스폿은 확실히 MS입니다. <MS>는 일반적으로 교신이 유성 산란으로 이루어졌음을 나타냅니다.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	가장 신중한 값, 시작 설정: Collm 레이더가 측정한 흔적 고도 ("레이더에서" 확인란), 일반 흔적, 각 β 켬.\nDJ5HG 곡선과의 비교 (사분의자리 유성우, 함부르크 출발 경로): 평균 7 dB 낮음, 시간별 변화는 동일 (형태 편차 약 3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	신중한 값: 경로 평면을 가로지르는 흔적 (β = 90°, 최악의 경우), 각 주파수의 에코 평균 고도에서의 흔적 초기 반경(ITU-R P.843) 포함
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	GRAVES → 내 경로의 권장 핫스폿 방향(경로 카드), 낮은 앙각
 Vista dall'alto (E a destra)	위에서 본 모습 (동쪽이 오른쪽)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – 송신소 Broye-lès-Pesmes (47.348° N 5.515° E)
-YA-MS - nessuna connessione	YA-MS - 연결 없음
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	IC8TEM의 YAEC – GRAVES 레이더 탭 (이 탭의 원형이 된 시안)
 ZHR ora	현재 ZHR
 ZONA UTILE NEL FASCIO DI GRAVES	GRAVES 빔 안의 유효 영역
@@ -498,7 +482,6 @@ gamma-Draconidi di luglio	7월 용자리 감마 유성우
 gamma-Ursae Minoridi	작은곰자리 감마 유성우
 gradi	도
 hot spot (solo sporadiche) {0}	hot spot (산발 유성만) {0}
-il giorno scelto non è oggi	선택한 날짜가 오늘이 아님
 indice	지수
 indice sciami tratta (scala a destra)	경로 유성우 지수 (오른쪽 눈금)
 indice tratta	경로 지수
@@ -530,7 +513,6 @@ misura il flusso e lo ZHR di ogni sciame attivo	활동 중인 모든 유성우�
 mobile	이동 중
 modo digitale MS	MS 디지털 모드
 nessun ADIF caricato	ADIF를 불러오지 않음
-nessun dato radar: vedi Live e dati real-time › Flusso radar	레이더 데이터 없음: 라이브 및 실시간 데이터 › 레이더 플럭스 참조
 nessun file RMOB caricato	RMOB 파일을 불러오지 않음
 nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	유효 영역을 비추는 빔 스텝 없음\n흔적 포착 ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
 nessuna rete attiva	활성 네트워크 없음
@@ -541,8 +523,6 @@ nominativo	호출부호
 nuova parola	새 단어
 nuovo dato	새 데이터
 nuovo dato alle {0} UTC	{0} UTC 새 데이터
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	이 경로에서는 구름을 계산할 수 없음 (너무 짧거나 너무 김)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	구름 {0}: 반사의 {1:F0} %, {2:F0} × {3:F0} km, 축 {4:F0}°
 omega-Cetidi Nord diurne	주간 북쪽 고래자리 오메가 유성우
 omega-Cetidi Sud diurne	주간 남쪽 고래자리 오메가 유성우
 orizzonte del fascio	빔 지평선
@@ -600,9 +580,7 @@ zeta-Perseidi diurne	주간 페르세우스자리 제타 유성우
 zona PREV	PREV 영역
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\n경로 지수 {1:F1}\n우세한 쪽 {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - 지수 {2:F1}\n우세한 쪽 {3}\n{4}
 {0:F0} % delle riflessioni arriva da questo lato	반사의 {0:F0} %가 이 쪽에서 옵니다
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, 예상 반사/시간\n지금 {1:F0} - 1 h 후 {2} - 2 h 후 {3}\n실험적 (Collm, SM6FHZ 규칙)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (복사점에서, 방위각 {1}°)
 {0} (in rosso sulla mappa)	{0} (지도에 빨간색)
@@ -654,7 +632,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	지금 활동 중인 각 유성우에 대해 k = 3.75·log10 r을 계산하고(r은 GMN 표, 없으면 IMO 목록에서) ZHR로 가중한 평균을 냅니다.\n이론: 질량 지수 s = 1 + 2.5·log10 r일 때, 고정 임계값을 넘는 흔적의 수는 λ^(1.5·(s − 1))로 변합니다(IZ5TEK, OH5IY).\n기본값은 k = 3(SM6FHZ의 경험 규칙)으로 남으며 더 신중합니다: k가 작을수록 높은 주파수에서 반사를 더 많이 예측합니다.\n주의: Collm의 계수는 대부분 산발 유성이며, GMN은 그 r을 공개하지 않습니다.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	카메라 계수이지 플럭스가 아닙니다: 맑고 어두운 하늘을 가진 관측소 수에 따라 달라집니다.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	프로그램 복사점과 MDC 복사점 사이 거리: 중앙값 {0:F1}°, 최대 {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	기하에 관한 두 관점, 출처가 다릅니다.\n켜짐(신중, 기본): McKinley(1961)와 ITU-R P.843의 완전한 식 1 / (1 − cos²β sin²φ), 여기서 β는 흔적과 경로 평면 사이의 각입니다. 평면을 가로지르는 흔적은 평면 안에 놓인 흔적보다 10-15 dB 가치가 낮고 어떤 흔적도 과대평가되지 않습니다: 경로와 정렬된 복사점이 우세합니다. 이 선택으로 YA-MS는 DJ5HG 시간별 곡선(2004)의 모양을 더 잘 따릅니다.\n꺼짐: 모든 흔적을 경로 평면 안에 있는 것처럼 셉니다(β = 0), 버전 1.6까지와 같습니다. 아마추어 무선의 고전 규칙이 적용됩니다: 가장 좋은 복사점은 고도 15-70°이고 경로를 가로지르며, 정렬된 것은 경계입니다(SM6FHZ, DH9GCD, qso-graph의 meteor-mcp).\n두 관점은 아직 독립 측정과 비교되지 않았습니다: "고전 판정" 상자가 효율 아래에 고전 규칙의 판정을 시간별로 보여 줍니다.
 GMN oggi	GMN 오늘
 Giudizio classico	고전 판정
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {1}부터 {2} UTC까지 확인된 궤적 {0}개, 그중 산발 {3}개. 카메라 계수이지 플럭스가 아닙니다. 데이터 CC BY 4.0.
@@ -668,7 +645,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = 개체수 지수 r로부터의 주파수 환산 지수(있으면 GMN, 없으면 IMO): k = 3.75·log10 r. IAU MDC: IAU Meteor Data Center 목록에 게재된 해; Δ = 프로그램의 IMO 목록 − MDC 해들의 중앙값(복사점은 같은 태양 황경에서 비교). GMN 오늘: Global Meteor Network의 최신 일별 파일에서 확인된 궤적(계수이지 플럭스가 아님).
 k dagli indici di popolazione	개체수 지수로 k 구하기
 Δ radiante	Δ 복사점
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	기하에 관한 두 관점, 출처가 다릅니다.\n켜짐(신중, 기본): McKinley(1961)와 ITU-R P.843의 완전한 식 1 / (1 − cos²β sin²φ), 여기서 β는 흔적과 경로 평면 사이의 각입니다. 평면을 가로지르는 흔적은 평면 안에 놓인 흔적보다 10-15 dB 가치가 낮고 어떤 흔적도 과대평가되지 않습니다: 경로와 정렬된 복사점이 우세합니다. 이 선택으로 YA-MS는 DJ5HG 시간별 곡선(2004)의 모양을 더 잘 따릅니다.\n꺼짐: 모든 흔적을 경로 평면 안에 있는 것처럼 셉니다(β = 0), 버전 1.6까지와 같습니다. 아마추어 무선의 고전 규칙이 적용됩니다: 가장 좋은 복사점은 고도 15-70°이고 경로를 가로지르며, 정렬된 것은 경계입니다(SM6FHZ, DH9GCD, qso-graph의 meteor-mcp).\nSonneberg의 BRAMS 계수와의 첫 비교(2026년 페르세우스자리 유성우, 471 km)는 둘을 구별하지 못합니다: "고전 판정" 상자가 효율 아래에 고전 규칙의 판정을 시간별로 보여 줍니다.
 ... e altri {0}	... 외 {0}개
 Aggiorna adesso	지금 업데이트
 Aggiornamenti	업데이트
@@ -679,7 +655,6 @@ Apri la pagina delle release	릴리스 페이지 열기
 Chiudi	닫기
 Continua senza	없이 계속
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	인터넷 연결을 확인하거나 릴리스 페이지에서 전체 패키지를 다시 다운로드하세요.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	GitHub에서 YA-MS의 새 버전이 있는지 확인하고 있으면 설치합니다. 프로그램 파일이 빠지지 않았는지도 확인합니다.
 Controllo degli aggiornamenti su GitHub...	GitHub에서 업데이트 확인 중...
 File mancanti	누락된 파일
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	프로그램이 패키지 {0}을(를) 다운로드하고, 자체 파일을 교체하며, data 폴더는 유지한 뒤(변경된 프로그램 파일은 먼저 data/backup에 복사) 다시 시작합니다.
@@ -700,12 +675,10 @@ Scaricati {0} file mancanti.	누락된 파일 {0}개를 다운로드했습니다
 Scaricati {0} file su {1}.	파일 {1}개 중 {0}개를 다운로드했습니다.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0}이(가) 설치되었습니다. 프로그램이 지금 다시 시작됩니다.
 YA-MS è aggiornato (versione {0}).	YA-MS가 최신 버전입니다(버전 {0}).
-YA-MS.app non trovato nel pacchetto	패키지에서 YA-MS.app을 찾을 수 없습니다
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	data 폴더의 파일 {0}개가 교체되었습니다. 이전 사본은 data/backup/v{1}에 있습니다.
 {0} non trovato nel pacchetto	패키지에서 {0}을(를) 찾을 수 없습니다
 È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0}을(를) 사용할 수 있습니다(현재 {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	로브를 0°로 해도 부족합니다: 높이 {0:F0} km 이상의 유성흔이 필요합니다.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	현재 시간대의 경로 지수, 우세한 쪽, 권장 Hot spot. 선택한 날이 오늘일 때만 표시됩니다.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	선택한 날 중 경로 지수(활동 중인 모든 유성우의 ZHR × 효율의 합)가 가장 높은 시간대와 반사의 대부분이 오는 경로의 쪽.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD 공식(파란 행)은 지평선도 로브도 고려하지 않아 여기서도 값을 냅니다.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	선택한 날 가장 큰 기여(ZHR × 효율)를 하는 유성우와 그 시간대, 쪽, 가장 좋은 안테나 방향 두 개.
@@ -713,18 +686,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	권장 Hot spot 없음: 두 국이 층의 공통 구역을 보지 못합니다(경고 참조)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	계산을 얻으려면: 로브 앙각 {0:F1}° 이하, 또는 높이 {1:F0} km 이상의 유성흔.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	계산을 얻으려면: 로브 앙각 {0:F1}° 이하.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	선택한 밴드에서 예상되는 시간당 반사 수로, Collm 레이더의 집계를 SM6FHZ의 규칙으로 환산해 얻습니다. 레이더 데이터가 필요합니다(실시간 데이터 › 레이더 플럭스). 경로의 기하와는 무관합니다.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	값 없음: 활동 중인 유성우 {0}개의 복사점이 하루 종일 지평선 아래에 있거나 이 경로에 불리한 위치에 있습니다(효율 1 % 미만)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	값 없음: 이날은 ZHR이 1 이상인 활동 중인 유성우가 없습니다(IMO 목록)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	값 없음: 두 국이 E층의 공통 구역을 보지 못합니다(아래 경고 참조)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	로브 앙각이 계산에 들어가는 방식.\n켬(기본): 반사점에 각 국 안테나의 수직 패턴으로 가중치를 줍니다. 로브의 최대는 옆에 적은 앙각에 있고, 수직 폭은 붐 길이로 계산합니다(VE7BQH 곡선, Kraus). 최대 아래에서는 지면 때문에 이득이 지평선에서 0까지 떨어집니다. 낮은 점은 덜 계산되지만 계산됩니다: 긴 경로에서도 효율이 사라지지 않습니다.\n끔: 로브 앙각이 엄격한 한계입니다(버전 1.8.0까지처럼). 두 국 중 하나가 그 앙각보다 아래로 보는 점은 계산하지 않습니다. 긴 경로에서 로브가 몇 도 위에 있으면 모든 효율이 0이 될 수 있습니다.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	안테나 수직 로브 최대의 앙각. 0°로 고정한 지향성 안테나도 지면 반사 때문에 주 로브가 지평선보다 몇 도 위에 있습니다(보통 3-8°, 파장 단위의 안테나 높이에 따라 다름).\n"안테나 패턴"을 켜면 이 값은 로브의 최대입니다: 그 아래 점은 지평선에서 0이 될 때까지 점점 가벼워지고, 위의 점은 붐으로 계산한 수직 로브를 따릅니다. 상자를 끄면 엄격한 한계가 되어 아래 점은 계산하지 않습니다.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	공통 구역 없음: 유성흔 높이 {0:F1} km에서는 각 국이 층을 지평선까지, {1:F0} km까지만 보지만, 경로({2:F0} km)의 중점은 {3:F0} km 떨어져 있습니다. 두 국 모두에서 보이는 반사점이 없으므로 모든 효율이 0입니다.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	유성흔 높이에서 지평선까지의 도달 거리: {0:F0} km. 최대 {1:F1}°, -3 dB 수직 폭 {2:F0}°인 안테나 로브: 로브 밖의 점은 가볍고, 최대 아래의 점은 지평선에서 0으로 떨어집니다
 Servono scie ad almeno {0:F0} km.	높이 {0:F0} km 이상의 유성흔이 필요합니다.
 Spiegazione del calcolo dell'efficienza	효율 계산 설명
 diagramma d'antenna	안테나 패턴
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	기하에 관한 두 관점, 출처가 다릅니다.\n켜짐(신중, 기본): McKinley(1961)와 ITU-R P.843의 완전한 식 1 / (1 − cos²β sin²φ), 여기서 β는 흔적과 경로 평면 사이의 각입니다. 평면을 가로지르는 흔적은 평면 안에 놓인 흔적보다 10-15 dB 가치가 낮고 어떤 흔적도 과대평가되지 않습니다: 경로와 정렬된 복사점이 우세합니다. 이 선택으로 YA-MS는 DJ5HG 시간별 곡선(2004)의 모양을 더 잘 따릅니다. 긴 경로에서는 값을 크게 낮춥니다: JN70CN – JO76QP (1791 km), 2026/12/14 쌍둥이자리 유성우, 끔 98 %, 켬 13 %.\n꺼짐: 모든 흔적을 경로 평면 안에 있는 것처럼 셉니다(β = 0), 버전 1.6까지와 같습니다. 아마추어 무선의 고전 규칙이 적용됩니다: 가장 좋은 복사점은 고도 15-70°이고 경로를 가로지르며, 정렬된 것은 경계입니다(SM6FHZ, DH9GCD, qso-graph의 meteor-mcp).\nSonneberg의 BRAMS 계수와의 첫 비교(2026년 페르세우스자리 유성우, 471 km)는 둘을 구별하지 못합니다: "고전 판정" 상자가 효율 아래에 고전 규칙의 판정을 시간별로 보여 줍니다.
 Manuale d'uso	사용 설명서
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	장: 설치, 창, 국과 경로, 예측 계산, 기하, 효율, 예측, 실시간 데이터, 유성우, 그리드 지도, 문서, data 폴더, 절차, 문제
 PROCEDURA	절차
@@ -753,7 +723,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	내려받은 파일이 올바르지 않습니다(사용 가능한 줄 {0}): CALL3는 바뀌지 않았습니다.
 Mercatore	메르카토르
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	손으로 입력한 호출부호와 로케이터(data/CALL3-MANUALE.TXT): 모든 것보다 우선하며, 국이 직접 보내는 로케이터보다도 우선합니다.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	구름: 그 경로의 그 시간대 유효 반사 중 지도에 그려진 가장 가능성 높은 구름에 들어가는 비율(유성흔에서의 거울 반사, 활동 중인 유성우의 합). 높을수록 좋은 유성흔이 안테나를 향할 한 영역에 모여 있습니다. "산발" = 활동 중인 유성우가 유효 반사를 주지 않음: 경로 양쪽에 흩어진 산발 유성만 남습니다(점선 구름).
 Proiezione della mappa	지도 투영
 Salva	저장
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	MMMonVHF(www.mmmonvhf.de)에서 최신 CALL3.TXT를 내려받아 확인하고(유효한 줄이 100,000개 이상이 아니면 아무것도 바꾸지 않음), 이전 파일을 data/call3.bak에 저장한 뒤 교체합니다. 손 입력, 추가 파일, 클러스터 수정, 학습한 로케이터는 위에 남고 건드리지 않습니다.
@@ -781,7 +750,6 @@ fermo	중지됨
 in ascolto su {0}:{1}	{0}:{1}에서 수신 중
 non in ascolto: {0}	수신하지 않음: {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	패킷 {0}, 디코드 {1}, QSO {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	YA-MS에서 온 이 필터(CW, 최소 거리, 주파수 창, MS 모드, 밴드)는 METEOR SCATTER 탭에만 적용되며, 어떤 스팟이 그 수집에 들어갈지 정합니다. 다른 탭은 모든 스팟을 받아 각자의 필터를 사용합니다.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	PSKReporter 지도의 활성 모니터도 표시 (받은 스팟이 없어도, 빈 삼각형, 5분마다 갱신)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	{0} UTC에 PSKReporter 지도에 있는 활성 모니터, 받은 스팟 없음
 {0} solo monitor attivi	활성 모니터만 {0}곳
@@ -791,7 +759,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: 상대국이 나에게 응답함(내 국 앞으로 온 메시지)
 Impostazioni	설정
 Aspetto	모양
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	테마와 언어는 오른쪽 위 탭 옆에도 있습니다.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	GitHub에서 새 버전 확인(시작 시와 30분마다)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	자동 무음 업데이트: 묻지 않고 다운로드, 설치, 재시작
 Controlla adesso	지금 확인
@@ -945,7 +912,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	패키지 서�
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	내려받은 패키지가 서명과 일치하지 않습니다. 업데이트를 하지 않습니다.
 Aggressiva	공격적
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	경로 감쇠에서 (β = 90°, 신중): 흔적의 초기 반지름 {0:F1} dB ({3:F0} MHz의 에코 고도 {2:F1} km에서 r0 = {1:F2} m). 흔적이 경로 평면에 있으면 (β = 0°, 최선의 경우) 감쇠는 {4:F1} dB ({5:F1} dB)로 내려가고 여유는 {6:+0.0;-0.0} dB로 올라갑니다
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	직접 고른 설정. 두 스타일의 확인란 중 하나를 바꾸면 저절로 선택됩니다.
 Ping più lunghi nei punti radenti (sec²φ)	스치는 지점에서 더 긴 핑 (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	공격적 예측: 모든 선택이 유리한 쪽으로 가며, 항상 발표된 출처를 따릅니다.\nCollm 레이더의 흔적 고도, 낮은 복사점에서의 긴 흔적 (DJ5HG 2004), 각도 β 켬, GFS 모델의 굴절, 중간점 지평선 아래 −20°까지의 복사점, 관측된 지속 시간 (HamSCI MSQP)과 스치는 지점의 더 긴 핑 (McKinley), 활동 중인 유성우의 개체 지수로 구한 지수 k, ITU-R P.843 초기 반지름.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	신중한 예측, 기본값: 모든 선택이 기대를 낮게 유지합니다.\nCollm 레이더의 흔적 고도, 보통 흔적, 각도 β 켬, 굴절 끔, 중간점 지평선에서 잘린 복사점, 스치는 지점 보너스 없는 이론 지속 시간 λ², 지수 k = 3 (SM6FHZ), ITU 값의 두 배인 초기 반지름 (Stober 2021).
@@ -998,3 +964,375 @@ Osservato (tratte per stazione attiva)	관측 (활동 국당 경로)
 Previsto (indice degli sciami)	예측 (유성우 지수)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	최근 24시간 동안 {0} MHz에 스폿이 없습니다: 데이터 수집(PSKReporter MQTT)을 시작하고 나중에 다시 시도하세요.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: 스폿 {1}개, 계산한 경로 {2}개. 관측 최대 {3} UTC, 예측 최대 {4} UTC. 곡선 상관: {5} (1 = 같은 모양, 0 = 관계 없음).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M 내 호출부호 · %T 상대국 호출부호 · %R 리포트(RST 또는 RSQ) · %G4, %G6 내 로케이터 · %QRG 수신 kHz · %N 일련번호 · %O, %H 내 접미사와 상대국 접미사 · %SO, %SH 숫자가 붙은 접미사
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, 세 자리(001)로 송신: 종류가 “RSQ와 번호”일 때 “QSO 기록”마다 1씩 증가
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: 듣고 있는 kHz의 세 자리, 예를 들어 144.370이면 370. 비우면 운용 주파수의 자리
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R, 종류가 “RSQ와 번호”일 때: 첫 자리는 1~5, 나머지는 1~9 (기본값 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: «<CALL1 CALL2> 리포트» 필요, -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (50자 초과)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** («{0}»(으)로 송신됩니다)
+73 capito	73 인식
+73 ricevuto	73 수신
+73 ricevuto: QSO finito, scrivilo nel log	73 수신: QSO 종료, 로그에 기록하세요
+73 ricevuto: QSO finito, «Abilita TX» spento	73 수신: QSO 종료, “TX 허용” 꺼짐
+ALSA: formato non accettato ({0})	ALSA: 형식이 허용되지 않음 ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: {0}을(를) 열 수 없음 ({1})
+Abilita TX	TX 허용
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	켜짐(녹색): 무전기의 오디오 입력을 듣습니다. 클릭하면 켜지거나 꺼집니다.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	켜짐: 주기가 끝나면 주기 전체를 디코드합니다. 꺼짐: 화면에서 클릭한 핑만 디코드합니다.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	켜짐: MSK144에서 핑이 도착하는 즉시 디코드하며 주기 끝을 기다리지 않습니다(MSHV와 같음). 실시간 오디오에만 적용되고 WAV 파일에는 적용되지 않습니다.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	켜짐: 옵션 > 무전기와 오디오에서 정한 시간(분) 동안 조작이 없으면 “TX 허용”이(가) 저절로 꺼집니다
+Accorda	동조
+Angolo β	각 β
+Antenne Yagi	야기 안테나
+Apri un WAV	WAV 열기
+Apri un WAV…	WAV 열기…
+Ascolto fermo	수신 중지됨
+Attenuazione	감쇠
+Attenuazione di tratta	경로 손실
+Attività di banda	밴드 활동
+Audio in ricezione	수신 오디오
+Audio in trasmissione	송신 오디오
+Audio in trasmissione: {0}	송신 오디오: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	오디오: {0}. ☰ > 옵션 > 무전기와 오디오에서 입력을 선택하세요.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: 시작 {0} (마이크 권한?)
+Auto Seq: ora Tx{0}	Auto Seq: 이제 Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	방위
+Azimut diretto verso il corrispondente	상대국 방향의 직접 방위각
+Banda	대역
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	밴드 (40, 70, 222 MHz는 기본적으로 송신 꺼짐)
+Blocca	잠금
+Boom Yagi, m	야기 붐, m
+Broker MQTT pubblici	공개 MQTT 브로커
+CAT con Hamlib rigctld	Hamlib rigctld를 통한 CAT
+CAT non collegato	CAT 연결 안 됨
+CAT: PTT rifiutato ({0})	CAT: PTT 거부됨 ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING은 Hamlib의 rigctld(무료)와 통신합니다. 무전기 모델을 지정해 따로 실행하세요. 예: IC-7300은 “rigctld -m 3073 -r COM5 -s 19200” (모델 목록: rigctl -l). CAT를 쓰면 YA-PING이 무전기를 선택한 주파수로 맞추고 CAT의 PTT를 사용할 수 있습니다.
+CAT: frequenza rifiutata ({0})	CAT: 주파수 거부됨 ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld가 {0}에서 응답하지 않음 (실행 중인가요?)
+Calcolo	계산
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	지역이나 교환 방식을 바꾸면 MSHV처럼 기본 매크로로 돌아갑니다. 창에는 Tx 줄이 여섯 개 있습니다. 주파수를 넣어 CQ를 부르려면 Tx7을 Tx6에 복사하세요. MSK144에서는 표준 메시지가 아닌 글은 송신되지 않을 수 있습니다.
+Cancella	지우기
+Cancella 1	지우기 1
+Cancella 2	지우기 2
+Carattere Inter	Inter 글꼴
+Cascata a due dimensioni (sempre, in questa versione)	2차원 워터폴 (이 버전에서는 항상)
+Cerca	찾기
+Cerca il locatore del nominativo nell'archivio CALL3	CALL3 데이터베이스에서 호출부호의 로케이터를 찾습니다
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; GeographicLib.NET 기여자들
+Chiedi conferma prima di girare l'antenna	안테나를 돌리기 전에 확인
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	핑을 왼쪽 클릭: 좁은 창으로 디코드; 오른쪽 클릭: 두 배 창
+Connesso a {0}	{0}에 연결됨
+Conteggi	계수
+Contrasto: dB fra il fondo e il colore pieno	대비: 배경과 최대 색 사이의 dB
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	GitHub에 YA-PING 새 버전이 있는지 확인하고 있으면 설치합니다. 프로그램 파일이 빠지지 않았는지도 확인합니다.
+Corrispondente cancellato	상대국 지움
+Corrispondente cancellato: «Abilita TX» spento	상대국 지움: “TX 허용” 꺼짐
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH, Angelo Farina IZ8IBB를 추모하며
+DTR sulla porta seriale	직렬 포트의 DTR
+Data	날짜
+Decodifica	디코드
+Decodifica del ping a {0} s (finestra doppia)...	{0} s의 핑 디코드 중 (두 배 창)...
+Decodifica del ping a {0} s (finestra stretta)...	{0} s의 핑 디코드 중 (좁은 창)...
+Decodifica di nuovo il periodo precedente	이전 주기를 다시 디코드합니다
+Decodifica di {0} in {1}...	{0} 디코드 중 ({1})...
+Decodifica in corso: riprova fra un attimo	디코드 중: 잠시 후 다시 시도하세요
+Decodifica tutto	모두 디코드
+Denis Vida e collaboratori	Denis Vida와 공동 연구자들
+Diretta	직접
+Durata del periodo (T/R)	주기 길이 (T/R)
+Durata tra le bande	밴드 간 지속 시간
+Durata, su 144 MHz	지속 시간, 144 MHz 대비
+Eff.	효율
+Efficienza	효율
+Elevazione verso il punto medio {0:F1}°	중간점 방향 고도각 {0:F1}°
+Errore di invio: {0}	전송 오류: {0}
+Esci	종료
+Esponente da RMOB	RMOB에서 지수
+Fattore K	계수 K
+Ferma TX	TX 중지
+Ferma la trasmissione subito	송신을 즉시 멈춥니다
+Ferma subito la trasmissione e spegne «Abilita TX»	송신을 즉시 멈추고 “TX 허용”을(를) 끕니다
+File {0} · {1}	파일 {0} · {1}
+Foto della schermata di avvio	시작 화면 사진
+Frequenza (MHz) per {0} in {1}	{0} {1} 주파수 (MHz)
+Frequenza RX	RX 주파수
+Frequenza alla radio con CAT (Hamlib rigctld)	CAT로 무전기에 주파수 보내기 (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	운용 주파수 (클릭하면 변경); 기본값은 유럽 V3 표
+Frequenza di ricezione (Hz)	수신 주파수 (Hz)
+Frequenza di ricezione MSK144 (Hz)	수신 주파수 MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	워터폴 최저 주파수 (Hz)
+Frequenza, MHz	주파수, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	기본 주파수는 유럽 V3 표(2025-03-20)의 값입니다. 빈칸은 회색 값을 사용하며, “임의”(이)라고 적힌 곳은 주파수를 직접 입력합니다.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	기하
+Giappone HRO…	일본 HRO…
+Girare l'antenna?	안테나를 돌릴까요?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	같은 창에서 YA-MS 화면: 예보, 유성우, 레이더, 지도 (F2로 전환). 수신은 계속됩니다.
+Grafica di YA-MS: {0}	YA-MS 화면: {0}
+Guadagno antenna dBi	안테나 이득 dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A와 B가 이미 로브 안에 있음: 직접 방향이면 충분
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: 상대국을 바라볼 때 왼쪽 (상대국에게는 B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: 상대국을 바라볼 때 오른쪽 (상대국에게는 A)
+HOT dal medio, km	HOT 거리, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (비우면 70 MHz까지 A, 그 위는 B)
+Il QSO riparte da Tx1	QSO가 Tx1부터 다시 시작됩니다
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	로케이터는 경로 예보(YA-MS 계산)에 필요합니다. 비어 있으면 YA-MS 화면에 입력한 것을 사용합니다.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	현재 주기는 끝난 뒤에 디코드됩니다: 이전 주기를 클릭하세요
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	수신 음량은 무전기나 시스템 믹서에서 조절합니다.
+In ascolto: {0}	수신 중: {0}
+In onda: {0}	송신 내용: {0}
+Indice	지수
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	UTC 24시간의 경로 지수: 주황 A 쪽, 보라 B 쪽
+Indirizzo	주소
+Indirizzo di rigctld	rigctld 주소
+Inizio	시작
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations와 일본 HRO 관측자들
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: 메시지가 너무 김 (최대 57자)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; DH9GCD 공식
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	상대국이 바뀌어도 안테나는 절대 저절로 돌지 않으며, “TX 허용” 또는 “동조”이(가) 켜져 있으면 아무것도 보내지 않습니다. 로테이터는 응답하지 않으므로 YA-PING은 명령을 보냈다는 것만 압니다.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	McKinley 완전식은 복사점이 낮을 때 유효합니다. 경로 중간점에서 복사점의 고도각이 이 값(처음 20°) 이하일 때 사용합니다. 그보다 높으면 모든 흔적을 경로 평면에 놓인 것으로 계산합니다(β = 0). 90°로 하면 YA-MS처럼 항상 적용됩니다.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	송신은 절대 저절로 시작되지 않습니다. 선택한 TX 주기에 “TX 허용”을(를) 직접 눌러야 합니다. “TX 중지”은(는) 송신을 즉시 끊습니다. 그 시간 동안 조작이 없으면 워치독이 “TX 허용”을(를) 끕니다. 40, 70, 222 MHz는 기본적으로 송신이 꺼져 있습니다(모드와 주파수).
+Larghezza della cascata (Hz)	워터폴 폭 (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	예보(HOT, 권장 쪽, 24시간 띠)는 IC8TEM의 YA-MS 1.8.35 계산을 사용합니다. 복사점 20°까지의 McKinley 각 β(변경 가능)를 포함한 모든 계산 설정은 YA-MS 화면(위쪽 “YA-MS” 버튼 또는 F2)의 예보 계산 탭에 있습니다.
+Livello	레벨
+Livello dell'audio in ingresso	입력 오디오 레벨
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	입력 오디오 레벨 (중간 정도로 유지, 무전기 AGC는 끔)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	송신 오디오 레벨: ALC 없이 무전기가 알맞은 출력에 이를 때까지 올리세요 (“동조”으로 확인)
+Livello della riga bianca (curva di potenza)	흰 선의 레벨 (전력 곡선)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	흰 선의 레벨 (전력 곡선); 클릭: 0 dB로 복귀
+Locator per nominativo	호출부호별 로케이터
+Locatore	로케이터
+Locatore (4 o 6 caratteri)	로케이터 (4자 또는 6자)
+Locatore del corrispondente	상대국 로케이터
+Log QSO	QSO 기록
+Log e rete	로그와 네트워크
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	로그, PSK Reporter, KST 채팅: 계획의 다음 단계(2, 5)에서.
+Log: manca il nominativo del corrispondente	로그: 상대국 호출부호가 없습니다
+Log: {0} {1} {2} scritto in {3}	로그: {0} {1} {2}을(를) {3}에 기록함
+MSHV · in onda	MSHV · 송신 중
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: MSHV처럼 다른 국 QSO의 짧은 메시지(MSK40)도 디코드합니다
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: MSHV와 같은 짧은 메시지 MSK40 (Sh)
+Macro	매크로
+Macro dei messaggi Tx…	Tx 메시지 매크로…
+Macro per regione	지역별 매크로
+Mappa	지도
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	호출부호와 로케이터를 CALL3 데이터베이스에 저장 (YA-MS 화면의 “저장”)
+Messaggio non trasmissibile in {0}: {1}	{0}에서 송신할 수 없는 메시지: {1}
+Mia quota, m	내 고도, m
+Mio locatore	내 로케이터
+Modi e frequenze	모드와 주파수
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	예보 > 계산에 조작 열 표시 (“조작” 버튼과 같음)
+Mostra la grafica di YA-MS	YA-MS 화면 표시
+Mostra la grafica di YA-MS (F2)	YA-MS 화면 표시 (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	핑을 보호하는 NB2: 잡음보다 훨씬 강한 짧은 펄스(약 8 ms까지)만 지웁니다. 수십 밀리초 길이의 핑은 건드리지 않습니다(NBMODES와 같음).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	MSHV 보기에서 “직접”, “HOT A”, “HOT B” 중 하나를 고르면 YA-PING이 그 방위각을 로테이터 프로그램에 보냅니다. 상대국을 바라볼 때 A는 왼쪽, B는 오른쪽입니다. 내 A는 상대국의 B입니다.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	오디오 없음 (PulseAudio와 ALSA가 없음): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	이 패널에 저장할 오디오가 없습니다 (현재 주기는 끝난 뒤 저장할 수 있음)
+Nessun audio in questo pannello	이 패널에 오디오가 없습니다
+Nessun periodo da decodificare	디코드할 주기가 없습니다
+Nessuno	없음
+Nominativo	호출부호
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	상대국 호출부호 (디코드 줄을 두 번 클릭하면 가져옴)
+Non ancora disponibile in questa versione.	이 버전에서는 아직 사용할 수 없습니다.
+Numero	번호
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	숫자: 효율(퍼센트). 글자: 경로의 쪽, A는 왼쪽, B는 오른쪽. 파란 줄: DH9GCD 공식.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	옵션
+Opzioni, file WAV, audio dal vivo	옵션, WAV 파일, 실시간 오디오
+Opzioni…	옵션…
+Ore da −12 a +36	시간 −12 ~ +36
+PTT non acceso: {0}	PTT가 켜지지 않음: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: 옵션 > 무전기와 오디오에서 직렬 포트를 선택하세요
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	상대국이 응답하면 저절로 다음 메시지로 넘어갑니다(리포트, R+리포트, RR73/RRR, 73). FSK441, JTMS, ISCAT, JT6M에서 글자가 깨졌으면 신경망이 메시지를 알아봅니다.
+Periodo TX quasi finito: si trasmette dal prossimo	TX 주기가 거의 끝남: 다음 주기부터 송신합니다
+Periodo corrente	현재 주기
+Periodo corrente · {0}	현재 주기 · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	현재 주기: 수신 또는 송신, 첫째 또는 둘째, 남은 초
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	송신할 주기: 첫째 또는 둘째 (클릭하면 변경)
+Periodo precedente	이전 주기
+Periodo precedente · {0}	이전 주기 · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; Tom M0LTE의 MQTT 스트림
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier와 Radio Meteor Observatories On Line 관측자들
+Ping più lunghi radenti (sec²φ)	스치는 핑을 더 길게 (sec²φ)
+Porta UDP	UDP 포트
+Porta di rigctld	rigctld 포트
+Porta seriale (RTS/DTR)	직렬 포트 (RTS/DTR)
+Prev./ora	예보/시
+Previsioni	예보
+Prima ferma la trasmissione (Ferma TX)	먼저 송신을 멈추세요 (“TX 중지”)
+Profondità 2: non ancora	깊이 2: 아직 지원 안 함
+Profondità di decodifica 1 (quella di MSHV di serie)	디코드 깊이 1 (MSHV 기본값)
+Programma del rotore	로테이터 프로그램
+PulseAudio non disponibile: {0}	PulseAudio 사용 불가: {0}
+PulseAudio: lettura {0}	PulseAudio: 읽기 {0}
+PulseAudio: scrittura {0}	PulseAudio: 쓰기 {0}
+Punt.	지향
+Quota scie, km	흔적 고도, km
+R+rapporto capito	R+리포트 인식
+R+rapporto ricevuto	R+리포트 수신
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	디스크 RMOB…
+RRR capito	RRR 인식
+RRR ricevuto	RRR 수신
+RSQ e numero	RSQ와 번호
+RTS sulla porta seriale	직렬 포트의 RTS
+Radar meteorico di Collm	콜름 유성 레이더
+Radar meteorico di Sodankylä	소단퀼레 유성 레이더
+Radiante fino a −20°	복사점 −20°까지
+Radio e audio	무전기와 오디오
+Radio: PTT {0}	무전기: PTT {0}
+Radio: PTT {0}, CAT con rigctld	무전기: PTT {0}, rigctld를 통한 CAT
+Raggio della scia	흔적 반경
+Rapp.	RPT
+Rapporto	리포트
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	보낼 리포트 (MSK144: dB, 예 -02 또는 +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	제1지역
+Regione 2	제2지역
+Regione 3	제3지역
+Reset QSO	QSO 초기화
+Resoconto completo	전체 보고서
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	유성 산란 모드에서 AGC와 노이즈 블랭커를 끄라고 알림
+Rientro CQ	CQ로 복귀
+Rifrazione GFS	GFS 굴절
+Riga bianca	흰 선
+Rimetti quelle di serie	기본값 복원
+Ritardo PTT → audio (ms)	PTT → 오디오 지연 (ms)
+Rotore	로테이터
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	로테이터 정지: 안테나를 돌리기 전에 “TX 허용”을(를) 끄세요
+Rotore: il corrispondente è cambiato, niente inviato	로테이터: 상대국이 바뀌어 아무것도 보내지 않음
+Rotore: niente inviato	로테이터: 아무것도 보내지 않음
+Rotore: {0}	로테이터: {0}
+Rotore: {0} inviato a {1}	로테이터: {0}을(를) {1}에 보냄
+Salva 1	저장 1
+Salva 2	저장 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	현재 주기를 WAV로 저장 (12000 Hz, 모노, 16비트)
+Salva il periodo in un WAV	주기를 WAV로 저장
+Salva il periodo precedente in un WAV	이전 주기를 WAV로 저장
+Salvato {0}	{0} 저장됨
+Scambio (non in MSK144)	교환 방식 (MSK144 제외)
+Sceglie questo messaggio per la trasmissione.	이 메시지를 송신용으로 선택합니다.
+Scie più lunghe (DJ5HG)	더 긴 흔적 (DJ5HG)
+Scie, su 144 MHz	흔적, 144 MHz 대비
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	QSO를 로그에 기록 (data/ya-ping_log.adi, ADIF 형식)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	☰ > 옵션 > 국에 호출부호와 로케이터를 입력하세요
+Soglia con indice di massa	질량 지수 문턱
+Sperimentale	실험적
+Spettro a una dimensione: non ancora	1차원 스펙트럼: 아직 지원 안 함
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	WAV 파일을 보고 있습니다: 송신하려면 실시간 오디오(Monitor)로 돌아가세요
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	오가키 HRO국; 비컨 JA2SDA(도요카와)와 JE3AKE(오쓰)
+Stazione italiana (MSK144 a 70,210 MHz)	이탈리아국 (MSK144는 70.210 MHz)
+Stile	스타일
+Sua quota, m	상대국 고도, m
+Suo locatore	상대국 로케이터
+Svuota Attività di banda	“밴드 활동”을(를) 비웁니다
+Svuota Frequenza RX	“RX 주파수”을(를) 비웁니다
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	호출부호, 로케이터, 수신 리포트, 방향을 비우고 Tx1로 돌아갑니다. 데이터베이스, 로그, 안테나는 건드리지 않습니다.
+TX abilitata: si trasmette nel {0}° periodo	TX 허용됨: 제{0}주기에 송신
+TX {0}° periodo	TX 제{0}주기
+Tema chiaro	밝은 테마
+Tempo reale {0}: {1}	실시간 {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	실시간: PC가 따라가지 못해 블록을 건너뜀
+Tolleranza in frequenza (Hz)	주파수 허용 오차 (Hz)
+Tolleranza in frequenza del decoder (Hz)	디코더 주파수 허용 오차 (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	출력 조정용으로 Rx 주파수에 고정 음을 송신 (최대 30 s; 다시 클릭하면 멈춤)
+Tono · Contrasto	톤 · 대비
+Tono: sposta il fondo della cascata	톤: 워터폴 배경을 옮깁니다
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	CQ 호출(Tx6)로 돌아가고 상대국을 비웁니다
+Torna all'audio dal vivo	실시간 오디오로 돌아가기
+Tram.	짐
+Trasmesso: {0}	송신함: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	선택한 메시지(Tx1–Tx6)를 선택한 TX 주기에, 끌 때까지 송신합니다. 절대 저절로 시작되지 않습니다.
+Trasmissione fermata	송신 중지됨
+Trasmissione nel primo periodo (spento: nel secondo)	첫째 주기에 송신 (꺼짐: 둘째 주기)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	{0} MHz에서 송신 허용 (40, 70, 222 MHz는 기본적으로 꺼짐)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	{0} 송신 꺼짐 (옵션 > 모드와 주파수)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	{0} 송신 꺼짐: ☰ > 옵션 > 모드와 주파수에서 켭니다
+Trasmissione: {0}	송신: {0}
+Tratta e sciami	경로와 유성우
+Tx 1°	Tx 제1
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0}이(가) 비어 있음: 상대국을 입력하세요 (또는 옵션 > 국에 내 호출부호)
+Unione Internazionale delle Telecomunicazioni	국제전기통신연합
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	라이프치히 대학교(LIM), IAP Kühlungsborn
+VOX (nessun comando)	VOX (명령 없음)
+Valori	값
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	MSHV 보기: 유성 산란 화면, 디코드, 메시지 (F2로 전환)
+Vista dall'alto	위에서 보기
+Watchdog TX (minuti)	TX 워치독 (분)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	TX 워치독: {0}분 동안 조작 없음, “TX 허용” 꺼짐
+YA-PING - nessuna connessione	YA-PING - 연결 없음
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING은 48000 Hz로 받아 12000 Hz로 처리하며, 송신할 때는 48000 Hz 오디오를 내보냅니다. Linux: PulseAudio/PipeWire, 없으면 ALSA; Windows: waveIn/waveOut (Windows 7 포함); Mac: 시스템 오디오.
+YA-PING.app non trovato nel pacchetto	패키지에 YA-PING.app이 없습니다
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT와 PstRotator는 같은 메시지, UDP 포트 12000을 사용합니다. PstRotator에서는 UDP 제어를 켜세요. YA-ROT에서는 기본으로 켜져 있습니다. 둘 다 같은 PC에서 실행하면 서로 다른 포트를 지정하세요.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	반송파 ZAP: 200~2800 Hz의 고정 반송파(버디, 스퓨리어스)를 평균 스펙트럼에서 찾아 좁은 노치 필터로 최대 4개까지 제거합니다(NBMODES와 같음). MSK144에서는 MSHV 디코더의 노치도 작동합니다.
+ZAP portanti	ZAP 반송파
+a scelta	임의
+audio spento	오디오 꺼짐
+audio {0} dB	오디오 {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	리포트가 있지만 읽을 수 없음: 다음 핑을 기다립니다
+chiamo {0}	{0} 호출
+decoder {0} non presente in questa compilazione	이 빌드에는 디코더 {0}이(가) 없습니다
+decodifica precedente ancora in corso: periodo saltato	이전 디코드가 아직 진행 중: 주기를 건너뜀
+eff. {0}%, {1}:30, lato {2}	효율 {0}%, {1}:30, {2}쪽
+errore	오류
+errore del decoder {0}: {1}	디코더 {0} 오류: {1}
+errore del tempo reale: {0}	실시간 오류: {0}
+file WAV	WAV 파일
+fino a	최대
+k dagli indici	지수에서 k
+la riga non sembra del QSO con {0}	이 줄은 {0}와(과)의 QSO가 아닌 듯합니다
+le due stazioni non vedono una zona comune	두 국이 함께 보는 영역이 없음
+locatore	로케이터
+locatore non valido	잘못된 로케이터
+messaggio non codificabile	부호화할 수 없는 메시지
+nessuna porta trovata	포트를 찾을 수 없음
+non disponibile	사용할 수 없음
+per me da {0}, ma il QSO è con {1}	{0}이(가) 나를 불렀지만 QSO 상대는 {1}입니다
+pesa di più	영향이 가장 큼
+predefinito	기본값
+quota delle scie	흔적 고도
+radiante basso lungo la tratta: ascolta	경로 방향의 낮은 복사점: 들어 보세요
+radiante troppo alto (oltre {0}°)	복사점이 너무 높음 ({0}° 초과)
+radio	무전기
+rapporto capito	리포트 인식
+rapporto ricevuto	리포트 수신
+risponde con i nominativi	호출부호로 응답
+risposta al CQ	CQ에 대한 응답
+risposta capita	응답 인식
+risposta con R+rapporto	R+리포트로 응답
+risposta con rapporto	리포트로 응답
+scegli	선택
+scrivi il tuo locatore in Opzioni > Stazione	옵션 > 국에 내 로케이터를 입력하세요
+scrivi nominativo e locatore	호출부호와 로케이터를 입력하세요
+tempo scaduto	시간 초과
+terreno	지면
+tono di accordo	동조 음
+tratta oltre l'orizzonte della scia	경로가 흔적의 지평선을 넘어감
+un HOT è già nel lobo dell'antenna	HOT 하나가 이미 안테나 로브 안에 있음
+zona comune da {0:F0}° a {1:F0}°	공통 영역 {0:F0}° ~ {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\n지수 {1:F1}, {2}쪽
+{0}  con {1}	{0}  ({1})
+{0} (rete neurale)	{0} (신경망)
+{0} nuova	새 줄 {0}
+{0} nuove	새 줄 {0}
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} 선택됨. 안테나를 돌리려면 ☰ > 옵션 > 로테이터에서 YA-ROT 또는 PstRotator를 고르세요
+{0}, ora Tx{1}	{0}, 이제 Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. 클릭: 이 방향을 옵션 > 로테이터에서 고른 로테이터에 보냅니다.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. 클릭: 이 방향을 ☰ > 옵션 > 로테이터에서 고른 로테이터에 보냅니다.
+{0}. QSO completo: scrivilo nel log	{0}. QSO 완료: 로그에 기록하세요
+{0}: locatore non trovato nell'archivio CALL3	{0}: CALL3 데이터베이스에 로케이터가 없습니다
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1}줄 (다른 {2}줄은 이미 실시간 표시), {3} ms
+{0}: {1} riga in {2} ms	{0}: {1}줄, {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: {1}줄 (다른 {2}줄은 이미 실시간 표시), {3} ms
+{0}: {1} righe in {2} ms	{0}: {1}줄, {2} ms
+«Abilita TX» spento	“TX 허용” 꺼짐
