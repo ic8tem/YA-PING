@@ -981,7 +981,7 @@ Abilita TX	Aktivér TX
 Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Til (grøn): lytter til radioens lydindgang. Klik for at slå til eller fra.
 Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Til: ved periodens slutning afkodes hele perioden. Fra: kun de ping, du klikker på i displayet.
 Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Til: i MSK144 afkodes et ping, så snart det kommer, uden at vente på periodens slutning (som MSHV). Gælder for direkte lyd, ikke for WAV-filer.
-Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Til: »Aktivér TX« slår sig selv fra, hvis du ikke rører noget i det antal minutter, der er valgt i Indstillinger > Radio og lyd
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Til: »Aktivér TX« slår sig selv fra, hvis du ikke rører noget i det antal minutter, der er valgt i Valgmuligheder > Radio og lyd
 Accorda	Afstem
 Angolo β	Vinkel β
 Antenne Yagi	Yagi-antenner
@@ -994,7 +994,7 @@ Attività di banda	Båndaktivitet
 Audio in ricezione	Lyd ved modtagelse
 Audio in trasmissione	Lyd ved sending
 Audio in trasmissione: {0}	Lyd ved sending: {0}
-Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Lyd: {0}. Vælg indgangen i ☰ > Indstillinger > Radio og lyd.
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Lyd: {0}. Vælg indgangen i ☰ > Valgmuligheder > Radio og lyd.
 AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: start {0} (mikrofontilladelse?)
 Auto Seq: ora Tx{0}	Auto Seq: nu Tx{0}
 Auto Seq: {0}	Auto Seq: {0}
@@ -1146,12 +1146,12 @@ Non ancora disponibile in questa versione.	Endnu ikke tilgængelig i denne versi
 Numero	Nummer
 Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Tal: effektivitet i procent. Bogstav: strækningens side, A til venstre og B til højre. Blå rækker: formel af DH9GCD.
 Open-Meteo e modello GFS	Open-Meteo, GFS
-Opzioni	Indstillinger
-Opzioni, file WAV, audio dal vivo	Indstillinger, WAV-filer, direkte lyd
-Opzioni…	Indstillinger…
+Opzioni	Valgmuligheder
+Opzioni, file WAV, audio dal vivo	Valgmuligheder, WAV-filer, direkte lyd
+Opzioni…	Valgmuligheder…
 Ore da −12 a +36	Timer −12 til +36
 PTT non acceso: {0}	PTT ikke slået til: {0}
-PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: vælg serieporten i Indstillinger > Radio og lyd
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: vælg serieporten i Valgmuligheder > Radio og lyd
 Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Går selv videre til næste besked, når modstationen svarer dig (rapport, R+rapport, RR73/RRR, 73). I FSK441, JTMS, ISCAT og JT6M genkender det neurale netværk beskeden, hvis ordene er ødelagt.
 Periodo TX quasi finito: si trasmette dal prossimo	TX-perioden er næsten slut: der sendes fra den næste
 Periodo corrente	Aktuel periode
@@ -1224,7 +1224,7 @@ Sceglie questo messaggio per la trasmissione.	Vælger denne besked til sending.
 Scie più lunghe (DJ5HG)	Længere spor (DJ5HG)
 Scie, su 144 MHz	Spor, ift. 144 MHz
 Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Skriver QSO'en i loggen (data/ya-ping_log.adi, ADIF-format)
-Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Skriv kaldesignal og lokator i ☰ > Indstillinger > Station
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Skriv kaldesignal og lokator i ☰ > Valgmuligheder > Station
 Soglia con indice di massa	Tærskel med masseindeks
 Sperimentale	Eksperimentel
 Spettro a una dimensione: non ancora	Endimensionelt spektrum: endnu ikke
@@ -1255,12 +1255,12 @@ Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo 
 Trasmissione fermata	Sending stoppet
 Trasmissione nel primo periodo (spento: nel secondo)	Sending i første periode (fra: i anden)
 Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Sending tilladt på {0} MHz (som standard slået fra på 40, 70 og 222 MHz)
-Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Sending slået fra på {0} (Indstillinger > Modes og frekvenser)
-Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Sending slået fra på {0}: slås til i ☰ > Indstillinger > Modes og frekvenser
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Sending slået fra på {0} (Valgmuligheder > Modes og frekvenser)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Sending slået fra på {0}: slås til i ☰ > Valgmuligheder > Modes og frekvenser
 Trasmissione: {0}	Sending: {0}
 Tratta e sciami	Strækning og sværme
 Tx 1°	Tx 1.
-Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} er tom: skriv modstationen (eller dit kaldesignal i Indstillinger > Station)
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} er tom: skriv modstationen (eller dit kaldesignal i Valgmuligheder > Station)
 Unione Internazionale delle Telecomunicazioni	Den Internationale Telekommunikationsunion
 University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
 Università di Lipsia (LIM) e IAP Kühlungsborn	Universitetet i Leipzig (LIM) og IAP Kühlungsborn
@@ -1312,7 +1312,7 @@ risposta capita	svar forstået
 risposta con R+rapporto	svar med R+rapport
 risposta con rapporto	svar med rapport
 scegli	vælg
-scrivi il tuo locatore in Opzioni > Stazione	skriv din lokator i Indstillinger > Station
+scrivi il tuo locatore in Opzioni > Stazione	skriv din lokator i Valgmuligheder > Station
 scrivi nominativo e locatore	skriv kaldesignal og lokator
 tempo scaduto	tiden er udløbet
 terreno	terræn
@@ -1325,10 +1325,10 @@ zona comune da {0:F0}° a {1:F0}°	fælles zone fra {0:F0}° til {1:F0}°
 {0} (rete neurale)	{0} (neuralt netværk)
 {0} nuova	{0} ny
 {0} nuove	{0} nye
-{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} valgt. For at dreje antennen skal du vælge YA-ROT eller PstRotator i ☰ > Indstillinger > Rotor
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} valgt. For at dreje antennen skal du vælge YA-ROT eller PstRotator i ☰ > Valgmuligheder > Rotor
 {0}, ora Tx{1}	{0}, nu Tx{1}
-{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klik: sender denne retning til rotoren valgt i Indstillinger > Rotor.
-{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klik: sender denne retning til rotoren valgt i ☰ > Indstillinger > Rotor.
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klik: sender denne retning til rotoren valgt i Valgmuligheder > Rotor.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klik: sender denne retning til rotoren valgt i ☰ > Valgmuligheder > Rotor.
 {0}. QSO completo: scrivilo nel log	{0}. QSO komplet: skriv den i loggen
 {0}: locatore non trovato nell'archivio CALL3	{0}: lokator ikke fundet i CALL3-arkivet
 {0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1} linje ({2} andre allerede i realtid) på {3} ms
