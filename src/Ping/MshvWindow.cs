@@ -241,7 +241,7 @@ namespace YAPING
             linguaMostrata = Lang.Code;
             foreach (var a in testi) a();
             lblStatus.Text = stato.ToString();
-            ShowDxInfo(); UpdatePills(); UpdateTxButtons(); SetTxFirst(txFirst);
+            ShowDxInfo(); UpdatePills(); UpdateTxButtons(); SetTxFirst(txFirst); ApplyWhite();   // scritte che cambiano con i valori
             UpdateLevel(audio != null && audio.Error == null && !wavMode ? rx.Level : 0);
         }
 
