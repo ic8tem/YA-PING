@@ -21,7 +21,6 @@ ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d
 ATTENZIONE: {0}	אזהרה: {0}
 ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	אזהרה: {0} ו-{1} נכנסים לאונת האנטנה ({2}° ברמת -3 dB סביב {3}°): בכיוון זה הם כבר מכוסים. מסומנים באפור במפה.
 ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	אזהרה: {0} נכנס לאונת האנטנה ({1}° ברמת -3 dB סביב {2}°): בכיוון זה הוא כבר מכוסה. מסומן באפור במפה.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	פעיל (זהיר, הגדרת ההתחלה): ההספק של כל שובל נקבע לפי הנוסחה המלאה של McKinley ושל ITU-R P.843, 1 / (1 − cos²β sin²φ): שובלים החוצים את מישור הנתיב שווים 10-15 dB פחות מאלה השוכבים בו, ואף שובל אינו מוערך יתר על המידה.\nהשפעה: שולטים הרדיאנטים המיושרים לאורך הנתיב, לא הניצבים; העקומות של DJ5HG משוחזרות טוב יותר שעה אחר שעה, עם מינימום עמוק כשהרדיאנט נמוך.\nכבוי: כל שובל נשקל כאילו הוא נמצא במישור הנתיב (β = 0), כמו עד גרסה 1.6: פועל לפי כלל הרדיאנטים הניצבים לנתיב (SM6FHZ, DH9GCD), אך מעריך יתר על המידה את השובלים החוצים את המישור.
 Adesso	עכשיו
 Aggiornamento automatico di tutte le fonti ogni 5 minuti	עדכון אוטומטי של כל המקורות כל 5 דקות
 Aggiungi	הוסף
@@ -73,7 +72,6 @@ Catalogo sciami	קטלוג מטרים
 Che cosa fare	מה לעשות
 Chiaro	בהיר
 Chiuso	סגור
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	לחץ על נתיב במפה או על שורה בטבלה לפרטי הקשר והענן שלו.
 Cluster con PSKReporter	Cluster עם PSKReporter
 Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	Cluster של DM4X עם ספוטים של PSKReporter (dm4x.ddns.net, פורט 8500): לכאן מגיעים פענוחי MSK144 של WSJT-X ו-MSHV. לחלופין HamAlert (hamalert.org 7300, נדרש חשבון עם טריגרים).
 Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster שנבחר על ידי המשתמש. ב-ON0DXK פסי ה-VHF מסוננים: מאפשרים אותם עם set/filter dxbm/pass 6 (אחר כך 4, 2...). דוגמה נוספת: hamqth.com 7300.
@@ -81,7 +79,6 @@ Collm stessa ora	Collm באותה שעה
 Collm {0} MHz (validi)	Collm {0} MHz (תקפים)
 Comae Berenicidi	קומה ברניצידים
 Comandi	פקדים
-Come DJ5HG	כמו DJ5HG
 Commento	הערה
 Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	עם ההנחתה הממוצעת של OH5IY (200 dB ב-144 MHz, מותאמת לפי λ³: {0:F1} dB ב-{1:F0} MHz) המרווח היה {2:+0.0;-0.0} dB
 Connessione a {0}...	מתחבר אל {0}...
@@ -122,7 +119,6 @@ Draconidi di ottobre	דרקונידים של אוקטובר
 E	E
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	יעילות הנתיב GRAVES → אליך עכשיו
 Effic. %	יעיל. %
-Efficienza - spiegazione	יעילות - הסבר
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	יעילות שעתית עבור {0} ב-{1} (UTC, ערכים בחצי השעה)
 Efficienza tratta GRAVES → te	יעילות הנתיב GRAVES → אליך
 Elev.	הגבהה
@@ -168,7 +164,6 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN �
 GRAVES in linea diretta: az {0:F0}°	GRAVES בקו ישיר: אזימוט {0:F0}°
 Geminidi	ג׳מינידים
 Geometria e attenuazione	גאומטריה והנחתה
-Giorno per la tabella 24 h (UTC)	יום לטבלת 24 h (UTC)
 Giudizio	הערכה
 Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	ספוטים שהתקבלו נשמרים ב-data/spot_ms, קובץ CSV אחד ליום. לוקייטורים חסרים נלקחים ממאגר CALL3 (data/call3.txt).
 Global Meteor Network (GMN)	Global Meteor Network (GMN)
@@ -195,7 +190,6 @@ Il mio locator	הלוקייטור שלי
 Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (מושג היעילות של המטר), www.kolumbus.fi/oh5iy (אתר היסטורי)
 Importa CALL3.TXT...	ייבא CALL3.TXT...
 Impossibile leggere {0}: {1}	לא ניתן לקרוא את {0}: {1}
-Impostazione del calcolo:	הגדרת החישוב:
 In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	ב-forward scatter המשך גדל גם עם sec²φ (φ = {0:F0}° בנקודת האמצע של הנתיב; Collm מודד ב-backscatter, φ = 0): x {1:F1}, ולכן הד של 1 s ב-Collm נמשך כ-{2:F0} ms בנתיב.
 Indice della tratta Σ ZHR×η: {0}	מדד הנתיב Σ ZHR×η: {0}
 Indice sciami tratta	מדד המטרים לנתיב
@@ -253,7 +247,6 @@ Monocerotidi di dicembre	מונוצרוטידים של דצמבר
 N	N
 N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  משך ההחזרות x ({1:F1}/{0:F0})^2 = x {5:F4}: הד של 1 s ב-{1:F1} MHz נמשך כ-{6:F0} ms ב-{0:F0} MHz (פינג מרבי לפי IARU ב-{0:F0} MHz: {7:F0} ms).\nכללים ניסיוניים של SM6FHZ (VUSHF 2025). המקדם K מביא בחשבון את תחנת הקליטה (הספק, אנטנות): הוא נגזר מהשוואה לצופה RMOB באותו תחום.
 Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - קווי חוף וגבולות 1:50 מיליון, נחלת הכלל, www.naturalearthdata.com (מפת אירופה)
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	בהנחתה (β = 90°, זהיר): הרדיוס ההתחלתי של השובל {0:F1} dB (r0 = {1:F2} m בגובה הממוצע לפי ITU של {2:F1} km עבור {3:F0} MHz). כשהשובל נמצא במישור הנתיב (β = 0°, המקרה הטוב ביותר) ההנחתה יורדת ל-{4:F1} dB ({5:F1} dB) והמרווח עולה ל-{6:+0.0;-0.0} dB
 Nero	שחור
 Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	אין Hot מומלץ: כמעט אין מטרים פעילים כרגע
 Nessun dato GMN: premi "Scarica adesso".	אין נתוני GMN: לחץ "הורד עכשיו".
@@ -277,17 +270,14 @@ Notte	לילה
 Nuovo locator del corrispondente dalla mappa: {0}	לוקייטור חדש לתחנת ה-DX מהמפה: {0}
 Nuovo locator della stazione dalla mappa: {0}	לוקייטור חדש לתחנה מהמפה: {0}
 Nuovo tentativo tra 30 s	ניסיון נוסף בעוד 30 s
-Nuvola	ענן
 O	W
 ORA MIGLIORE DEL GIORNO	השעה הטובה ביותר ביום
-Ora	שעה
 Ora UTC	שעת UTC
 Ore (da −12 a +36 h)	שעות (−12 עד +36 h)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	שעות משותפות: {0}. יחס חציוני RMOB/Collm = {1:F4}.\nמעריך אמפירי (עם K = 1): k = {2:F2}  (כלל SM6FHZ: 3).\n\nלהחיל מעריך זה? (לחלופין להשאיר k = 3 ולכוונן את המקדם K = {3:F2}.)
 Orionidi	אוריונידים
 Orionidi di novembre	אוריונידים של נובמבר
 Osservatore RMOB	צופה RMOB
-PREVISIONE SPERIMENTALE	תחזית ניסיונית
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	המעבר הבא של האלומה מעל האזור
 PSKReporter MQTT	PSKReporter MQTT
 Passo	צעד
@@ -301,7 +291,6 @@ Pastello rosa	פסטל ורוד
 Pastello verde	פסטל ירוק
 Pegasidi di luglio	פגסידים של יולי
 Perseidi	פרסאידים
-Personalizzata	מותאמת אישית
 Phoenicidi	פניקידים
 Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	מבט על: קו צהוב = היסחפות המטר הנבחר (או הנוח ביותר), אליפסות PREV = היכן נופלים כעת השובלים הסבירים ביותר. כיפת השמיים מימין (זריחה/שקיעה ב-UTC בתאריך {0}): צהוב = יעילות >= 50 % ו-ZHR >= 2, כתום >= 20 %, אפור = כמעט לא פעיל.
 Piscidi di aprile diurne	פיסידים של אפריל, יומיים
@@ -329,8 +318,6 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°	נקודת אמצע {0}, הגבה
 Puppidi-Velidi	פופידים-ולידים
 Quadrantidi	קוודרנטידים
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	ארבעה מערכי מופע מכסים את השמיים הדרומיים, מאזימוט 90° עד 270°, בארבע גזרות של 45° (D, C, B, A); כל גזרה מחולקת ל-6 צעדים של 7.5°, המוארים בזה אחר זה, באותו רגע בכל ארבע הגזרות (הצעדים ממוספרים 1 עד 6 החל מהאזימוט הנמוך ביותר). רוחב האלומה כ-25° בהגבהה: בגובה השובלים היא מכסה את הטבעת הצבעונית שבין שני המעגלים המקווקווים. נקודות כתומות/ורודות = אזורי PREV של הנתיב GRAVES → אליך, קו ירוק = הכיוון של התחנה שלך, קו אדום = מהתחנה שלך לנקודה החמה המומלצת (PE1ITR).
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	גובה השובלים והאפשרויות נבחרו ידנית. נבחרת אוטומטית כשאתה משנה את הגובה, את התיבה "מהמכ״ם", את השובלים הארוכים או את הזווית β.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	גובה קבוע של 102 km, שובלים ארוכים יותר כשהרדיאנט נמוך והזווית β, כמו ב-"Die Geometrie von Meteorscatterverbindungen" של DJ5HG (2004).\nהשוואה לעקומות שלו: בממוצע 2 dB מתחת, סטייה אופיינית 5 dB; שולטים הרדיאנטים המיושרים לאורך הנתיב.
 Quota scie      {0:F1} km (strato E){1}	גובה שובלים    {0:F1} km (שכבת E){1}
 Quota scie km	גובה שובלים km
 Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	גובהי השובלים (Collm): השכיח {0:F1} km, ממוצע {1:F1}, חציון {2:F1}, סטיית תקן {3:F1} km
@@ -395,7 +382,6 @@ Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti d
 Sorge	זריחה
 Sorgente Antielio	מקור אנטי-הליון
 Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	כבוי (זהיר): כל שובל נשקל בסינוס זווית ההגבהה של הרדיאנט, כי כשהרדיאנט נמוך נופלים פחות מטאורים לכל km².\nפעיל: כמו אצל DJ5HG (2004), כשהרדיאנט נמוך השובלים ארוכים יותר (העובי השימושי של השכבה, 15 km, חלקי סינוס ההגבהה, עד 100 km) ומקיימים לעתים קרובות יותר את חוק ההחזרה. שתי ההשפעות מקזזות זו את זו מעל כ-9° הגבהה: היעילות עם רדיאנט נמוך עולה, עם רדיאנט גבוה אינה משתנה.
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	ספוטי MS מהלשונית "איסוף נתונים". לכל קשר הענן מראה היכן מתרכזים השובלים הסבירים ביותר עבור אותו נתיב ואותה שעה (החזרה מראתית, סכום המטרים הפעילים). עננים מקווקווים = מטאורים ספורדיים בלבד. ספוטים שאחת מתחנותיהם מחוץ למפה אינם מצוירים; אלה שהגיעו זה עתה (פחות מ-3 דקות) מהבהבים במשך דקה.
 Spot MS raccolti	ספוטי MS שנאספו
 Spot da mostrare	ספוטים להצגה
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	ספוטים של PSKReporter בשידור חי דרך MQTT (mqtt.pskreporter.info, שירות של M0LTE): ללא התחברות, הם מגיעים כבר עם הלוקייטורים של המשדר ושל הקולט. נושא אחד בכל שורה או מופרדים ב-;  תבנית pskr/filter/v2/band/mode/call tx/call rx/... (+ = כלשהו, # = השאר).
@@ -432,13 +418,11 @@ Univ. Lipsia / IAP Kühlungsborn	אוניברסיטת לייפציג / IAP Kühl
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	ספוט בחלונות אלה מתקבל גם ללא שם האופן, אלא אם ההערה מציינת התפשטות אחרת באחד מהסימונים האלה:
 Ursidi	אורסידים
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	חל על ספוטים מחוץ לחלונות ועל ספוטים עם סימון של התפשטות אחרת: הם נשמרים אם הם מכילים אחת מהמילים הפעילות, באותיות גדולות, קטנות או מעורבות. MSK144, FSK441, PSK2K, JTMS ו-JT6M הם אופנים ספרתיים המשמשים רק ל-meteor scatter: הספוט הוא בוודאות MS. <MS> מציין באופן כללי שהקשר נעשה דרך meteor scatter.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	הערכים הזהירים ביותר, הגדרת ההתחלה: גובה השובלים כפי שנמדד במכ״ם Collm (התיבה "מהמכ״ם"), שובלים רגילים, הזווית β פעילה.\nהשוואה לעקומות של DJ5HG (הקוודרנטידים, נתיבים מהמבורג): בממוצע 7 dB מתחת, עם אותה מגמה שעתית (סטיית צורה של כ-3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	ערכים זהירים: שובל החוצה את מישור הנתיב (β = 90°, המקרה הגרוע ביותר), כולל הרדיוס ההתחלתי של השובל (ITU-R P.843) בגובה הממוצע של ההדים לכל תדר
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	לעבר הנקודה החמה המומלצת של הנתיב GRAVES → אליך (חלונית נתיב), בהגבהה נמוכה
 Vista dall'alto (E a destra)	מבט על (מזרח מימין)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – משדר ב-Broye-lès-Pesmes (47.348° N 5.515° E)
-YA-MS - nessuna connessione	YA-MS - אין חיבור
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC של IC8TEM – לשונית מכ״ם GRAVES (הסקיצה שממנה נגזרה)
 ZHR ora	ZHR כעת
 ZONA UTILE NEL FASCIO DI GRAVES	האזור השימושי באלומת GRAVES
@@ -498,7 +482,6 @@ gamma-Draconidi di luglio	גמא דרקונידים של יולי
 gamma-Ursae Minoridi	גמא אורסה מינורידים
 gradi	מעלות
 hot spot (solo sporadiche) {0}	hot spot (ספורדיים בלבד) {0}
-il giorno scelto non è oggi	היום שנבחר אינו היום
 indice	מדד
 indice sciami tratta (scala a destra)	מדד המטרים לנתיב (סולם ימני)
 indice tratta	מדד נתיב
@@ -530,7 +513,6 @@ misura il flusso e lo ZHR di ogni sciame attivo	מודד את השטף וה-ZHR 
 mobile	נע
 modo digitale MS	אופן ספרתי MS
 nessun ADIF caricato	לא נטען ADIF
-nessun dato radar: vedi Live e dati real-time › Flusso radar	אין נתוני מכ״ם: ראה חי ונתונים בזמן אמת › שטף מכ״ם
 nessun file RMOB caricato	לא נטען קובץ RMOB
 nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	אף צעד של האלומה אינו מאיר את האזור השימושי\nשובל נקלט ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
 nessuna rete attiva	אין רשת פעילה
@@ -541,8 +523,6 @@ nominativo	אות קריאה
 nuova parola	מילה חדשה
 nuovo dato	נתון חדש
 nuovo dato alle {0} UTC	נתון חדש ב-{0} UTC
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	לא ניתן לחשב ענן עבור נתיב זה (קצר מדי או ארוך מדי)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	ענן {0}: {1:F0} % מההחזרות, {2:F0} × {3:F0} km, ציר ב-{4:F0}°
 omega-Cetidi Nord diurne	אומגה צטידים צפוניים יומיים
 omega-Cetidi Sud diurne	אומגה צטידים דרומיים יומיים
 orizzonte del fascio	אופק האלומה
@@ -600,9 +580,7 @@ zeta-Perseidi diurne	זטא פרסאידים יומיים
 zona PREV	אזור PREV
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nמדד הנתיב {1:F1}\nצד דומיננטי {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - מדד {2:F1}\nצד דומיננטי {3}\n{4}
 {0:F0} % delle riflessioni arriva da questo lato	{0:F0} % מההחזרות מגיעות מצד זה
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, החזרות/שעה צפויות\nכעת {1:F0} - בעוד 1 h {2} - בעוד 2 h {3}\nניסיוני (Collm, כללי SM6FHZ)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (מהרדיאנט, אזימוט {1}°)
 {0} (in rosso sulla mappa)	{0} (באדום במפה)
@@ -654,7 +632,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	מחשב k = 3.75·log10 r לכל מטר הפעיל עכשיו (r מטבלת ה-GMN, אחרת מקטלוג ה-IMO) ולוקח ממוצע משוקלל ב-ZHR.\nתאוריה: עם מדד המסה s = 1 + 2.5·log10 r, מספר השובלים מעל סף קבוע משתנה כמו λ^(1.5·(s − 1)) ‏(IZ5TEK, ‏OH5IY).\nברירת המחדל נשארת k = 3 (כלל הניסיון של SM6FHZ), זהיר יותר: k נמוך יותר חוזה יותר החזרות בתדרים גבוהים.\nשימו לב: הספירות של Collm הן ברובן מטאורים ספורדיים, ש-GMN אינו מפרסם עבורם r.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	ספירת מצלמות, לא שטף: תלויה בכמה תחנות יש שמיים בהירים וחשוכים.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	המרחק בין הקורן של התוכנה לקורנים של MDC: חציון {0:F1}°, מרבי {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	שתי גישות לגאומטריה, עם מקורות שונים.\nמופעל (זהיר, ברירת מחדל): הנוסחה המלאה של McKinley ‏(1961) ו-ITU-R P.843, ‏1 / (1 − cos²β sin²φ), כאשר β היא הזווית בין השובל למישור הנתיב. שובלים החוצים את המישור שווים 10-15 dB פחות מאלה השוכבים בו, ואף שובל אינו מוערך יתר על המידה: גוברים קורנים המיושרים עם הנתיב. בבחירה זו YA-MS עוקבת טוב יותר אחר צורת העקומות השעתיות של DJ5HG ‏(2004).\nכבוי: כל שובל נספר כאילו שכב במישור הנתיב (β = 0), כמו עד גרסה 1.6. חל הכלל הקלאסי של חובבי הרדיו: הקורן הטוב ביותר בגובה 15-70° ורוחבי לנתיב, קורן מיושר הוא גבולי (SM6FHZ, ‏DH9GCD, ‏meteor-mcp של qso-graph).\nשתי הגישות טרם הושוו למדידות בלתי תלויות: התיבה "פסק קלאסי" מציגה שעה אחר שעה את פסק הכלל הקלאסי מתחת ליעילות.
 GMN oggi	GMN היום
 Giudizio classico	פסק קלאסי
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: ‏{0} מסלולים מאומתים מ-{1} עד {2} UTC, מהם {3} ספורדיים. ספירת מצלמות, לא שטף. נתונים CC BY 4.0.
@@ -668,7 +645,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = מעריך המרת התדר ממדד האוכלוסייה r ‏(GMN אם זמין, אחרת IMO): ‏k = 3.75·log10 r. IAU MDC: פתרונות שפורסמו בקטלוג של IAU Meteor Data Center; ‏Δ = קטלוג ה-IMO של התוכנה פחות חציון פתרונות ה-MDC (הקורן מושווה באותו אורך שמש). GMN היום: מסלולים שאומתו בקובץ היומי האחרון של Global Meteor Network (ספירה, לא שטף).
 k dagli indici di popolazione	k ממדדי האוכלוסייה
 Δ radiante	Δ קורן
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	שתי גישות לגאומטריה, עם מקורות שונים.\nמופעל (זהיר, ברירת מחדל): הנוסחה המלאה של McKinley ‏(1961) ו-ITU-R P.843, ‏1 / (1 − cos²β sin²φ), כאשר β היא הזווית בין השובל למישור הנתיב. שובלים החוצים את המישור שווים 10-15 dB פחות מאלה השוכבים בו, ואף שובל אינו מוערך יתר על המידה: גוברים קורנים המיושרים עם הנתיב. בבחירה זו YA-MS עוקבת טוב יותר אחר צורת העקומות השעתיות של DJ5HG ‏(2004).\nכבוי: כל שובל נספר כאילו שכב במישור הנתיב (β = 0), כמו עד גרסה 1.6. חל הכלל הקלאסי של חובבי הרדיו: הקורן הטוב ביותר בגובה 15-70° ורוחבי לנתיב, קורן מיושר הוא גבולי (SM6FHZ, ‏DH9GCD, ‏meteor-mcp של qso-graph).\nהשוואה ראשונה לספירות BRAMS ב-Sonneberg (פרסאידים 2026, ‏471 km) אינה מבחינה ביניהן: התיבה "פסק קלאסי" מציגה שעה אחר שעה את פסק הכלל הקלאסי מתחת ליעילות.
 ... e altri {0}	... ועוד {0}
 Aggiorna adesso	עדכן עכשיו
 Aggiornamenti	עדכונים
@@ -679,7 +655,6 @@ Apri la pagina delle release	פתח את דף הגרסאות
 Chiudi	סגור
 Continua senza	המשך בלעדיהם
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	בדוק את החיבור לאינטרנט, או הורד שוב את החבילה המלאה מדף הגרסאות.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	בודק ב-GitHub אם יש גרסה חדשה יותר של YA-MS ואם יש, מתקין אותה; בודק גם שלא חסרים קבצי תוכנה.
 Controllo degli aggiornamenti su GitHub...	בודק עדכונים ב-GitHub...
 File mancanti	קבצים חסרים
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	התוכנה מורידה את החבילה {0}, מחליפה את הקבצים שלה, שומרת את התיקייה data (קבצי תוכנה שהשתנו מועתקים קודם ל-data/backup) ומופעלת מחדש.
@@ -700,12 +675,10 @@ Scaricati {0} file mancanti.	הורדו {0} קבצים חסרים.
 Scaricati {0} file su {1}.	הורדו {0} קבצים מתוך {1}.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} הותקנה. התוכנה תופעל מחדש עכשיו.
 YA-MS è aggiornato (versione {0}).	YA-MS מעודכנת (גרסה {0}).
-YA-MS.app non trovato nel pacchetto	YA-MS.app לא נמצא בחבילה
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	הוחלפו {0} קבצים בתיקייה data: העותקים הקודמים נמצאים ב-data/backup/v{1}.
 {0} non trovato nel pacchetto	{0} לא נמצא בחבילה
 È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} זמינה (זו גרסה {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	גם עם האונה ב-0° זה לא מספיק: נדרשים שובלים בגובה {0:F0} ק"מ לפחות.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	מדד המסלול בשעה הנוכחית, הצד השולט וה-Hot spot המומלץ. מוצג רק אם היום שנבחר הוא היום.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	השעה ביום שנבחר עם מדד המסלול הגבוה ביותר (סכום ZHR × יעילות של כל המטרים הפעילים) והצד של המסלול שממנו מגיעות רוב ההחזרות.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	הנוסחה של DH9GCD (שורות כחולות) אינה מתחשבת באופק או באונה, ולכן היא נותנת ערכים גם כאן.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	מטר המטאורים שתורם הכי הרבה (ZHR × יעילות) ביום שנבחר, עם השעה, הצד ושני כיווני האנטנה הטובים ביותר.
@@ -713,18 +686,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	אין Hot spot מומלץ: שתי התחנות אינן רואות אזור משותף של השכבה (ראה את האזהרה)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	כדי לקבל חישוב: זווית גובה של האונה {0:F1}° או פחות, או שובלים בגובה {1:F0} ק"מ לפחות.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	כדי לקבל חישוב: זווית גובה של האונה {0:F1}° או פחות.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	החזרות צפויות לשעה בתחום שנבחר, המתקבלות מהמרת הספירות של מכ"ם Collm לפי הכללים של SM6FHZ. נדרשים נתוני המכ"ם (נתונים חיים ובזמן אמת › זרם המכ"ם). אינו תלוי בגאומטריית המסלול.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	אין ערך: כל היום הרדיאנט של {0} המטרים הפעילים נמצא מתחת לאופק או במיקום לא נוח למסלול הזה (יעילות מתחת ל-1 %)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	אין ערך: ביום הזה אין אף מטר פעיל עם ZHR של 1 לפחות (קטלוג IMO)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	אין ערך: שתי התחנות אינן רואות אזור משותף של שכבת E (ראה את האזהרה למטה)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	איך נחשבת זווית הגובה של האונה.\nמופעל (ברירת מחדל): נקודות ההחזרה משוקללות לפי הדיאגרמה האנכית של האנטנה של כל תחנה. שיא האונה בזווית הגובה שכתובה לצידה, והרוחב האנכי מחושב מאורך הבום (עקומת VE7BQH, Kraus); מתחת לשיא הקרקע גורמת להגבר לרדת לאפס באופק. נקודה נמוכה נחשבת פחות, אבל נחשבת: במסלול ארוך היעילות אינה נעלמת.\nכבוי: זווית הגובה של האונה היא גבול חד (כמו עד גרסה 1.8.0). נקודות שאחת התחנות רואה מתחת לזווית הזו אינן נחשבות; במסלול ארוך עם אונה כמה מעלות למעלה כל היעילויות עלולות להיות 0.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	זווית הגובה של שיא האונה האנכית של האנטנה. אנטנה כיוונית המקובעת ב-0° בכל זאת יש לה אונה ראשית כמה מעלות מעל האופק, בגלל ההחזרה מהקרקע (בדרך כלל 3-8°, לפי גובה האנטנה באורכי גל).\nכש"דיאגרמת אנטנה" מופעלת, הערך הזה הוא שיא האונה: נקודות מתחתיו שוקלות פחות ופחות עד אפס באופק, ונקודות מעליו הולכות לפי האונה האנכית שחושבה מהבום. כשהתיבה כבויה זה גבול חד: נקודות מתחתיו אינן נחשבות.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	אין אזור משותף: עם שובלים בגובה {0:F1} ק"מ כל תחנה רואה את השכבה רק עד האופק, במרחק {1:F0} ק"מ, אבל אמצע המסלול ({2:F0} ק"מ) נמצא במרחק {3:F0} ק"מ. אף נקודת החזרה אינה נראית משתי התחנות, ולכן כל היעילויות הן 0.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	טווח בגובה השובלים עד האופק: {0:F0} ק"מ. אונת אנטנה עם שיא ב-{1:F1}° ורוחב אנכי של {2:F0}° ב-‎-3 dB: נקודות מחוץ לאונה שוקלות פחות, ואלה שמתחת לשיא יורדות לאפס באופק
 Servono scie ad almeno {0:F0} km.	נדרשים שובלים בגובה {0:F0} ק"מ לפחות.
 Spiegazione del calcolo dell'efficienza	הסבר חישוב היעילות
 diagramma d'antenna	דיאגרמת אנטנה
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	שתי גישות לגאומטריה, עם מקורות שונים.\nמופעל (זהיר, ברירת מחדל): הנוסחה המלאה של McKinley ‏(1961) ו-ITU-R P.843, ‏1 / (1 − cos²β sin²φ), כאשר β היא הזווית בין השובל למישור הנתיב. שובלים החוצים את המישור שווים 10-15 dB פחות מאלה השוכבים בו, ואף שובל אינו מוערך יתר על המידה: גוברים קורנים המיושרים עם הנתיב. בבחירה זו YA-MS עוקבת טוב יותר אחר צורת העקומות השעתיות של DJ5HG ‏(2004). במסלולים ארוכים היא מורידה מאוד את הערכים: JN70CN – JO76QP (1791 ק"מ), הג'מינידים ב-14/12/2026, 98 % כשהתיבה כבויה ו-13 % כשהיא מופעלת.\nכבוי: כל שובל נספר כאילו שכב במישור הנתיב (β = 0), כמו עד גרסה 1.6. חל הכלל הקלאסי של חובבי הרדיו: הקורן הטוב ביותר בגובה 15-70° ורוחבי לנתיב, קורן מיושר הוא גבולי (SM6FHZ, ‏DH9GCD, ‏meteor-mcp של qso-graph).\nהשוואה ראשונה לספירות BRAMS ב-Sonneberg (פרסאידים 2026, ‏471 km) אינה מבחינה ביניהן: התיבה "פסק קלאסי" מציגה שעה אחר שעה את פסק הכלל הקלאסי מתחת ליעילות.
 Manuale d'uso	מדריך למשתמש
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	פרקים: התקנה, חלון, תחנה ומסלול, חישוב תחזית, גאומטריה, יעילות, תחזיות, נתונים חיים, מטרים, מפת ריבועים, מסמכים, תיקיית data, נהלים, בעיות
 PROCEDURA	נוהל
@@ -753,7 +723,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	הקובץ שהורד אינו תקין ({0} שורות שימושיות): CALL3 לא השתנה.
 Mercatore	מרקטור
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	אותות קריאה ולוקטורים שנכתבו ביד (data/CALL3-MANUALE.TXT): גוברים על הכול, גם על הלוקטור שהתחנה עצמה שולחת.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	ענן: החלק מההחזרות השימושיות של המסלול הזה, בשעה הזו, שנופל בענן הסביר ביותר שמצויר במפה (החזרה ספקולרית מהשובלים, סכום המטרים הפעילים). ככל שהוא גבוה יותר, השובלים הטובים מרוכזים יותר באזור אחד שאליו מכוונים את האנטנה. "ספורדיים" = אף מטר פעיל לא נותן החזרות שימושיות: נשארים רק מטאורים ספורדיים, פזורים משני צדי המסלול (עננים מקווקווים).
 Proiezione della mappa	היטל המפה
 Salva	שמור
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	מוריד את CALL3.TXT העדכני מ-MMMonVHF (www.mmmonvhf.de), בודק אותו (לפחות 100,000 שורות תקינות, אחרת דבר לא משתנה), שומר את הקודם ב-data/call3.bak ומחליף אותו. רשומות ידניות, קבצים שנוספו, תיקונים מהקלסטר ולוקטורים שנלמדו נשארים מעל ולא נוגעים בהם.
@@ -781,7 +750,6 @@ fermo	עצור
 in ascolto su {0}:{1}	מאזין ב-{0}:{1}
 non in ascolto: {0}	לא מאזין: {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	מנות {0}, פענוחים {1}, QSO {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	המסננים האלה, שמגיעים מ-YA-MS (CW, מרחק מינימלי, חלונות תדר, אופני MS, פסים), חלים רק על לשונית METEOR SCATTER: הם קובעים אילו ספוטים נכנסים לאיסוף שלה. שאר הלשוניות מקבלות את כל הספוטים ומשתמשות במסננים שלהן.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	גם תחנות ההאזנה הפעילות במפת PSKReporter, גם ללא ספוטים שנקלטו (משולשים ריקים, מתעדכן כל 5 דקות)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	תחנת האזנה פעילה במפת PSKReporter ב-{0} UTC, לא נקלטו ספוטים
 {0} solo monitor attivi	{0} תחנות האזנה פעילות בלבד
@@ -791,7 +759,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: עמית עונה לי (הודעה המופנית לתחנה שלי)
 Impostazioni	הגדרות
 Aspetto	מראה
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	ערכת הנושא והשפה נמצאות גם למעלה מימין, ליד הלשוניות.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	חיפוש גרסה חדשה ב-GitHub (בהפעלה וכל 30 דקות)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	עדכונים אוטומטיים שקטים: הורדה, התקנה והפעלה מחדש בלי לשאול
 Controlla adesso	בדוק עכשיו
@@ -945,7 +912,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	חתימת הח
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	החבילה שהורדה אינה תואמת לחתימה: העדכון אינו מתבצע.
 Aggressiva	נועזת
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	בהנחתת המסלול (β = 90°, זהיר): רדיוס התחלתי של השובל {0:F1} dB (r0 = {1:F2} m בגובה ההדים {2:F1} km עבור {3:F0} MHz). כשהשובל במישור המסלול (β = 0°, המקרה הטוב ביותר) ההנחתה יורדת ל־{4:F1} dB ({5:F1} dB) והמרווח עולה ל־{6:+0.0;-0.0} dB
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	אפשרויות שנבחרו ביד. נבחרת מעצמה כשמשנים אחת מתיבות שני הסגנונות.
 Ping più lunghi nei punti radenti (sec²φ)	פינגים ארוכים יותר בנקודות משיקות (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	תחזית נועזת: כל בחירה הולכת לכיוון המקרה הנוח, תמיד עם מקורות שפורסמו.\nגובה השובלים ממכ"ם Collm, שובלים ארוכים עם קרינה נמוכה (DJ5HG 2004), זווית β פעילה, שבירה ממודל GFS, נקודת הקרינה עד −20° מתחת לאופק נקודת האמצע, משך נצפה (HamSCI MSQP) ופינגים ארוכים יותר בנקודות משיקות (McKinley), מעריך k ממדדי האוכלוסייה של המטרים הפעילים, רדיוס התחלתי לפי ITU-R P.843.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	תחזית זהירה, ברירת מחדל: כל בחירה שומרת על ציפייה נמוכה.\nגובה השובלים ממכ"ם Collm, שובלים רגילים, זווית β פעילה, שבירה כבויה, נקודת הקרינה נחתכת באופק נקודת האמצע, משך תאורטי λ² בלי בונוס לנקודות משיקות, מעריך k = 3 (SM6FHZ), רדיוס התחלתי כפול מערך ה־ITU (Stober 2021).
@@ -998,3 +964,375 @@ Osservato (tratte per stazione attiva)	נצפה (מסלולים לתחנה פע�
 Previsto (indice degli sciami)	חזוי (מדד המטרים)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	אין ספוטים ב-{0} MHz ב-24 השעות האחרונות: הפעל את איסוף הנתונים (PSKReporter MQTT) ונסה שוב מאוחר יותר.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} ספוטים, חושבו {2} מסלולים. מקסימום נצפה {3} UTC, מקסימום חזוי {4} UTC. מתאם בין העקומות: {5} (1 = אותה צורה, 0 = אין קשר).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M אות הקריאה שלי · %T אות הקריאה שלו · %R דיווח (RST או RSQ) · %G4 ו-%G6 הלוקייטור שלי · %QRG קילוהרץ האזנה · %N מספר סידורי · %O ו-%H הסיומת שלי ושלו · %SO ו-%SH סיומת עם הספרה
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, נשלח בשלוש ספרות (001): עולה באחד בכל "רשום QSO" כשהסוג הוא "RSQ ומספר"
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: שלוש ספרות הקילוהרץ שבהן אתה מאזין, למשל 370 עבור 144.370. ריק: ספרות תדר העבודה
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R כשהסוג הוא "RSQ ומספר": ספרה ראשונה 1 עד 5, השאר 1 עד 9 (ברירת מחדל 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: נדרש «<CALL1 CALL2> דיווח» עם -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (יותר מ-50 תווים)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (ישודר כך: «{0}»)
+73 capito	זוהה 73
+73 ricevuto	התקבל 73
+73 ricevuto: QSO finito, scrivilo nel log	התקבל 73: ה-QSO הסתיים, רשום אותו ביומן
+73 ricevuto: QSO finito, «Abilita TX» spento	התקבל 73: ה-QSO הסתיים, "אפשר TX" כבוי
+ALSA: formato non accettato ({0})	ALSA: הפורמט לא התקבל ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: לא ניתן לפתוח את {0} ({1})
+Abilita TX	אפשר TX
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	פועל (ירוק): מאזין לכניסת השמע של המכשיר. לחץ להפעלה או לכיבוי.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	פועל: בסוף המחזור מפוענח המחזור כולו. כבוי: רק הפינגים שלחצת עליהם בתצוגה.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	פועל: ב-MSK144 הפינג מפוענח מיד כשהוא מגיע, בלי לחכות לסוף המחזור (כמו MSHV). תקף לשמע חי, לא לקובצי WAV.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	פועל: "אפשר TX" נכבה מעצמו אם לא תיגע בדבר במשך הדקות שנבחרו ב-אפשרויות > מכשיר ושמע
+Accorda	כוונון
+Angolo β	זווית β
+Antenne Yagi	אנטנות יאגי
+Apri un WAV	פתח WAV
+Apri un WAV…	פתח WAV…
+Ascolto fermo	ההאזנה הופסקה
+Attenuazione	הנחתה
+Attenuazione di tratta	הנחתת הנתיב
+Attività di banda	פעילות התחום
+Audio in ricezione	שמע בקליטה
+Audio in trasmissione	שמע בשידור
+Audio in trasmissione: {0}	שמע בשידור: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	שמע: {0}. בחר כניסה ב-☰ > אפשרויות > מכשיר ושמע.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: הפעלה {0} (הרשאת מיקרופון?)
+Auto Seq: ora Tx{0}	Auto Seq: עכשיו Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	אז.
+Azimut diretto verso il corrispondente	אזימוט ישיר אל תחנת DX
+Banda	רוחב
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	תחום (השידור כבוי כברירת מחדל ב-40, 70 ו-222 MHz)
+Blocca	נעל
+Boom Yagi, m	בום יאגי, m
+Broker MQTT pubblici	מתווכי MQTT ציבוריים
+CAT con Hamlib rigctld	CAT עם Hamlib rigctld
+CAT non collegato	CAT לא מחובר
+CAT: PTT rifiutato ({0})	CAT: PTT נדחה ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING מדבר עם rigctld של Hamlib (חינם), שמופעל בנפרד עם דגם המכשיר, למשל "rigctld -m 3073 -r COM5 -s 19200" עבור IC-7300 (רשימת הדגמים: rigctl -l). עם CAT, YA-PING מעביר את המכשיר לתדר שנבחר ויכול להשתמש ב-PTT של CAT.
+CAT: frequenza rifiutata ({0})	CAT: התדר נדחה ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld לא עונה ב-{0} (האם הוא פועל?)
+Calcolo	חישוב
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	שינוי האזור או סוג החילוף מחזיר את פקודות המאקרו של ברירת המחדל, כמו ב-MSHV. בחלון שש שורות Tx: כדי לקרוא CQ עם התדר העתק את Tx7 אל Tx6. ב-MSK144 ייתכן שטקסט מחוץ להודעות התקניות לא יהיה ניתן לשידור.
+Cancella	נקה
+Cancella 1	נקה 1
+Cancella 2	נקה 2
+Carattere Inter	גופן Inter
+Cascata a due dimensioni (sempre, in questa versione)	מפל דו-ממדי (תמיד, בגרסה זו)
+Cerca	חפש
+Cerca il locatore del nominativo nell'archivio CALL3	מחפש את הלוקייטור של אות הקריאה במאגר CALL3
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; התורמים ל-GeographicLib.NET
+Chiedi conferma prima di girare l'antenna	בקש אישור לפני סיבוב האנטנה
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	לחיצה שמאלית על פינג: פענוח בחלון הצר; לחיצה ימנית: חלון כפול
+Connesso a {0}	מחובר אל {0}
+Conteggi	ספירות
+Contrasto: dB fra il fondo e il colore pieno	ניגודיות: dB בין הרקע לצבע המלא
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	בודק ב-GitHub אם יש גרסה חדשה יותר של YA-PING ומתקין אותה אם יש; בודק גם שלא חסרים קובצי תוכנית.
+Corrispondente cancellato	תחנת DX נמחקה
+Corrispondente cancellato: «Abilita TX» spento	תחנת DX נמחקה: "אפשר TX" כבוי
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM ו-Gianluigi "Gigi" Sartori IV3GTH, לזכרו של Angelo Farina IZ8IBB
+DTR sulla porta seriale	DTR ביציאה הטורית
+Data	תאריך
+Decodifica	פענח
+Decodifica del ping a {0} s (finestra doppia)...	מפענח את הפינג ב-{0} s (חלון כפול)...
+Decodifica del ping a {0} s (finestra stretta)...	מפענח את הפינג ב-{0} s (חלון צר)...
+Decodifica di nuovo il periodo precedente	מפענח שוב את המחזור הקודם
+Decodifica di {0} in {1}...	מפענח את {0} ב-{1}...
+Decodifica in corso: riprova fra un attimo	פענוח מתבצע: נסה שוב בעוד רגע
+Decodifica tutto	פענח הכול
+Denis Vida e collaboratori	Denis Vida ושותפיו
+Diretta	ישיר
+Durata del periodo (T/R)	אורך המחזור (T/R)
+Durata tra le bande	משך בין התחומים
+Durata, su 144 MHz	משך, ביחס ל-144 MHz
+Eff.	יעיל.
+Efficienza	יעילות
+Elevazione verso il punto medio {0:F1}°	הגבהה אל נקודת האמצע {0:F1}°
+Errore di invio: {0}	שגיאת שליחה: {0}
+Esci	יציאה
+Esponente da RMOB	מעריך מ-RMOB
+Fattore K	מקדם K
+Ferma TX	עצור TX
+Ferma la trasmissione subito	עוצר את השידור מיד
+Ferma subito la trasmissione e spegne «Abilita TX»	עוצר את השידור מיד ומכבה את "אפשר TX"
+File {0} · {1}	קובץ {0} · {1}
+Foto della schermata di avvio	תמונת מסך הפתיחה
+Frequenza (MHz) per {0} in {1}	תדר (MHz) עבור {0} ב-{1}
+Frequenza RX	תדר RX
+Frequenza alla radio con CAT (Hamlib rigctld)	שליחת התדר למכשיר ב-CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	תדר העבודה (לחץ לשינוי); ברירת המחדל מהגיליון האירופי V3
+Frequenza di ricezione (Hz)	תדר הקליטה (Hz)
+Frequenza di ricezione MSK144 (Hz)	תדר הקליטה MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	התדר הנמוך ביותר במפל (Hz)
+Frequenza, MHz	תדר, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	תדרי ברירת המחדל מהגיליון האירופי V3 (20/3/2025). תיבות ריקות משתמשות בערך האפור; היכן שכתוב "לבחירה" אתה כותב את התדר.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	גאומטריה
+Giappone HRO…	יפן HRO…
+Girare l'antenna?	לסובב את האנטנה?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	התצוגה של YA-MS באותו חלון: תחזיות, מטרים, מכ"ם, מפות (F2 למעבר). הקליטה נמשכת.
+Grafica di YA-MS: {0}	התצוגה של YA-MS: {0}
+Guadagno antenna dBi	הגבר אנטנה dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A ו-B כבר בתוך האונה: הכיוון הישיר מספיק
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: משמאל במבט אל תחנת DX (עבורה זו B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: מימין במבט אל תחנת DX (עבורה זו A)
+HOT dal medio, km	מרחק HOT, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (ריק: A עד 70 MHz, B מעליו)
+Il QSO riparte da Tx1	ה-QSO מתחיל מחדש מ-Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	הלוקייטור דרוש לתחזיות הנתיב (חישובי YA-MS). אם הוא ריק, ישמש זה שנכתב בתצוגה של YA-MS.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	המחזור הנוכחי מפוענח כשהוא מסתיים: לחץ על המחזור הקודם
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	את עוצמת הקליטה מכוונים במכשיר או במערבל המערכת.
+In ascolto: {0}	מאזין: {0}
+In onda: {0}	בשידור: {0}
+Indice	מדד
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	מדד הנתיב ב-24 שעות UTC: כתום צד A, סגול צד B
+Indirizzo	כתובת
+Indirizzo di rigctld	כתובת rigctld
+Inizio	התחלה
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations וצופי ה-HRO היפנים
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: ההודעה ארוכה מדי (57 תווים לכל היותר)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; נוסחת DH9GCD
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	האנטנה לעולם לא מסתובבת מעצמה כשתחנת ה-DX משתנה, וכש-"אפשר TX" או "כוונון" פועלים לא נשלח דבר. הרוטור לא עונה: YA-PING יודע רק שהפקודה נשלחה.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	הנוסחה המלאה של McKinley תקפה כשהרדיאנט נמוך: היא משמשת כשהגבהת הרדיאנט בנקודת האמצע של הנתיב היא לכל היותר ערך זה (20° בהתחלה). מעליו כל שובל נחשב כאילו הוא במישור הנתיב (β = 0). עם 90° היא תקפה תמיד, כמו ב-YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	השידור לעולם לא מתחיל מעצמו: עליך ללחוץ על "אפשר TX", במחזור ה-TX שנבחר. "עצור TX" קוטע אותו מיד. ה-watchdog מכבה את "אפשר TX" אם לא תיגע בדבר במשך אותן דקות. ב-40, 70 ו-222 MHz השידור כבוי כברירת מחדל (אופנים ותדרים).
+Larghezza della cascata (Hz)	רוחב המפל (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	התחזיות (HOT, הצד המומלץ, רצועת 24 השעות) משתמשות בחישובי YA-MS 1.8.35 של IC8TEM. כל אפשרויות החישוב, כולל הזווית β של McKinley עם רדיאנט עד 20° (ניתן לשינוי), נמצאות בתצוגה של YA-MS (לחצן "YA-MS" למעלה, או F2), לשונית חישוב תחזית.
+Livello	רמה
+Livello dell'audio in ingresso	רמת השמע הנכנס
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	רמת השמע הנכנס (שמור אותה סביב האמצע, עם AGC כבוי במכשיר)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	רמת השמע בשידור: העלה אותה עד שהמכשיר מגיע להספק הנכון בלי ALC (נסה עם "כוונון")
+Livello della riga bianca (curva di potenza)	רמת הקו הלבן (עקומת הספק)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	רמת הקו הלבן (עקומת הספק); לחיצה: חזרה ל-0 dB
+Locator per nominativo	לוקייטור לפי אות קריאה
+Locatore	לוקייטור
+Locatore (4 o 6 caratteri)	לוקייטור (4 או 6 תווים)
+Locatore del corrispondente	הלוקייטור של תחנת DX
+Log QSO	רשום QSO
+Log e rete	יומן ורשת
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	יומן, PSK Reporter וצ'אט KST: בשלבים הבאים של התוכנית (2 ו-5).
+Log: manca il nominativo del corrispondente	יומן: חסר אות הקריאה של תחנת DX
+Log: {0} {1} {2} scritto in {3}	יומן: {0} {1} {2} נרשם ב-{3}
+MSHV · in onda	MSHV · משדר
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: מפענח גם את ההודעות הקצרות (MSK40) ב-QSO של אחרים, כמו MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: הודעות קצרות MSK40 (Sh), כמו MSHV
+Macro	מאקרו
+Macro dei messaggi Tx…	מאקרו של הודעות Tx…
+Macro per regione	מאקרו לפי אזור
+Mappa	מפה
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	שומר אות קריאה ולוקייטור במאגר CALL3 (מהתצוגה של YA-MS, "שמור")
+Messaggio non trasmissibile in {0}: {1}	לא ניתן לשדר את ההודעה ב-{0}: {1}
+Mia quota, m	הגובה שלי, m
+Mio locatore	הלוקייטור שלי
+Modi e frequenze	אופנים ותדרים
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	הצג את עמודת הפקדים ב-תחזיות > חישוב (כמו הלחצן "פקדים")
+Mostra la grafica di YA-MS	הצג את התצוגה של YA-MS
+Mostra la grafica di YA-MS (F2)	הצג את התצוגה של YA-MS (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2 ששומר על הפינגים: מאופסים רק דפקים קצרים (עד כ-8 ms) הרבה מעל הרעש; פינג שנמשך עשרות אלפיות שנייה אינו נפגע (כמו NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	בתצוגת MSHV בחר "ישיר", "HOT A" או "HOT B": YA-PING שולח את האזימוט הזה לתוכנת הרוטור. A משמאל ו-B מימין במבט אל תחנת DX: ה-A שלך הוא ה-B שלה.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	אין שמע (PulseAudio ו-ALSA חסרים): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	אין שמע לשמירה בלוח הזה (המחזור הנוכחי נשמר כשהוא מסתיים)
+Nessun audio in questo pannello	אין שמע בלוח הזה
+Nessun periodo da decodificare	אין מחזור לפענוח
+Nessuno	אין
+Nominativo	אות קריאה
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	אות הקריאה של תחנת DX (לחיצה כפולה על שורה מפוענחת כדי לקחת אותו משם)
+Non ancora disponibile in questa versione.	עדיין לא זמין בגרסה זו.
+Numero	מספר
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	מספר: יעילות באחוזים. אות: צד הנתיב, A משמאל ו-B מימין. שורות כחולות: נוסחת DH9GCD.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	אפשרויות
+Opzioni, file WAV, audio dal vivo	אפשרויות, קובצי WAV, שמע חי
+Opzioni…	אפשרויות…
+Ore da −12 a +36	שעות מ-−12 עד +36
+PTT non acceso: {0}	PTT לא הופעל: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: בחר את היציאה הטורית ב-אפשרויות > מכשיר ושמע
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	עובר מעצמו להודעה הבאה כשתחנת DX עונה לך (דיווח, R+דיווח, RR73/RRR, 73). ב-FSK441, JTMS, ISCAT ו-JT6M, אם המילים פגומות, הרשת העצבית מזהה את ההודעה.
+Periodo TX quasi finito: si trasmette dal prossimo	מחזור ה-TX כמעט נגמר: השידור יתחיל במחזור הבא
+Periodo corrente	המחזור הנוכחי
+Periodo corrente · {0}	המחזור הנוכחי · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	המחזור הנוכחי: קליטה או שידור, ראשון או שני, שניות שנותרו
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	המחזור שבו ישודר: ראשון או שני (לחץ לשינוי)
+Periodo precedente	המחזור הקודם
+Periodo precedente · {0}	המחזור הקודם · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; זרם MQTT של Tom M0LTE
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier וצופי Radio Meteor Observatories On Line
+Ping più lunghi radenti (sec²φ)	פינגים משיקים ארוכים יותר (sec²φ)
+Porta UDP	יציאת UDP
+Porta di rigctld	יציאת rigctld
+Porta seriale (RTS/DTR)	יציאה טורית (RTS/DTR)
+Prev./ora	תחזית/ש
+Previsioni	תחזיות
+Prima ferma la trasmissione (Ferma TX)	עצור קודם את השידור ("עצור TX")
+Profondità 2: non ancora	עומק 2: עדיין לא
+Profondità di decodifica 1 (quella di MSHV di serie)	עומק פענוח 1 (ברירת המחדל של MSHV)
+Programma del rotore	תוכנת הרוטור
+PulseAudio non disponibile: {0}	PulseAudio לא זמין: {0}
+PulseAudio: lettura {0}	PulseAudio: קריאה {0}
+PulseAudio: scrittura {0}	PulseAudio: כתיבה {0}
+Punt.	כיוון
+Quota scie, km	גובה שובלים, km
+R+rapporto capito	זוהה R+דיווח
+R+rapporto ricevuto	התקבל R+דיווח
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB מהדיסק…
+RRR capito	זוהה RRR
+RRR ricevuto	התקבל RRR
+RSQ e numero	RSQ ומספר
+RTS sulla porta seriale	RTS ביציאה הטורית
+Radar meteorico di Collm	מכ"ם המטאורים Collm
+Radar meteorico di Sodankylä	מכ"ם המטאורים Sodankylä
+Radiante fino a −20°	רדיאנט עד −20°
+Radio e audio	מכשיר ושמע
+Radio: PTT {0}	מכשיר: PTT {0}
+Radio: PTT {0}, CAT con rigctld	מכשיר: PTT {0}, CAT עם rigctld
+Raggio della scia	רדיוס השובל
+Rapp.	דיווח
+Rapporto	דיווח אות
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	דיווח לשליחה (MSK144: dB, למשל -02 או +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	אזור 1
+Regione 2	אזור 2
+Regione 3	אזור 3
+Reset QSO	אפס QSO
+Resoconto completo	דוח מלא
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	הזכר לכבות AGC ו-noise blanker באופני meteor scatter
+Rientro CQ	חזרה ל-CQ
+Rifrazione GFS	שבירה GFS
+Riga bianca	קו לבן
+Rimetti quelle di serie	החזר ברירת מחדל
+Ritardo PTT → audio (ms)	השהיה PTT → שמע (ms)
+Rotore	רוטור
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	הרוטור עצור: כבה את "אפשר TX" לפני סיבוב האנטנה
+Rotore: il corrispondente è cambiato, niente inviato	רוטור: תחנת DX השתנתה, לא נשלח דבר
+Rotore: niente inviato	רוטור: לא נשלח דבר
+Rotore: {0}	רוטור: {0}
+Rotore: {0} inviato a {1}	רוטור: {0} נשלח אל {1}
+Salva 1	שמור 1
+Salva 2	שמור 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	שומר את המחזור הנוכחי ב-WAV (12000 Hz, מונו, 16 סיביות)
+Salva il periodo in un WAV	שמור את המחזור ב-WAV
+Salva il periodo precedente in un WAV	שומר את המחזור הקודם ב-WAV
+Salvato {0}	נשמר {0}
+Scambio (non in MSK144)	חילוף (לא ב-MSK144)
+Sceglie questo messaggio per la trasmissione.	בוחר הודעה זו לשידור.
+Scie più lunghe (DJ5HG)	שובלים ארוכים יותר (DJ5HG)
+Scie, su 144 MHz	שובלים, ביחס ל-144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	רושם את ה-QSO ביומן (data/ya-ping_log.adi, פורמט ADIF)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	כתוב אות קריאה ולוקייטור ב-☰ > אפשרויות > תחנה
+Soglia con indice di massa	סף עם מדד מסה
+Sperimentale	ניסיוני
+Spettro a una dimensione: non ancora	ספקטרום חד-ממדי: עדיין לא
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	אתה צופה בקובץ WAV: חזור לשמע חי (Monitor) כדי לשדר
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	תחנת HRO באוגאקי; המשואות JA2SDA (Toyokawa) ו-JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	תחנה איטלקית (MSK144 ב-70.210 MHz)
+Stile	סגנון
+Sua quota, m	גובה DX, m
+Suo locatore	לוקייטור DX
+Svuota Attività di banda	מרוקן את פעילות התחום
+Svuota Frequenza RX	מרוקן את תדר RX
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	מרוקן אות קריאה, לוקייטור, דיווח שהתקבל וכיוון, וחוזר ל-Tx1. המאגר, היומן והאנטנה אינם משתנים.
+TX abilitata: si trasmette nel {0}° periodo	TX מופעל: משודר במחזור {0}
+TX {0}° periodo	TX מחזור {0}
+Tema chiaro	ערכה בהירה
+Tempo reale {0}: {1}	זמן אמת {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	זמן אמת: המחשב לא עומד בקצב, קטע דולג
+Tolleranza in frequenza (Hz)	סבילות תדר (Hz)
+Tolleranza in frequenza del decoder (Hz)	סבילות התדר של המפענח (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	צליל קבוע בתדר Rx לכוונון ההספק (30 s לכל היותר; לחיצה נוספת עוצרת אותו)
+Tono · Contrasto	גוון · ניגודיות
+Tono: sposta il fondo della cascata	גוון: מזיז את רקע המפל
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	חוזר לקריאת CQ (Tx6) ומרוקן את תחנת DX
+Torna all'audio dal vivo	חזרה לשמע חי
+Tram.	שקיעה
+Trasmesso: {0}	שודר: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	משדר את ההודעה שנבחרה (Tx1–Tx6) במחזור ה-TX שנבחר, עד שתכבה. לעולם לא מתחיל מעצמו.
+Trasmissione fermata	השידור נעצר
+Trasmissione nel primo periodo (spento: nel secondo)	שידור במחזור הראשון (כבוי: בשני)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	השידור מותר ב-{0} MHz (כבוי כברירת מחדל ב-40, 70 ו-222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	השידור כבוי ב-{0} (אפשרויות > אופנים ותדרים)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	השידור כבוי ב-{0}: מפעילים אותו ב-☰ > אפשרויות > אופנים ותדרים
+Trasmissione: {0}	שידור: {0}
+Tratta e sciami	נתיב ומטרים
+Tx 1°	Tx ראשון
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} ריק: כתוב את תחנת DX (או את אות הקריאה שלך ב-אפשרויות > תחנה)
+Unione Internazionale delle Telecomunicazioni	איגוד הטלקומוניקציה הבינלאומי
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	אוניברסיטת לייפציג (LIM) ו-IAP Kühlungsborn
+VOX (nessun comando)	VOX (ללא פקודה)
+Valori	ערכים
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	תצוגת MSHV: תצוגת meteor scatter, פענוחים והודעות (F2 למעבר)
+Vista dall'alto	מבט מלמעלה
+Watchdog TX (minuti)	TX watchdog (דקות)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	TX watchdog: אין פעולה כבר {0} דקות, "אפשר TX" כבוי
+YA-PING - nessuna connessione	YA-PING - אין חיבור
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING קולט ב-48000 Hz ועובד ב-12000 Hz; בשידור הוא מוציא שמע ב-48000 Hz. Linux: PulseAudio/PipeWire, ואם אין ALSA; Windows: waveIn/waveOut (גם Windows 7); Mac: שמע המערכת.
+YA-PING.app non trovato nel pacchetto	YA-PING.app לא נמצא בחבילה
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT ו-PstRotator משתמשים באותה הודעה, יציאת UDP 12000. ב-PstRotator הפעל את השליטה ב-UDP; ב-YA-ROT היא פועלת כברירת מחדל. אם שניהם פועלים באותו מחשב, תן להם יציאות שונות.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP לגלים נושאים: גלים נושאים קבועים (birdies, הפרעות) בין 200 ל-2800 Hz מזוהים מהספקטרום הממוצע ומוסרים במסנני notch צרים, 4 לכל היותר (כמו NBMODES). ב-MSK144 פועל גם ה-notch של מפענח MSHV.
+ZAP portanti	ZAP נושאים
+a scelta	לבחירה
+audio spento	שמע כבוי
+audio {0} dB	שמע {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	יש דיווח אך אי אפשר לקרוא אותו: ממתין לפינג הבא
+chiamo {0}	קורא ל-{0}
+decoder {0} non presente in questa compilazione	המפענח {0} אינו כלול בגרסה זו
+decodifica precedente ancora in corso: periodo saltato	הפענוח הקודם עדיין מתבצע: המחזור דולג
+eff. {0}%, {1}:30, lato {2}	יעילות {0}%, {1}:30, צד {2}
+errore	שגיאה
+errore del decoder {0}: {1}	שגיאת מפענח {0}: {1}
+errore del tempo reale: {0}	שגיאת זמן אמת: {0}
+file WAV	קובץ WAV
+fino a	עד
+k dagli indici	k מהמדדים
+la riga non sembra del QSO con {0}	נראה שהשורה אינה מה-QSO עם {0}
+le due stazioni non vedono una zona comune	שתי התחנות אינן רואות אזור משותף
+locatore	לוקייטור
+locatore non valido	לוקייטור לא תקין
+messaggio non codificabile	לא ניתן לקודד את ההודעה
+nessuna porta trovata	לא נמצאה יציאה
+non disponibile	לא זמין
+per me da {0}, ma il QSO è con {1}	אליי מ-{0}, אבל ה-QSO הוא עם {1}
+pesa di più	המשפיע ביותר
+predefinito	ברירת מחדל
+quota delle scie	גובה השובלים
+radiante basso lungo la tratta: ascolta	רדיאנט נמוך לאורך הנתיב: האזן
+radiante troppo alto (oltre {0}°)	הרדיאנט גבוה מדי (מעל {0}°)
+radio	מכשיר
+rapporto capito	הדיווח זוהה
+rapporto ricevuto	הדיווח התקבל
+risponde con i nominativi	עונה עם אותות הקריאה
+risposta al CQ	תשובה ל-CQ
+risposta capita	התשובה זוהתה
+risposta con R+rapporto	תשובה עם R+דיווח
+risposta con rapporto	תשובה עם דיווח
+scegli	בחר
+scrivi il tuo locatore in Opzioni > Stazione	כתוב את הלוקייטור שלך ב-אפשרויות > תחנה
+scrivi nominativo e locatore	כתוב אות קריאה ולוקייטור
+tempo scaduto	הזמן פג
+terreno	קרקע
+tono di accordo	צליל כוונון
+tratta oltre l'orizzonte della scia	הנתיב מעבר לאופק השובל
+un HOT è già nel lobo dell'antenna	HOT אחד כבר בתוך אונת האנטנה
+zona comune da {0:F0}° a {1:F0}°	אזור משותף מ-{0:F0}° עד {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nמדד {1:F1}, צד {2}
+{0}  con {1}	{0}  עם {1}
+{0} (rete neurale)	{0} (רשת עצבית)
+{0} nuova	{0} חדשות
+{0} nuove	{0} חדשות
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	נבחר {0}. כדי לסובב את האנטנה בחר YA-ROT או PstRotator ב-☰ > אפשרויות > רוטור
+{0}, ora Tx{1}	{0}, עכשיו Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. לחיצה: שולחת את הכיוון הזה לרוטור שנבחר ב-אפשרויות > רוטור.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. לחיצה: שולחת את הכיוון הזה לרוטור שנבחר ב-☰ > אפשרויות > רוטור.
+{0}. QSO completo: scrivilo nel log	{0}. ה-QSO הושלם: רשום אותו ביומן
+{0}: locatore non trovato nell'archivio CALL3	{0}: הלוקייטור לא נמצא במאגר CALL3
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: שורות {1} (עוד {2} כבר בזמן אמת) תוך {3} ms
+{0}: {1} riga in {2} ms	{0}: שורות {1} תוך {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: שורות {1} (עוד {2} כבר בזמן אמת) תוך {3} ms
+{0}: {1} righe in {2} ms	{0}: שורות {1} תוך {2} ms
+«Abilita TX» spento	"אפשר TX" כבוי
