@@ -21,7 +21,6 @@ ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d
 ATTENZIONE: {0}	ADVARSEL: {0}
 ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	ADVARSEL: {0} og {1} ligger inden for antennens lap ({2}° ved -3 dB omkring {3}°): med denne retning er de allerede dækket. Vist med gråt på kortet.
 ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	ADVARSEL: {0} ligger inden for antennens lap ({1}° ved -3 dB omkring {2}°): med denne retning er den allerede dækket. Vist med gråt på kortet.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Til (forsigtig, startindstilling): hvert spors effekt følger den fulde formel fra McKinley og ITU-R P.843, 1 / (1 − cos²β sin²φ): spor, der krydser strækningens plan, giver 10-15 dB mindre end dem, der ligger i det, og intet spor overvurderes.\nVirkning: radianter langs strækningen dominerer, ikke de vinkelrette; DJ5HG's kurver følges bedre time for time, med dybe minima når radianten står lavt.\nFra: hvert spor vægtes, som om det lå i strækningens plan (β = 0), som til og med version 1.6: følger reglen om radianter vinkelret på strækningen (SM6FHZ, DH9GCD), men overvurderer de spor, der krydser planet.
 Adesso	Nu
 Aggiornamento automatico di tutte le fonti ogni 5 minuti	Automatisk opdatering af alle kilder hvert 5. minut
 Aggiungi	Tilføj
@@ -73,7 +72,6 @@ Catalogo sciami	Sværmkatalog
 Che cosa fare	Hvad du skal gøre
 Chiaro	Lyst
 Chiuso	Lukket
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Klik på en strækning på kortet eller en række i tabellen for detaljer om forbindelsen og dens sky.
 Cluster con PSKReporter	Cluster med PSKReporter
 Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	DM4X's cluster med spots fra PSKReporter (dm4x.ddns.net, port 8500): her ankommer MSK144-dekodningerne fra WSJT-X og MSHV. Alternativt HamAlert (hamalert.org 7300, kræver en konto med triggere).
 Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster valgt af brugeren. På ON0DXK er VHF-båndene filtreret: aktivér dem med set/filter dxbm/pass 6 (derefter 4, 2...). Andet eksempel: hamqth.com 7300.
@@ -81,7 +79,6 @@ Collm stessa ora	Collm samme time
 Collm {0} MHz (validi)	Collm {0} MHz (gyldige)
 Comae Berenicidi	Coma Bereniciderne
 Comandi	Betjening
-Come DJ5HG	Som DJ5HG
 Commento	Kommentar
 Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Med OH5IY's gennemsnitlige dæmpning (200 dB ved 144 MHz, skaleret med λ³: {0:F1} dB ved {1:F0} MHz) ville marginen være {2:+0.0;-0.0} dB
 Connessione a {0}...	Forbinder til {0}...
@@ -122,7 +119,6 @@ Draconidi di ottobre	Oktober-Draconiderne
 E	Ø
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	EFFEKTIVITET FOR STRÆKNINGEN GRAVES → DIG NU
 Effic. %	Effekt. %
-Efficienza - spiegazione	Effektivitet - forklaring
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Effektivitet pr. time for {0} den {1} (UTC, værdier ved halv)
 Efficienza tratta GRAVES → te	Effektivitet for strækningen GRAVES → dig
 Elev.	Elev.
@@ -168,7 +164,6 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN o
 GRAVES in linea diretta: az {0:F0}°	GRAVES i direkte linje: az {0:F0}°
 Geminidi	Geminiderne
 Geometria e attenuazione	Geometri og dæmpning
-Giorno per la tabella 24 h (UTC)	Dag for 24 t-tabellen (UTC)
 Giudizio	Vurdering
 Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Accepterede spots gemmes i data/spot_ms, én CSV-fil pr. dag. Manglende lokatorer hentes fra CALL3-databasen (data/call3.txt).
 Global Meteor Network (GMN)	Global Meteor Network (GMN)
@@ -195,7 +190,6 @@ Il mio locator	Min lokator
 Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (begrebet sværmeffektivitet), www.kolumbus.fi/oh5iy (historisk websted)
 Importa CALL3.TXT...	Importér CALL3.TXT...
 Impossibile leggere {0}: {1}	Kan ikke læse {0}: {1}
-Impostazione del calcolo:	Beregningsindstilling:
 In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	I forward scatter vokser varigheden også med sec²φ (φ = {0:F0}° ved strækningens midtpunkt; Collm måler i backscatter, φ = 0): x {1:F1}, så et ekko på 1 s ved Collm varer ca. {2:F0} ms på strækningen.
 Indice della tratta Σ ZHR×η: {0}	Strækningsindeks Σ ZHR×η: {0}
 Indice sciami tratta	Strækningens sværmindeks
@@ -253,7 +247,6 @@ Monocerotidi di dicembre	December-Monoceroterne
 N	N
 N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Refleksionernes varighed x ({1:F1}/{0:F0})^2 = x {5:F4}: et ekko på 1 s ved {1:F1} MHz varer ca. {6:F0} ms ved {0:F0} MHz (IARU's maksimale ping ved {0:F0} MHz: {7:F0} ms).\nEksperimentelle regler af SM6FHZ (VUSHF 2025). Faktoren K tager højde for modtagestationen (effekt, antenner): den findes ved sammenligning med en RMOB-observatør på samme bånd.
 Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - kystlinjer og grænser 1:50 millioner, offentligt domæne, www.naturalearthdata.com (europakort)
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	I dæmpningen (β = 90°, forsigtig): sporets begyndelsesradius {0:F1} dB (r0 = {1:F2} m i ITU's middelhøjde på {2:F1} km for {3:F0} MHz). Med sporet i strækningens plan (β = 0°, bedste tilfælde) falder dæmpningen til {4:F1} dB ({5:F1} dB), og marginen stiger til {6:+0.0;-0.0} dB
 Nero	Sort
 Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Ingen anbefalet Hot: næsten ingen aktive sværme i øjeblikket
 Nessun dato GMN: premi "Scarica adesso".	Ingen GMN-data: tryk på "Hent nu".
@@ -277,17 +270,14 @@ Notte	Nat
 Nuovo locator del corrispondente dalla mappa: {0}	Ny lokator for modstationen fra kortet: {0}
 Nuovo locator della stazione dalla mappa: {0}	Ny stationslokator fra kortet: {0}
 Nuovo tentativo tra 30 s	Nyt forsøg om 30 s
-Nuvola	Sky
 O	V
 ORA MIGLIORE DEL GIORNO	DAGENS BEDSTE TIDSPUNKT
-Ora	Tid
 Ora UTC	UTC-tid
 Ore (da −12 a +36 h)	Timer (−12 til +36 t)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Fælles timer: {0}. Medianforhold RMOB/Collm = {1:F4}.\nEmpirisk eksponent (med K = 1): k = {2:F2}  (SM6FHZ-reglen: 3).\n\nAnvend denne eksponent? (Alternativt beholdes k = 3, og faktoren K = {3:F2} justeres.)
 Orionidi	Orioniderne
 Orionidi di novembre	November-Orioniderne
 Osservatore RMOB	RMOB-observatør
-PREVISIONE SPERIMENTALE	EKSPERIMENTEL PROGNOSE
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	NÆSTE STRÅLEPASSAGE OVER ZONEN
 PSKReporter MQTT	PSKReporter MQTT
 Passo	Trin
@@ -301,7 +291,6 @@ Pastello rosa	Pastel rosa
 Pastello verde	Pastel grøn
 Pegasidi di luglio	Juli-Pegasiderne
 Perseidi	Perseiderne
-Personalizzata	Brugerdefineret
 Phoenicidi	Phoeniciderne
 Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Set ovenfra: gul linje = den valgte sværms vandring (eller den mest gunstige), PREV-ellipser = hvor de mest sandsynlige spor falder nu. Himmelhvælvingen til højre (Står op/Går ned i UTC den {0}): gul = effektivitet >= 50 % og ZHR >= 2, orange >= 20 %, grå = næsten inaktiv.
 Piscidi di aprile diurne	April-Pisciderne (dag)
@@ -329,8 +318,6 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Midtpunkt {0}, elev. for {1:F1} k
 Puppidi-Velidi	Puppid-Veliderne
 Quadrantidi	Quadrantiderne
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Fire fasestyrede antennegrupper dækker den sydlige himmel fra 90° til 270° azimut i fire sektorer på 45° (D, C, B, A); hver sektor er delt i 6 trin på 7,5°, som belyses efter hinanden, samtidig i alle fire sektorer (trinene er nummereret 1 til 6 fra den laveste azimut). Strålen er ca. 25° bred i elevation: i sporhøjde dækker den den farvede ring mellem de to stiplede cirkler. Orange/lyserøde prikker = PREV-zoner for strækningen GRAVES → dig, grøn linje = retning til din station, rød linje = fra din station til det anbefalede hot spot (PE1ITR).
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Sporhøjde og indstillinger valgt manuelt. Vælges automatisk, når du ændrer højden, feltet "fra radar", de lange spor eller vinklen β.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Fast højde på 102 km, længere spor ved lav radiant og vinklen β, som i "Die Geometrie von Meteorscatterverbindungen" af DJ5HG (2004).\nSammenligning med hans kurver: i gennemsnit 2 dB under, typisk afvigelse 5 dB; radianter langs strækningen dominerer.
 Quota scie      {0:F1} km (strato E){1}	Sporhøjde       {0:F1} km (E-laget){1}
 Quota scie km	Sporhøjde km
 Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Sporhøjder (Collm): hyppigst {0:F1} km, middel {1:F1}, median {2:F1}, std.afv. {3:F1} km
@@ -395,7 +382,6 @@ Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti d
 Sorge	Står op
 Sorgente Antielio	Antihelion-kilden
 Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Fra (forsigtig): hvert spor vægtes med sinus til radiantens elevation, fordi der ved lav radiant falder færre meteorer pr. km².\nTil: som hos DJ5HG (2004) er sporene længere ved lav radiant (lagets nyttige tykkelse, 15 km, divideret med sinus til elevationen, op til 100 km) og opfylder oftere refleksionsloven. De to effekter ophæver hinanden over ca. 9° elevation: effektiviteten ved lav radiant stiger, ved høj radiant ændres den ikke.
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	MS-spots fra fanen "Dataindsamling". For hver forbindelse viser skyen, hvor de mest sandsynlige spor samler sig for den strækning og den time (spejlrefleksion, summen af de aktive sværme). Stiplede skyer = kun sporadiske meteorer. Spots med en station uden for kortet tegnes ikke; nyankomne (under 3 minutter) blinker i et minut.
 Spot MS raccolti	Indsamlede MS-spots
 Spot da mostrare	Spots der vises
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	PSKReporter-spots live via MQTT (mqtt.pskreporter.info, en tjeneste fra M0LTE): intet login, spottene kommer allerede med lokatorerne for den sendende og den modtagende station. Ét emne pr. linje eller adskilt af ;  format pskr/filter/v2/bånd/mode/kaldesignal tx/kaldesignal rx/... (+ = vilkårlig, # = resten).
@@ -432,13 +418,11 @@ Univ. Lipsia / IAP Kühlungsborn	Univ. Leipzig / IAP Kühlungsborn
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Et spot i disse vinduer accepteres også uden navnet på mode, undtagen når kommentaren angiver en anden udbredelse med en af disse mærkninger:
 Ursidi	Ursiderne
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Gælder spots uden for vinduerne og spots med en mærkning for en anden udbredelse: de beholdes, hvis de indeholder et af de aktiverede ord, skrevet med store, små eller blandede bogstaver. MSK144, FSK441, PSK2K, JTMS og JT6M er digitale modes, der kun bruges til meteor scatter: spottet er med sikkerhed MS. <MS> angiver generelt, at forbindelsen blev oprettet via meteor scatter.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Mest forsigtige værdier, startindstilling: sporhøjde målt af Collm-radaren (feltet "fra radar"), normale spor, vinklen β slået til.\nSammenligning med DJ5HG's kurver (Quadrantiderne, strækninger fra Hamborg): i gennemsnit 7 dB under, med samme forløb time for time (formafvigelse ca. 3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Forsigtige værdier: spor, der krydser strækningens plan (β = 90°, værste tilfælde), inklusive sporets begyndelsesradius (ITU-R P.843) i ekkoernes middelhøjde for hver frekvens
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Mod det anbefalede hot spot for strækningen GRAVES → dig (boksen Strækning), med lav elevation
 Vista dall'alto (E a destra)	Set ovenfra (Ø til højre)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – sender i Broye-lès-Pesmes (47,348° N 5,515° Ø)
-YA-MS - nessuna connessione	YA-MS - ingen forbindelse
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC af IC8TEM – fanen GRAVES-radar (skitsen, den er afledt af)
 ZHR ora	ZHR nu
 ZONA UTILE NEL FASCIO DI GRAVES	NYTTIG ZONE I GRAVES-STRÅLEN
@@ -498,7 +482,6 @@ gamma-Draconidi di luglio	Juli-gamma-Draconiderne
 gamma-Ursae Minoridi	gamma-Ursae Minoriderne
 gradi	grader
 hot spot (solo sporadiche) {0}	hot spot (kun sporadiske) {0}
-il giorno scelto non è oggi	den valgte dag er ikke i dag
 indice	indeks
 indice sciami tratta (scala a destra)	strækningens sværmindeks (højre skala)
 indice tratta	strækningsindeks
@@ -530,7 +513,6 @@ misura il flusso e lo ZHR di ogni sciame attivo	måler flux og ZHR for hver akti
 mobile	bevægelig
 modo digitale MS	digital MS-mode
 nessun ADIF caricato	ingen ADIF indlæst
-nessun dato radar: vedi Live e dati real-time › Flusso radar	ingen radardata: se Live og realtidsdata › Radarflux
 nessun file RMOB caricato	ingen RMOB-fil indlæst
 nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	intet strålingstrin belyser den nyttige zone\nfanget spor ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
 nessuna rete attiva	intet aktivt netværk
@@ -541,8 +523,6 @@ nominativo	kaldesignal
 nuova parola	nyt ord
 nuovo dato	nye data
 nuovo dato alle {0} UTC	nye data kl. {0} UTC
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	sky kan ikke beregnes for denne strækning (for kort eller for lang)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	sky {0}: {1:F0} % af refleksionerne, {2:F0} × {3:F0} km, akse ved {4:F0}°
 omega-Cetidi Nord diurne	Nordlige omega-Cetiderne (dag)
 omega-Cetidi Sud diurne	Sydlige omega-Cetiderne (dag)
 orizzonte del fascio	strålens horisont
@@ -600,9 +580,7 @@ zeta-Perseidi diurne	zeta-Perseiderne (dag)
 zona PREV	PREV-zone
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} t
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nstrækningsindeks {1:F1}\nfremherskende side {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indeks {2:F1}\nfremherskende side {3}\n{4}
 {0:F0} % delle riflessioni arriva da questo lato	{0:F0} % af refleksionerne kommer fra denne side
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, forventede refleksioner/time\nnu {1:F0} - om 1 t {2} - om 2 t {3}\neksperimentelt (Collm, SM6FHZ-regler)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (fra radianten, az. {1}°)
 {0} (in rosso sulla mappa)	{0} (med rødt på kortet)
@@ -654,7 +632,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Beregner k = 3,75·log10 r for hver sværm, der er aktiv nu (r fra GMN-tabellen, ellers fra IMO-kataloget), og tager det ZHR-vægtede gennemsnit.\nTeori: med masseindeks s = 1 + 2,5·log10 r skalerer antallet spor over en fast tærskel med λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nStandard forbliver k = 3 (SM6FHZ's erfaringsregel), mere forsigtig: et lavere k forudsiger flere refleksioner på høje frekvenser.\nBemærk: tællingerne fra Collm er mest sporadiske meteorer, som GMN ikke offentliggør r for.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Kameratælling, ikke flux: afhænger af, hvor mange stationer der har klar og mørk himmel.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Afstand mellem programmets radiant og MDC's: median {0:F1}°, maks. {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	To opfattelser af geometrien, med forskellige kilder.\nTil (forsigtig, standard): fuld formel fra McKinley (1961) og ITU-R P.843, 1 / (1 − cos²β sin²φ), hvor β er vinklen mellem sporet og forbindelsens plan. Spor, der krydser planet, er 10-15 dB mindre værd end dem, der ligger i det, og intet spor overvurderes: radianter på linje med forbindelsen dominerer. Med dette valg følger YA-MS formen på DJ5HG's timekurver (2004) bedre.\nFra: hvert spor tæller, som om det lå i forbindelsens plan (β = 0), som til og med version 1.6. Radioamatørernes klassiske regel gælder: den bedste radiant står 15-70° højt og på tværs af forbindelsen, en radiant på linje er marginal (SM6FHZ, DH9GCD, meteor-mcp fra qso-graph).\nDe to opfattelser er endnu ikke sammenlignet med uafhængige målinger: feltet "Klassisk dom" viser time for time den klassiske regels dom under effektiviteten.
 GMN oggi	GMN i dag
 Giudizio classico	Klassisk dom
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} bekræftede baner fra {1} til {2} UTC, heraf {3} sporadiske. Kameratælling, ikke flux. Data CC BY 4.0.
@@ -668,7 +645,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = eksponent for frekvensomregningen ud fra populationsindekset r (GMN hvis tilgængeligt, ellers IMO): k = 3,75·log10 r. IAU MDC: løsninger offentliggjort i IAU Meteor Data Centers katalog; Δ = programmets IMO-katalog minus medianen af MDC-løsningerne (radianten sammenlignet ved samme sollængde). GMN i dag: baner bekræftet i Global Meteor Networks seneste dagsfil (tælling, ikke flux).
 k dagli indici di popolazione	k fra populationsindekserne
 Δ radiante	Δ radiant
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	To opfattelser af geometrien, med forskellige kilder.\nTil (forsigtig, standard): fuld formel fra McKinley (1961) og ITU-R P.843, 1 / (1 − cos²β sin²φ), hvor β er vinklen mellem sporet og forbindelsens plan. Spor, der krydser planet, er 10-15 dB mindre værd end dem, der ligger i det, og intet spor overvurderes: radianter på linje med forbindelsen dominerer. Med dette valg følger YA-MS formen på DJ5HG's timekurver (2004) bedre.\nFra: hvert spor tæller, som om det lå i forbindelsens plan (β = 0), som til og med version 1.6. Radioamatørernes klassiske regel gælder: den bedste radiant står 15-70° højt og på tværs af forbindelsen, en radiant på linje er marginal (SM6FHZ, DH9GCD, meteor-mcp fra qso-graph).\nEn første sammenligning med BRAMS-tællingerne i Sonneberg (Perseiderne 2026, 471 km) skelner dem ikke: feltet "Klassisk dom" viser time for time den klassiske regels dom under effektiviteten.
 ... e altri {0}	... og {0} mere
 Aggiorna adesso	Opdater nu
 Aggiornamenti	Opdateringer
@@ -679,7 +655,6 @@ Apri la pagina delle release	Åbn siden med udgivelser
 Chiudi	Luk
 Continua senza	Fortsæt uden
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Tjek internetforbindelsen, eller hent hele pakken igen fra siden med udgivelser.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Tjekker på GitHub, om der findes en nyere version af YA-MS, og installerer den i så fald; tjekker også, at ingen programfiler mangler.
 Controllo degli aggiornamenti su GitHub...	Søger efter opdateringer på GitHub...
 File mancanti	Manglende filer
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Programmet henter pakken {0}, erstatter sine filer, beholder mappen data (ændrede programfiler kopieres først til data/backup) og genstarter.
@@ -700,12 +675,10 @@ Scaricati {0} file mancanti.	{0} manglende filer hentet.
 Scaricati {0} file su {1}.	{0} af {1} filer hentet.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} er installeret. Programmet genstarter nu.
 YA-MS è aggiornato (versione {0}).	YA-MS er opdateret (version {0}).
-YA-MS.app non trovato nel pacchetto	YA-MS.app blev ikke fundet i pakken
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	{0} filer i mappen data er erstattet: de tidligere kopier ligger i data/backup/v{1}.
 {0} non trovato nel pacchetto	{0} blev ikke fundet i pakken
 È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} er tilgængelig (dette er {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Selv med loben på 0° er det ikke nok: der skal spor på mindst {0:F0} km til.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Strækningens indeks i den aktuelle time, den dominerende side og det anbefalede Hot spot. Vises kun, hvis den valgte dag er i dag.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Timen på den valgte dag med det højeste strækningsindeks (summen af ZHR × effektivitet for alle aktive sværme) og den side af strækningen, hvorfra de fleste refleksioner kommer.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD's formel (blå rækker) tager ikke højde for horisonten eller loben, derfor giver den værdier også her.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Den sværm, der giver det største bidrag (ZHR × effektivitet) på den valgte dag, med time, side og de to bedste antenneretninger.
@@ -713,18 +686,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Intet Hot spot anbefalet: de to stationer ser ingen fælles zone af laget (se advarslen)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	For at få en beregning: lobens elevation på {0:F1}° eller mindre, eller spor på mindst {1:F0} km.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	For at få en beregning: lobens elevation på {0:F1}° eller mindre.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Forventede refleksioner pr. time på det valgte bånd, fundet ved at omregne Collm-radarens tællinger med SM6FHZ's regler. Kræver radardata (Live- og realtidsdata › Radarflux). Afhænger ikke af strækningens geometri.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	ingen værdi: hele dagen har de {0} aktive sværme radianten under horisonten eller i en ugunstig position for denne strækning (effektivitet under 1 %)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	ingen værdi: denne dag er der ingen aktiv sværm med ZHR på mindst 1 (IMO-kataloget)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	ingen værdi: de to stationer ser ingen fælles zone af E-laget (se advarslen nedenfor)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Hvordan lobens elevation tæller.\nTil (standard): refleksionspunkterne vægtes med det lodrette diagram for hver stations antenne. Loben har sit maksimum ved den elevation, der står ved siden af, og den lodrette bredde beregnet ud fra bommen (VE7BQH-kurven, Kraus); under maksimum får jorden forstærkningen til at falde til nul ved horisonten. Et lavt punkt tæller mindre, men det tæller: på en lang strækning forsvinder effektiviteten ikke.\nFra: lobens elevation er en skarp grænse (som indtil version 1.8.0). Punkter, som en af stationerne ser under den elevation, tæller ikke; på en lang strækning med loben nogle grader oppe kan alle effektiviteter blive 0.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Elevation for maksimum af antennens lodrette lobe. En retningsantenne fastgjort på 0° har alligevel hovedloben nogle grader over horisonten på grund af jordrefleksionen (normalt 3-8°, afhængigt af antennehøjden i bølgelængder).\nMed "antennediagram" slået til er værdien lobens maksimum: punkter under vejer mindre og mindre ned til nul ved horisonten, punkter over følger den lodrette lobe beregnet ud fra bommen. Med feltet slået fra er det en skarp grænse: punkter under tæller ikke.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	INGEN FÆLLES ZONE: med spor på {0:F1} km ser hver station kun laget ud til horisonten, på {1:F0} km, men strækningens midtpunkt ({2:F0} km) ligger {3:F0} km væk. Intet refleksionspunkt er synligt fra begge stationer, så alle effektiviteter er 0.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Rækkevidde i sporhøjde ud til horisonten: {0:F0} km. Antennelobe med maksimum ved {1:F1}° og lodret bredde {2:F0}° ved -3 dB: punkter uden for loben vejer mindre, dem under maksimum falder til nul ved horisonten
 Servono scie ad almeno {0:F0} km.	Der skal spor på mindst {0:F0} km til.
 Spiegazione del calcolo dell'efficienza	Forklaring af effektivitetsberegningen
 diagramma d'antenna	antennediagram
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	To opfattelser af geometrien, med forskellige kilder.\nTil (forsigtig, standard): fuld formel fra McKinley (1961) og ITU-R P.843, 1 / (1 − cos²β sin²φ), hvor β er vinklen mellem sporet og forbindelsens plan. Spor, der krydser planet, er 10-15 dB mindre værd end dem, der ligger i det, og intet spor overvurderes: radianter på linje med forbindelsen dominerer. Med dette valg følger YA-MS formen på DJ5HG's timekurver (2004) bedre. På lange strækninger sænker den værdierne meget: JN70CN – JO76QP (1791 km), Geminiderne 14/12/2026, 98 % med feltet fra og 13 % til.\nFra: hvert spor tæller, som om det lå i forbindelsens plan (β = 0), som til og med version 1.6. Radioamatørernes klassiske regel gælder: den bedste radiant står 15-70° højt og på tværs af forbindelsen, en radiant på linje er marginal (SM6FHZ, DH9GCD, meteor-mcp fra qso-graph).\nEn første sammenligning med BRAMS-tællingerne i Sonneberg (Perseiderne 2026, 471 km) skelner dem ikke: feltet "Klassisk dom" viser time for time den klassiske regels dom under effektiviteten.
 Manuale d'uso	Brugervejledning
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Kapitler: installation, vindue, station og strækning, prognoseberegning, geometri, effektivitet, prognoser, livedata, sværme, felt-kort, dokumenter, datamappe, fremgangsmåder, problemer
 PROCEDURA	FREMGANGSMÅDE
@@ -753,7 +723,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Hentet fil ugyldig ({0} brugbare linjer): CALL3 uændret.
 Mercatore	Mercator
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Kaldesignal og locator skrevet i hånden (data/CALL3-MANUALE.TXT): de gælder over alt, også over den locator, stationen selv sender.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Sky: andel af de brugbare refleksioner på den strækning, i den time, der falder i den mest sandsynlige sky tegnet på kortet (spejlrefleksion i sporene, summen af aktive sværme). Jo højere, jo mere er de gode spor samlet i ét område at rette antennen mod. "sporadiske" = ingen aktiv sværm giver brugbare refleksioner: kun sporadiske meteorer er tilbage, spredt på begge sider af strækningen (stiplede skyer).
 Proiezione della mappa	Kortprojektion
 Salva	Gem
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Henter den nyeste CALL3.TXT fra MMMonVHF (www.mmmonvhf.de), kontrollerer den (mindst 100.000 gyldige linjer, ellers ændres intet), gemmer den forrige i data/call3.bak og erstatter den. Håndindtastninger, tilføjede filer, cluster-rettelser og lærte locatorer bliver ovenpå og røres ikke.
@@ -781,7 +750,6 @@ fermo	stoppet
 in ascolto su {0}:{1}	lytter på {0}:{1}
 non in ascolto: {0}	lytter ikke: {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	pakker {0}, dekodninger {1}, QSO {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Disse filtre fra YA-MS (CW, minimumsafstand, frekvensvinduer, MS-modes, bånd) gælder kun fanen METEOR SCATTER: de afgør, hvilke spots der kommer ind i dens indsamling. De andre faner får alle spots og bruger deres egne filtre.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Også de aktive monitorer på PSKReporter-kortet, selv uden modtagne spots (tomme trekanter, opdateret hvert 5. minut)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	aktiv monitor på PSKReporter-kortet kl. {0} UTC, ingen spots modtaget
 {0} solo monitor attivi	{0} kun aktive monitorer
@@ -791,7 +759,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: en modstation svarer mig (besked til min station)
 Impostazioni	Indstillinger
 Aspetto	Udseende
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	Tema og sprog findes også øverst til højre ved fanerne.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Søg efter ny version på GitHub (ved start og hvert 30. minut)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Automatiske stille opdateringer: henter, installerer og genstarter uden at spørge
 Controlla adesso	Tjek nu
@@ -945,7 +912,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Pakkernes signa
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Den hentede pakke svarer ikke til signaturen: opdateringen foretages ikke.
 Aggressiva	Offensiv
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	I strækningsdæmpningen (β = 90°, forsigtig): sporets startradius {0:F1} dB (r0 = {1:F2} m i ekkohøjden {2:F1} km for {3:F0} MHz). Med sporet i strækningens plan (β = 0°, bedste tilfælde) falder dæmpningen til {4:F1} dB ({5:F1} dB), og marginen stiger til {6:+0.0;-0.0} dB
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Valgmuligheder valgt i hånden. Vælges af sig selv, når du ændrer et af felterne i de to stilarter.
 Ping più lunghi nei punti radenti (sec²φ)	Længere pings ved strejfende punkter (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Offensiv prognose: hvert valg går mod det gunstige tilfælde, altid med publicerede kilder.\nSporhøjde fra Collm-radaren, lange spor med lav radiant (DJ5HG 2004), vinkel β til, refraktion fra GFS-modellen, radiant ned til −20° under midtpunktets horisont, observeret varighed (HamSCI MSQP) og længere pings ved strejfende punkter (McKinley), eksponent k fra de aktive sværmes populationsindeks, startradius efter ITU-R P.843.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Forsigtig prognose, standard: hvert valg holder forventningen lav.\nSporhøjde fra Collm-radaren, normale spor, vinkel β til, refraktion fra, radiant afskåret ved midtpunktets horisont, teoretisk varighed λ² uden bonus til strejfende punkter, eksponent k = 3 (SM6FHZ), startradius dobbelt så stor som ITU's (Stober 2021).
@@ -998,3 +964,375 @@ Osservato (tratte per stazione attiva)	Observeret (strækninger pr. aktiv statio
 Previsto (indice degli sciami)	Forudsagt (sværmindeks)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Ingen spots på {0} MHz i de sidste 24 timer: start dataindsamlingen (PSKReporter MQTT) og prøv igen senere.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} strækninger beregnet. Observeret maksimum {3} UTC, forudsagt maksimum {4} UTC. Korrelation mellem kurverne: {5} (1 = samme form, 0 = ingen sammenhæng).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M mit kaldesignal · %T modpartens kaldesignal · %R rapport (RST eller RSQ) · %G4 og %G6 min lokator · %QRG lytte-kHz · %N løbenummer · %O og %H mit og modpartens suffiks · %SO og %SH suffiks med cifferet
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, sendt med tre cifre (001): stiger med én ved hver »Log QSO« med typen »RSQ og nummer«
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: de tre kHz-cifre, hvor du lytter, for eksempel 370 for 144,370. Tom: arbejdsfrekvensens cifre
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R med typen »RSQ og nummer«: første ciffer fra 1 til 5, de andre fra 1 til 9 (standard 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: kræver «<CALL1 CALL2> rapport» med -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (mere end 50 tegn)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (ville blive sendt som «{0}»)
+73 capito	73 forstået
+73 ricevuto	73 modtaget
+73 ricevuto: QSO finito, scrivilo nel log	73 modtaget: QSO afsluttet, skriv den i loggen
+73 ricevuto: QSO finito, «Abilita TX» spento	73 modtaget: QSO afsluttet, »Aktivér TX« slået fra
+ALSA: formato non accettato ({0})	ALSA: formatet accepteres ikke ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: kan ikke åbne {0} ({1})
+Abilita TX	Aktivér TX
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Til (grøn): lytter til radioens lydindgang. Klik for at slå til eller fra.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Til: ved periodens slutning afkodes hele perioden. Fra: kun de ping, du klikker på i displayet.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Til: i MSK144 afkodes et ping, så snart det kommer, uden at vente på periodens slutning (som MSHV). Gælder for direkte lyd, ikke for WAV-filer.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Til: »Aktivér TX« slår sig selv fra, hvis du ikke rører noget i det antal minutter, der er valgt i Indstillinger > Radio og lyd
+Accorda	Afstem
+Angolo β	Vinkel β
+Antenne Yagi	Yagi-antenner
+Apri un WAV	Åbn en WAV
+Apri un WAV…	Åbn en WAV…
+Ascolto fermo	Lytning stoppet
+Attenuazione	Dæmpning
+Attenuazione di tratta	Strækningsdæmpning
+Attività di banda	Båndaktivitet
+Audio in ricezione	Lyd ved modtagelse
+Audio in trasmissione	Lyd ved sending
+Audio in trasmissione: {0}	Lyd ved sending: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Lyd: {0}. Vælg indgangen i ☰ > Indstillinger > Radio og lyd.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: start {0} (mikrofontilladelse?)
+Auto Seq: ora Tx{0}	Auto Seq: nu Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	Az.
+Azimut diretto verso il corrispondente	Direkte azimut mod modstationen
+Banda	Bånd
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	Bånd (sending er som standard slået fra på 40, 70 og 222 MHz)
+Blocca	Lås
+Boom Yagi, m	Yagi-bom, m
+Broker MQTT pubblici	Offentlige MQTT-brokere
+CAT con Hamlib rigctld	CAT med Hamlib rigctld
+CAT non collegato	CAT ikke forbundet
+CAT: PTT rifiutato ({0})	CAT: PTT afvist ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING taler med rigctld fra Hamlib (gratis), som startes særskilt med radioens model, for eksempel »rigctld -m 3073 -r COM5 -s 19200« til en IC-7300 (liste over modeller: rigctl -l). Med CAT stiller YA-PING radioen på den valgte frekvens og kan bruge PTT via CAT.
+CAT: frequenza rifiutata ({0})	CAT: frekvens afvist ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld svarer ikke på {0} (kører den?)
+Calcolo	Beregning
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Skift af region eller udveksling gendanner standardmakroerne, som i MSHV. Vinduet har seks Tx-linjer: for at kalde CQ med frekvensen kopieres Tx7 til Tx6. I MSK144 kan en tekst uden for standardbeskederne måske ikke sendes.
+Cancella	Ryd
+Cancella 1	Ryd 1
+Cancella 2	Ryd 2
+Carattere Inter	Skrifttypen Inter
+Cascata a due dimensioni (sempre, in questa versione)	Todimensionelt vandfald (altid, i denne version)
+Cerca	Søg
+Cerca il locatore del nominativo nell'archivio CALL3	Søger kaldesignalets lokator i CALL3-arkivet
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; bidragyderne til GeographicLib.NET
+Chiedi conferma prima di girare l'antenna	Bed om bekræftelse, før antennen drejes
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	Venstreklik på et ping: afkoder det med det smalle vindue; højreklik: dobbelt vindue
+Connesso a {0}	Forbundet til {0}
+Conteggi	Tællinger
+Contrasto: dB fra il fondo e il colore pieno	Kontrast: dB mellem baggrunden og fuld farve
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	Kontrollerer på GitHub, om der er en nyere version af YA-PING, og installerer den i så fald; kontrollerer også, at der ikke mangler programfiler.
+Corrispondente cancellato	Modstation ryddet
+Corrispondente cancellato: «Abilita TX» spento	Modstation ryddet: »Aktivér TX« slået fra
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM og Gianluigi "Gigi" Sartori IV3GTH, til minde om Angelo Farina IZ8IBB
+DTR sulla porta seriale	DTR på serieporten
+Data	Dato
+Decodifica	Afkod
+Decodifica del ping a {0} s (finestra doppia)...	Afkodning af ping ved {0} s (dobbelt vindue)...
+Decodifica del ping a {0} s (finestra stretta)...	Afkodning af ping ved {0} s (smalt vindue)...
+Decodifica di nuovo il periodo precedente	Afkoder den forrige periode igen
+Decodifica di {0} in {1}...	Afkodning af {0} i {1}...
+Decodifica in corso: riprova fra un attimo	Afkodning i gang: prøv igen om et øjeblik
+Decodifica tutto	Afkod alt
+Denis Vida e collaboratori	Denis Vida og medarbejdere
+Diretta	Direkte
+Durata del periodo (T/R)	Periodens varighed (T/R)
+Durata tra le bande	Varighed mellem båndene
+Durata, su 144 MHz	Varighed, ift. 144 MHz
+Eff.	Eff.
+Efficienza	Effektivitet
+Elevazione verso il punto medio {0:F1}°	Elevation mod midtpunktet {0:F1}°
+Errore di invio: {0}	Fejl ved afsendelse: {0}
+Esci	Afslut
+Esponente da RMOB	Eksponent fra RMOB
+Fattore K	Faktor K
+Ferma TX	Stop TX
+Ferma la trasmissione subito	Stopper sendingen med det samme
+Ferma subito la trasmissione e spegne «Abilita TX»	Stopper sendingen med det samme og slår »Aktivér TX« fra
+File {0} · {1}	Fil {0} · {1}
+Foto della schermata di avvio	Foto på startskærmen
+Frequenza (MHz) per {0} in {1}	Frekvens (MHz) for {0} i {1}
+Frequenza RX	RX-frekvens
+Frequenza alla radio con CAT (Hamlib rigctld)	Frekvens til radioen via CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	Arbejdsfrekvens (klik for at ændre den); som standard den fra det europæiske ark V3
+Frequenza di ricezione (Hz)	Modtagefrekvens (Hz)
+Frequenza di ricezione MSK144 (Hz)	Modtagefrekvens MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	Vandfaldets laveste frekvens (Hz)
+Frequenza, MHz	Frekvens, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	Standardfrekvenser fra det europæiske ark V3 (20/3/2025). Tomme felter bruger den grå værdi; hvor der står »frit valg«, skriver du selv frekvensen.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	Geometri
+Giappone HRO…	Japan HRO…
+Girare l'antenna?	Drej antennen?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	YA-MS-grafikken i samme vindue: prognoser, sværme, radar, kort (F2 for at skifte). Modtagelsen fortsætter.
+Grafica di YA-MS: {0}	YA-MS-grafik: {0}
+Guadagno antenna dBi	Antenneforstærkning dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A og B er allerede i loben: den direkte retning er nok
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: til venstre set mod modstationen (for den er det B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: til højre set mod modstationen (for den er det A)
+HOT dal medio, km	HOT-afstand, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (tom: A op til 70 MHz, B derover)
+Il QSO riparte da Tx1	QSO'en begynder forfra ved Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	Lokatoren bruges til strækningens prognoser (YA-MS-beregninger). Er den tom, bruges den, der er skrevet i YA-MS-grafikken.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	Den aktuelle periode afkodes, når den er slut: klik på den forrige periode
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	Modtagelydstyrken indstilles på radioen eller i systemets mixer.
+In ascolto: {0}	Lytter: {0}
+In onda: {0}	I luften: {0}
+Indice	Indeks
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Strækningsindeks over de 24 timer UTC: orange side A, violet side B
+Indirizzo	Adresse
+Indirizzo di rigctld	Adresse på rigctld
+Inizio	Start
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations og de japanske HRO-observatører
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: beskeden er for lang (højst 57 tegn)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; formel af DH9GCD
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	Antennen drejer aldrig af sig selv, når modstationen skifter, og med »Aktivér TX« eller »Afstem« slået til sendes der intet. Rotoren svarer ikke: YA-PING ved kun, at kommandoen er afsendt.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	McKinleys fulde formel gælder ved lav radiant: den bruges, når radiantens elevation ved strækningens midtpunkt højst er denne værdi (som udgangspunkt 20°). Derover tæller hvert spor, som om det lå i strækningens plan (β = 0). Med 90° gælder den altid, som i YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Sendingen starter aldrig af sig selv: du skal trykke på »Aktivér TX«, i den valgte TX-periode. »Stop TX« afbryder den straks. Watchdog slår »Aktivér TX« fra, hvis du ikke rører noget i de minutter. På 40, 70 og 222 MHz er sending som standard slået fra (Modes og frekvenser).
+Larghezza della cascata (Hz)	Vandfaldets bredde (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	Prognoserne (HOT, anbefalet side, 24-timers stribe) bruger beregningerne fra YA-MS 1.8.35 af IC8TEM. Alle beregningens valg, også McKinleys vinkel β med radianten op til 20° (kan ændres), findes i YA-MS-grafikken (knappen »YA-MS« øverst, eller F2), fanen Prognoseberegning.
+Livello	Niveau
+Livello dell'audio in ingresso	Lydniveau på indgangen
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	Lydniveau på indgangen (hold det omkring midten med radioens AGC slået fra)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	Lydniveau ved sending: skru op, til radioen når den rette effekt uden ALC (prøv med »Afstem«)
+Livello della riga bianca (curva di potenza)	Den hvide linjes niveau (effektkurve)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	Den hvide linjes niveau (effektkurve); klik: tilbage til 0 dB
+Locator per nominativo	Lokator efter kaldesignal
+Locatore	Lokator
+Locatore (4 o 6 caratteri)	Lokator (4 eller 6 tegn)
+Locatore del corrispondente	Modstationens lokator
+Log QSO	Log QSO
+Log e rete	Log og netværk
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter og KST-chat: i planens næste etaper (2 og 5).
+Log: manca il nominativo del corrispondente	Log: modstationens kaldesignal mangler
+Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} skrevet i {3}
+MSHV · in onda	MSHV · sender
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: afkoder også de korte beskeder (MSK40) fra andres QSO'er, som MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: korte beskeder MSK40 (Sh), som MSHV
+Macro	Makroer
+Macro dei messaggi Tx…	Makroer til Tx-beskeder…
+Macro per regione	Makroer efter region
+Mappa	Kort
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Gemmer kaldesignal og lokator i CALL3-arkivet (fra YA-MS-grafikken, »Gem«)
+Messaggio non trasmissibile in {0}: {1}	Beskeden kan ikke sendes i {0}: {1}
+Mia quota, m	Min højde, m
+Mio locatore	Min lokator
+Modi e frequenze	Modes og frekvenser
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Vis kolonnen med betjening i Prognoser > Beregning (det samme som knappen »Betjening«)
+Mostra la grafica di YA-MS	Vis YA-MS-grafikken
+Mostra la grafica di YA-MS (F2)	Vis YA-MS-grafikken (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2, der skåner pingene: kun korte impulser (op til ca. 8 ms) langt over støjen nulstilles; et ping på nogle titals millisekunder røres ikke (som NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	Vælg »Direkte«, »HOT A« eller »HOT B« i MSHV-visningen: YA-PING sender den azimut til rotorprogrammet. A er til venstre og B til højre set mod modstationen: dit A er dens B.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	Ingen lyd (PulseAudio og ALSA mangler): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	Ingen lyd at gemme i dette panel (den aktuelle periode kan gemmes, når den er slut)
+Nessun audio in questo pannello	Ingen lyd i dette panel
+Nessun periodo da decodificare	Ingen periode at afkode
+Nessuno	Ingen
+Nominativo	Kaldesignal
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	Modstationens kaldesignal (dobbeltklik på en afkodning for at hente det derfra)
+Non ancora disponibile in questa versione.	Endnu ikke tilgængelig i denne version.
+Numero	Nummer
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Tal: effektivitet i procent. Bogstav: strækningens side, A til venstre og B til højre. Blå rækker: formel af DH9GCD.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	Indstillinger
+Opzioni, file WAV, audio dal vivo	Indstillinger, WAV-filer, direkte lyd
+Opzioni…	Indstillinger…
+Ore da −12 a +36	Timer −12 til +36
+PTT non acceso: {0}	PTT ikke slået til: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: vælg serieporten i Indstillinger > Radio og lyd
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Går selv videre til næste besked, når modstationen svarer dig (rapport, R+rapport, RR73/RRR, 73). I FSK441, JTMS, ISCAT og JT6M genkender det neurale netværk beskeden, hvis ordene er ødelagt.
+Periodo TX quasi finito: si trasmette dal prossimo	TX-perioden er næsten slut: der sendes fra den næste
+Periodo corrente	Aktuel periode
+Periodo corrente · {0}	Aktuel periode · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	Aktuel periode: modtagelse eller sending, første eller anden, resterende sekunder
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	Periode, der sendes i: første eller anden (klik for at ændre)
+Periodo precedente	Forrige periode
+Periodo precedente · {0}	Forrige periode · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; MQTT-strøm af Tom M0LTE
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier og observatørerne i Radio Meteor Observatories On Line
+Ping più lunghi radenti (sec²φ)	Længere strejfende ping (sec²φ)
+Porta UDP	UDP-port
+Porta di rigctld	Port til rigctld
+Porta seriale (RTS/DTR)	Serieport (RTS/DTR)
+Prev./ora	Progn./t
+Previsioni	Prognoser
+Prima ferma la trasmissione (Ferma TX)	Stop først sendingen (»Stop TX«)
+Profondità 2: non ancora	Dybde 2: endnu ikke
+Profondità di decodifica 1 (quella di MSHV di serie)	Afkodningsdybde 1 (MSHV's standard)
+Programma del rotore	Rotorprogram
+PulseAudio non disponibile: {0}	PulseAudio ikke tilgængelig: {0}
+PulseAudio: lettura {0}	PulseAudio: læsning {0}
+PulseAudio: scrittura {0}	PulseAudio: skrivning {0}
+Punt.	Retning
+Quota scie, km	Sporhøjde, km
+R+rapporto capito	R+rapport forstået
+R+rapporto ricevuto	R+rapport modtaget
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB fra disk…
+RRR capito	RRR forstået
+RRR ricevuto	RRR modtaget
+RSQ e numero	RSQ og nummer
+RTS sulla porta seriale	RTS på serieporten
+Radar meteorico di Collm	Meteorradaren i Collm
+Radar meteorico di Sodankylä	Meteorradaren i Sodankylä
+Radiante fino a −20°	Radiant ned til −20°
+Radio e audio	Radio og lyd
+Radio: PTT {0}	Radio: PTT {0}
+Radio: PTT {0}, CAT con rigctld	Radio: PTT {0}, CAT med rigctld
+Raggio della scia	Sporets radius
+Rapp.	Rapp.
+Rapporto	Rapport
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	Rapport, der sendes (MSK144: dB, f.eks. -02 eller +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	Region 1
+Regione 2	Region 2
+Regione 3	Region 3
+Reset QSO	Nulstil QSO
+Resoconto completo	Fuld rapport
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Mind mig om at slå AGC og noise blanker fra i meteor scatter-modes
+Rientro CQ	Tilbage til CQ
+Rifrazione GFS	GFS-refraktion
+Riga bianca	Hvid linje
+Rimetti quelle di serie	Gendan standard
+Ritardo PTT → audio (ms)	Forsinkelse PTT → lyd (ms)
+Rotore	Rotor
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	Rotoren står stille: slå »Aktivér TX« fra, før du drejer antennen
+Rotore: il corrispondente è cambiato, niente inviato	Rotor: modstationen er skiftet, intet sendt
+Rotore: niente inviato	Rotor: intet sendt
+Rotore: {0}	Rotor: {0}
+Rotore: {0} inviato a {1}	Rotor: {0} sendt til {1}
+Salva 1	Gem 1
+Salva 2	Gem 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Gemmer den aktuelle periode i en WAV (12000 Hz, mono, 16 bit)
+Salva il periodo in un WAV	Gem perioden i en WAV
+Salva il periodo precedente in un WAV	Gemmer den forrige periode i en WAV
+Salvato {0}	{0} gemt
+Scambio (non in MSK144)	Udveksling (ikke i MSK144)
+Sceglie questo messaggio per la trasmissione.	Vælger denne besked til sending.
+Scie più lunghe (DJ5HG)	Længere spor (DJ5HG)
+Scie, su 144 MHz	Spor, ift. 144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Skriver QSO'en i loggen (data/ya-ping_log.adi, ADIF-format)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Skriv kaldesignal og lokator i ☰ > Indstillinger > Station
+Soglia con indice di massa	Tærskel med masseindeks
+Sperimentale	Eksperimentel
+Spettro a una dimensione: non ancora	Endimensionelt spektrum: endnu ikke
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	Du ser en WAV-fil: gå tilbage til direkte lyd (Monitor) for at sende
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	HRO-stationen i Ogaki; fyr JA2SDA (Toyokawa) og JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	Italiensk station (MSK144 på 70,210 MHz)
+Stile	Stil
+Sua quota, m	DX-højde, m
+Suo locatore	DX-lokator
+Svuota Attività di banda	Tømmer Båndaktivitet
+Svuota Frequenza RX	Tømmer RX-frekvens
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	Tømmer kaldesignal, lokator, modtaget rapport og retning og går tilbage til Tx1. Arkivet, loggen og antennen røres ikke.
+TX abilitata: si trasmette nel {0}° periodo	TX aktiveret: der sendes i {0}. periode
+TX {0}° periodo	TX {0}. periode
+Tema chiaro	Lyst tema
+Tempo reale {0}: {1}	Realtid {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	Realtid: pc'en kan ikke følge med, blok sprunget over
+Tolleranza in frequenza (Hz)	Frekvenstolerance (Hz)
+Tolleranza in frequenza del decoder (Hz)	Afkoderens frekvenstolerance (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	Fast tone på Rx-frekvensen til justering af effekten (højst 30 s; klik igen for at stoppe den)
+Tono · Contrasto	Tone · Kontrast
+Tono: sposta il fondo della cascata	Tone: flytter vandfaldets baggrund
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	Går tilbage til at kalde CQ (Tx6) og tømmer modstationen
+Torna all'audio dal vivo	Tilbage til direkte lyd
+Tram.	Ned
+Trasmesso: {0}	Sendt: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	Sender den valgte besked (Tx1–Tx6) i den valgte TX-periode, indtil du slår det fra. Starter aldrig af sig selv.
+Trasmissione fermata	Sending stoppet
+Trasmissione nel primo periodo (spento: nel secondo)	Sending i første periode (fra: i anden)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Sending tilladt på {0} MHz (som standard slået fra på 40, 70 og 222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Sending slået fra på {0} (Indstillinger > Modes og frekvenser)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Sending slået fra på {0}: slås til i ☰ > Indstillinger > Modes og frekvenser
+Trasmissione: {0}	Sending: {0}
+Tratta e sciami	Strækning og sværme
+Tx 1°	Tx 1.
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} er tom: skriv modstationen (eller dit kaldesignal i Indstillinger > Station)
+Unione Internazionale delle Telecomunicazioni	Den Internationale Telekommunikationsunion
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	Universitetet i Leipzig (LIM) og IAP Kühlungsborn
+VOX (nessun comando)	VOX (ingen kommando)
+Valori	Værdier
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	MSHV-visning: meteor scatter-display, afkodninger og beskeder (F2 for at skifte)
+Vista dall'alto	Set ovenfra
+Watchdog TX (minuti)	TX-watchdog (minutter)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	TX-watchdog: ingen handling i {0} minutter, »Aktivér TX« slået fra
+YA-PING - nessuna connessione	YA-PING - ingen forbindelse
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING optager ved 48000 Hz og arbejder ved 12000 Hz; ved sending afgives lyden ved 48000 Hz. Linux: PulseAudio/PipeWire, ellers ALSA; Windows: waveIn/waveOut (også Windows 7); Mac: systemlyd.
+YA-PING.app non trovato nel pacchetto	YA-PING.app ikke fundet i pakken
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT og PstRotator bruger den samme besked, UDP-port 12000. Slå UDP-styring til i PstRotator; i YA-ROT er den slået til som standard. Kører begge på samme pc, så giv dem forskellige porte.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	Bærebølge-ZAP: faste bærebølger (birdies, forstyrrelser) mellem 200 og 2800 Hz genkendes i middelspektret og fjernes med smalle notchfiltre, højst 4 (som NBMODES). I MSK144 virker også MSHV-afkoderens notch.
+ZAP portanti	ZAP bærebølger
+a scelta	frit valg
+audio spento	lyd fra
+audio {0} dB	lyd {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	der er en rapport, men den kan ikke læses: venter på næste ping
+chiamo {0}	kalder {0}
+decoder {0} non presente in questa compilazione	afkoderen {0} findes ikke i denne udgave
+decodifica precedente ancora in corso: periodo saltato	forrige afkodning kører endnu: periode sprunget over
+eff. {0}%, {1}:30, lato {2}	eff. {0}%, {1}:30, side {2}
+errore	fejl
+errore del decoder {0}: {1}	fejl i afkoderen {0}: {1}
+errore del tempo reale: {0}	realtidsfejl: {0}
+file WAV	WAV-fil
+fino a	op til
+k dagli indici	k fra indekser
+la riga non sembra del QSO con {0}	linjen ser ikke ud til at høre til QSO'en med {0}
+le due stazioni non vedono una zona comune	de to stationer ser ingen fælles zone
+locatore	lokator
+locatore non valido	ugyldig lokator
+messaggio non codificabile	beskeden kan ikke kodes
+nessuna porta trovata	ingen port fundet
+non disponibile	ikke tilgængelig
+per me da {0}, ma il QSO è con {1}	til mig fra {0}, men QSO'en er med {1}
+pesa di più	vejer mest
+predefinito	standard
+quota delle scie	sporhøjde
+radiante basso lungo la tratta: ascolta	lav radiant langs strækningen: lyt
+radiante troppo alto (oltre {0}°)	radiant for højt oppe (over {0}°)
+radio	radio
+rapporto capito	rapport forstået
+rapporto ricevuto	rapport modtaget
+risponde con i nominativi	svarer med kaldesignalerne
+risposta al CQ	svar på CQ
+risposta capita	svar forstået
+risposta con R+rapporto	svar med R+rapport
+risposta con rapporto	svar med rapport
+scegli	vælg
+scrivi il tuo locatore in Opzioni > Stazione	skriv din lokator i Indstillinger > Station
+scrivi nominativo e locatore	skriv kaldesignal og lokator
+tempo scaduto	tiden er udløbet
+terreno	terræn
+tono di accordo	afstemningstone
+tratta oltre l'orizzonte della scia	strækning hinsides sporets horisont
+un HOT è già nel lobo dell'antenna	et HOT er allerede i antenneloben
+zona comune da {0:F0}° a {1:F0}°	fælles zone fra {0:F0}° til {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nindeks {1:F1}, side {2}
+{0}  con {1}	{0}  med {1}
+{0} (rete neurale)	{0} (neuralt netværk)
+{0} nuova	{0} ny
+{0} nuove	{0} nye
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} valgt. For at dreje antennen skal du vælge YA-ROT eller PstRotator i ☰ > Indstillinger > Rotor
+{0}, ora Tx{1}	{0}, nu Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klik: sender denne retning til rotoren valgt i Indstillinger > Rotor.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klik: sender denne retning til rotoren valgt i ☰ > Indstillinger > Rotor.
+{0}. QSO completo: scrivilo nel log	{0}. QSO komplet: skriv den i loggen
+{0}: locatore non trovato nell'archivio CALL3	{0}: lokator ikke fundet i CALL3-arkivet
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1} linje ({2} andre allerede i realtid) på {3} ms
+{0}: {1} riga in {2} ms	{0}: {1} linje på {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: {1} linjer ({2} andre allerede i realtid) på {3} ms
+{0}: {1} righe in {2} ms	{0}: {1} linjer på {2} ms
+«Abilita TX» spento	»Aktivér TX« slået fra

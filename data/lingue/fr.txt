@@ -21,7 +21,6 @@ ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d
 ATTENZIONE: {0}	ATTENTION : {0}
 ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	ATTENTION : {0} et {1} sont dans le lobe de l'antenne ({2}° à -3 dB autour de {3}°) : avec ce pointage ils sont déjà couverts. Indiqués en gris sur la carte.
 ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	ATTENTION : {0} est dans le lobe de l'antenne ({1}° à -3 dB autour de {2}°) : avec ce pointage il est déjà couvert. Indiqués en gris sur la carte.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Activée (prudente, réglage de départ) : la puissance de chaque traînée suit la formule complète de McKinley et de l'ITU-R P.843, 1 / (1 − cos²β sin²φ) : les traînées qui traversent le plan du trajet valent 10-15 dB de moins que celles qui s'y trouvent, et aucune traînée n'est surestimée.\nEffet : les radiants alignés sur le trajet prédominent, et non les perpendiculaires ; les courbes de DJ5HG sont mieux suivies heure par heure, avec des minima profonds quand le radiant est bas.\nDésactivée : chaque traînée pèse comme si elle se trouvait dans le plan du trajet (β = 0), comme jusqu'à la version 1.6 : suit la règle des radiants perpendiculaires au trajet (SM6FHZ, DH9GCD), mais surestime les traînées qui traversent le plan.
 Adesso	Maintenant
 Aggiornamento automatico di tutte le fonti ogni 5 minuti	Mise à jour automatique de toutes les sources toutes les 5 minutes
 Aggiungi	Ajouter
@@ -73,7 +72,6 @@ Catalogo sciami	Catalogue des essaims
 Che cosa fare	Que faire
 Chiaro	Clair
 Chiuso	Fermé
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Cliquez sur un trajet de la carte ou sur une ligne du tableau pour les détails du contact et de son nuage.
 Cluster con PSKReporter	Cluster avec PSKReporter
 Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	Cluster de DM4X avec les spots de PSKReporter (dm4x.ddns.net, port 8500) : c'est ici qu'arrivent les décodages MSK144 de WSJT-X et MSHV. Autre possibilité : HamAlert (hamalert.org 7300, nécessite un compte avec des triggers).
 Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster choisi par l'utilisateur. Sur ON0DXK les bandes VHF sont filtrées : activez-les avec set/filter dxbm/pass 6 (puis 4, 2...). Autre exemple : hamqth.com 7300.
@@ -81,7 +79,6 @@ Collm stessa ora	Collm même heure
 Collm {0} MHz (validi)	Collm {0} MHz (valides)
 Comae Berenicidi	Comae Bérénicides
 Comandi	Commandes
-Come DJ5HG	Comme DJ5HG
 Commento	Commentaire
 Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Avec l'affaiblissement moyen de OH5IY (200 dB à 144 MHz, mis à l'échelle en λ³ : {0:F1} dB à {1:F0} MHz) la marge serait de {2:+0.0;-0.0} dB
 Connessione a {0}...	Connexion à {0}...
@@ -122,7 +119,6 @@ Draconidi di ottobre	Draconides d'octobre
 E	E
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	EFFICACITÉ DU TRAJET GRAVES → VOUS MAINTENANT
 Effic. %	Effic. %
-Efficienza - spiegazione	Efficacité - explication
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Efficacité horaire pour {0} le {1} (UTC, valeurs à la demi-heure)
 Efficienza tratta GRAVES → te	Efficacité trajet GRAVES → vous
 Elev.	Élév.
@@ -168,7 +164,6 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN e
 GRAVES in linea diretta: az {0:F0}°	GRAVES en ligne directe : az {0:F0}°
 Geminidi	Géminides
 Geometria e attenuazione	Géométrie et affaiblissement
-Giorno per la tabella 24 h (UTC)	Jour pour le tableau 24 h (UTC)
 Giudizio	Évaluation
 Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Les spots acceptés sont enregistrés dans data/spot_ms, un fichier CSV par jour. Les locators manquants sont pris dans la base CALL3 (data/call3.txt).
 Global Meteor Network (GMN)	Global Meteor Network (GMN)
@@ -195,7 +190,6 @@ Il mio locator	Mon locator
 Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (concept d'efficacité de l'essaim), www.kolumbus.fi/oh5iy (site historique)
 Importa CALL3.TXT...	Importer CALL3.TXT...
 Impossibile leggere {0}: {1}	Impossible de lire {0} : {1}
-Impostazione del calcolo:	Réglage du calcul :
 In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	En forward scatter, la durée croît aussi avec sec²φ (φ = {0:F0}° au point milieu du trajet ; Collm mesure en backscatter, φ = 0) : x {1:F1}, donc un écho de 1 s à Collm dure environ {2:F0} ms sur le trajet.
 Indice della tratta Σ ZHR×η: {0}	Indice du trajet Σ ZHR×η : {0}
 Indice sciami tratta	Indice essaims trajet
@@ -253,7 +247,6 @@ Monocerotidi di dicembre	Monocérotides de décembre
 N	N
 N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durée des réflexions x ({1:F1}/{0:F0})^2 = x {5:F4} : un écho de 1 s à {1:F1} MHz dure environ {6:F0} ms à {0:F0} MHz (ping maximal IARU à {0:F0} MHz : {7:F0} ms).\nRègles expérimentales de SM6FHZ (VUSHF 2025). Le facteur K tient compte de la station de réception (puissance, antennes) : on l'obtient par comparaison avec un observateur RMOB sur la même bande.
 Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - côtes et frontières 1:50 millions, domaine public, www.naturalearthdata.com (carte d'Europe)
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Dans l'affaiblissement (β = 90°, prudent) : rayon initial de la traînée {0:F1} dB (r0 = {1:F2} m à l'altitude moyenne ITU de {2:F1} km pour {3:F0} MHz). Avec la traînée dans le plan du trajet (β = 0°, cas le plus favorable), l'affaiblissement descend à {4:F1} dB ({5:F1} dB) et la marge monte à {6:+0.0;-0.0} dB
 Nero	Noir
 Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Aucun Hot recommandé : presque aucun essaim actif en ce moment
 Nessun dato GMN: premi "Scarica adesso".	Aucune donnée GMN : appuyez sur "Télécharger maintenant".
@@ -277,17 +270,14 @@ Notte	Nuit
 Nuovo locator del corrispondente dalla mappa: {0}	Nouveau locator du correspondant depuis la carte : {0}
 Nuovo locator della stazione dalla mappa: {0}	Nouveau locator de la station depuis la carte : {0}
 Nuovo tentativo tra 30 s	Nouvel essai dans 30 s
-Nuvola	Nuage
 O	O
 ORA MIGLIORE DEL GIORNO	MEILLEURE HEURE DE LA JOURNÉE
-Ora	Heure
 Ora UTC	Heure UTC
 Ore (da −12 a +36 h)	Heures (de −12 à +36 h)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Heures communes : {0}. Rapport médian RMOB/Collm = {1:F4}.\nExposant empirique (avec K = 1) : k = {2:F2}  (règle SM6FHZ : 3).\n\nAppliquer cet exposant ? (Sinon on garde k = 3 et on ajuste le facteur K = {3:F2}.)
 Orionidi	Orionides
 Orionidi di novembre	Orionides de novembre
 Osservatore RMOB	Observateur RMOB
-PREVISIONE SPERIMENTALE	PRÉVISION EXPÉRIMENTALE
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	PROCHAIN PASSAGE DU FAISCEAU SUR LA ZONE
 PSKReporter MQTT	PSKReporter MQTT
 Passo	Pas
@@ -301,7 +291,6 @@ Pastello rosa	Pastel rose
 Pastello verde	Pastel vert
 Pegasidi di luglio	Pégasides de juillet
 Perseidi	Perséides
-Personalizzata	Personnalisé
 Phoenicidi	Phoenicides
 Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Plan : ligne jaune = déplacement de l'essaim sélectionné (ou du plus favorable), ellipses PREV = où tombent maintenant les traînées les plus probables. Voûte céleste à droite (Lever/Coucher en UTC du {0}) : jaune = efficacité >= 50 % et ZHR >= 2, orange >= 20 %, gris = presque inactif.
 Piscidi di aprile diurne	Piscides d'avril diurnes
@@ -329,8 +318,6 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Point milieu {0}, élév. pour {1
 Puppidi-Velidi	Puppides-Vélides
 Quadrantidi	Quadrantides
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Quatre réseaux à commande de phase couvrent le ciel au sud, de 90° à 270° d'azimut, en quatre secteurs de 45° (D, C, B, A) ; chaque secteur est divisé en 6 pas de 7,5°, éclairés l'un après l'autre, au même moment dans les quatre secteurs (pas numérotés de 1 à 6 à partir de l'azimut le plus bas). Le faisceau a une largeur d'environ 25° en élévation : à l'altitude des traînées il couvre la couronne colorée entre les deux cercles en pointillés. Points orange/rose = zones PREV du trajet GRAVES → vous, ligne verte = direction de votre station, ligne rouge = de votre station au hot spot conseillé (PE1ITR).
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Altitude des traînées et options choisies à la main. Se sélectionne automatiquement quand vous changez l'altitude, la case "du radar", les traînées longues ou l'angle β.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Altitude fixe de 102 km, traînées plus longues avec le radiant bas et angle β, comme dans "Die Geometrie von Meteorscatterverbindungen" de DJ5HG (2004).\nComparaison avec ses courbes : en moyenne 2 dB en dessous, écart typique 5 dB ; les radiants alignés sur le trajet prédominent.
 Quota scie      {0:F1} km (strato E){1}	Altitude traînées {0:F1} km (couche E){1}
 Quota scie km	Altitude traînées km
 Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Altitudes des traînées (Collm) : plus fréquente {0:F1} km, moyenne {1:F1}, médiane {2:F1}, écart type {3:F1} km
@@ -395,7 +382,6 @@ Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti d
 Sorge	Lever
 Sorgente Antielio	Source de l'antihélion
 Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Désactivée (prudente) : chaque traînée est pondérée par le sinus de l'élévation du radiant, car avec le radiant bas il tombe moins de météores par km².\nActivée : comme DJ5HG (2004), avec le radiant bas les traînées sont plus longues (on compte l'épaisseur utile de la couche, 15 km, divisée par le sinus de l'élévation, jusqu'à 100 km) et satisfont plus souvent la loi de réflexion. Les deux effets se compensent au-dessus d'environ 9° d'élévation : l'efficacité avec le radiant bas augmente, celle avec le radiant haut ne change pas.
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	Spots MS de l'onglet "Collecte de données". Pour chaque contact, le nuage indique où se concentrent les traînées les plus probables pour ce trajet et cette heure (réflexion spéculaire, somme des essaims actifs). Nuages en tirets = météores sporadiques seulement. Les spots dont une station est hors de la carte ne sont pas dessinés ; ceux qui viennent d'arriver (moins de 3 minutes) clignotent pendant une minute.
 Spot MS raccolti	Spots MS collectés
 Spot da mostrare	Spots à afficher
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	Spots PSKReporter en direct via MQTT (mqtt.pskreporter.info, service de M0LTE) : pas de login, les spots arrivent déjà avec les locators de la station émettrice et de la station réceptrice. Un sujet par ligne ou séparés par ;  format pskr/filter/v2/bande/mode/indicatif tx/indicatif rx/... (+ = n'importe lequel, # = le reste).
@@ -432,13 +418,11 @@ Univ. Lipsia / IAP Kühlungsborn	Univ. de Leipzig / IAP Kühlungsborn
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Un spot dans ces fenêtres est accepté même sans le nom du mode, sauf quand le commentaire déclare une autre propagation avec l'une de ces mentions :
 Ursidi	Ursides
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	S'applique aux spots hors des fenêtres et à ceux qui portent une mention d'une autre propagation : ils sont conservés s'ils contiennent un des mots activés, écrit en majuscules, minuscules ou mélangés. MSK144, FSK441, PSK2K, JTMS et JT6M sont des modes numériques utilisés uniquement pour le meteor scatter : le spot est MS à coup sûr. <MS> indique de façon générique que la liaison a été faite par meteor scatter.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Valeurs les plus prudentes, réglage de départ : altitude des traînées mesurée par le radar de Collm (case "du radar"), traînées normales, angle β activé.\nComparaison avec les courbes de DJ5HG (Quadrantides, trajets depuis Hambourg) : en moyenne 7 dB en dessous, avec la même évolution horaire (écart de forme d'environ 3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Valeurs prudentes : traînée qui traverse le plan du trajet (β = 90°, cas le plus défavorable), y compris le rayon initial de la traînée (ITU-R P.843) à l'altitude moyenne des échos pour chaque fréquence
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Vers le hot spot recommandé du trajet GRAVES → vous (cadre Trajet), à faible élévation
 Vista dall'alto (E a destra)	Vue de dessus (E à droite)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – émetteur à Broye-lès-Pesmes (47,348° N 5,515° E)
-YA-MS - nessuna connessione	YA-MS - pas de connexion
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC de IC8TEM – onglet Radar GRAVES (maquette dont il est dérivé)
 ZHR ora	ZHR maintenant
 ZONA UTILE NEL FASCIO DI GRAVES	ZONE UTILE DANS LE FAISCEAU DE GRAVES
@@ -498,7 +482,6 @@ gamma-Draconidi di luglio	gamma-Draconides de juillet
 gamma-Ursae Minoridi	gamma-Ursae Minorides
 gradi	degrés
 hot spot (solo sporadiche) {0}	hot spot (sporadiques seulement) {0}
-il giorno scelto non è oggi	le jour choisi n'est pas aujourd'hui
 indice	indice
 indice sciami tratta (scala a destra)	indice essaims trajet (échelle de droite)
 indice tratta	indice trajet
@@ -530,7 +513,6 @@ misura il flusso e lo ZHR di ogni sciame attivo	mesure le flux et le ZHR de chaq
 mobile	mobile
 modo digitale MS	mode numérique MS
 nessun ADIF caricato	aucun ADIF chargé
-nessun dato radar: vedi Live e dati real-time › Flusso radar	aucune donnée radar : voir Direct et données en temps réel › Flux radar
 nessun file RMOB caricato	aucun fichier RMOB chargé
 nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	aucun pas du faisceau n'éclaire la zone utile\ntraînée captée ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
 nessuna rete attiva	aucun réseau actif
@@ -541,8 +523,6 @@ nominativo	indicatif
 nuova parola	nouveau mot
 nuovo dato	nouvelle donnée
 nuovo dato alle {0} UTC	nouvelle donnée à {0} UTC
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	nuage non calculable pour ce trajet (trop court ou trop long)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	nuage {0} : {1:F0} % des réflexions, {2:F0} × {3:F0} km, axe à {4:F0}°
 omega-Cetidi Nord diurne	oméga-Cétides Nord diurnes
 omega-Cetidi Sud diurne	oméga-Cétides Sud diurnes
 orizzonte del fascio	horizon du faisceau
@@ -600,9 +580,7 @@ zeta-Perseidi diurne	zêta-Perséides diurnes
 zona PREV	zone PREV
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nindice du trajet {1:F1}\ncôté dominant {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indice {2:F1}\ncôté dominant {3}\n{4}
 {0:F0} % delle riflessioni arriva da questo lato	{0:F0} % des réflexions arrivent de ce côté
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, réflexions/heure prévues\nmaintenant {1:F0} - dans 1 h {2} - dans 2 h {3}\nexpérimental (Collm, règles SM6FHZ)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (depuis le radiant, az. {1}°)
 {0} (in rosso sulla mappa)	{0} (en rouge sur la carte)
@@ -654,7 +632,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Calcule k = 3,75·log10 r pour chaque essaim actif maintenant (r de la table du GMN, sinon du catalogue IMO) et en fait la moyenne pondérée par le ZHR.\nThéorie : avec l'indice de masse s = 1 + 2,5·log10 r, le nombre de traînées au-dessus d'un seuil fixe varie comme λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nLa valeur par défaut reste k = 3 (règle expérimentale de SM6FHZ), plus prudente : un k plus bas prévoit plus de réflexions aux fréquences élevées.\nAttention : les comptages de Collm sont surtout des météores sporadiques, pour lesquels le GMN ne publie pas r.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Comptage des caméras, pas un flux : il dépend du nombre de stations qui ont un ciel clair et sombre.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Distance entre le radiant du programme et ceux du MDC : médiane {0:F1}°, maximum {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Deux thèses sur la géométrie, avec des sources différentes.\nActivée (prudente, par défaut) : formule complète de McKinley (1961) et de l'ITU-R P.843, 1 / (1 − cos²β sin²φ), où β est l'angle entre la traînée et le plan du trajet. Les traînées qui traversent le plan valent 10-15 dB de moins que celles qui y sont couchées et aucune traînée n'est surestimée : les radiants alignés sur le trajet l'emportent. Avec ce choix YA-MS suit mieux la forme des courbes horaires de DJ5HG (2004).\nDésactivée : chaque traînée compte comme si elle était dans le plan du trajet (β = 0), comme jusqu'à la version 1.6. La règle classique des radioamateurs s'applique : le meilleur radiant est haut de 15-70° et en travers du trajet, un radiant aligné est marginal (SM6FHZ, DH9GCD, meteor-mcp de qso-graph).\nLes deux thèses n'ont pas encore été comparées à des mesures indépendantes : la case « Verdict classique » montre, heure par heure, le verdict de la règle classique sous l'efficacité.
 GMN oggi	GMN aujourd'hui
 Giudizio classico	Verdict classique
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network : {0} trajectoires confirmées du {1} au {2} UTC, dont {3} sporadiques. Comptage des caméras, pas un flux. Données CC BY 4.0.
@@ -668,7 +645,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = exposant de la translation de fréquence à partir de l'indice de population r (GMN s'il est disponible, sinon IMO) : k = 3,75·log10 r. IAU MDC : solutions publiées dans le catalogue de l'IAU Meteor Data Center ; Δ = catalogue IMO du programme moins médiane des solutions MDC (radiant comparé à la même longitude solaire). GMN aujourd'hui : trajectoires confirmées dans le dernier fichier quotidien du Global Meteor Network (comptage, pas un flux).
 k dagli indici di popolazione	k à partir des indices de population
 Δ radiante	Δ radiant
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Deux thèses sur la géométrie, avec des sources différentes.\nActivée (prudente, par défaut) : formule complète de McKinley (1961) et de l'ITU-R P.843, 1 / (1 − cos²β sin²φ), où β est l'angle entre la traînée et le plan du trajet. Les traînées qui traversent le plan valent 10-15 dB de moins que celles qui y sont couchées et aucune traînée n'est surestimée : les radiants alignés sur le trajet l'emportent. Avec ce choix YA-MS suit mieux la forme des courbes horaires de DJ5HG (2004).\nDésactivée : chaque traînée compte comme si elle était dans le plan du trajet (β = 0), comme jusqu'à la version 1.6. La règle classique des radioamateurs s'applique : le meilleur radiant est haut de 15-70° et en travers du trajet, un radiant aligné est marginal (SM6FHZ, DH9GCD, meteor-mcp de qso-graph).\nUne première comparaison avec les comptages BRAMS de Sonneberg (Perséides 2026, 471 km) ne les départage pas : la case « Verdict classique » montre, heure par heure, le verdict de la règle classique sous l'efficacité.
 ... e altri {0}	... et {0} autres
 Aggiorna adesso	Mettre à jour maintenant
 Aggiornamenti	Mises à jour
@@ -679,7 +655,6 @@ Apri la pagina delle release	Ouvrir la page des versions
 Chiudi	Fermer
 Continua senza	Continuer sans
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Vérifiez la connexion Internet, ou téléchargez à nouveau le paquet complet depuis la page des versions.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Vérifie sur GitHub s'il existe une version plus récente de YA-MS et, si oui, l'installe ; vérifie aussi qu'aucun fichier du programme ne manque.
 Controllo degli aggiornamenti su GitHub...	Recherche de mises à jour sur GitHub...
 File mancanti	Fichiers manquants
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Le programme télécharge le paquet {0}, remplace ses fichiers, conserve le dossier data (les fichiers du programme modifiés sont d'abord copiés dans data/backup) et redémarre.
@@ -700,12 +675,10 @@ Scaricati {0} file mancanti.	{0} fichiers manquants téléchargés.
 Scaricati {0} file su {1}.	{0} fichiers téléchargés sur {1}.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} est installé. Le programme va redémarrer.
 YA-MS è aggiornato (versione {0}).	YA-MS est à jour (version {0}).
-YA-MS.app non trovato nel pacchetto	YA-MS.app introuvable dans le paquet
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	{0} fichiers du dossier data ont été remplacés : les copies précédentes sont dans data/backup/v{1}.
 {0} non trovato nel pacchetto	{0} introuvable dans le paquet
 È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} est disponible (celle-ci est la {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Même avec le lobe à 0° cela ne suffit pas : il faut des traînées à au moins {0:F0} km.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	L'indice du trajet dans l'heure actuelle, le côté prépondérant et le Hot spot conseillé. Affiché seulement si le jour choisi est aujourd'hui.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	L'heure du jour choisi avec l'indice du trajet le plus élevé (somme de ZHR × efficacité de tous les essaims actifs) et le côté du trajet d'où arrivent la plupart des réflexions.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	La formule de DH9GCD (lignes bleues) ne tient compte ni de l'horizon ni du lobe, c'est pourquoi elle donne des valeurs ici aussi.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	L'essaim qui apporte la contribution la plus élevée (ZHR × efficacité) le jour choisi, avec l'heure, le côté et les deux meilleures directions d'antenne.
@@ -713,18 +686,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Aucun Hot spot conseillé : les deux stations ne voient pas de zone commune de la couche (voir l'avertissement)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Pour obtenir un calcul : élévation du lobe de {0:F1}° ou moins, ou traînées à au moins {1:F0} km.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Pour obtenir un calcul : élévation du lobe de {0:F1}° ou moins.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Réflexions par heure attendues sur la bande choisie, obtenues en transposant les comptages du radar de Collm avec les règles de SM6FHZ. Il faut les données du radar (Live et données en temps réel › Flux radar). Ne dépend pas de la géométrie du trajet.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	aucune valeur : pendant toute la journée les {0} essaims actifs ont le radiant sous l'horizon ou dans une position défavorable pour ce trajet (efficacité inférieure à 1 %)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	aucune valeur : ce jour-là il n'y a aucun essaim actif avec un ZHR d'au moins 1 (catalogue IMO)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	aucune valeur : les deux stations ne voient pas de zone commune de la couche E (voir l'avertissement ci-dessous)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Comment compte l'élévation du lobe.\nActivée (par défaut) : les points de réflexion sont pondérés par le diagramme vertical de l'antenne de chaque station. Le lobe a son maximum à l'élévation indiquée à côté et la largeur verticale calculée à partir du boom (courbe VE7BQH, Kraus) ; sous le maximum, le sol fait tomber le gain à zéro à l'horizon. Un point bas compte moins, mais il compte : sur un long trajet l'efficacité ne disparaît pas.\nDésactivée : l'élévation du lobe est une limite stricte (comme jusqu'à la version 1.8.0). Les points vus sous cette élévation par l'une des deux stations ne comptent pas ; sur un long trajet avec le lobe à quelques degrés, toutes les efficacités peuvent valoir 0.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Élévation du maximum du lobe vertical de l'antenne. Une directive fixée à 0° a quand même son lobe principal quelques degrés au-dessus de l'horizon, à cause de la réflexion sur le sol (en général 3-8°, selon la hauteur de l'antenne en longueurs d'onde).\nAvec « diagramme d'antenne » activé, cette valeur est le maximum du lobe : les points en dessous pèsent de moins en moins jusqu'à zéro à l'horizon, ceux au-dessus suivent le lobe vertical calculé à partir du boom. Case désactivée, c'est une limite stricte : les points en dessous ne comptent pas.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	AUCUNE ZONE COMMUNE : avec les traînées à {0:F1} km, chaque station ne voit la couche que jusqu'à l'horizon, à {1:F0} km, mais le milieu du trajet ({2:F0} km) est à {3:F0} km. Aucun point de réflexion n'est visible des deux stations, donc toutes les efficacités valent 0.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Portée à l'altitude des traînées jusqu'à l'horizon : {0:F0} km. Lobe d'antenne avec le maximum à {1:F1}° et une largeur verticale de {2:F0}° à -3 dB : les points hors du lobe pèsent moins, ceux sous le maximum tombent à zéro à l'horizon
 Servono scie ad almeno {0:F0} km.	Il faut des traînées à au moins {0:F0} km.
 Spiegazione del calcolo dell'efficienza	Explication du calcul de l'efficacité
 diagramma d'antenna	diagramme d'antenne
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Deux thèses sur la géométrie, avec des sources différentes.\nActivée (prudente, par défaut) : formule complète de McKinley (1961) et de l'ITU-R P.843, 1 / (1 − cos²β sin²φ), où β est l'angle entre la traînée et le plan du trajet. Les traînées qui traversent le plan valent 10-15 dB de moins que celles qui y sont couchées et aucune traînée n'est surestimée : les radiants alignés sur le trajet l'emportent. Avec ce choix YA-MS suit mieux la forme des courbes horaires de DJ5HG (2004). Sur les longs trajets elle abaisse beaucoup les valeurs : JN70CN – JO76QP (1791 km), Géminides du 14/12/2026, 98 % case désactivée et 13 % case activée.\nDésactivée : chaque traînée compte comme si elle était dans le plan du trajet (β = 0), comme jusqu'à la version 1.6. La règle classique des radioamateurs s'applique : le meilleur radiant est haut de 15-70° et en travers du trajet, un radiant aligné est marginal (SM6FHZ, DH9GCD, meteor-mcp de qso-graph).\nUne première comparaison avec les comptages BRAMS de Sonneberg (Perséides 2026, 471 km) ne les départage pas : la case « Verdict classique » montre, heure par heure, le verdict de la règle classique sous l'efficacité.
 Manuale d'uso	Manuel d'utilisation
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Chapitres : installation, fenêtre, station et trajet, calcul prévisionnel, géométrie, efficacité, prévisions, données en direct, essaims, carte des carrés, documents, dossier data, procédures, problèmes
 PROCEDURA	PROCÉDURE
@@ -753,7 +723,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Fichier téléchargé non valide ({0} lignes utiles) : CALL3 inchangé.
 Mercatore	Mercator
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Indicatif et locator saisis à la main (data/CALL3-MANUALE.TXT) : ils priment sur tout, même sur le locator envoyé par la station elle-même.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Nuage : part des réflexions utiles de ce trajet, à cette heure, qui tombe dans le nuage le plus probable dessiné sur la carte (réflexion spéculaire sur les traînées, somme des essaims actifs). Plus elle est élevée, plus les bonnes traînées sont concentrées dans une seule zone vers laquelle pointer l'antenne. « sporadiques » = aucun essaim actif ne donne de réflexions utiles : il ne reste que les météores sporadiques, répartis des deux côtés du trajet (nuages en pointillés).
 Proiezione della mappa	Projection de la carte
 Salva	Enregistrer
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Télécharge le CALL3.TXT le plus récent depuis MMMonVHF (www.mmmonvhf.de), le vérifie (au moins 100 000 lignes valides, sinon rien ne change), enregistre le précédent dans data/call3.bak et le remplace. Les entrées manuelles, fichiers ajoutés, corrections du cluster et locators appris restent au-dessus et ne sont pas touchés.
@@ -781,7 +750,6 @@ fermo	arrêté
 in ascolto su {0}:{1}	à l'écoute sur {0}:{1}
 non in ascolto: {0}	pas à l'écoute : {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	paquets {0}, décodages {1}, QSO {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Ces filtres, issus de YA-MS (CW, distance minimale, fenêtres de fréquence, modes MS, bandes), ne valent que pour l'onglet METEOR SCATTER : ils décident quels spots entrent dans sa collecte. Les autres onglets reçoivent tous les spots et utilisent leurs propres filtres.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Aussi les moniteurs actifs de la carte PSKReporter, même sans spot reçu (triangles vides, mis à jour toutes les 5 minutes)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	moniteur actif sur la carte PSKReporter à {0} UTC, aucun spot reçu
 {0} solo monitor attivi	{0} moniteurs actifs seulement
@@ -791,7 +759,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP : un correspondant me répond (message adressé à ma station)
 Impostazioni	Paramètres
 Aspetto	Apparence
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	Le thème et la langue sont aussi en haut à droite, à côté des onglets.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Chercher une nouvelle version sur GitHub (au démarrage et toutes les 30 minutes)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Mises à jour automatiques et silencieuses : télécharge, installe et redémarre sans demander
 Controlla adesso	Vérifier maintenant
@@ -945,7 +912,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	La signature de
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Le paquet téléchargé ne correspond pas à la signature : la mise à jour n'est pas faite.
 Aggressiva	Offensive
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Dans l'affaiblissement (β = 90°, prudent) : rayon initial de la traînée {0:F1} dB (r0 = {1:F2} m à l'altitude des échos de {2:F1} km pour {3:F0} MHz). Avec la traînée dans le plan du trajet (β = 0°, meilleur cas) l'affaiblissement descend à {4:F1} dB ({5:F1} dB) et la marge monte à {6:+0.0;-0.0} dB
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Options choisies à la main. Se sélectionne toute seule quand tu modifies l'une des cases des deux styles.
 Ping più lunghi nei punti radenti (sec²φ)	Pings plus longs aux points rasants (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Prévision offensive : chaque choix va vers le cas favorable, toujours avec des sources publiées.\nAltitude des traînées du radar de Collm, traînées longues avec le radiant bas (DJ5HG 2004), angle β activé, réfraction du modèle GFS, radiant jusqu'à −20° sous l'horizon du point milieu, durée observée (HamSCI MSQP) et pings plus longs aux points rasants (McKinley), exposant k tiré des indices de population des essaims actifs, rayon initial de l'UIT-R P.843.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Prévision prudente, par défaut : chaque choix garde l'attente basse.\nAltitude des traînées du radar de Collm, traînées normales, angle β activé, réfraction désactivée, radiant coupé à l'horizon du point milieu, durée théorique λ² sans bonus aux points rasants, exposant k = 3 (SM6FHZ), rayon initial double de l'UIT (Stober 2021).
@@ -998,3 +964,375 @@ Osservato (tratte per stazione attiva)	Observé (trajets par station active)
 Previsto (indice degli sciami)	Prévu (indice des essaims)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Aucun spot sur {0} MHz dans les dernières 24 heures : lancez la collecte de données (PSKReporter MQTT) et réessayez plus tard.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz : {1} spots, {2} trajets calculés. Maximum observé {3} UTC, maximum prévu {4} UTC. Corrélation entre les courbes : {5} (1 = même forme, 0 = aucun lien).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M mon indicatif · %T son indicatif · %R report (RST ou RSQ) · %G4 et %G6 mon locator · %QRG kHz d'écoute · %N numéro progressif · %O et %H mon suffixe et le sien · %SO et %SH suffixe avec le chiffre
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, envoyé avec trois chiffres (001) : augmente d'une unité à chaque « Log QSO » avec le type « RSQ et numéro »
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG : les trois chiffres des kHz où tu écoutes, par exemple 370 pour 144,370. Vide : ceux de la fréquence de travail
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R avec le type « RSQ et numéro » : premier chiffre de 1 à 5, les autres de 1 à 9 (599 par défaut)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40 : il faut «<CALL1 CALL2> report» avec -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (plus de 50 caractères)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (serait transmis comme «{0}»)
+73 capito	73 compris
+73 ricevuto	73 reçu
+73 ricevuto: QSO finito, scrivilo nel log	73 reçu : QSO terminé, inscris-le dans le log
+73 ricevuto: QSO finito, «Abilita TX» spento	73 reçu : QSO terminé, « Activer TX » désactivé
+ALSA: formato non accettato ({0})	ALSA : format non accepté ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA : impossible d'ouvrir {0} ({1})
+Abilita TX	Activer TX
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Activé (vert) : écoute l'entrée audio de la radio. Clic pour activer ou désactiver.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Activé : à la fin de la période, toute la période est décodée. Désactivé : seulement les pings cliqués sur l'affichage.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Activé : en MSK144 le ping est décodé dès qu'il arrive, sans attendre la fin de la période (comme MSHV). Valable avec l'audio en direct, pas avec les fichiers WAV.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Activé : « Activer TX » se désactive tout seul si tu ne touches à rien pendant les minutes choisies dans Options > Radio et audio
+Accorda	Accorder
+Angolo β	Angle β
+Antenne Yagi	Antennes Yagi
+Apri un WAV	Ouvrir un WAV
+Apri un WAV…	Ouvrir un WAV…
+Ascolto fermo	Écoute arrêtée
+Attenuazione	Affaiblissement
+Attenuazione di tratta	Affaiblissement de trajet
+Attività di banda	Activité de bande
+Audio in ricezione	Audio en réception
+Audio in trasmissione	Audio en émission
+Audio in trasmissione: {0}	Audio en émission : {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Audio : {0}. Choisis l'entrée dans ☰ > Options > Radio et audio.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue : démarrage {0} (autorisation du micro ?)
+Auto Seq: ora Tx{0}	Auto Seq: maintenant Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	Az.
+Azimut diretto verso il corrispondente	Azimut direct vers le correspondant
+Banda	Bande
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	Bande (émission désactivée par défaut sur 40, 70 et 222 MHz)
+Blocca	Bloquer
+Boom Yagi, m	Boom Yagi, m
+Broker MQTT pubblici	Brokers MQTT publics
+CAT con Hamlib rigctld	CAT avec Hamlib rigctld
+CAT non collegato	CAT non connecté
+CAT: PTT rifiutato ({0})	CAT : PTT refusé ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT : YA-PING dialogue avec rigctld de Hamlib (gratuit), à lancer à part avec le modèle de la radio, par exemple « rigctld -m 3073 -r COM5 -s 19200 » pour un IC-7300 (liste des modèles : rigctl -l). Avec le CAT, YA-PING met la radio sur la fréquence choisie et peut utiliser le PTT du CAT.
+CAT: frequenza rifiutata ({0})	CAT : fréquence refusée ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT : rigctld ne répond pas sur {0} (est-il lancé ?)
+Calcolo	Calcul
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Changer de région ou d'échange rétablit les macros par défaut, comme dans MSHV. La fenêtre a six lignes Tx : pour appeler CQ avec la fréquence, copie Tx7 dans Tx6. En MSK144, un texte hors des messages standard peut ne pas être transmissible.
+Cancella	Effacer
+Cancella 1	Effacer 1
+Cancella 2	Effacer 2
+Carattere Inter	Police Inter
+Cascata a due dimensioni (sempre, in questa versione)	Cascade à deux dimensions (toujours, dans cette version)
+Cerca	Chercher
+Cerca il locatore del nominativo nell'archivio CALL3	Cherche le locator de l'indicatif dans l'archive CALL3
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney ; les contributeurs de GeographicLib.NET
+Chiedi conferma prima di girare l'antenna	Demander confirmation avant de tourner l'antenne
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	Clic gauche sur un ping : décodage avec la fenêtre étroite ; clic droit : fenêtre double
+Connesso a {0}	Connecté à {0}
+Conteggi	Comptages
+Contrasto: dB fra il fondo e il colore pieno	Contraste : dB entre le fond et la couleur pleine
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	Vérifie sur GitHub s'il existe une version plus récente de YA-PING et, le cas échéant, l'installe ; vérifie aussi qu'il ne manque aucun fichier du programme.
+Corrispondente cancellato	Correspondant effacé
+Corrispondente cancellato: «Abilita TX» spento	Correspondant effacé : « Activer TX » désactivé
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM et Gianluigi "Gigi" Sartori IV3GTH, en mémoire d'Angelo Farina IZ8IBB
+DTR sulla porta seriale	DTR sur le port série
+Data	Date
+Decodifica	Décoder
+Decodifica del ping a {0} s (finestra doppia)...	Décodage du ping à {0} s (fenêtre double)...
+Decodifica del ping a {0} s (finestra stretta)...	Décodage du ping à {0} s (fenêtre étroite)...
+Decodifica di nuovo il periodo precedente	Décode de nouveau la période précédente
+Decodifica di {0} in {1}...	Décodage de {0} en {1}...
+Decodifica in corso: riprova fra un attimo	Décodage en cours : réessaie dans un instant
+Decodifica tutto	Tout décoder
+Denis Vida e collaboratori	Denis Vida et collaborateurs
+Diretta	Directe
+Durata del periodo (T/R)	Durée de la période (T/R)
+Durata tra le bande	Durée entre les bandes
+Durata, su 144 MHz	Durée, sur 144 MHz
+Eff.	Eff.
+Efficienza	Efficacité
+Elevazione verso il punto medio {0:F1}°	Élévation vers le point milieu {0:F1}°
+Errore di invio: {0}	Erreur d'envoi : {0}
+Esci	Quitter
+Esponente da RMOB	Exposant d'après RMOB
+Fattore K	Facteur K
+Ferma TX	Arrêter TX
+Ferma la trasmissione subito	Arrête l'émission immédiatement
+Ferma subito la trasmissione e spegne «Abilita TX»	Arrête l'émission immédiatement et désactive « Activer TX »
+File {0} · {1}	Fichier {0} · {1}
+Foto della schermata di avvio	Photo de l'écran de démarrage
+Frequenza (MHz) per {0} in {1}	Fréquence (MHz) pour {0} en {1}
+Frequenza RX	Fréquence RX
+Frequenza alla radio con CAT (Hamlib rigctld)	Fréquence envoyée à la radio par CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	Fréquence de travail (clic pour la changer) ; par défaut celle de la feuille européenne V3
+Frequenza di ricezione (Hz)	Fréquence de réception (Hz)
+Frequenza di ricezione MSK144 (Hz)	Fréquence de réception MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	Fréquence la plus basse de la cascade (Hz)
+Frequenza, MHz	Fréquence, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	Fréquences par défaut de la feuille européenne V3 (20/3/2025). Les cases vides utilisent la valeur en gris ; là où il est écrit « au choix », c'est toi qui écris la fréquence.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	Géométrie
+Giappone HRO…	Japon HRO…
+Girare l'antenna?	Tourner l'antenne ?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	Graphisme de YA-MS dans la même fenêtre : prévisions, essaims, radar, cartes (F2 pour basculer). La réception continue.
+Grafica di YA-MS: {0}	Graphisme de YA-MS : {0}
+Guadagno antenna dBi	Gain antenne dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A et B déjà dans le lobe : la direction directe suffit
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A : à gauche en regardant vers le correspondant (pour lui c'est B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B : à droite en regardant vers le correspondant (pour lui c'est A)
+HOT dal medio, km	Écart HOT, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (vide : A jusqu'à 70 MHz, B au-dessus)
+Il QSO riparte da Tx1	Le QSO repart de Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	Le locator sert aux prévisions du trajet (calculs de YA-MS). S'il est vide, on utilise celui saisi dans le graphisme de YA-MS.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	La période en cours est décodée quand elle est finie : clique sur la période précédente
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	Le volume de réception se règle sur la radio ou dans le mélangeur du système.
+In ascolto: {0}	À l'écoute : {0}
+In onda: {0}	À l'antenne : {0}
+Indice	Indice
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Indice du trajet sur les 24 heures UTC : orange côté A, violet côté B
+Indirizzo	Adresse
+Indirizzo di rigctld	Adresse de rigctld
+Inizio	Début
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations et les observateurs HRO japonais
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M : message trop long (57 caractères au maximum)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC ; formule de DH9GCD
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	L'antenne ne tourne jamais toute seule quand le correspondant change, et avec « Activer TX » ou « Accorder » activé rien n'est envoyé. Le rotor ne répond pas : YA-PING sait seulement que la commande est partie.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	La formule complète de McKinley vaut avec le radiant bas : on l'utilise quand l'élévation du radiant au point milieu du trajet est au plus de cette valeur (20° au départ). Au-dessus, chaque traînée compte comme si elle était dans le plan du trajet (β = 0). Avec 90° elle vaut toujours, comme dans YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	L'émission ne démarre jamais toute seule : il faut appuyer sur « Activer TX », dans la période TX choisie. « Arrêter TX » l'interrompt aussitôt. Le watchdog désactive « Activer TX » si tu ne touches à rien pendant ces minutes. Sur 40, 70 et 222 MHz l'émission est désactivée par défaut (Modes et fréquences).
+Larghezza della cascata (Hz)	Largeur de la cascade (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	Les prévisions (HOT, côté conseillé, bande des 24 heures) utilisent les calculs de YA-MS 1.8.35 de IC8TEM. Tous les choix du calcul, y compris l'angle β de McKinley avec le radiant jusqu'à 20° (modifiable), sont dans le graphisme de YA-MS (bouton « YA-MS » en haut, ou F2), onglet Calcul prévisionnel.
+Livello	Niveau
+Livello dell'audio in ingresso	Niveau de l'audio en entrée
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	Niveau de l'audio en entrée (à garder vers le milieu, AGC de la radio désactivé)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	Niveau de l'audio en émission : monte-le jusqu'à ce que la radio atteigne la bonne puissance sans ALC (essaie avec « Accorder »)
+Livello della riga bianca (curva di potenza)	Niveau de la ligne blanche (courbe de puissance)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	Niveau de la ligne blanche (courbe de puissance) ; clic : retour à 0 dB
+Locator per nominativo	Locator par indicatif
+Locatore	Locator
+Locatore (4 o 6 caratteri)	Locator (4 ou 6 caractères)
+Locatore del corrispondente	Locator du correspondant
+Log QSO	Log QSO
+Log e rete	Log et réseau
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter et chat KST : dans les prochaines étapes du plan (2 et 5).
+Log: manca il nominativo del corrispondente	Log : il manque l'indicatif du correspondant
+Log: {0} {1} {2} scritto in {3}	Log : {0} {1} {2} inscrit dans {3}
+MSHV · in onda	MSHV · émission
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144 : décode aussi les messages courts (MSK40) des QSO des autres, comme MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144 : messages courts MSK40 (Sh), comme MSHV
+Macro	Macros
+Macro dei messaggi Tx…	Macros des messages Tx…
+Macro per regione	Macros par région
+Mappa	Carte
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Enregistre l'indicatif et le locator dans l'archive CALL3 (depuis le graphisme de YA-MS, « Enregistrer »)
+Messaggio non trasmissibile in {0}: {1}	Message non transmissible en {0} : {1}
+Mia quota, m	Mon altitude, m
+Mio locatore	Mon locator
+Modi e frequenze	Modes et fréquences
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Afficher la colonne des commandes dans Prévisions > Calcul (comme le bouton « Commandes »)
+Mostra la grafica di YA-MS	Afficher le graphisme de YA-MS
+Mostra la grafica di YA-MS (F2)	Afficher le graphisme de YA-MS (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2 qui épargne les pings : seules les impulsions brèves (jusqu'à environ 8 ms) bien au-dessus du bruit sont annulées ; un ping, long de dizaines de millisecondes, n'est pas touché (comme NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	Dans la Vue MSHV choisis « Directe », « HOT A » ou « HOT B » : YA-PING envoie cet azimut au programme du rotor. A est à gauche et B à droite en regardant vers le correspondant : ton A est son B.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	Pas d'audio (PulseAudio et ALSA absents) : {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	Pas d'audio à enregistrer dans ce panneau (la période en cours s'enregistre quand elle est finie)
+Nessun audio in questo pannello	Pas d'audio dans ce panneau
+Nessun periodo da decodificare	Aucune période à décoder
+Nessuno	Aucun
+Nominativo	Indicatif
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	Indicatif du correspondant (double clic sur un décodage pour le prendre de là)
+Non ancora disponibile in questa versione.	Pas encore disponible dans cette version.
+Numero	Numéro
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Nombre : efficacité en pour cent. Lettre : côté du trajet, A à gauche et B à droite. Lignes bleues : formule de DH9GCD.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	Options
+Opzioni, file WAV, audio dal vivo	Options, fichiers WAV, audio en direct
+Opzioni…	Options…
+Ore da −12 a +36	Heures de −12 à +36
+PTT non acceso: {0}	PTT non activé : {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT : choisis le port série dans Options > Radio et audio
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Passe tout seul au message suivant quand le correspondant te répond (report, R+report, RR73/RRR, 73). En FSK441, JTMS, ISCAT et JT6M, si les mots sont abîmés, c'est le réseau de neurones qui reconnaît le message.
+Periodo TX quasi finito: si trasmette dal prossimo	Période TX presque finie : on émet à partir de la suivante
+Periodo corrente	Période en cours
+Periodo corrente · {0}	Période en cours · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	Période en cours : réception ou émission, première ou seconde, secondes restantes
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	Période dans laquelle on émettra : première ou seconde (clic pour la changer)
+Periodo precedente	Période précédente
+Periodo precedente · {0}	Période précédente · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ ; flux MQTT de Tom M0LTE
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier et les observateurs de Radio Meteor Observatories On Line
+Ping più lunghi radenti (sec²φ)	Pings rasants plus longs (sec²φ)
+Porta UDP	Port UDP
+Porta di rigctld	Port de rigctld
+Porta seriale (RTS/DTR)	Port série (RTS/DTR)
+Prev./ora	Prév./h
+Previsioni	Prévisions
+Prima ferma la trasmissione (Ferma TX)	Arrête d'abord l'émission (« Arrêter TX »)
+Profondità 2: non ancora	Profondeur 2 : pas encore
+Profondità di decodifica 1 (quella di MSHV di serie)	Profondeur de décodage 1 (celle de MSHV par défaut)
+Programma del rotore	Programme du rotor
+PulseAudio non disponibile: {0}	PulseAudio non disponible : {0}
+PulseAudio: lettura {0}	PulseAudio : lecture {0}
+PulseAudio: scrittura {0}	PulseAudio : écriture {0}
+Punt.	Point.
+Quota scie, km	Altitude traînées, km
+R+rapporto capito	R+report compris
+R+rapporto ricevuto	R+report reçu
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB du disque…
+RRR capito	RRR compris
+RRR ricevuto	RRR reçu
+RSQ e numero	RSQ et numéro
+RTS sulla porta seriale	RTS sur le port série
+Radar meteorico di Collm	Radar météorique de Collm
+Radar meteorico di Sodankylä	Radar météorique de Sodankylä
+Radiante fino a −20°	Radiant jusqu'à −20°
+Radio e audio	Radio et audio
+Radio: PTT {0}	Radio : PTT {0}
+Radio: PTT {0}, CAT con rigctld	Radio : PTT {0}, CAT avec rigctld
+Raggio della scia	Rayon de la traînée
+Rapp.	Rep.
+Rapporto	Report
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	Report à envoyer (MSK144 : dB, ex. -02 ou +02 ; FSK441, JTMS, ISCAT, JT6M : 26, 27...)
+Regione 1	Région 1
+Regione 2	Région 2
+Regione 3	Région 3
+Reset QSO	Reset QSO
+Resoconto completo	Rapport complet
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Rappeler d'éteindre AGC et noise blanker dans les modes meteor scatter
+Rientro CQ	Retour CQ
+Rifrazione GFS	Réfraction GFS
+Riga bianca	Ligne blanche
+Rimetti quelle di serie	Rétablir celles par défaut
+Ritardo PTT → audio (ms)	Retard PTT → audio (ms)
+Rotore	Rotor
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	Rotor arrêté : désactive « Activer TX » avant de tourner l'antenne
+Rotore: il corrispondente è cambiato, niente inviato	Rotor : le correspondant a changé, rien envoyé
+Rotore: niente inviato	Rotor : rien envoyé
+Rotore: {0}	Rotor : {0}
+Rotore: {0} inviato a {1}	Rotor : {0} envoyé à {1}
+Salva 1	Sauver 1
+Salva 2	Sauver 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Enregistre la période en cours dans un WAV (12000 Hz, mono, 16 bits)
+Salva il periodo in un WAV	Enregistrer la période dans un WAV
+Salva il periodo precedente in un WAV	Enregistre la période précédente dans un WAV
+Salvato {0}	{0} enregistré
+Scambio (non in MSK144)	Échange (pas en MSK144)
+Sceglie questo messaggio per la trasmissione.	Choisit ce message pour l'émission.
+Scie più lunghe (DJ5HG)	Traînées plus longues (DJ5HG)
+Scie, su 144 MHz	Traînées, sur 144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Inscrit le QSO dans le log (data/ya-ping_log.adi, format ADIF)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Écris l'indicatif et le locator dans ☰ > Options > Station
+Soglia con indice di massa	Seuil avec indice de masse
+Sperimentale	Expérimental
+Spettro a una dimensione: non ancora	Spectre à une dimension : pas encore
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	Tu regardes un fichier WAV : reviens à l'audio en direct (Monitor) pour émettre
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	Station HRO d'Ogaki ; balises JA2SDA (Toyokawa) et JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	Station italienne (MSK144 sur 70,210 MHz)
+Stile	Style
+Sua quota, m	Son altitude, m
+Suo locatore	Son locator
+Svuota Attività di banda	Vide Activité de bande
+Svuota Frequenza RX	Vide Fréquence RX
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	Vide l'indicatif, le locator, le report reçu et la direction, et revient à Tx1. L'archive, le log et l'antenne ne sont pas touchés.
+TX abilitata: si trasmette nel {0}° periodo	TX activé : émission dans la période {0}
+TX {0}° periodo	TX période {0}
+Tema chiaro	Thème clair
+Tempo reale {0}: {1}	Temps réel {0} : {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	Temps réel : le PC ne suit pas, bloc sauté
+Tolleranza in frequenza (Hz)	Tolérance en fréquence (Hz)
+Tolleranza in frequenza del decoder (Hz)	Tolérance en fréquence du décodeur (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	Tonalité fixe à la fréquence Rx pour régler la puissance (30 s au maximum ; nouveau clic pour l'arrêter)
+Tono · Contrasto	Ton · Contraste
+Tono: sposta il fondo della cascata	Ton : déplace le fond de la cascade
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	Revient à l'appel CQ (Tx6) et vide le correspondant
+Torna all'audio dal vivo	Retour à l'audio en direct
+Tram.	Coucher
+Trasmesso: {0}	Transmis : {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	Transmet le message choisi (Tx1–Tx6) dans la période TX choisie, jusqu'à ce que tu le désactives. Ne démarre jamais tout seul.
+Trasmissione fermata	Émission arrêtée
+Trasmissione nel primo periodo (spento: nel secondo)	Émission dans la première période (désactivé : dans la seconde)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Émission permise sur {0} MHz (désactivée par défaut sur 40, 70 et 222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Émission désactivée sur {0} (Options > Modes et fréquences)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Émission désactivée sur {0} : on l'active dans ☰ > Options > Modes et fréquences
+Trasmissione: {0}	Émission : {0}
+Tratta e sciami	Trajet et essaims
+Tx 1°	Tx 1re
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} est vide : écris le correspondant (ou ton indicatif dans Options > Station)
+Unione Internazionale delle Telecomunicazioni	Union internationale des télécommunications
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	Université de Leipzig (LIM) et IAP Kühlungsborn
+VOX (nessun comando)	VOX (aucune commande)
+Valori	Valeurs
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	Vue MSHV : affichage meteor scatter, décodages et messages (F2 pour basculer)
+Vista dall'alto	Vue de dessus
+Watchdog TX (minuti)	Watchdog TX (minutes)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	Watchdog TX : aucune action depuis {0} minutes, « Activer TX » désactivé
+YA-PING - nessuna connessione	YA-PING - aucune connexion
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING capture à 48000 Hz et travaille à 12000 Hz ; en émission il envoie l'audio à 48000 Hz. Linux : PulseAudio/PipeWire, sinon ALSA ; Windows : waveIn/waveOut (Windows 7 aussi) ; Mac : audio du système.
+YA-PING.app non trovato nel pacchetto	YA-PING.app introuvable dans le paquet
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT et PstRotator utilisent le même message, port UDP 12000. Dans PstRotator active la commande UDP ; dans YA-ROT elle est active par défaut. Si les deux tournent sur le même PC, donne-leur des ports différents.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP des porteuses : les porteuses fixes (birdies, parasites) entre 200 et 2800 Hz sont reconnues dans le spectre moyen et supprimées par des filtres notch étroits, 4 au maximum (comme NBMODES). En MSK144 le notch du décodeur MSHV agit aussi.
+ZAP portanti	ZAP porteuses
+a scelta	au choix
+audio spento	audio coupé
+audio {0} dB	audio {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	il y a un report mais il est illisible : j'attends le prochain ping
+chiamo {0}	j'appelle {0}
+decoder {0} non presente in questa compilazione	décodeur {0} absent de cette version
+decodifica precedente ancora in corso: periodo saltato	décodage précédent encore en cours : période sautée
+eff. {0}%, {1}:30, lato {2}	eff. {0}%, {1}:30, côté {2}
+errore	erreur
+errore del decoder {0}: {1}	erreur du décodeur {0} : {1}
+errore del tempo reale: {0}	erreur du temps réel : {0}
+file WAV	fichier WAV
+fino a	jusqu'à
+k dagli indici	k d'après les indices
+la riga non sembra del QSO con {0}	la ligne ne semble pas être du QSO avec {0}
+le due stazioni non vedono una zona comune	les deux stations ne voient pas de zone commune
+locatore	locator
+locatore non valido	locator non valide
+messaggio non codificabile	message non codable
+nessuna porta trovata	aucun port trouvé
+non disponibile	non disponible
+per me da {0}, ma il QSO è con {1}	pour moi de {0}, mais le QSO est avec {1}
+pesa di più	pèse le plus
+predefinito	par défaut
+quota delle scie	altitude des traînées
+radiante basso lungo la tratta: ascolta	radiant bas le long du trajet : écoute
+radiante troppo alto (oltre {0}°)	radiant trop haut (plus de {0}°)
+radio	radio
+rapporto capito	report compris
+rapporto ricevuto	report reçu
+risponde con i nominativi	répond avec les indicatifs
+risposta al CQ	réponse au CQ
+risposta capita	réponse comprise
+risposta con R+rapporto	réponse avec R+report
+risposta con rapporto	réponse avec report
+scegli	choisir
+scrivi il tuo locatore in Opzioni > Stazione	écris ton locator dans Options > Station
+scrivi nominativo e locatore	écris l'indicatif et le locator
+tempo scaduto	délai dépassé
+terreno	sol
+tono di accordo	tonalité d'accord
+tratta oltre l'orizzonte della scia	trajet au-delà de l'horizon de la traînée
+un HOT è già nel lobo dell'antenna	un HOT est déjà dans le lobe de l'antenne
+zona comune da {0:F0}° a {1:F0}°	zone commune de {0:F0}° à {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, côté {2}
+{0}  con {1}	{0}  avec {1}
+{0} (rete neurale)	{0} (réseau de neurones)
+{0} nuova	{0} nouveau
+{0} nuove	{0} nouveaux
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} choisie. Pour tourner l'antenne, choisis YA-ROT ou PstRotator dans ☰ > Options > Rotor
+{0}, ora Tx{1}	{0}, maintenant Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Clic : envoie cette direction au rotor choisi dans Options > Rotor.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Clic : envoie cette direction au rotor choisi dans ☰ > Options > Rotor.
+{0}. QSO completo: scrivilo nel log	{0}. QSO complet : inscris-le dans le log
+{0}: locatore non trovato nell'archivio CALL3	{0} : locator introuvable dans l'archive CALL3
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0} : {1} ligne ({2} autres déjà en temps réel) en {3} ms
+{0}: {1} riga in {2} ms	{0} : {1} ligne en {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0} : {1} lignes ({2} autres déjà en temps réel) en {3} ms
+{0}: {1} righe in {2} ms	{0} : {1} lignes en {2} ms
+«Abilita TX» spento	« Activer TX » désactivé

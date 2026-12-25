@@ -2,6 +2,7 @@
 # One entry per line: <Italian key><TAB><translation>. Keys are listed in chiavi.txt (same folder).
 # In both columns the two characters \n mean a line break. Keep the placeholders {0}, {1}, ... (with their format, e.g. {0:F1}).
 # Lines starting with # are comments. Missing entries are shown in Italian.
+# schemi di colori (nomi dei pastelli come in YAEC)
 (confermato)	(bevestigd)
 (destra)  B →	(rechts)  B →
 (lettura Collm: {0})	(meting Collm: {0})
@@ -80,7 +81,6 @@ Draconidi di ottobre	Oktober-Draconiden
 E	O
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	EFFICIËNTIE VAN HET TRAJECT GRAVES → JIJ NU
 Effic. %	Effic. %
-Efficienza - spiegazione	Efficiëntie - uitleg
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Efficiëntie per uur voor {0} op {1} (UTC, waarden op het halve uur)
 Efficienza tratta GRAVES → te	Efficiëntie traject GRAVES → jij
 Elev.	Elev.
@@ -118,7 +118,6 @@ GEOMETRIA DELLA TRATTA (ellissoide WGS84)	TRAJECTGEOMETRIE (WGS84-ellipsoïde)
 GRAVES in linea diretta: az {0:F0}°	GRAVES in rechte lijn: az {0:F0}°
 Geminidi	Geminiden
 Geometria e attenuazione	Geometrie en demping
-Giorno per la tabella 24 h (UTC)	Dag voor de 24-uurstabel (UTC)
 Giudizio	Oordeel
 Guadagno antenna dBi (tx = rx)	Antennewinst dBi (tx = rx)
 HOT A / HOT B (hot spot classici, per il puntamento d'antenna)	HOT A / HOT B (klassieke hotspots, voor het richten van de antenne)
@@ -196,13 +195,11 @@ Nuovo locator del corrispondente dalla mappa: {0}	Nieuwe locator van het tegenst
 Nuovo locator della stazione dalla mappa: {0}	Nieuwe locator van het station via de kaart: {0}
 O	W
 ORA MIGLIORE DEL GIORNO	BESTE UUR VAN DE DAG
-Ora	Uur
 Ora UTC	UTC-tijd
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Gemeenschappelijke uren: {0}. Mediane verhouding RMOB/Collm = {1:F4}.\nEmpirische exponent (met K = 1): k = {2:F2}  (SM6FHZ-regel: 3).\n\nDeze exponent toepassen? (Anders blijft k = 3 en wordt de factor K = {3:F2} ingesteld.)
 Orionidi	Orioniden
 Orionidi di novembre	November-Orioniden
 Osservatore RMOB	RMOB-waarnemer
-PREVISIONE SPERIMENTALE	EXPERIMENTELE VOORSPELLING
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	VOLGENDE BUNDELDOORGANG OVER DE ZONE
 Passo	Stap
 Pegasidi di luglio	Juli-Pegasiden
@@ -293,7 +290,6 @@ Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con b
 Vista dall'alto (E a destra)	Bovenaanzicht (O rechts)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – zender in Broye-lès-Pesmes (47,348° N 5,515° O)
-YA-MS - nessuna connessione	YA-MS - geen verbinding
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC van IC8TEM – tabblad GRAVES-radar (ontwerp waarvan dit is afgeleid)
 ZHR ora	ZHR nu
 ZONA UTILE NEL FASCIO DI GRAVES	BRUIKBARE ZONE IN DE BUNDEL VAN GRAVES
@@ -339,7 +335,6 @@ fuori dal lobo	buiten de bundel
 gamma-Draconidi di luglio	Juli-gamma-Draconiden
 gamma-Ursae Minoridi	gamma-Ursae Minoriden
 gradi	graden
-il giorno scelto non è oggi	de gekozen dag is niet vandaag
 indice	index
 indice sciami tratta (scala a destra)	zwermindex traject (schaal rechts)
 indice tratta	trajectindex
@@ -414,8 +409,6 @@ zeta-Perseidi diurne	Dag-zeta-Perseïden
 zona PREV	zone PREV
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\ntrajectindex {1:F1}\noverheersende zijde {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - index {2:F1}\noverheersende zijde {3}\n{4}
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, verwachte reflecties/uur\nnu {1:F0} - over 1 h {2} - over 2 h {3}\nexperimenteel (Collm, SM6FHZ-regels)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (vanaf radiant, az. {1}°)
 {0} (in rosso sulla mappa)	{0} (rood op de kaart)
@@ -438,7 +431,6 @@ zona PREV	zone PREV
 Σ ZHR x effic.	Σ ZHR x effic.
 Σ {0:F1}	Σ {0:F1}
 ← A  (sinistra)	← A  (links)
-# schemi di colori (nomi dei pastelli come in YAEC)
 Chiaro	Licht
 Notte	Nacht
 Nero	Zwart
@@ -554,16 +546,13 @@ scartati per altra propagazione: {0}	afgewezen wegens andere propagatie: {0}
 Spot MS raccolti	Verzamelde MS-spots
 antenna {0}°	antenne {0}°
 Calcolo previsionale	Voorspellingsberekening
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Klik op een verbinding op de kaart of op een tabelregel voor de details van het contact en zijn wolk.
 DM4X (PSKReporter)	DM4X (PSKReporter)
 DX cluster	DX-cluster
 Documenti tecnici	Technische documenten
 Foto	Foto
 Mappa dei radar europei	Kaart van de Europese radars
-Nuvola	Wolk
 Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il meteor scatter	Live voorspelling en berekening van de efficiëntie van meteorenzwermen voor meteorscatter
 Raggio della mappa	Kaartstraal
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	MS-spots uit het tabblad "Gegevensverzameling". Voor elk contact toont de wolk waar de meest waarschijnlijke sporen zich concentreren voor die verbinding en dat tijdstip (spiegelende reflectie, som van de actieve zwermen). Gestippelde wolken = alleen sporadische meteoren. Spots met een station buiten de kaart worden niet getekend; net binnengekomen spots (minder dan 3 minuten) knipperen een minuut lang.
 Spot da mostrare	Te tonen spots
 Stazione	Station
 Traffico MS in diretta · {0}	MS-verkeer live · {0}
@@ -571,8 +560,6 @@ Traffico in diretta	Verkeer live
 Traffico meteor scatter in diretta	Meteorscatter-verkeer live
 a cura di	door
 hot spot (solo sporadiche) {0}	hot spot (alleen sporadische) {0}
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	wolk niet te berekenen voor deze verbinding (te kort of te lang)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	wolk {0}: {1:F0} % van de reflecties, {2:F0} × {3:F0} km, as op {4:F0}°
 sporadiche	sporadische
 ultime 24 ore	laatste 24 uur
 ultime {0} ore	laatste {0} uur
@@ -584,7 +571,6 @@ versione	versie
 ultima ora	laatste uur
 Live e dati real-time	Live en realtimegegevens
 Nessun dato del radar: scaricalo dalla sottolinguetta Live e dati real-time › Flusso radar.	Geen radargegevens: download ze in het subtabblad Live en realtimegegevens › Radarflux.
-nessun dato radar: vedi Live e dati real-time › Flusso radar	geen radargegevens: zie Live en realtimegegevens › Radarflux
 Argomenti di partenza	Standaardonderwerpen
 Calcolo per {0} UTC	Berekening voor {0} UTC
 Calcolo per: adesso	Berekening voor: nu
@@ -620,21 +606,13 @@ auto (AMS)	auto (AMS)
 -> punto medio sotto l'orizzonte alla quota delle scie: tratta oltre la portata geometrica del singolo salto (servono scie ad almeno {0:F0} km)	-> middelpunt onder de horizon op spoorhoogte: traject voorbij het geometrisch bereik van één sprong (sporen op minstens {0:F0} km hoogte nodig)
 ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d'antenna esclusi)	TRAJECTDEMPING (onderdicht spoor, McKinley 1961 en ITU-R P.843; zonder antennewinst)
 Angolo β tra scia e tratta (McKinley completo)	Hoek β tussen spoor en traject (volledige McKinley)
-Come DJ5HG	Zoals DJ5HG
 Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.	Hieruit: sporen in de E-laag op ca. 90 km (SKiYMET-radar), elevatieformule, Hot A / Hot B, side-scatter, trajectdemping, IARU-pingduur.
 Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)	Spoordichtheid q = {0:E1} elektronen/m. Referenties: 172-190 dB (berekeningen van G4BAO, geciteerd door GM8JBJ), 200 dB gemiddeld op 144 MHz (OH5IY)
-Impostazione del calcolo:	Rekeninstelling:
 John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 1952; cita i calcoli di John Worsnop G4BAO, 172-190 dB)	John GM8JBJ - Meteor scatter path loss, hamradio.engineering (naar Kaiser & Closs 1952; citeert de berekeningen van John Worsnop G4BAO, 172-190 dB)
 Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot	Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): vaste referentie in dB, lange sporen bij een lage radiant,\n    curven van de trajecten vanuit Hamburg en vanuit München; AMS-tabel van J. Richardson voor de afstand van de hotspots
-Personalizzata	Aangepast
 Prudente	Voorzichtig
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Spoorhoogte en opties met de hand gekozen. Wordt vanzelf geselecteerd als je de hoogte, het vakje "van de radar", de lange sporen of de hoek β wijzigt.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Vaste hoogte van 102 km, langere sporen bij een lage radiant en hoek β, zoals in "Die Geometrie von Meteorscatterverbindungen" van DJ5HG (2004).\nVergelijking met zijn curven: gemiddeld 2 dB lager, typische afwijking 5 dB; radianten langs het traject overheersen.
 Raccomandazione ITU-R P.843-1 (1997): angolo beta tra scia e piano della tratta, raggio iniziale della scia, quota media in funzione della frequenza	Aanbeveling ITU-R P.843-1 (1997): hoek beta tussen spoor en trajectvlak, beginstraal van het spoor, gemiddelde hoogte als functie van de frequentie
 TRATTA OLTRE L'ORIZZONTE DELLA SCIA: con le scie a {0:F1} km il punto medio è {1:F1}° sotto l'orizzonte. Servono scie ad almeno {2:F0} km di quota: collegamento possibile solo con le scie più alte, efficienze e attenuazioni sono al limite del modello.	TRAJECT VOORBIJ DE SPOORHORIZON: met sporen op {0:F1} km ligt het middelpunt {1:F1}° onder de horizon. Sporen op minstens {2:F0} km hoogte nodig: verbinding alleen mogelijk met de hoogste sporen, efficiënties en dempingen liggen aan de grens van het model.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Aan (voorzichtig, startinstelling): het vermogen van elk spoor volgt de volledige formule van McKinley en ITU-R P.843, 1 / (1 − cos²β sin²φ): sporen die het trajectvlak kruisen leveren 10-15 dB minder dan sporen die erin liggen, en geen enkel spoor wordt overschat.\nEffect: de radianten langs het traject overheersen, niet de loodrechte; de curven van DJ5HG volgen het verloop over de uren beter, met diepe minima bij een lage radiant.\nUit: elk spoor weegt alsof het in het trajectvlak ligt (β = 0), zoals tot en met versie 1.6: volgt de regel van de radianten loodrecht op het traject (SM6FHZ, DH9GCD), maar overschat de sporen die het vlak kruisen.
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	In de demping (β = 90°, voorzichtig): beginstraal van het spoor {0:F1} dB (r0 = {1:F2} m op de gemiddelde ITU-hoogte van {2:F1} km voor {3:F0} MHz). Met het spoor in het trajectvlak (β = 0°, gunstigste geval) daalt de demping tot {4:F1} dB ({5:F1} dB) en stijgt de marge tot {6:+0.0;-0.0} dB
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Voorzichtigste waarden, startinstelling: spoorhoogte gemeten door de Collm-radar (vakje "van de radar"), normale sporen, hoek β aan.\nVergelijking met de curven van DJ5HG (Quadrantiden, trajecten vanuit Hamburg): gemiddeld 7 dB lager, met hetzelfde verloop over de uren (vormafwijking ongeveer 3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Voorzichtige waarden: spoor dat het trajectvlak kruist (β = 90°, ongunstigste geval), inclusief de beginstraal van het spoor (ITU-R P.843) op de gemiddelde echohoogte voor elke frequentie
 FONTE	BRON
 RILIEVO	CONTROLE
@@ -656,7 +634,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Berekent k = 3,75·log10 r voor elke nu actieve zwerm (r uit de GMN-tabel, anders uit de IMO-catalogus) en neemt het met de ZHR gewogen gemiddelde.\nTheorie: met massa-index s = 1 + 2,5·log10 r schaalt het aantal sporen boven een vaste drempel met λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nStandaard blijft k = 3 (ervaringsregel van SM6FHZ), voorzichtiger: een lagere k voorspelt meer reflecties op hoge frequenties.\nLet op: de tellingen van Collm zijn vooral sporadische meteoren, waarvoor het GMN geen r publiceert.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Cameratelling, geen flux: hangt af van hoeveel stations een heldere, donkere hemel hebben.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Afstand tussen de radiant van het programma en die van het MDC: mediaan {0:F1}°, maximum {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Twee opvattingen over de geometrie, met verschillende bronnen.\nAan (voorzichtig, standaard): volledige formule van McKinley (1961) en ITU-R P.843, 1 / (1 − cos²β sin²φ), waarbij β de hoek is tussen het spoor en het vlak van de verbinding. Sporen die het vlak kruisen zijn 10-15 dB minder waard dan sporen die erin liggen en geen spoor wordt overschat: radianten in lijn met de verbinding overheersen. Met deze keuze volgt YA-MS de vorm van de uurcurves van DJ5HG (2004) beter.\nUit: elk spoor telt alsof het in het vlak van de verbinding ligt (β = 0), zoals tot versie 1.6. De klassieke radioamateurregel geldt: de beste radiant staat 15-70° hoog en dwars op de verbinding, een radiant in lijn is marginaal (SM6FHZ, DH9GCD, meteor-mcp van qso-graph).\nDe twee opvattingen zijn nog niet met onafhankelijke metingen vergeleken: het vakje "Klassiek oordeel" toont uur per uur het oordeel van de klassieke regel onder de efficiëntie.
 GMN oggi	GMN vandaag
 Giudizio classico	Klassiek oordeel
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} bevestigde banen van {1} tot {2} UTC, waarvan {3} sporadisch. Cameratelling, geen flux. Gegevens CC BY 4.0.
@@ -670,7 +647,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = exponent van de frequentieomrekening uit de populatie-index r (GMN indien beschikbaar, anders IMO): k = 3,75·log10 r. IAU MDC: oplossingen gepubliceerd in de catalogus van het IAU Meteor Data Center; Δ = IMO-catalogus van het programma min mediaan van de MDC-oplossingen (radiant vergeleken bij dezelfde zonslengte). GMN vandaag: banen bevestigd in het laatste dagbestand van het Global Meteor Network (telling, geen flux).
 k dagli indici di popolazione	k uit de populatie-indices
 Δ radiante	Δ radiant
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Twee opvattingen over de geometrie, met verschillende bronnen.\nAan (voorzichtig, standaard): volledige formule van McKinley (1961) en ITU-R P.843, 1 / (1 − cos²β sin²φ), waarbij β de hoek is tussen het spoor en het vlak van de verbinding. Sporen die het vlak kruisen zijn 10-15 dB minder waard dan sporen die erin liggen en geen spoor wordt overschat: radianten in lijn met de verbinding overheersen. Met deze keuze volgt YA-MS de vorm van de uurcurves van DJ5HG (2004) beter.\nUit: elk spoor telt alsof het in het vlak van de verbinding ligt (β = 0), zoals tot versie 1.6. De klassieke radioamateurregel geldt: de beste radiant staat 15-70° hoog en dwars op de verbinding, een radiant in lijn is marginaal (SM6FHZ, DH9GCD, meteor-mcp van qso-graph).\nEen eerste vergelijking met de BRAMS-tellingen in Sonneberg (Perseïden 2026, 471 km) onderscheidt ze niet: het vakje "Klassiek oordeel" toont uur per uur het oordeel van de klassieke regel onder de efficiëntie.
 ... e altri {0}	... en nog {0}
 Aggiorna adesso	Nu bijwerken
 Aggiornamenti	Updates
@@ -681,7 +657,6 @@ Apri la pagina delle release	Releasepagina openen
 Chiudi	Sluiten
 Continua senza	Doorgaan zonder
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Controleer de internetverbinding, of download het volledige pakket opnieuw van de releasepagina.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Controleert op GitHub of er een nieuwere versie van YA-MS is en installeert die zo ja; controleert ook dat er geen programmabestanden ontbreken.
 Controllo degli aggiornamenti su GitHub...	Zoeken naar updates op GitHub...
 File mancanti	Ontbrekende bestanden
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Het programma downloadt het pakket {0}, vervangt zijn bestanden, behoudt de map data (gewijzigde programmabestanden worden eerst gekopieerd naar data/backup) en herstart.
@@ -702,12 +677,10 @@ Scaricati {0} file mancanti.	{0} ontbrekende bestanden gedownload.
 Scaricati {0} file su {1}.	{0} van {1} bestanden gedownload.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} is geïnstalleerd. Het programma start nu opnieuw.
 YA-MS è aggiornato (versione {0}).	YA-MS is up-to-date (versie {0}).
-YA-MS.app non trovato nel pacchetto	YA-MS.app niet gevonden in het pakket
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	{0} bestanden in de map data zijn vervangen: de vorige kopieën staan in data/backup/v{1}.
 {0} non trovato nel pacchetto	{0} niet gevonden in het pakket
 È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} is beschikbaar (dit is {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Zelfs met de lob op 0° is het niet genoeg: er zijn sporen op minstens {0:F0} km nodig.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	De padindex in het huidige uur, de overheersende kant en de aanbevolen Hot spot. Alleen getoond als de gekozen dag vandaag is.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Het uur van de gekozen dag met de hoogste padindex (som van ZHR × rendement van alle actieve zwermen) en de kant van het pad waar de meeste reflecties vandaan komen.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	De formule van DH9GCD (blauwe rijen) houdt geen rekening met de horizon of de lob, daarom geeft ze ook hier waarden.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	De zwerm met de hoogste bijdrage (ZHR × rendement) op de gekozen dag, met het uur, de kant en de twee beste antennerichtingen.
@@ -715,18 +688,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Geen Hot spot aanbevolen: de twee stations zien geen gemeenschappelijke zone van de laag (zie de waarschuwing)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Voor een berekening: elevatie van de lob van {0:F1}° of minder, of sporen op minstens {1:F0} km.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Voor een berekening: elevatie van de lob van {0:F1}° of minder.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Verwachte reflecties per uur op de gekozen band, verkregen door de tellingen van de radar van Collm om te zetten met de regels van SM6FHZ. Vereist de radargegevens (Live en realtime gegevens › Radarflux). Hangt niet af van de geometrie van het pad.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	geen waarde: de {0} actieve zwermen hebben de hele dag de radiant onder de horizon of in een ongunstige positie voor dit pad (rendement onder 1 %)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	geen waarde: op deze dag is er geen actieve zwerm met een ZHR van minstens 1 (IMO-catalogus)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	geen waarde: de twee stations zien geen gemeenschappelijke zone van de E-laag (zie de waarschuwing hieronder)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Hoe de elevatie van de lob telt.\nAan (standaard): de reflectiepunten worden gewogen met het verticale diagram van de antenne van elk station. De lob heeft zijn maximum bij de ernaast ingevulde elevatie en de verticale breedte berekend uit de boom (curve VE7BQH, Kraus); onder het maximum laat de grond de winst tot nul aan de horizon dalen. Een laag punt telt minder, maar het telt: op een lang pad verdwijnt het rendement niet.\nUit: de elevatie van de lob is een harde grens (zoals tot versie 1.8.0). Punten die een van beide stations onder die elevatie ziet, tellen niet; op een lang pad met de lob enkele graden hoog kunnen alle rendementen 0 zijn.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Elevatie van het maximum van de verticale antennelob. Een richtantenne vast op 0° heeft door de grondreflectie toch haar hoofdlob enkele graden boven de horizon (meestal 3-8°, afhankelijk van de antennehoogte in golflengten).\nMet "antennediagram" aan is deze waarde het maximum van de lob: punten eronder wegen steeds minder tot nul aan de horizon, punten erboven volgen de verticale lob berekend uit de boom. Met het vakje uit is het een harde grens: punten eronder tellen niet.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	GEEN GEMEENSCHAPPELIJKE ZONE: met sporen op {0:F1} km ziet elk station de laag alleen tot de horizon, op {1:F0} km, maar het middelpunt van het pad ({2:F0} km) ligt op {3:F0} km. Geen enkel reflectiepunt is zichtbaar voor beide stations, dus alle rendementen zijn 0.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Bereik op spoorhoogte tot de horizon: {0:F0} km. Antennelob met maximum op {1:F1}° en verticale breedte {2:F0}° bij -3 dB: punten buiten de lob wegen minder, die onder het maximum dalen tot nul aan de horizon
 Servono scie ad almeno {0:F0} km.	Er zijn sporen op minstens {0:F0} km nodig.
 Spiegazione del calcolo dell'efficienza	Uitleg van de rendementsberekening
 diagramma d'antenna	antennediagram
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Twee opvattingen over de geometrie, met verschillende bronnen.\nAan (voorzichtig, standaard): volledige formule van McKinley (1961) en ITU-R P.843, 1 / (1 − cos²β sin²φ), waarbij β de hoek is tussen het spoor en het vlak van de verbinding. Sporen die het vlak kruisen zijn 10-15 dB minder waard dan sporen die erin liggen en geen spoor wordt overschat: radianten in lijn met de verbinding overheersen. Met deze keuze volgt YA-MS de vorm van de uurcurves van DJ5HG (2004) beter. Op lange paden verlaagt ze de waarden sterk: JN70CN – JO76QP (1791 km), Geminiden van 14/12/2026, 98 % met het vakje uit en 13 % aan.\nUit: elk spoor telt alsof het in het vlak van de verbinding ligt (β = 0), zoals tot versie 1.6. De klassieke radioamateurregel geldt: de beste radiant staat 15-70° hoog en dwars op de verbinding, een radiant in lijn is marginaal (SM6FHZ, DH9GCD, meteor-mcp van qso-graph).\nEen eerste vergelijking met de BRAMS-tellingen in Sonneberg (Perseïden 2026, 471 km) onderscheidt ze niet: het vakje "Klassiek oordeel" toont uur per uur het oordeel van de klassieke regel onder de efficiëntie.
 Manuale d'uso	Gebruikershandleiding
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Hoofdstukken: installatie, venster, station en pad, voorspellingsberekening, geometrie, rendement, voorspellingen, live gegevens, zwermen, vakkenkaart, documenten, datamap, werkwijzen, problemen
 PROCEDURA	WERKWIJZE
@@ -755,7 +725,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Gedownload bestand ongeldig ({0} bruikbare regels): CALL3 niet gewijzigd.
 Mercatore	Mercator
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Met de hand ingevoerde roepletters en locator (data/CALL3-MANUALE.TXT): ze gaan boven alles, zelfs boven de locator die het station zelf stuurt.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Wolk: deel van de bruikbare reflecties van dat traject, op dat uur, dat valt in de meest waarschijnlijke wolk op de kaart (spiegelende reflectie op de sporen, som van de actieve zwermen). Hoe hoger, hoe meer de goede sporen in één gebied geconcentreerd zijn om de antenne op te richten. "sporadisch" = geen actieve zwerm geeft bruikbare reflecties: alleen sporadische meteoren blijven over, verspreid aan beide kanten van het traject (gestippelde wolken).
 Proiezione della mappa	Kaartprojectie
 Salva	Opslaan
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Downloadt de nieuwste CALL3.TXT van MMMonVHF (www.mmmonvhf.de), controleert hem (minstens 100.000 geldige regels, anders verandert er niets), bewaart de vorige in data/call3.bak en vervangt hem. Handmatige invoer, toegevoegde bestanden, clustercorrecties en geleerde locators blijven erboven en worden niet aangeraakt.
@@ -783,7 +752,6 @@ fermo	gestopt
 in ascolto su {0}:{1}	luistert op {0}:{1}
 non in ascolto: {0}	luistert niet: {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	pakketten {0}, decoderingen {1}, QSO's {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Deze filters uit YA-MS (CW, minimumafstand, frequentievensters, MS-modi, banden) gelden alleen voor het tabblad METEOR SCATTER: ze bepalen welke spots in de verzameling komen. De andere tabbladen krijgen alle spots en gebruiken hun eigen filters.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Ook de actieve monitors van de PSKReporter-kaart, zelfs zonder ontvangen spots (lege driehoeken, elke 5 minuten bijgewerkt)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	actieve monitor op de PSKReporter-kaart om {0} UTC, geen spots ontvangen
 {0} solo monitor attivi	{0} alleen actieve monitors
@@ -793,7 +761,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: een tegenstation antwoordt mij (bericht aan mijn station)
 Impostazioni	Instellingen
 Aspetto	Weergave
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	Thema en taal staan ook rechtsboven, naast de tabbladen.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Op GitHub naar een nieuwe versie zoeken (bij het starten en elke 30 minuten)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Automatische stille updates: downloaden, installeren en herstarten zonder te vragen
 Controlla adesso	Nu controleren
@@ -947,7 +914,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	De handtekening
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Het gedownloade pakket komt niet overeen met de handtekening: de update wordt niet uitgevoerd.
 Aggressiva	Offensief
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	In de trajectverzwakking (β = 90°, voorzichtig): beginstraal van het spoor {0:F1} dB (r0 = {1:F2} m op de echohoogte van {2:F1} km voor {3:F0} MHz). Met het spoor in het trajectvlak (β = 0°, beste geval) daalt de verzwakking tot {4:F1} dB ({5:F1} dB) en stijgt de marge tot {6:+0.0;-0.0} dB
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Met de hand gekozen opties. Wordt vanzelf geselecteerd als je een van de vakjes van de twee stijlen wijzigt.
 Ping più lunghi nei punti radenti (sec²φ)	Langere pings op scherende punten (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Offensieve voorspelling: elke keuze gaat naar het gunstige geval, altijd met gepubliceerde bronnen.\nSpoorhoogte van de Collm-radar, lange sporen bij een lage radiant (DJ5HG 2004), hoek β aan, breking uit het GFS-model, radiant tot −20° onder de horizon van het middelpunt, waargenomen duur (HamSCI MSQP) en langere pings op scherende punten (McKinley), exponent k uit de populatie-indices van de actieve zwermen, beginstraal volgens ITU-R P.843.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Voorzichtige voorspelling, standaard: elke keuze houdt de verwachting laag.\nSpoorhoogte van de Collm-radar, normale sporen, hoek β aan, breking uit, radiant afgekapt op de horizon van het middelpunt, theoretische duur λ² zonder bonus voor scherende punten, exponent k = 3 (SM6FHZ), beginstraal twee keer die van de ITU (Stober 2021).
@@ -1000,3 +966,375 @@ Osservato (tratte per stazione attiva)	Waargenomen (trajecten per actief station
 Previsto (indice degli sciami)	Voorspeld (zwermindex)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Geen spots op {0} MHz in de laatste 24 uur: start de gegevensverzameling (PSKReporter MQTT) en probeer het later opnieuw.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} trajecten berekend. Waargenomen maximum {3} UTC, voorspeld maximum {4} UTC. Correlatie tussen de curves: {5} (1 = zelfde vorm, 0 = geen verband).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M mijn roepnaam · %T zijn roepnaam · %R rapport (RST of RSQ) · %G4 en %G6 mijn locator · %QRG luister-kHz · %N volgnummer · %O en %H mijn en zijn achtervoegsel · %SO en %SH achtervoegsel met het cijfer
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, verzonden met drie cijfers (001): gaat bij elke „Log QSO” één omhoog met het type „RSQ en nummer”
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: de drie kHz-cijfers waarop je luistert, bijvoorbeeld 370 voor 144,370. Leeg: die van de werkfrequentie
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R met het type „RSQ en nummer”: eerste cijfer van 1 tot 5, de andere van 1 tot 9 (standaard 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: vereist is «<CALL1 CALL2> rapport» met -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (meer dan 50 tekens)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (zou worden uitgezonden als «{0}»)
+73 capito	73 begrepen
+73 ricevuto	73 ontvangen
+73 ricevuto: QSO finito, scrivilo nel log	73 ontvangen: QSO klaar, schrijf het in het log
+73 ricevuto: QSO finito, «Abilita TX» spento	73 ontvangen: QSO klaar, „TX aan” uit
+ALSA: formato non accettato ({0})	ALSA: formaat niet geaccepteerd ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: kan {0} niet openen ({1})
+Abilita TX	TX aan
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Aan (groen): luistert naar de audio-ingang van de radio. Klik om in of uit te schakelen.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Aan: aan het einde van de periode wordt de hele periode gedecodeerd. Uit: alleen de pings die je in het display aanklikt.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Aan: in MSK144 wordt een ping meteen gedecodeerd, zonder op het einde van de periode te wachten (zoals MSHV). Geldt voor live audio, niet voor WAV-bestanden.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Aan: „TX aan” gaat vanzelf uit als je gedurende de minuten uit Opties > Radio en audio niets aanraakt
+Accorda	Afstemmen
+Angolo β	Hoek β
+Antenne Yagi	Yagi-antennes
+Apri un WAV	WAV openen
+Apri un WAV…	WAV openen…
+Ascolto fermo	Luisteren gestopt
+Attenuazione	Demping
+Attenuazione di tratta	Paddemping
+Attività di banda	Bandactiviteit
+Audio in ricezione	Audio bij ontvangst
+Audio in trasmissione	Audio bij zenden
+Audio in trasmissione: {0}	Audio bij zenden: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Audio: {0}. Kies de ingang in ☰ > Opties > Radio en audio.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: start {0} (toestemming voor de microfoon?)
+Auto Seq: ora Tx{0}	Auto Seq: nu Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	Az.
+Azimut diretto verso il corrispondente	Directe azimut naar het tegenstation
+Banda	Band
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	Band (zenden standaard uit op 40, 70 en 222 MHz)
+Blocca	Vast
+Boom Yagi, m	Yagi-boom, m
+Broker MQTT pubblici	Openbare MQTT-brokers
+CAT con Hamlib rigctld	CAT met Hamlib rigctld
+CAT non collegato	CAT niet verbonden
+CAT: PTT rifiutato ({0})	CAT: PTT geweigerd ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING praat met rigctld van Hamlib (gratis), dat je apart start met het model van je radio, bijvoorbeeld „rigctld -m 3073 -r COM5 -s 19200” voor een IC-7300 (lijst van modellen: rigctl -l). Met CAT zet YA-PING de radio op de gekozen frequentie en kan het de PTT van CAT gebruiken.
+CAT: frequenza rifiutata ({0})	CAT: frequentie geweigerd ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld antwoordt niet op {0} (draait het?)
+Calcolo	Berekening
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Een andere regio of uitwisseling zet de standaardmacro's terug, zoals in MSHV. Het venster heeft zes Tx-regels: om CQ met de frequentie te roepen kopieer je Tx7 naar Tx6. In MSK144 kan een tekst buiten de standaardberichten mogelijk niet worden uitgezonden.
+Cancella	Wissen
+Cancella 1	Wissen 1
+Cancella 2	Wissen 2
+Carattere Inter	Lettertype Inter
+Cascata a due dimensioni (sempre, in questa versione)	Tweedimensionale waterval (altijd, in deze versie)
+Cerca	Zoeken
+Cerca il locatore del nominativo nell'archivio CALL3	Zoekt de locator van de roepnaam in het CALL3-archief
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; de medewerkers van GeographicLib.NET
+Chiedi conferma prima di girare l'antenna	Bevestiging vragen voordat de antenne draait
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	Linksklik op een ping: decoderen met het smalle venster; rechtsklik: dubbel venster
+Connesso a {0}	Verbonden met {0}
+Conteggi	Tellingen
+Contrasto: dB fra il fondo e il colore pieno	Contrast: dB tussen de achtergrond en de volle kleur
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	Controleert op GitHub of er een nieuwere versie van YA-PING is en installeert die zo nodig; controleert ook of er geen programmabestanden ontbreken.
+Corrispondente cancellato	Tegenstation gewist
+Corrispondente cancellato: «Abilita TX» spento	Tegenstation gewist: „TX aan” uit
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM en Gianluigi "Gigi" Sartori IV3GTH, ter nagedachtenis aan Angelo Farina IZ8IBB
+DTR sulla porta seriale	DTR op de seriële poort
+Data	Datum
+Decodifica	Decoderen
+Decodifica del ping a {0} s (finestra doppia)...	Ping op {0} s decoderen (dubbel venster)...
+Decodifica del ping a {0} s (finestra stretta)...	Ping op {0} s decoderen (smal venster)...
+Decodifica di nuovo il periodo precedente	Decodeert de vorige periode opnieuw
+Decodifica di {0} in {1}...	{0} decoderen in {1}...
+Decodifica in corso: riprova fra un attimo	Decodering bezig: probeer het zo meteen opnieuw
+Decodifica tutto	Alles decoderen
+Denis Vida e collaboratori	Denis Vida en medewerkers
+Diretta	Direct
+Durata del periodo (T/R)	Duur van de periode (T/R)
+Durata tra le bande	Duur tussen de banden
+Durata, su 144 MHz	Duur, t.o.v. 144 MHz
+Eff.	Eff.
+Efficienza	Efficiëntie
+Elevazione verso il punto medio {0:F1}°	Elevatie naar het middelpunt {0:F1}°
+Errore di invio: {0}	Fout bij verzenden: {0}
+Esci	Afsluiten
+Esponente da RMOB	Exponent uit RMOB
+Fattore K	Factor K
+Ferma TX	TX stoppen
+Ferma la trasmissione subito	Stopt de uitzending onmiddellijk
+Ferma subito la trasmissione e spegne «Abilita TX»	Stopt de uitzending onmiddellijk en zet „TX aan” uit
+File {0} · {1}	Bestand {0} · {1}
+Foto della schermata di avvio	Foto van het opstartscherm
+Frequenza (MHz) per {0} in {1}	Frequentie (MHz) voor {0} in {1}
+Frequenza RX	RX-frequentie
+Frequenza alla radio con CAT (Hamlib rigctld)	Frequentie naar de radio via CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	Werkfrequentie (klik om te wijzigen); standaard die van het Europese blad V3
+Frequenza di ricezione (Hz)	Ontvangstfrequentie (Hz)
+Frequenza di ricezione MSK144 (Hz)	Ontvangstfrequentie MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	Laagste frequentie van de waterval (Hz)
+Frequenza, MHz	Frequentie, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	Standaardfrequenties uit het Europese blad V3 (20-3-2025). Lege vakken gebruiken de grijze waarde; waar „vrije keuze” staat, vul je de frequentie zelf in.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	Geometrie
+Giappone HRO…	Japan HRO…
+Girare l'antenna?	Antenne draaien?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	Weergave van YA-MS in hetzelfde venster: voorspellingen, zwermen, radar, kaarten (F2 om te wisselen). De ontvangst gaat door.
+Grafica di YA-MS: {0}	Weergave van YA-MS: {0}
+Guadagno antenna dBi	Antennewinst dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A en B al in de lob: de directe richting volstaat
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: links, kijkend naar het tegenstation (voor hem is het B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: rechts, kijkend naar het tegenstation (voor hem is het A)
+HOT dal medio, km	HOT-afstand, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (leeg: A tot 70 MHz, B daarboven)
+Il QSO riparte da Tx1	Het QSO begint opnieuw bij Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	De locator is nodig voor de voorspellingen van het traject (berekeningen van YA-MS). Is hij leeg, dan geldt de locator uit de weergave van YA-MS.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	De huidige periode wordt gedecodeerd als ze voorbij is: klik op de vorige periode
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	Het ontvangstvolume regel je op de radio of in de systeemmixer.
+In ascolto: {0}	Luistert: {0}
+In onda: {0}	In de lucht: {0}
+Indice	Index
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Trajectindex over de 24 uren UTC: oranje kant A, paars kant B
+Indirizzo	Adres
+Indirizzo di rigctld	Adres van rigctld
+Inizio	Begin
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations en de Japanse HRO-waarnemers
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: bericht te lang (hoogstens 57 tekens)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; formule van DH9GCD
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	De antenne draait nooit vanzelf als het tegenstation verandert, en met „TX aan” of „Afstemmen” aan wordt er niets verzonden. De rotor antwoordt niet: YA-PING weet alleen dat de opdracht is vertrokken.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	De volledige formule van McKinley geldt bij een lage radiant: ze wordt gebruikt als de elevatie van de radiant op het middelpunt van het traject hoogstens deze waarde is (standaard 20°). Daarboven telt elk spoor alsof het in het vlak van het traject ligt (β = 0). Met 90° geldt ze altijd, zoals in YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Het zenden begint nooit vanzelf: je moet „TX aan” indrukken, in de gekozen TX-periode. „TX stoppen” onderbreekt het meteen. De watchdog zet „TX aan” uit als je die minuten niets aanraakt. Op 40, 70 en 222 MHz staat zenden standaard uit (Modi en frequenties).
+Larghezza della cascata (Hz)	Breedte van de waterval (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	De voorspellingen (HOT, aanbevolen kant, strook van 24 uur) gebruiken de berekeningen van YA-MS 1.8.35 van IC8TEM. Alle keuzes van de berekening, ook de hoek β van McKinley met de radiant tot 20° (aanpasbaar), staan in de weergave van YA-MS (knop „YA-MS” bovenaan, of F2), tabblad Voorspellingsberekening.
+Livello	Niveau
+Livello dell'audio in ingresso	Niveau van de inkomende audio
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	Niveau van de inkomende audio (houd het rond het midden, AGC van de radio uit)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	Audioniveau bij zenden: verhoog het tot de radio het juiste vermogen haalt zonder ALC (test met „Afstemmen”)
+Livello della riga bianca (curva di potenza)	Niveau van de witte lijn (vermogenscurve)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	Niveau van de witte lijn (vermogenscurve); klik: terug naar 0 dB
+Locator per nominativo	Locator per roepnaam
+Locatore	Locator
+Locatore (4 o 6 caratteri)	Locator (4 of 6 tekens)
+Locatore del corrispondente	Locator van het tegenstation
+Log QSO	Log QSO
+Log e rete	Log en netwerk
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter en KST-chat: in de volgende stappen van het plan (2 en 5).
+Log: manca il nominativo del corrispondente	Log: de roepnaam van het tegenstation ontbreekt
+Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} geschreven in {3}
+MSHV · in onda	MSHV · zendt uit
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: decodeert ook de korte berichten (MSK40) van andermans QSO's, zoals MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: korte berichten MSK40 (Sh), zoals MSHV
+Macro	Macro's
+Macro dei messaggi Tx…	Macro's van de Tx-berichten…
+Macro per regione	Macro's per regio
+Mappa	Kaart
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Slaat roepnaam en locator op in het CALL3-archief (vanuit de weergave van YA-MS, „Opslaan”)
+Messaggio non trasmissibile in {0}: {1}	Bericht niet uit te zenden in {0}: {1}
+Mia quota, m	Mijn hoogte, m
+Mio locatore	Mijn locator
+Modi e frequenze	Modi en frequenties
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	De kolom met bediening tonen in Voorspellingen > Berekening (hetzelfde als de knop „Bediening”)
+Mostra la grafica di YA-MS	Weergave van YA-MS tonen
+Mostra la grafica di YA-MS (F2)	Weergave van YA-MS tonen (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2 die de pings spaart: alleen korte impulsen (tot ongeveer 8 ms) ver boven de ruis worden onderdrukt; een ping van tientallen milliseconden blijft ongemoeid (zoals NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	Kies in de MSHV-weergave „Direct”, „HOT A” of „HOT B”: YA-PING stuurt die azimut naar het rotorprogramma. A ligt links en B rechts, kijkend naar het tegenstation: jouw A is zijn B.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	Geen audio (PulseAudio en ALSA ontbreken): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	Geen audio om op te slaan in dit paneel (de huidige periode kun je opslaan als ze voorbij is)
+Nessun audio in questo pannello	Geen audio in dit paneel
+Nessun periodo da decodificare	Geen periode om te decoderen
+Nessuno	Geen
+Nominativo	Roepnaam
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	Roepnaam van het tegenstation (dubbelklik op een decodering om hem daarvan over te nemen)
+Non ancora disponibile in questa versione.	Nog niet beschikbaar in deze versie.
+Numero	Nummer
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Getal: efficiëntie in procenten. Letter: kant van het traject, A links en B rechts. Blauwe regels: formule van DH9GCD.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	Opties
+Opzioni, file WAV, audio dal vivo	Opties, WAV-bestanden, live audio
+Opzioni…	Opties…
+Ore da −12 a +36	Uren −12 tot +36
+PTT non acceso: {0}	PTT niet ingeschakeld: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: kies de seriële poort in Opties > Radio en audio
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Gaat vanzelf naar het volgende bericht als het tegenstation je antwoordt (rapport, R+rapport, RR73/RRR, 73). In FSK441, JTMS, ISCAT en JT6M herkent het neurale netwerk het bericht als de woorden beschadigd zijn.
+Periodo TX quasi finito: si trasmette dal prossimo	TX-periode bijna voorbij: er wordt vanaf de volgende gezonden
+Periodo corrente	Huidige periode
+Periodo corrente · {0}	Huidige periode · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	Huidige periode: ontvangst of zenden, eerste of tweede, resterende seconden
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	Periode waarin wordt gezonden: eerste of tweede (klik om te wijzigen)
+Periodo precedente	Vorige periode
+Periodo precedente · {0}	Vorige periode · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; MQTT-stroom van Tom M0LTE
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier en de waarnemers van Radio Meteor Observatories On Line
+Ping più lunghi radenti (sec²φ)	Langere scherende pings (sec²φ)
+Porta UDP	UDP-poort
+Porta di rigctld	Poort van rigctld
+Porta seriale (RTS/DTR)	Seriële poort (RTS/DTR)
+Prev./ora	Voorsp./u
+Previsioni	Voorspellingen
+Prima ferma la trasmissione (Ferma TX)	Stop eerst de uitzending („TX stoppen”)
+Profondità 2: non ancora	Diepte 2: nog niet
+Profondità di decodifica 1 (quella di MSHV di serie)	Decodeerdiepte 1 (de standaard van MSHV)
+Programma del rotore	Rotorprogramma
+PulseAudio non disponibile: {0}	PulseAudio niet beschikbaar: {0}
+PulseAudio: lettura {0}	PulseAudio: lezen {0}
+PulseAudio: scrittura {0}	PulseAudio: schrijven {0}
+Punt.	Richting
+Quota scie, km	Spoorhoogte, km
+R+rapporto capito	R+rapport begrepen
+R+rapporto ricevuto	R+rapport ontvangen
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB van schijf…
+RRR capito	RRR begrepen
+RRR ricevuto	RRR ontvangen
+RSQ e numero	RSQ en nummer
+RTS sulla porta seriale	RTS op de seriële poort
+Radar meteorico di Collm	Meteorenradar Collm
+Radar meteorico di Sodankylä	Meteorenradar Sodankylä
+Radiante fino a −20°	Radiant tot −20°
+Radio e audio	Radio en audio
+Radio: PTT {0}	Radio: PTT {0}
+Radio: PTT {0}, CAT con rigctld	Radio: PTT {0}, CAT met rigctld
+Raggio della scia	Straal van het spoor
+Rapp.	Rapp.
+Rapporto	Rapport
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	Te verzenden rapport (MSK144: dB, bijv. -02 of +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	Regio 1
+Regione 2	Regio 2
+Regione 3	Regio 3
+Reset QSO	Reset QSO
+Resoconto completo	Volledig verslag
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Herinner me eraan AGC en noise blanker uit te zetten in de meteorscatter-modi
+Rientro CQ	Terug naar CQ
+Rifrazione GFS	GFS-refractie
+Riga bianca	Witte lijn
+Rimetti quelle di serie	Standaard terugzetten
+Ritardo PTT → audio (ms)	Vertraging PTT → audio (ms)
+Rotore	Rotor
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	Rotor staat stil: zet „TX aan” uit voordat je de antenne draait
+Rotore: il corrispondente è cambiato, niente inviato	Rotor: het tegenstation is veranderd, niets verzonden
+Rotore: niente inviato	Rotor: niets verzonden
+Rotore: {0}	Rotor: {0}
+Rotore: {0} inviato a {1}	Rotor: {0} verzonden naar {1}
+Salva 1	Opslaan 1
+Salva 2	Opslaan 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Slaat de huidige periode op in een WAV (12000 Hz, mono, 16 bit)
+Salva il periodo in un WAV	Periode opslaan in een WAV
+Salva il periodo precedente in un WAV	Slaat de vorige periode op in een WAV
+Salvato {0}	{0} opgeslagen
+Scambio (non in MSK144)	Uitwisseling (niet in MSK144)
+Sceglie questo messaggio per la trasmissione.	Kiest dit bericht om uit te zenden.
+Scie più lunghe (DJ5HG)	Langere sporen (DJ5HG)
+Scie, su 144 MHz	Sporen, t.o.v. 144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Schrijft het QSO in het log (data/ya-ping_log.adi, ADIF-formaat)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Vul roepnaam en locator in bij ☰ > Opties > Station
+Soglia con indice di massa	Drempel met massa-index
+Sperimentale	Experimenteel
+Spettro a una dimensione: non ancora	Eendimensionaal spectrum: nog niet
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	Je bekijkt een WAV-bestand: ga terug naar live audio (Monitor) om te zenden
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	HRO-station Ogaki; bakens JA2SDA (Toyokawa) en JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	Italiaans station (MSK144 op 70,210 MHz)
+Stile	Stijl
+Sua quota, m	Zijn hoogte, m
+Suo locatore	Zijn locator
+Svuota Attività di banda	Maakt Bandactiviteit leeg
+Svuota Frequenza RX	Maakt RX-frequentie leeg
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	Maakt roepnaam, locator, ontvangen rapport en richting leeg en gaat terug naar Tx1. Archief, log en antenne blijven ongemoeid.
+TX abilitata: si trasmette nel {0}° periodo	TX ingeschakeld: er wordt gezonden in periode {0}
+TX {0}° periodo	TX periode {0}
+Tema chiaro	Licht thema
+Tempo reale {0}: {1}	Realtime {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	Realtime: de pc kan het niet bijhouden, blok overgeslagen
+Tolleranza in frequenza (Hz)	Frequentietolerantie (Hz)
+Tolleranza in frequenza del decoder (Hz)	Frequentietolerantie van de decoder (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	Vaste toon op de Rx-frequentie om het vermogen af te regelen (hoogstens 30 s; opnieuw klikken stopt hem)
+Tono · Contrasto	Toon · Contrast
+Tono: sposta il fondo della cascata	Toon: verschuift de achtergrond van de waterval
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	Gaat terug naar CQ roepen (Tx6) en wist het tegenstation
+Torna all'audio dal vivo	Terug naar live audio
+Tram.	Onderg.
+Trasmesso: {0}	Verzonden: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	Zendt het gekozen bericht (Tx1–Tx6) uit in de gekozen TX-periode, tot je het uitzet. Begint nooit vanzelf.
+Trasmissione fermata	Uitzending gestopt
+Trasmissione nel primo periodo (spento: nel secondo)	Zenden in de eerste periode (uit: in de tweede)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Zenden toegestaan op {0} MHz (standaard uit op 40, 70 en 222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Zenden uit op {0} (Opties > Modi en frequenties)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Zenden uit op {0}: inschakelen in ☰ > Opties > Modi en frequenties
+Trasmissione: {0}	Uitzending: {0}
+Tratta e sciami	Traject en zwermen
+Tx 1°	Tx 1e
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} is leeg: vul het tegenstation in (of je roepnaam bij Opties > Station)
+Unione Internazionale delle Telecomunicazioni	Internationale Telecommunicatie-unie
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	Universiteit Leipzig (LIM) en IAP Kühlungsborn
+VOX (nessun comando)	VOX (geen opdracht)
+Valori	Waarden
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	MSHV-weergave: meteorscatter-display, decoderingen en berichten (F2 om te wisselen)
+Vista dall'alto	Bovenaanzicht
+Watchdog TX (minuti)	TX-watchdog (minuten)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	TX-watchdog: al {0} minuten geen actie, „TX aan” uit
+YA-PING - nessuna connessione	YA-PING - geen verbinding
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING neemt op met 48000 Hz en werkt met 12000 Hz; bij zenden stuurt het audio van 48000 Hz. Linux: PulseAudio/PipeWire, anders ALSA; Windows: waveIn/waveOut (ook Windows 7); Mac: systeemaudio.
+YA-PING.app non trovato nel pacchetto	YA-PING.app niet gevonden in het pakket
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT en PstRotator gebruiken hetzelfde bericht, UDP-poort 12000. Zet in PstRotator de UDP-besturing aan; in YA-ROT staat ze standaard aan. Draaien ze allebei op dezelfde pc, geef ze dan verschillende poorten.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	Draaggolf-ZAP: vaste draaggolven (birdies, storingen) tussen 200 en 2800 Hz worden herkend in het gemiddelde spectrum en verwijderd met smalle notchfilters, hoogstens 4 (zoals NBMODES). In MSK144 werkt ook de notch van de MSHV-decoder.
+ZAP portanti	ZAP dragers
+a scelta	vrije keuze
+audio spento	audio uit
+audio {0} dB	audio {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	er is een rapport, maar het is niet leesbaar: ik wacht op de volgende ping
+chiamo {0}	ik roep {0}
+decoder {0} non presente in questa compilazione	decoder {0} niet aanwezig in deze build
+decodifica precedente ancora in corso: periodo saltato	vorige decodering nog bezig: periode overgeslagen
+eff. {0}%, {1}:30, lato {2}	eff. {0}%, {1}:30, kant {2}
+errore	fout
+errore del decoder {0}: {1}	fout van de decoder {0}: {1}
+errore del tempo reale: {0}	realtime-fout: {0}
+file WAV	WAV-bestand
+fino a	tot
+k dagli indici	k uit indices
+la riga non sembra del QSO con {0}	de regel lijkt niet bij het QSO met {0} te horen
+le due stazioni non vedono una zona comune	de twee stations zien geen gemeenschappelijke zone
+locatore	locator
+locatore non valido	ongeldige locator
+messaggio non codificabile	bericht niet te coderen
+nessuna porta trovata	geen poort gevonden
+non disponibile	niet beschikbaar
+per me da {0}, ma il QSO è con {1}	voor mij van {0}, maar het QSO is met {1}
+pesa di più	weegt het zwaarst
+predefinito	standaard
+quota delle scie	spoorhoogte
+radiante basso lungo la tratta: ascolta	lage radiant langs het traject: luister
+radiante troppo alto (oltre {0}°)	radiant te hoog (boven {0}°)
+radio	radio
+rapporto capito	rapport begrepen
+rapporto ricevuto	rapport ontvangen
+risponde con i nominativi	antwoordt met de roepnamen
+risposta al CQ	antwoord op de CQ
+risposta capita	antwoord begrepen
+risposta con R+rapporto	antwoord met R+rapport
+risposta con rapporto	antwoord met rapport
+scegli	kies
+scrivi il tuo locatore in Opzioni > Stazione	vul je locator in bij Opties > Station
+scrivi nominativo e locatore	vul roepnaam en locator in
+tempo scaduto	tijd verstreken
+terreno	terrein
+tono di accordo	afstemtoon
+tratta oltre l'orizzonte della scia	traject voorbij de horizon van het spoor
+un HOT è già nel lobo dell'antenna	één HOT ligt al in de antennelob
+zona comune da {0:F0}° a {1:F0}°	gemeenschappelijke zone van {0:F0}° tot {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nindex {1:F1}, kant {2}
+{0}  con {1}	{0}  met {1}
+{0} (rete neurale)	{0} (neuraal netwerk)
+{0} nuova	{0} nieuw
+{0} nuove	{0} nieuw
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} gekozen. Kies YA-ROT of PstRotator in ☰ > Opties > Rotor om de antenne te draaien
+{0}, ora Tx{1}	{0}, nu Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klik: stuurt deze richting naar de rotor die in Opties > Rotor is gekozen.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klik: stuurt deze richting naar de rotor die in ☰ > Opties > Rotor is gekozen.
+{0}. QSO completo: scrivilo nel log	{0}. QSO compleet: schrijf het in het log
+{0}: locatore non trovato nell'archivio CALL3	{0}: locator niet gevonden in het CALL3-archief
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1} regel ({2} andere al in realtime) in {3} ms
+{0}: {1} riga in {2} ms	{0}: {1} regel in {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: {1} regels ({2} andere al in realtime) in {3} ms
+{0}: {1} righe in {2} ms	{0}: {1} regels in {2} ms
+«Abilita TX» spento	„TX aan” uit
