@@ -34,8 +34,8 @@ namespace YAMS
         IndexBars bars24;
         ProfileView profile; TableView gridBands; Control geoReport, geoSummary;
 
-        /// <summary>Testo breve in italiano; nelle altre lingue la traduzione del testo intero.</summary>
-        static string It(string brief, string full) { return Lang.Code == "it" ? brief : Lang.T(full); }
+        /// <summary>Testo breve; se una lingua non ha ancora la traduzione breve, vale quella del testo intero.</summary>
+        static string It(string brief, string full) { return Lang.Code == "it" || Lang.Ha(brief) || !Lang.Ha(full) ? Lang.T(brief) : Lang.T(full); }
 
         /// <summary>Comando basso (classe «c» di App.axaml), per stare nelle righe della colonna.</summary>
         static T Cx<T>(T c, double width = double.NaN) where T : Control
@@ -110,13 +110,12 @@ namespace YAMS
             p.Children.Add(lblDxCall3);
 
             p.Children.Add(ColSep());
-            string[] tips = { "Azimut diretto verso il corrispondente", "HOT A: a sinistra guardando verso il corrispondente (per lui è la B)", "HOT B: a destra guardando verso il corrispondente (per lui è la A)" };
             for (int i = 0; i < 3; i++)
             {
                 Aim a = (Aim)i;
                 ToggleButton b = new ToggleButton { Content = HotSpots.Name(a), HorizontalAlignment = HorizontalAlignment.Stretch, IsEnabled = false };
                 b.Classes.Add("aim"); Cx(b);
-                ToolTip.SetTip(b, tips[i] + ". Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.");
+                ToolTip.SetTip(b, Lang.F("{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.", HotSpots.Aiuto(a)));
                 b.Click += async (s, e) => await ChooseAim(a);
                 aimBtn[i] = b; p.Children.Add(b);
             }
@@ -124,7 +123,7 @@ namespace YAMS
             p.Children.Add(ColSep());
             p.Children.Add(ColRow(It("Quota scie, km", "Quota scie km"), Cx(numLayer, 58)));
             p.Children.Add(ColLine(Cx(chkLayerRadar)));
-            p.Children.Add(ColRow(It("Elevazione lobo °", "Elevazione lobo °"), Cx(numElev, 58)));
+            p.Children.Add(ColRow(Lang.T("Elevazione lobo °"), Cx(numElev, 58)));
             p.Children.Add(ColRow(It("Boom Yagi, m", "Antenna Yagi: boom m"), Cx(numBoom, 58)));
             lblAnt.FontSize = 11; lblAnt.Margin = new Thickness(0); lblAnt.TextTrimming = TextTrimming.CharacterEllipsis;
             WhenChanged(lblAnt, TextBlock.TextProperty, () => ToolTip.SetTip(lblAnt, lblAnt.Text));
@@ -221,8 +220,8 @@ namespace YAMS
         TableView MakeSkyTable()
         {
             string[] full = { Lang.T("Sciame"), Lang.T("Sigla"), Lang.T("ZHR ora"), Lang.T("Azimut"), Lang.T("Elev."), Lang.T("Effic. %"), Lang.T("Lato"), Lang.T("Punt. migliore"), Lang.T("Sorge"), Lang.T("Tramonta") };
-            string[] brief = { "Sciame", "Sigla", "ZHR", "Az.", "Elev.", "Eff.", "Lato", "Punt.", "Sorge", "Tram." };
-            List<string> cols = new List<string>(Lang.Code == "it" ? brief : full), tips = new List<string>(full);
+            string[] brief = { full[0], full[1], "ZHR", It("Az.", "Azimut"), full[4], It("Eff.", "Effic. %"), full[6], It("Punt.", "Punt. migliore"), full[8], It("Tram.", "Tramonta") };
+            List<string> cols = new List<string>(brief), tips = new List<string>(full);
             List<double> w = new List<double>(SkyWidths);
             List<int> al = new List<int>(new int[SkyCols]);
             for (int h = 0; h < 24; h++) { cols.Add(h.ToString("00")); tips.Add(h.ToString("00") + ":00-" + h.ToString("00") + ":59 UTC"); w.Add(16); al.Add(1); }
@@ -307,21 +306,24 @@ namespace YAMS
         }
 
         // ------------------------------------------------------------ numeri della tratta e avvisi brevi
+        /// <summary>Avviso breve; vuoto se la lingua non ce l'ha (allora si mostra il testo intero).</summary>
+        static string Breve(string it, params object[] valori) { return Lang.Code == "it" || Lang.Ha(it) ? new Frase(it, valori).ToString() : ""; }
+
         void UpdateBriefs()
         {
             if (lblPathShort == null) return;
             Action<TextBlock, Border, TextBlock, string> show = (b, box, full, it) =>
             {
                 b.IsVisible = box != null && box.IsVisible;
-                b.Text = "⚠ " + (Lang.Code == "it" ? it : full.Text);
+                b.Text = "⚠ " + (it.Length > 0 ? it : full.Text);
                 ToolTip.SetTip(b, full.Text);
             };
             bool both = model != null && model.HotA != null && model.HotB != null && model.HotA.InLobe && model.HotB.InLobe;
-            show(briefLobe, boxLobeWarn, lblLobeWarn, both ? "HOT A e B già nel lobo: basta la direzione diretta" : "un HOT è già nel lobo dell'antenna");
-            show(briefZone, boxNoZoneSky, lblNoZoneSky, "le due stazioni non vedono una zona comune");
-            show(briefHor, boxHorizon, lblHorizon, "tratta oltre l'orizzonte della scia");
-            show(briefHigh, boxHighRad, lblHighRad, "radiante troppo alto (oltre " + HighRadiantDeg.ToString("F0") + "°)");
-            show(briefLow, boxLowAlong, lblLowAlong, "radiante basso lungo la tratta: ascolta");
+            show(briefLobe, boxLobeWarn, lblLobeWarn, Breve(both ? "HOT A e B già nel lobo: basta la direzione diretta" : "un HOT è già nel lobo dell'antenna"));
+            show(briefZone, boxNoZoneSky, lblNoZoneSky, Breve("le due stazioni non vedono una zona comune"));
+            show(briefHor, boxHorizon, lblHorizon, Breve("tratta oltre l'orizzonte della scia"));
+            show(briefHigh, boxHighRad, lblHighRad, Breve("radiante troppo alto (oltre {0}°)", HighRadiantDeg.ToString("F0")));
+            show(briefLow, boxLowAlong, lblLowAlong, Breve("radiante basso lungo la tratta: ascolta"));
             if (model == null || !model.Valid) { lblPathShort.Text = ""; return; }
             List<string> l = new List<string> { Lang.F("Tratta {0}: {1:F0} km, az. {2:F0}°", PathLabel(), model.DistKm, model.BearingHomeToDx) };
             foreach (HotPoint h in new[] { model.HotA, model.HotB })
@@ -379,7 +381,7 @@ namespace YAMS
         {
             geoReport = report; geoReport.IsVisible = false;
             profile = new ProfileView { Margin = new Thickness(8) };
-            gridBands = MakeTable(new[] { Lang.T("Banda MHz"), It("Attenuazione", "ATTENUAZIONE DI TRATTA"), It("Scie, su 144 MHz", "Scie, su 144 MHz"), It("Durata, su 144 MHz", "Durata, su 144 MHz") }, new double[] { 80, 100, 110, 110 });
+            gridBands = MakeTable(new[] { Lang.T("Banda MHz"), Lang.T("Attenuazione"), Lang.T("Scie, su 144 MHz"), Lang.T("Durata, su 144 MHz") }, new double[] { 80, 100, 110, 110 });
             gridBands.Selectable = false; gridBands.RowHeight = 24; gridBands.HeaderLines = false;
             DockPanel right = new DockPanel();
             DockTop(right, gridBands);
@@ -393,7 +395,7 @@ namespace YAMS
 
         ToggleButton ReportToggle()
         {
-            ToggleButton b = new ToggleButton { Content = It("Resoconto completo", "Resoconto completo") };
+            ToggleButton b = new ToggleButton { Content = Lang.T("Resoconto completo") };
             b.Classes.Add("aim");
             b.IsCheckedChanged += (s, e) => { geoReport.IsVisible = b.IsChecked == true; geoSummary.IsVisible = b.IsChecked != true; };
             return b;
@@ -415,12 +417,12 @@ namespace YAMS
         }
 
         // ------------------------------------------------------------ ora migliore e sciame migliore: breve nella finestra bassa
-        string bestFull = "", bestShort = "", showerFull = "";
+        string bestFull = "", bestShort = "", showerFull = "", showerShort = "";
         void ShowBest()
         {
             if (glBest == null) return;
             glBest.Text = compact ? bestShort : bestFull;
-            glShower.Text = compact && Lang.Code == "it" ? showerFull.Replace("\nefficienza ", "\neff. ").Replace("% alle ", "%, ") : showerFull;
+            glShower.Text = compact ? showerShort : showerFull;
         }
     }
 }

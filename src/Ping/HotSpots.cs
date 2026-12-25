@@ -50,7 +50,10 @@ namespace YAPING
         /// <summary>Gradi interi da 0 a 359 (359,6 diventa 0).</summary>
         public int Az(Aim a) => Deg(a == Aim.HotA ? AzA : a == Aim.HotB ? AzB : DirectAz);
         public static int Deg(double az) => (((int)Math.Round(az, MidpointRounding.AwayFromZero)) % 360 + 360) % 360;
-        public static string Name(Aim a) => a == Aim.HotA ? "HOT A" : a == Aim.HotB ? "HOT B" : "Diretta";
+        public static string Name(Aim a) => a == Aim.HotA ? "HOT A" : a == Aim.HotB ? "HOT B" : Lang.T("Diretta");
+        /// <summary>Spiegazione della direzione, per i fumetti.</summary>
+        public static string Aiuto(Aim a) => a == Aim.HotA ? Lang.T("HOT A: a sinistra guardando verso il corrispondente (per lui è la B)")
+            : a == Aim.HotB ? Lang.T("HOT B: a destra guardando verso il corrispondente (per lui è la A)") : Lang.T("Azimut diretto verso il corrispondente");
     }
 
     /// <summary>YA-ROT e PstRotator ascoltano lo stesso messaggio UDP (porta 12000 di serie). Non c'è risposta: si sa solo che è partito.</summary>

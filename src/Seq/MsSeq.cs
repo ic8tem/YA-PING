@@ -103,7 +103,8 @@ namespace YAPING.Seq
         public bool QsoDone;               // lo scambio e' completo: si puo' scrivere nel log
         public bool StopTx;                // QSO finito
         public bool FromNet;               // l'ha capito la rete, non le parole esatte
-        public string Why = "";
+        public string Why = "";            // in italiano, con segnaposto: e' anche la chiave della traduzione (WhyArgs = i valori)
+        public object[] WhyArgs = new object[0];
         public bool Any => Ntx != 0 || QsoDone || StopTx;
     }
 
@@ -224,7 +225,7 @@ namespace YAPING.Seq
             his = (his ?? "").Trim();
             if (his != "" && cur >= 1 && cur <= 5 && r.HasMy && r.Other != "" && !r.HasHis)
             {
-                s.Why = "per me da " + r.Other + ", ma il QSO è con " + his;
+                s.Why = "per me da {0}, ma il QSO è con {1}"; s.WhyArgs = new object[] { r.Other, his };
                 return s;
             }
             s.ReportRcvd = r.Report;
@@ -239,7 +240,7 @@ namespace YAPING.Seq
                     if (r.Rrr) Go(5, "RRR ricevuto", true); else if (rRep) Go(4, "R+rapporto ricevuto"); else if (rep && r.HasHis) Go(3, "rapporto ricevuto");
                     break;
                 case 3:
-                    if (r.Rrr || r.S73 && r.HasHis) Go(5, (r.Rrr ? "RRR" : "73") + " ricevuto", true); else if (rRep) Go(4, "R+rapporto ricevuto");
+                    if (r.Rrr || r.S73 && r.HasHis) Go(5, r.Rrr ? "RRR ricevuto" : "73 ricevuto", true); else if (rRep) Go(4, "R+rapporto ricevuto");
                     break;
                 case 4:
                     if (r.S73) { s.QsoDone = s.StopTx = true; s.Why = "73 ricevuto"; } else if (r.Rrr) Go(5, "RRR ricevuto", true);
@@ -272,7 +273,7 @@ namespace YAPING.Seq
             string b = Best(a);
             if (b == "") b = Best(Enumerable.Range(1, Math.Max(0, w.Length - 1)).Where(i => LooksLikeCall(w[i - 1]) && LooksLikeCall(w[i])).Select(i => w[i]));
             if (b == "") b = Best(w.Where(LooksLikeCall));
-            if (b != "") { s.HisCall = b; s.Ntx = 1; s.Why = "chiamo " + b; }
+            if (b != "") { s.HisCall = b; s.Ntx = 1; s.Why = "chiamo {0}"; s.WhyArgs = new object[] { b }; }
             return s;
         }
 
@@ -292,7 +293,7 @@ namespace YAPING.Seq
             if (s.Any)
             {
                 var r = Parse(text, my, his, kind);
-                if (!(r.HasMy && r.HasHis) && c.POther >= veto) return new Step { Why = "la riga non sembra del QSO con " + his };
+                if (!(r.HasMy && r.HasHis) && c.POther >= veto) return new Step { Why = "la riga non sembra del QSO con {0}", WhyArgs = new object[] { his } };
                 return s;
             }
             if (c.P < min) return s;
@@ -329,7 +330,7 @@ namespace YAPING.Seq
                     if (k == MsgKind.Rrr) Go(5, "RRR capito", true); else if (k == MsgKind.RReport) Go(4, "R+rapporto capito"); else if (k == MsgKind.Report) Go(3, "rapporto capito");
                     break;
                 case 3:
-                    if (k == MsgKind.Rrr || k == MsgKind.S73) Go(5, (k == MsgKind.Rrr ? "RRR" : "73") + " capito", true); else if (k == MsgKind.RReport) Go(4, "R+rapporto capito");
+                    if (k == MsgKind.Rrr || k == MsgKind.S73) Go(5, k == MsgKind.Rrr ? "RRR capito" : "73 capito", true); else if (k == MsgKind.RReport) Go(4, "R+rapporto capito");
                     break;
                 case 4:
                     if (k == MsgKind.S73) { s.QsoDone = s.StopTx = true; s.Why = "73 capito"; } else if (k == MsgKind.Rrr) Go(5, "RRR capito", true);

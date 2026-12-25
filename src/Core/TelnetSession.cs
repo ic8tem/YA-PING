@@ -57,7 +57,7 @@ namespace YAMS
                 lock (wlock) s.Write(b, 0, b.Length);
                 Raise("> " + text);
             }
-            catch (Exception ex) { State("Errore di invio: " + ex.Message); }
+            catch (Exception ex) { State(Lang.F("Errore di invio: {0}", ex.Message)); }
         }
 
         void Raise(string line) { Action<string> a = LineReceived; if (a != null) a(line); }
@@ -73,19 +73,19 @@ namespace YAMS
                 try
                 {
                     if (string.IsNullOrWhiteSpace(Host)) { State("Indirizzo mancante"); break; }
-                    State("Connessione a " + Host + ":" + Port + "...");
+                    State(Lang.F("Connessione a {0}...", Host + ":" + Port));
                     client = new TcpClient();
                     Task ct = client.ConnectAsync(Host.Trim(), Port);
-                    if (await Task.WhenAny(ct, Task.Delay(15000)) != ct) throw new IOException("tempo scaduto");
+                    if (await Task.WhenAny(ct, Task.Delay(15000)) != ct) throw new IOException(Lang.T("tempo scaduto"));
                     await ct;
                     stream = client.GetStream();
-                    State("Connesso a " + Host + ":" + Port);
+                    State(Lang.F("Connesso a {0}", Host + ":" + Port));
                     await ReadLoop(cts.Token);
                     State("Disconnesso");
                 }
                 catch (Exception ex)
                 {
-                    State("Errore: " + ex.Message);
+                    State(Lang.F("Errore: {0}", ex.Message));
                 }
                 finally
                 {

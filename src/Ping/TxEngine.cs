@@ -4,6 +4,7 @@
 // Licenza GNU GPL v3 o successiva.
 using System;
 using System.Threading;
+using YAMS;
 using YAPING.Audio;
 
 namespace YAPING
@@ -40,15 +41,15 @@ namespace YAPING
                         Status?.Invoke("Prova: scritto " + WavOut + " (" + what + ")");
                         return;
                     }
-                    if (!Rig.SetPtt(true)) { Status?.Invoke("PTT non acceso: " + (Rig.Error ?? "errore")); return; }
+                    if (!Rig.SetPtt(true)) { Status?.Invoke(Lang.F("PTT non acceso: {0}", Rig.Error ?? Lang.T("errore"))); return; }
                     Thread.Sleep(PttDelayMs);
                     if (stop) return;
-                    if (!outp.Play(wave, Level, Device)) { Status?.Invoke("Audio in trasmissione: " + (outp.Error ?? "errore")); return; }
+                    if (!outp.Play(wave, Level, Device)) { Status?.Invoke(Lang.F("Audio in trasmissione: {0}", outp.Error ?? Lang.T("errore"))); return; }
                     while (outp.Playing && !stop) Thread.Sleep(10);
                     if (!stop) Thread.Sleep(TailMs);
-                    Status?.Invoke(stop ? "Trasmissione fermata" : "Trasmesso: " + what);
+                    Status?.Invoke(stop ? Lang.T("Trasmissione fermata") : Lang.F("Trasmesso: {0}", what));
                 }
-                catch (Exception ex) { Status?.Invoke("Trasmissione: " + ex.Message); }
+                catch (Exception ex) { Status?.Invoke(Lang.F("Trasmissione: {0}", ex.Message)); }
                 finally
                 {
                     try { outp.Stop(); } catch { }

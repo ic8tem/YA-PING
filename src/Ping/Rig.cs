@@ -54,7 +54,7 @@ namespace YAPING
             {
                 if (Ptt == PttMode.Rts || Ptt == PttMode.Dtr)
                 {
-                    if (string.IsNullOrWhiteSpace(SerialPortName)) { Error = "PTT: scegli la porta seriale in Opzioni > Radio e audio"; return false; }
+                    if (string.IsNullOrWhiteSpace(SerialPortName)) { Error = Lang.T("PTT: scegli la porta seriale in Opzioni > Radio e audio"); return false; }
                     sp = new SerialPort(SerialPortName) { RtsEnable = false, DtrEnable = false, Handshake = Handshake.None };
                     sp.Open();
                     sp.RtsEnable = false; sp.DtrEnable = false;
@@ -63,7 +63,7 @@ namespace YAPING
                 {
                     tcp = new TcpClient();
                     var ar = tcp.BeginConnect(CatHost, CatPort, null, null);
-                    if (!ar.AsyncWaitHandle.WaitOne(2000) || !tcp.Connected) { Error = "CAT: rigctld non risponde su " + CatHost + ":" + CatPort + " (è avviato?)"; Close(); return false; }
+                    if (!ar.AsyncWaitHandle.WaitOne(2000) || !tcp.Connected) { Error = Lang.F("CAT: rigctld non risponde su {0} (è avviato?)", CatHost + ":" + CatPort); Close(); return false; }
                     tcp.EndConnect(ar);
                     tcp.NoDelay = true; tcp.ReceiveTimeout = 2000; tcp.SendTimeout = 2000;
                     ns = tcp.GetStream(); rd = new StreamReader(ns, Encoding.ASCII);
@@ -77,7 +77,7 @@ namespace YAPING
         {
             lock (lk)
             {
-                if (ns == null) throw new InvalidOperationException("CAT non collegato");
+                if (ns == null) throw new InvalidOperationException(Lang.T("CAT non collegato"));
                 var b = Encoding.ASCII.GetBytes(c + "\n");
                 ns.Write(b, 0, b.Length);
                 return rd.ReadLine() ?? "";
@@ -96,7 +96,7 @@ namespace YAPING
                     case PttMode.Dtr: if (sp == null) return false; sp.DtrEnable = on; break;
                     case PttMode.Cat:
                         string r = Cmd("T " + (on ? "1" : "0"));
-                        if (!r.StartsWith("RPRT 0")) { Error = "CAT: PTT rifiutato (" + r + ")"; if (on) return false; }
+                        if (!r.StartsWith("RPRT 0")) { Error = Lang.F("CAT: PTT rifiutato ({0})", r); if (on) return false; }
                         break;
                 }
                 PttOn = on;
@@ -112,7 +112,7 @@ namespace YAPING
             try
             {
                 string r = Cmd("F " + Math.Round(mhz * 1e6).ToString("0", CultureInfo.InvariantCulture));
-                if (!r.StartsWith("RPRT 0")) { Error = "CAT: frequenza rifiutata (" + r + ")"; return false; }
+                if (!r.StartsWith("RPRT 0")) { Error = Lang.F("CAT: frequenza rifiutata ({0})", r); return false; }
                 return true;
             }
             catch (Exception ex) { Error = "CAT: " + ex.Message; return false; }

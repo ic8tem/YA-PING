@@ -5,6 +5,7 @@ using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Numerics;
 using System.Threading;
+using YAMS;
 using YAPING.Dsp;
 
 namespace YAPING
@@ -107,7 +108,7 @@ namespace YAPING
             var o = Options.Clone();
             o.Time = periodStartUtc.ToString("HHmmss");
             // PC lento: il blocco si salta (il periodo intero si decodifica comunque alla fine), l'audio non aspetta mai
-            if (!rtQueue.TryAdd((periodStartUtc, s, (double)a / Fs, o))) Status?.Invoke("Tempo reale: il PC non tiene il passo, blocco saltato");
+            if (!rtQueue.TryAdd((periodStartUtc, s, (double)a / Fs, o))) Status?.Invoke(Lang.T("Tempo reale: il PC non tiene il passo, blocco saltato"));
         }
 
         void RealtimeLoop()
@@ -123,7 +124,7 @@ namespace YAPING
                     var res = d.DecodeRealtime(b.S, b.T, b.Opt);
                     if (res.Count > 0) DecodedRealtime?.Invoke(b.Start, res);
                 }
-                catch (Exception ex) { Status?.Invoke("errore del tempo reale: " + ex.Message); }
+                catch (Exception ex) { Status?.Invoke(Lang.F("errore del tempo reale: {0}", ex.Message)); }
             }
         }
 
@@ -211,7 +212,7 @@ namespace YAPING
         /// <summary>Decodifica in un thread a bassa priorita' (mai due insieme: un periodo in coda si salta se il precedente e' ancora in corso).</summary>
         public void StartDecode(DateTime start, short[] s12k, MsMode mode, bool applyCleaning = false, short[] orig11025 = null, bool pick = false, double tOffset = 0)
         {
-            if (Busy) { Status?.Invoke("decodifica precedente ancora in corso: periodo saltato"); return; }
+            if (Busy) { Status?.Invoke(Lang.T("decodifica precedente ancora in corso: periodo saltato")); return; }
             Busy = true;
             var opt = Options;
             opt.Time = start.ToString("HHmmss");
@@ -225,7 +226,7 @@ namespace YAPING
                 {
                     short[] a = applyCleaning ? MsCleaner.ProcessOnce(s12k, zap, nb) : s12k;
                     IMsDecoder d = DecoderFor(mode);
-                    if (d == null) Status?.Invoke("decoder " + mode + " non presente in questa compilazione");
+                    if (d == null) Status?.Invoke(Lang.F("decoder {0} non presente in questa compilazione", mode));
                     else
                     {
                         int[] raw;
@@ -244,7 +245,7 @@ namespace YAPING
                         }
                     }
                 }
-                catch (Exception ex) { Status?.Invoke("errore del decoder " + mode + ": " + ex.Message); }
+                catch (Exception ex) { Status?.Invoke(Lang.F("errore del decoder {0}: {1}", mode, ex.Message)); }
                 finally { Busy = false; }
                 Decoded?.Invoke(start, mode, res, sw.Elapsed.TotalMilliseconds, pick);
             })

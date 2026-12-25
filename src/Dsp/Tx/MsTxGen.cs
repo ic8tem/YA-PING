@@ -368,6 +368,9 @@ namespace YAPING.Dsp.Tx
         }
 
         // ---- MSK144 / MSK40 (GenMsk::genmsk, mode 0)
+        /// <summary>Errore con il testo che uscirebbe: la finestra lo riconosce per tradurlo.</summary>
+        public const string NonUguale = "*** bad message *** (sarebbe trasmesso come «{0}»)";
+
         static Plan PlanMsk(string message, double txAudioHz, MsTxOptions opt, MsTxInfo info, out string error)
         {
             error = null;
@@ -423,7 +426,7 @@ namespace YAPING.Dsp.Tx
                 info.SentText = back;
                 if (!ok || back != text)
                 {
-                    error = "*** bad message *** (sarebbe trasmesso come «" + back + "»)";
+                    error = string.Format(NonUguale, back);
                     return null;
                 }
                 nsym = 144;

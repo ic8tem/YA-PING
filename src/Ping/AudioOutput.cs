@@ -8,6 +8,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Runtime.InteropServices;
 using System.Threading;
+using YAMS;
 
 namespace YAPING.Audio
 {
@@ -117,7 +118,7 @@ namespace YAPING.Audio
             if (k > 0) id = (IntPtr)(k - 1);
             var f = new WAVEFORMATEX { wFormatTag = 1, nChannels = 1, nSamplesPerSec = Rate, wBitsPerSample = 16, nBlockAlign = 2, nAvgBytesPerSec = Rate * 2 };
             int r = waveOutOpen(out h, id, ref f, IntPtr.Zero, IntPtr.Zero, 0);
-            if (r != 0) { Error = "waveOutOpen: errore " + r; h = IntPtr.Zero; return false; }
+            if (r != 0) { Error = "waveOutOpen: " + Lang.F("errore {0}", r); h = IntPtr.Zero; return false; }
             return true;
         }
 
@@ -228,22 +229,22 @@ namespace YAPING.Audio
                     var attr = new pa_buffer_attr { maxlength = uint.MaxValue, tlength = t, prebuf = uint.MaxValue, minreq = uint.MaxValue, fragsize = uint.MaxValue };
                     string dev = device.StartsWith("pulse:") ? device.Substring(6) : null;
                     pa = pa_simple_new(null, "YA-PING", 1 /* PLAYBACK */, dev, "trasmissione", ref ss, IntPtr.Zero, ref attr, out int err);
-                    if (pa == IntPtr.Zero) Error = "PulseAudio: errore " + err;
+                    if (pa == IntPtr.Zero) Error = "PulseAudio: " + Lang.F("errore {0}", err);
                 }
-                catch (Exception ex) { Error = "PulseAudio non disponibile: " + ex.Message; pa = IntPtr.Zero; }
+                catch (Exception ex) { Error = Lang.F("PulseAudio non disponibile: {0}", ex.Message); pa = IntPtr.Zero; }
             }
             if (pa != IntPtr.Zero) return true;
             try
             {
                 string name = device.StartsWith("alsa:") ? device.Substring(5) : "default";
                 int r = snd_pcm_open(out alsa, name, 0 /* PLAYBACK */, 0);
-                if (r < 0) { Error = "ALSA: impossibile aprire " + name + " (" + r + ")"; alsa = IntPtr.Zero; return false; }
+                if (r < 0) { Error = Lang.F("ALSA: impossibile aprire {0} ({1})", name, r); alsa = IntPtr.Zero; return false; }
                 r = snd_pcm_set_params(alsa, 2 /* S16_LE */, 3 /* RW_INTERLEAVED */, 1, Rate, 1, 150000);
-                if (r < 0) { Error = "ALSA: formato non accettato (" + r + ")"; snd_pcm_close(alsa); alsa = IntPtr.Zero; return false; }
+                if (r < 0) { Error = Lang.F("ALSA: formato non accettato ({0})", r); snd_pcm_close(alsa); alsa = IntPtr.Zero; return false; }
                 Error = null;
                 return true;
             }
-            catch (Exception ex) { Error = "Nessun audio (PulseAudio e ALSA mancanti): " + ex.Message; return false; }
+            catch (Exception ex) { Error = Lang.F("Nessun audio (PulseAudio e ALSA mancanti): {0}", ex.Message); return false; }
         }
 
         protected override void Write(short[] s)
@@ -256,7 +257,7 @@ namespace YAPING.Audio
                 Array.Copy(s, pos, buf, 0, n);
                 if (pa != IntPtr.Zero)
                 {
-                    if (pa_simple_write(pa, buf, (UIntPtr)(n * 2), out int err) < 0) { Error = "PulseAudio: scrittura " + err; return; }
+                    if (pa_simple_write(pa, buf, (UIntPtr)(n * 2), out int err) < 0) { Error = Lang.F("PulseAudio: scrittura {0}", err); return; }
                 }
                 else
                 {
@@ -303,7 +304,7 @@ namespace YAPING.Audio
             };
             cb = OnBuffer;
             int r = AudioQueueNewOutput(ref f, cb, IntPtr.Zero, IntPtr.Zero, IntPtr.Zero, 0, out q);
-            if (r != 0) { Error = "AudioQueue: errore " + r; q = IntPtr.Zero; return false; }
+            if (r != 0) { Error = "AudioQueue: " + Lang.F("errore {0}", r); q = IntPtr.Zero; return false; }
             return true;
         }
 

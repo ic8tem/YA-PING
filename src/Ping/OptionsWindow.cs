@@ -25,12 +25,15 @@ namespace YAPING
         readonly List<ToggleButton> nav = new List<ToggleButton>();
         readonly List<Action> commit = new List<Action>();
 
+        /// <summary>Pagine, nella lingua di partenza: il nome serve anche ad aprirne una.</summary>
+        public static readonly string[] Pagine = { "Stazione", "Radio e audio", "Modi e frequenze", "Macro", "Tratta e sciami", "Rotore", "Log e rete" };
+
         public OptionsWindow(Config settings, IResourceDictionary res, string pagina = null)
         {
             set = settings;
             foreach (var kv in res) Resources[kv.Key] = kv.Value;
             Styles.Add(new StyleInclude(new Uri("avares://YA-PING/")) { Source = new Uri("avares://YA-PING/src/Ping/PingStyles.axaml") });
-            Title = "YA-PING - Opzioni";
+            Title = "YA-PING - " + Lang.T("Opzioni");
             Width = 860; Height = 520; MinWidth = 640; MinHeight = 400;
             WindowStartupLocation = WindowStartupLocation.CenterOwner;
             Background = PingTheme.B(PingTheme.Panel); Foreground = PingTheme.B(PingTheme.Fore);
@@ -39,13 +42,13 @@ namespace YAPING
             var g = new Grid { ColumnDefinitions = new ColumnDefinitions("180,*"), RowDefinitions = new RowDefinitions("*,Auto") };
             var left = new StackPanel { Margin = new Thickness(0, 8, 0, 0) };
             var leftB = new Border { BorderBrush = PingTheme.B(PingTheme.Line), BorderThickness = new Thickness(0, 0, 1, 0), Child = left };
-            string[] names = { "Stazione", "Radio e audio", "Modi e frequenze", "Macro", "Tratta e sciami", "Rotore", "Log e rete" };
+            string[] names = Pagine;
             Func<Control>[] makers = { Station, RadioAudio, ModesFreq, Macros, PathShowers, Rotor, LogNet };
             var pages = new Control[names.Length];
             for (int i = 0; i < names.Length; i++)
             {
                 int k = i;
-                var b = new ToggleButton { Content = names[i], HorizontalAlignment = HorizontalAlignment.Stretch, HorizontalContentAlignment = HorizontalAlignment.Left, Padding = new Thickness(14, 8) };
+                var b = new ToggleButton { Content = Lang.T(names[i]), HorizontalAlignment = HorizontalAlignment.Stretch, HorizontalContentAlignment = HorizontalAlignment.Left, Padding = new Thickness(14, 8) };
                 b.Classes.Add("seg");
                 b.Click += (s, e) => { for (int j = 0; j < nav.Count; j++) nav[j].IsChecked = j == k; if (pages[k] == null) pages[k] = makers[k](); page.Content = pages[k]; };
                 nav.Add(b); left.Children.Add(b);
@@ -54,8 +57,8 @@ namespace YAPING
             var sv = new ScrollViewer { Content = page, Padding = new Thickness(18, 14) };
             Grid.SetColumn(sv, 1); g.Children.Add(sv);
             var bar = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8, HorizontalAlignment = HorizontalAlignment.Right, Margin = new Thickness(12) };
-            var ok = new Button { Content = "Salva" }; ok.Classes.Add("yp"); ok.Classes.Add("go");
-            var no = new Button { Content = "Annulla" }; no.Classes.Add("yp");
+            var ok = new Button { Content = Lang.T("Salva") }; ok.Classes.Add("yp"); ok.Classes.Add("go");
+            var no = new Button { Content = Lang.T("Annulla") }; no.Classes.Add("yp");
             ok.Click += (s, e) => { foreach (var c in commit) c(); Changed = true; Close(); };
             no.Click += (s, e) => Close();
             bar.Children.Add(ok); bar.Children.Add(no);
@@ -65,13 +68,16 @@ namespace YAPING
             int p0 = Math.Max(0, Array.IndexOf(names, pagina)); pages[p0] = makers[p0](); page.Content = pages[p0]; nav[p0].IsChecked = true;
         }
 
-        static TextBlock L(string s) => new TextBlock { Text = s, VerticalAlignment = VerticalAlignment.Center, Foreground = PingTheme.B(PingTheme.Muted) };
+        static TextBlock L(string s) => new TextBlock { Text = Lang.T(s), VerticalAlignment = VerticalAlignment.Center, Foreground = PingTheme.B(PingTheme.Muted) };
 
         static TextBox Box(string v, double w = 230)
         {
             var t = new TextBox { Text = v, Width = w, HorizontalAlignment = HorizontalAlignment.Left, BorderThickness = new Thickness(1), CornerRadius = new CornerRadius(0), Background = PingTheme.B(PingTheme.Back), Foreground = PingTheme.B(PingTheme.Fore), BorderBrush = PingTheme.B(PingTheme.Edge) };
             return t;
         }
+
+        // nell'elenco «predefinito» è il valore salvato in ya-ping.ini: si traduce solo quello che si vede
+        static Avalonia.Controls.Templates.IDataTemplate Dispositivo() => new Avalonia.Controls.Templates.FuncDataTemplate<string>((d, ns) => new TextBlock { Text = d == "predefinito" ? Lang.T(d) : d });
 
         static Grid Form(params (string label, Control c)[] rows)
         {
@@ -85,14 +91,14 @@ namespace YAPING
             return g;
         }
 
-        static TextBlock Note(string s) => new TextBlock { Text = s, TextWrapping = TextWrapping.Wrap, Foreground = PingTheme.B(PingTheme.Muted), Margin = new Thickness(0, 10, 0, 0), MaxWidth = 600, HorizontalAlignment = HorizontalAlignment.Left };
+        static TextBlock Note(string s) => new TextBlock { Text = Lang.T(s), TextWrapping = TextWrapping.Wrap, Foreground = PingTheme.B(PingTheme.Muted), Margin = new Thickness(0, 10, 0, 0), MaxWidth = 600, HorizontalAlignment = HorizontalAlignment.Left };
 
         Control Station()
         {
             var call = Box(set.Get("mio_nominativo", ""), 140);
             var loc = Box(set.Get("mio_locatore", MyGridFromYams()), 100);
-            var it = new CheckBox { Content = "Stazione italiana (MSK144 a 70,210 MHz)", IsChecked = set.GetB("italia", true) }; it.Classes.Add("yp");
-            var light = new CheckBox { Content = "Tema chiaro", IsChecked = set.GetB("tema_chiaro", false) }; light.Classes.Add("yp");
+            var it = new CheckBox { Content = Lang.T("Stazione italiana (MSK144 a 70,210 MHz)"), IsChecked = set.GetB("italia", true) }; it.Classes.Add("yp");
+            var light = new CheckBox { Content = Lang.T("Tema chiaro"), IsChecked = set.GetB("tema_chiaro", false) }; light.Classes.Add("yp");
             commit.Add(() =>
             {
                 set.Set("mio_nominativo", (call.Text ?? "").Trim().ToUpperInvariant());
@@ -117,24 +123,24 @@ namespace YAPING
             var devs = AudioInput.Devices();
             string cur = set.Get("audio_ingresso", "predefinito");
             if (!devs.Contains(cur)) devs.Add(cur);
-            var cb = new ComboBox { ItemsSource = devs, SelectedItem = cur, Width = 320 };
+            var cb = new ComboBox { ItemsSource = devs, SelectedItem = cur, Width = 320, ItemTemplate = Dispositivo() };
             var outs = AudioOutput.Devices();
             string curOut = set.Get("audio_uscita", "predefinito");
             if (!outs.Contains(curOut)) outs.Add(curOut);
-            var cbOut = new ComboBox { ItemsSource = outs, SelectedItem = curOut, Width = 320 };
-            string[] pttNames = { "VOX (nessun comando)", "RTS sulla porta seriale", "DTR sulla porta seriale", "CAT con Hamlib rigctld" };
+            var cbOut = new ComboBox { ItemsSource = outs, SelectedItem = curOut, Width = 320, ItemTemplate = Dispositivo() };
+            string[] pttNames = { Lang.T("VOX (nessun comando)"), Lang.T("RTS sulla porta seriale"), Lang.T("DTR sulla porta seriale"), Lang.T("CAT con Hamlib rigctld") };
             string[] pttKeys = { "Vox", "Rts", "Dtr", "Cat" };
             var ptt = new ComboBox { ItemsSource = pttNames, Width = 320, SelectedIndex = Math.Max(0, Array.IndexOf(pttKeys, set.Get("ptt", "Vox"))) };
             var ports = new System.Collections.Generic.List<string>(Rig.SerialPorts());
             string curPort = set.Get("ptt_porta", "");
             if (curPort != "" && !ports.Contains(curPort)) ports.Add(curPort);
-            var port = new ComboBox { ItemsSource = ports, SelectedItem = curPort == "" ? null : curPort, Width = 200, PlaceholderText = ports.Count == 0 ? "nessuna porta trovata" : "scegli" };
-            var cat = new CheckBox { Content = "Frequenza alla radio con CAT (Hamlib rigctld)", IsChecked = set.GetB("cat", false) }; cat.Classes.Add("yp");
+            var port = new ComboBox { ItemsSource = ports, SelectedItem = curPort == "" ? null : curPort, Width = 200, PlaceholderText = ports.Count == 0 ? Lang.T("nessuna porta trovata") : Lang.T("scegli") };
+            var cat = new CheckBox { Content = Lang.T("Frequenza alla radio con CAT (Hamlib rigctld)"), IsChecked = set.GetB("cat", false) }; cat.Classes.Add("yp");
             var host = Box(set.Get("cat_host", "127.0.0.1"), 160);
             var catPort = Box(set.Get("cat_porta", "4532"), 80);
             var delay = Box(set.Get("ptt_ritardo", "50"), 80);
             var wd = Box(set.Get("watchdog_min", "6"), 80);
-            var agc = new CheckBox { Content = "Ricorda di spegnere AGC e noise blanker nei modi meteor scatter", IsChecked = set.GetB("ricorda_agc", true) }; agc.Classes.Add("yp");
+            var agc = new CheckBox { Content = Lang.T("Ricorda di spegnere AGC e noise blanker nei modi meteor scatter"), IsChecked = set.GetB("ricorda_agc", true) }; agc.Classes.Add("yp");
             commit.Add(() =>
             {
                 string d = cb.SelectedItem as string ?? "predefinito";
@@ -184,7 +190,7 @@ namespace YAPING
                     double f = set.GetD(Bands.Key(mhz, m), 0);
                     double d = Bands.DefaultFreq(mhz, m, it);
                     var tb = Box(f > 0 ? f.ToString("F3", CultureInfo.InvariantCulture) : "", 96);
-                    tb.Watermark = d > 0 ? d.ToString("F3", CultureInfo.InvariantCulture) : "a scelta";
+                    tb.Watermark = d > 0 ? d.ToString("F3", CultureInfo.InvariantCulture) : Lang.T("a scelta");
                     Grid.SetRow(tb, i + 1); Grid.SetColumn(tb, j + 1); g.Children.Add(tb);
                     string key = Bands.Key(mhz, m);
                     commit.Add(() =>
@@ -195,7 +201,7 @@ namespace YAPING
                     });
                 }
                 var tx = new CheckBox { IsChecked = set.GetB("tx_" + mhz, Bands.TxDefault(mhz)) }; tx.Classes.Add("yp");
-                ToolTip.SetTip(tx, "Trasmissione permessa su " + mhz + " MHz (spenta di serie su 40, 70 e 222 MHz)");
+                ToolTip.SetTip(tx, Lang.F("Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)", mhz));
                 Grid.SetRow(tx, i + 1); Grid.SetColumn(tx, Bands.Modes.Length + 1); g.Children.Add(tx);
                 commit.Add(() => set.Set("tx_" + mhz, tx.IsChecked == true));
             }
@@ -224,7 +230,7 @@ namespace YAPING
                 var l = new ToggleButton[nomi.Length];
                 for (int i = 0; i < l.Length; i++)
                 {
-                    int k = i; l[i] = new ToggleButton { Content = nomi[i], IsChecked = i == sel, Padding = new Thickness(10, 4) }; l[i].Classes.Add("seg");
+                    int k = i; l[i] = new ToggleButton { Content = Lang.T(nomi[i]), IsChecked = i == sel, Padding = new Thickness(10, 4) }; l[i].Classes.Add("seg");
                     l[i].Click += (s, e) => { for (int j = 0; j < l.Length; j++) l[j].IsChecked = j == k; cambia(); };
                 }
                 return l;
@@ -238,10 +244,10 @@ namespace YAPING
             void SerieB() { var d = MsMacros.DefaultB(); for (int i = 0; i < 7; i++) bb[i].Text = d[i]; }
             reg = Scelta(new[] { "Regione 1", "Regione 2", "Regione 3" }, cur.Region, SerieA);
             tipo = Scelta(new[] { "Rapporto", "Locatore", "RSQ e numero" }, (int)cur.Kind, SerieA);
-            var rsq = Box(cur.Rsq, 60); rsq.MaxLength = 3; var num = Box(cur.Serial.ToString(), 60); num.MaxLength = 3; var qrg = Box(cur.Qrg, 60); qrg.MaxLength = 3; qrg.Watermark = "radio";
-            ToolTip.SetTip(rsq, "%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)");
-            ToolTip.SetTip(num, "%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»");
-            ToolTip.SetTip(qrg, "%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro");
+            var rsq = Box(cur.Rsq, 60); rsq.MaxLength = 3; var num = Box(cur.Serial.ToString(), 60); num.MaxLength = 3; var qrg = Box(cur.Qrg, 60); qrg.MaxLength = 3; qrg.Watermark = Lang.T("radio");
+            ToolTip.SetTip(rsq, Lang.T("%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)"));
+            ToolTip.SetTip(num, Lang.T("%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»"));
+            ToolTip.SetTip(qrg, Lang.T("%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro"));
 
             Control Serie(string titolo, TextBox[] caselle, string[] testi, Action diSerie, bool msk)
             {
@@ -259,12 +265,12 @@ namespace YAPING
                         string dx = set.Get("dx_nominativo", ""); if (dx == "") dx = "K1ABC";
                         int.TryParse(num.Text, out int n);
                         var f = new MacroFields { MyCall = my, HisCall = dx, MyGrid = loc, Grid6 = !msk, Report = msk ? "+02" : Sel(tipo) == 2 ? rsq.Text : "26", Serial = n.ToString("000"), Qrg = string.IsNullOrWhiteSpace(qrg.Text) ? "370" : qrg.Text };
-                        ToolTip.SetTip(t, "In onda: " + MsSeq.Expand(t.Text, f));
+                        ToolTip.SetTip(t, Lang.F("In onda: {0}", MsSeq.Expand(t.Text, f)));
                     }
                     t.PointerEntered += (s, e) => Anteprima(); t.TextChanged += (s, e) => Anteprima();
                     r.Children.Add(l); r.Children.Add(t); g.Children.Add(r);
                 }
-                var d = new Button { Content = "Rimetti quelle di serie", Margin = new Thickness(32, 4, 0, 0) }; d.Classes.Add("yp"); d.Click += (s, e) => diSerie();
+                var d = new Button { Content = Lang.T("Rimetti quelle di serie"), Margin = new Thickness(32, 4, 0, 0) }; d.Classes.Add("yp"); d.Click += (s, e) => diSerie();
                 g.Children.Add(d);
                 return g;
             }
@@ -295,7 +301,7 @@ namespace YAPING
             var p = new StackPanel { Spacing = 8 };
             p.Children.Add(Note("Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. " +
                 "Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale."));
-            var b = new Button { Content = "Mostra la grafica di YA-MS" }; b.Classes.Add("yp");
+            var b = new Button { Content = Lang.T("Mostra la grafica di YA-MS") }; b.Classes.Add("yp");
             b.Click += (s, e) => { Close(); MshvWindow.Current?.ShowYams(); };
             p.Children.Add(b);
             return p;
@@ -303,10 +309,10 @@ namespace YAPING
 
         Control Rotor()
         {
-            var prog = new ComboBox { ItemsSource = RotorLink.Names, Width = 200, SelectedIndex = Math.Max(0, Array.IndexOf(RotorLink.Keys, set.Get("rotore", ""))) };
+            var prog = new ComboBox { ItemsSource = Array.ConvertAll(RotorLink.Names, Lang.T), Width = 200, SelectedIndex = Math.Max(0, Array.IndexOf(RotorLink.Keys, set.Get("rotore", ""))) };
             var host = Box(set.Get("rotore_host", "127.0.0.1"), 160);
             var port = Box(set.Get("rotore_porta", RotorLink.DefaultPort.ToString()), 80);
-            var ask = new CheckBox { Content = "Chiedi conferma prima di girare l'antenna", IsChecked = set.GetB("rotore_conferma", true) }; ask.Classes.Add("yp");
+            var ask = new CheckBox { Content = Lang.T("Chiedi conferma prima di girare l'antenna"), IsChecked = set.GetB("rotore_conferma", true) }; ask.Classes.Add("yp");
             commit.Add(() =>
             {
                 set.Set("rotore", RotorLink.Keys[Math.Max(0, prog.SelectedIndex)]);

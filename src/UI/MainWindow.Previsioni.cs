@@ -242,7 +242,7 @@ namespace YAMS
             chartPrev48.Series.Clear(); chartPrev24.Series.Clear();
             List<string> pieno = new List<string> { Lang.T("Ora UTC"), Lang.T("Collm stessa ora").Replace("Collm", srcName), Lang.F("Traslato {0}", f.ToString("F0")), Lang.T("Indice sciami tratta"), Lang.F("Previsione {0} /ora", f.ToString("F0")), Lang.T("± √N"), Lang.T("Giudizio") };
             // intestazioni corte come nel bozzetto approvato; il testo intero nel fumetto
-            gridPrev.Columns = Lang.Code == "it" ? new List<string> { "Ora UTC", srcName, "Traslato", "Indice", "Prev./ora", "± √N", "Giudizio" } : pieno;
+            gridPrev.Columns = Lang.Code == "it" || Lang.Ha("Prev./ora") ? new List<string> { pieno[0], srcName, Lang.T("Traslato"), Lang.T("Indice"), Lang.T("Prev./ora"), pieno[5], pieno[6] } : pieno;
             gridPrev.HeaderTips = pieno.ToArray();
             gridPrev.Rows = new List<TableRow>();
             if (collm == null)

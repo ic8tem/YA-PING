@@ -99,6 +99,28 @@ namespace YAMS
             Close();
         }
 
+        // per --prova-lingue (src/Ping/ProvaLingue.cs): ogni linguetta e sottolinguetta, poi il cambio di lingua
+        public async Task OgniLinguetta(Func<string, Task> fai)
+        {
+            AddDemoTraffic();
+            for (int i = 0; i < tabs.Count; i++)
+            {
+                tabs.Select(i);
+                PillTabs sub = tabs.Subs[i];
+                for (int k = 0; k < (sub == null ? 1 : sub.Count); k++)
+                {
+                    if (sub != null) sub.Select(k);
+                    RefreshTraffic(true);
+                    await Task.Delay(500);
+                    await fai((i + 1) + (sub == null ? "" : "_" + (k + 1)));
+                }
+                if (sub != null) sub.Select(0);
+            }
+            tabs.Select(0);
+        }
+
+        public void CambiaLingua(string codice) { SwitchLanguage(codice); }
+
         void Shot(string file)
         {
             PixelSize ps = new PixelSize(Math.Max(100, (int)Bounds.Width), Math.Max(100, (int)Bounds.Height));

@@ -84,7 +84,7 @@ static class Prova
             Eq("rete: rumore", D(3, "X7. K2Q/ ?R 4Z").Any, false); Eq("rete: rapporto illeggibile", D(1, "IC8TEM OH5K 2? IC8TEM OH5K ?6").Ntx == 3, false);
             Eq("rete spenta", MsSeq.Decide(1, "IC8T.M OH5. 26 26", I, H, R, MsMode.FSK441, false).Any, false);
             foreach (var (c, t) in new[] { (1, "IC8T.M OH5. 26 26 IC8T.M OH5. 26 26"), (2, "IC8TE. O?5K R27 R27 IC8.EM"), (3, "RRR. RRR. OH5K R.RR RRRR O"), (4, "7. OH5K 73.OH5K 7. OH5K") })
-            { var s = D(c, t); Console.WriteLine("esempio Tx" + c + " «" + t + "» -> " + (s.Any ? s.Ntx != 0 ? "Tx" + s.Ntx : "fine" : "niente") + (s.FromNet ? " (rete)" : "") + " " + s.Why); }
+            { var s = D(c, t); Console.WriteLine("esempio Tx" + c + " «" + t + "» -> " + (s.Any ? s.Ntx != 0 ? "Tx" + s.Ntx : "fine" : "niente") + (s.FromNet ? " (rete)" : "") + " " + string.Format(s.Why, s.WhyArgs)); }
         }
         Console.WriteLine("unita: " + ok + " giuste, " + no + " sbagliate" + (MsgNet.Trained ? "" : " (rete non addestrata)"));
         return no == 0 ? 0 : 1;

@@ -31,7 +31,7 @@ namespace YAMS
                     desktop.MainWindow = w;
                     w.Opened += async (s, e) => await w.RunScreenshots(Program.ScreenshotDir, Program.ScreenshotDx, Program.ScreenshotHours);
                 }
-                else if (Program.PingShot != null || Program.PingWav != null)
+                else if (Program.PingShot != null || Program.PingWav != null || Program.ProvaLingue != null)
                 {
                     // YA-PING: prova senza schermata di avvio (WAV e/o foto della finestra)
                     YAPING.MshvWindow w = new YAPING.MshvWindow();
@@ -42,6 +42,12 @@ namespace YAMS
                         if (Program.PingWav != null) w.DecodeWav(Program.PingWav);
                         if (Program.PingVista == "yams") w.ShowYams();
                         if (Program.ProvaRotore > 0) { try { System.Environment.ExitCode = await w.ProvaRotore(Program.ProvaRotore); } catch (System.Exception ex) { System.Console.Error.WriteLine(ex); System.Environment.ExitCode = 1; } }
+                        if (Program.ProvaLingue != null)
+                        {
+                            try { System.Environment.ExitCode = await YAPING.ProvaLingue.Esegui(w, Program.ProvaLingue); } catch (System.Exception ex) { System.Console.Error.WriteLine(ex); System.Environment.ExitCode = 1; }
+                            desktop.Shutdown(System.Environment.ExitCode);
+                            return;
+                        }
                         if (Program.PingShot != null)
                         {
                             await System.Threading.Tasks.Task.Delay(System.TimeSpan.FromSeconds(Program.PingShotSec));

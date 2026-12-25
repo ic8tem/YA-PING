@@ -35,11 +35,12 @@ namespace YAPING
         bool fixedFloor;
         double hoverT = -1;
 
+        public const string Aiuto = "Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia";
+
         public MsPanel()
         {
             ClipToBounds = true;
             Cursor = new Cursor(StandardCursorType.Cross);
-            ToolTip.SetTip(this, "Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia");
         }
 
         public IReadOnlyList<SpecColumn> Columns => cols;

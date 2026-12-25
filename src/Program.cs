@@ -13,6 +13,7 @@ namespace YAMS
         public static string ScreenshotDir, ScreenshotDx, ScreenshotLang;
         public static string ScreenshotTheme;     // --tema <chiave>: schema di colori per le fotografie (chiaro, scuro, nero, pastello-..., scia)
         public static double ScreenshotHours;
+        public static string ProvaLingue; public static bool LinguaSegnata;   // --prova-lingue <cartella> [--segna] (src/Ping/ProvaLingue.cs)
         public static double ScreenshotFontPct;
         // YA-PING: --wav <file> [--modo MSK144] decodifica un WAV all'avvio; --foto-ping <file.png> [--secondi N] salva la foto della
         // finestra A e chiude (prove su schermi piccoli, anche in CI); --decodifica <modo> <wav...> stampa le righe senza finestra
@@ -26,6 +27,7 @@ namespace YAMS
         [STAThread]
         public static void Main(string[] args)
         {
+            LinguaSegnata = Array.IndexOf(args, "--segna") >= 0;
             for (int i = 0; i < args.Length - 1; i++)
             {
                 if (args[i] == "--prova-tx") PingTxProva = true;
@@ -34,6 +36,7 @@ namespace YAMS
                 if (args[i] == "--wav") PingWav = args[i + 1];
                 if (args[i] == "--prova-hot" && int.TryParse(args[i + 1], out int ph)) Environment.Exit(YAPING.RotorLink.Prova(ph));
                 if (args[i] == "--prova-rotore") int.TryParse(args[i + 1], out ProvaRotore);
+                if (args[i] == "--prova-lingue") ProvaLingue = args[i + 1];
                 if (args[i] == "--opzioni") PingOpzioni = args[i + 1];
                 if (args[i] == "--modo") PingMode = args[i + 1];
                 if (args[i] == "--foto-ping") PingShot = args[i + 1];
@@ -70,7 +73,7 @@ namespace YAMS
                     return;
                 }
             // una sola copia del programma (non per le fotografie automatiche)
-            if (ScreenshotDir == null && PingShot == null && !Istanza.Prima()) return;
+            if (ScreenshotDir == null && PingShot == null && ProvaLingue == null && !Istanza.Prima()) return;
             try
             {
                 BuildAvaloniaApp().StartWithClassicDesktopLifetime(args);

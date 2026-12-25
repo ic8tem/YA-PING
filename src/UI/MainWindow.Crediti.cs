@@ -68,8 +68,8 @@ namespace YAMS
         Border CreditCard(Credit c)
         {
             StackPanel sp = new StackPanel { Spacing = 3 };
-            sp.Children.Add(new TextBlock { Text = c.Title, FontWeight = FontWeight.SemiBold, FontSize = 14, Foreground = Pal.B(Pal.Fore), TextWrapping = TextWrapping.Wrap });
-            sp.Children.Add(new TextBlock { Text = c.Who, FontSize = 12.5, Foreground = Pal.B(Pal.Azure), TextWrapping = TextWrapping.Wrap });
+            sp.Children.Add(new TextBlock { Text = Lang.T(c.Title), FontWeight = FontWeight.SemiBold, FontSize = 14, Foreground = Pal.B(Pal.Fore), TextWrapping = TextWrapping.Wrap });
+            sp.Children.Add(new TextBlock { Text = Lang.T(c.Who), FontSize = 12.5, Foreground = Pal.B(Pal.Azure), TextWrapping = TextWrapping.Wrap });
             sp.Children.Add(new TextBlock { Text = c.Translate ? Lang.T(c.What) : c.What, FontSize = 12.5, Foreground = Pal.B(Pal.Fore), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 2, 0, 0) });
             string foot = (c.Link.Length > 0 ? c.Link + "   " : "") + Lang.T("licenza") + ": " + LicName(c.License);
             sp.Children.Add(new SelectableTextBlock { Text = foot, FontSize = 11, Foreground = Pal.B(Pal.Muted), TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 2, 0, 0) });

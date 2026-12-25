@@ -714,7 +714,7 @@ namespace YAMS
         void BuildTabs()
         {
             // ===== 1. Live e dati real-time: traffico in diretta, flusso radar, radar GRAVES, raccolta dati
-            Group(It("Diretta", "Live e dati real-time"));
+            Group(Lang.Code == "it" ? "Diretta" : Lang.T("Live e dati real-time"));   // qui «Diretta» = dal vivo, non la direzione d'antenna
 
             // --- Traffico in diretta: spot MS della raccolta dati sulla mappa azimutale (MainWindow.Traffico.cs)
             BuildTrafficTab();
@@ -896,7 +896,8 @@ namespace YAMS
             };
             // una riga in fondo alla pagina, la spiegazione intera nel fumetto
             ToolTip.SetTip(lblAB, lblAB.Text);
-            if (Lang.Code == "it") lblAB.Text = "Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.";
+            const string abBreve = "Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.";
+            if (Lang.Code == "it" || Lang.Ha(abBreve)) lblAB.Text = Lang.T(abBreve);
             lblAB.FontSize = 11; lblAB.TextWrapping = TextWrapping.NoWrap; lblAB.TextTrimming = TextTrimming.CharacterEllipsis;
             Border abBox = new Border { Padding = new Thickness(8, 3), Child = lblAB };
             DockPanel.SetDock(abBox, Dock.Bottom);
@@ -986,7 +987,7 @@ namespace YAMS
             PathModel.BetaMaxElevDeg = cfg.GetD("angolo_beta_fino_a", 20);
             numBetaEl = N(0, 90, Dm(PathModel.BetaMaxElevDeg), 0, 1, 40);
             numBetaEl.IsEnabled = chkBeta.IsChecked == true;
-            betaInner.Children.Add(L(It("fino a", "con il radiante fino a")));
+            betaInner.Children.Add(L(Lang.T("fino a")));
             betaInner.Children.Add(Cx(numBetaEl, 40));
             betaInner.Children.Add(L("°"));
             ToolTip.SetTip(numBetaEl, Lang.T("La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS."));
@@ -1795,7 +1796,7 @@ namespace YAMS
             });
             List<TableRow> rows = new List<TableRow>();
             double[] index = new double[24], wA = new double[24], wB = new double[24];
-            double bestScore = 0; string bestShower = "-";
+            double bestScore = 0; string bestShower = "-", bestShowerBrief = "-";
             chart24.Series.Clear();
             Color[] pal = { Pal.Ink(Pal.Rgb(255, 210, 40)), Pal.Ink(Pal.Rgb(0, 220, 255)), Pal.Ink(Pal.Rgb(240, 110, 230)), Pal.Ink(Pal.Rgb(120, 230, 120)), Pal.Ink(Pal.Rgb(255, 140, 60)) };
             int ns = 0;
@@ -1825,8 +1826,10 @@ namespace YAMS
                     {
                         bestScore = z * e / 100.0;
                         double raz, rel; Astro.AltAz(model.Home, v, out raz, out rel);
-                        bestShower = s.Code + " " + Lang.T(s.Name) + "\n" + Lang.F("efficienza {0}% alle {1}:30, lato {2}", e.ToString("F0"), h.ToString("00"), sides[h]) +
-                            "\n" + Lang.F("puntamento migliore {0}° / {1}°", Astro.Norm360(raz + 90).ToString("F0"), Astro.Norm360(raz - 90).ToString("F0"));
+                        string chi = s.Code + " " + Lang.T(s.Name) + "\n", ora = h.ToString("00"), pc = e.ToString("F0"),
+                            punta = "\n" + Lang.F("puntamento migliore {0}° / {1}°", Astro.Norm360(raz + 90).ToString("F0"), Astro.Norm360(raz - 90).ToString("F0"));
+                        bestShower = chi + Lang.F("efficienza {0}% alle {1}:30, lato {2}", pc, ora, sides[h]) + punta;
+                        bestShowerBrief = chi + Lang.F("eff. {0}%, {1}:30, lato {2}", pc, ora, sides[h]) + punta;
                     }
                     row[3 + h] = (e < 1 ? "" : e.ToString("F0") + sides[h]) + (tooHigh[h] ? "↑" : "");   // lettera del lato Hot su ogni valore
                     if (e >= 1) tips[3 + h] = HotTip(s, t, e, lf);
@@ -1900,8 +1903,8 @@ namespace YAMS
             bestFull = index[hb] > 0
                 ? Lang.F("{0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)", hb, index[hb], wA[hb] >= wB[hb] ? "A" : "B", 100 * Math.Max(wA[hb], wB[hb]) / Math.Max(1e-9, wA[hb] + wB[hb]))
                 : why;
-            showerFull = bestScore > 0 ? bestShower : why;
-            bestShort = index[hb] > 0 && Lang.Code == "it" ? hb.ToString("00") + ":00-" + hb.ToString("00") + ":59 UTC\nindice " + index[hb].ToString("F1") + ", lato " + (wA[hb] >= wB[hb] ? "A" : "B") : bestFull;
+            showerFull = bestScore > 0 ? bestShower : why; showerShort = bestScore > 0 ? bestShowerBrief : why;
+            bestShort = index[hb] > 0 ? Lang.F("{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}", hb, index[hb], wA[hb] >= wB[hb] ? "A" : "B") : bestFull;
             ShowBest();
             string tipWhy = index[hb] > 0 ? "" : "\n\n" + (noZone ?? why);
             ToolTip.SetTip(cardBest, bestFull + "\n\n" + Lang.T("L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.") + tipWhy);

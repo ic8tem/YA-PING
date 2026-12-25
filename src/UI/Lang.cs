@@ -158,7 +158,7 @@ namespace YAMS
                             string key = Unescape(l.Substring(0, tab));
                             string val = Unescape(l.Substring(tab + 1));
                             if (val.Trim().Length == 0) continue;   // traduzione vuota: resta l'italiano
-                            m[key] = val;
+                            m[key] = Program.LinguaSegnata ? "⟦" + val + "⟧" : val;
                         }
                     }
                     catch { }
@@ -198,8 +198,16 @@ namespace YAMS
             if (string.IsNullOrEmpty(it)) return it;
             string t;
             Dictionary<string, string> m = map;
-            return m.TryGetValue(it, out t) ? t : it;
+            if (m.TryGetValue(it, out t)) return t;
+            if (Mancante != null && Code != "it") Mancante(it);
+            return it;
         }
+
+        /// <summary>Solo per la prova delle lingue (--prova-lingue): riceve ogni testo chiesto e non tradotto.</summary>
+        public static Action<string> Mancante;
+
+        /// <summary>Vero se c'è una traduzione (in italiano sempre falso).</summary>
+        public static bool Ha(string it) { return map.ContainsKey(it); }
 
         // Testo tradotto con segnaposto {0}, {1}, ... (numeri e date secondo la cultura della lingua scelta)
         public static string F(string it, params object[] args)
@@ -229,5 +237,14 @@ namespace YAMS
             }
             catch { }
         }
+    }
+
+    /// <summary>Messaggio con i suoi valori, tradotto quando si mostra: dopo un cambio di lingua si riscrive nella lingua nuova.
+    /// Fra i valori ci può essere un'altra Frase.</summary>
+    public sealed class Frase
+    {
+        readonly string chiave; readonly object[] valori;
+        public Frase(string chiave, params object[] valori) { this.chiave = chiave; this.valori = valori; }
+        public override string ToString() { return valori == null || valori.Length == 0 ? Lang.T(chiave) : Lang.F(chiave, valori); }
     }
 }
