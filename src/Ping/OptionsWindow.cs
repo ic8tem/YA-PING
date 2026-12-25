@@ -85,7 +85,8 @@ namespace YAPING
             for (int i = 0; i < rows.Length; i++)
             {
                 g.RowDefinitions.Add(new RowDefinition(GridLength.Auto));
-                var l = L(rows[i].label); l.TextWrapping = TextWrapping.Wrap; l.Margin = new Thickness(0, 0, 8, 0); Grid.SetRow(l, i);   // va a capo: nelle altre lingue è più lunga (Claude, 25/12/2026) g.Children.Add(l);
+                // va a capo: nelle altre lingue è più lunga (Claude, 25/12/2026)
+                var l = L(rows[i].label); l.TextWrapping = TextWrapping.Wrap; l.Margin = new Thickness(0, 0, 8, 0); Grid.SetRow(l, i); g.Children.Add(l);
                 Grid.SetRow(rows[i].c, i); Grid.SetColumn(rows[i].c, 1); g.Children.Add(rows[i].c);
             }
             return g;

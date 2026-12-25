@@ -1177,7 +1177,7 @@ PulseAudio non disponibile: {0}	A PulseAudio nem érhető el: {0}
 PulseAudio: lettura {0}	PulseAudio: olvasás {0}
 PulseAudio: scrittura {0}	PulseAudio: írás {0}
 Punt.	Irány
-Quota scie, km	Nyommagasság, km
+Quota scie, km	Nyommag., km
 R+rapporto capito	R+riport felismerve
 R+rapporto ricevuto	R+riport megjött
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
@@ -1278,7 +1278,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	Vivő-ZAP: a 200 és 2800 Hz közötti állandó vivőket (birdie-k, zavarok) az átlagspektrumból ismeri fel, és keskeny notch szűrőkkel távolítja el, legfeljebb 4-et (mint az NBMODES). MSK144-ben az MSHV dekóder notch szűrője is működik.
 ZAP portanti	ZAP vivők
 a scelta	szabadon
-audio spento	hang kikapcsolva
+audio spento	nincs hang
 audio {0} dB	hang {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	van riport, de nem olvasható: várom a következő pinget
 chiamo {0}	hívom: {0}

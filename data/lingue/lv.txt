@@ -1127,7 +1127,7 @@ Macro per regione	Makro pa reģioniem
 Mappa	Karte
 Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Saglabā izsaukuma signālu un lokatoru CALL3 arhīvā (no YA-MS grafikas, “Saglabāt”)
 Messaggio non trasmissibile in {0}: {1}	Ziņojumu nevar noraidīt režīmā {0}: {1}
-Mia quota, m	Mans augstums, m
+Mia quota, m	Mans augst., m
 Mio locatore	Mans lokators
 Modi e frequenze	Režīmi un frekvences
 Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Rādīt vadības kolonnu: Prognozes > Aprēķins (tas pats, kas poga “Vadība”)
@@ -1176,7 +1176,7 @@ PulseAudio non disponibile: {0}	PulseAudio nav pieejams: {0}
 PulseAudio: lettura {0}	PulseAudio: lasīšana {0}
 PulseAudio: scrittura {0}	PulseAudio: rakstīšana {0}
 Punt.	Virz.
-Quota scie, km	Sliežu augstums, km
+Quota scie, km	Sliežu augst., km
 R+rapporto capito	R+raports saprasts
 R+rapporto ricevuto	R+raports saņemts
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
@@ -1277,7 +1277,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	Nesēju ZAP: pastāvīgos nesējus (birdies, traucējumus) no 200 līdz 2800 Hz atpazīst vidējā spektrā un noņem ar šauriem notch filtriem, ne vairāk kā 4 (kā NBMODES). MSK144 režīmā darbojas arī MSHV dekodera notch.
 ZAP portanti	ZAP nesēji
 a scelta	pēc izvēles
-audio spento	audio izslēgts
+audio spento	bez audio
 audio {0} dB	audio {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	raports ir, bet nav salasāms: gaidu nākamo pingu
 chiamo {0}	saucu {0}

@@ -1032,7 +1032,7 @@ Corrispondente cancellato	Korrespondent tühjendatud
 Corrispondente cancellato: «Abilita TX» spento	Korrespondent tühjendatud: „Luba TX“ välja lülitatud
 Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM ja Gianluigi "Gigi" Sartori IV3GTH, Angelo Farina IZ8IBB mälestuseks
 DTR sulla porta seriale	DTR jadapordil
-Data	Kuupäev
+Data	Päev
 Decodifica	Dekodeeri
 Decodifica del ping a {0} s (finestra doppia)...	Pingi dekodeerimine kohal {0} s (topeltaken)...
 Decodifica del ping a {0} s (finestra stretta)...	Pingi dekodeerimine kohal {0} s (kitsas aken)...
@@ -1176,7 +1176,7 @@ PulseAudio non disponibile: {0}	PulseAudio pole saadaval: {0}
 PulseAudio: lettura {0}	PulseAudio: lugemine {0}
 PulseAudio: scrittura {0}	PulseAudio: kirjutamine {0}
 Punt.	Suund
-Quota scie, km	Jälgede kõrgus, km
+Quota scie, km	Jälje kõrgus, km
 R+rapporto capito	R+raport mõistetud
 R+rapporto ricevuto	R+raport vastu võetud
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK

@@ -1176,7 +1176,7 @@ PulseAudio non disponibile: {0}	PulseAudio neprieinamas: {0}
 PulseAudio: lettura {0}	PulseAudio: skaitymas {0}
 PulseAudio: scrittura {0}	PulseAudio: rašymas {0}
 Punt.	Krypt.
-Quota scie, km	Pėdsakų aukštis, km
+Quota scie, km	Pėds. aukštis, km
 R+rapporto capito	R+raportas suprastas
 R+rapporto ricevuto	R+raportas gautas
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
@@ -1277,7 +1277,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	Nešlių ZAP: pastovūs nešliai (birdies, trikdžiai) nuo 200 iki 2800 Hz atpažįstami vidutiniame spektre ir pašalinami siaurais notch filtrais, daugiausia 4 (kaip NBMODES). MSK144 režimu veikia ir MSHV dekoderio notch.
 ZAP portanti	ZAP nešliai
 a scelta	pasirinktinai
-audio spento	garsas išjungtas
+audio spento	be garso
 audio {0} dB	garsas {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	raportas yra, bet neįskaitomas: laukiu kito pingo
 chiamo {0}	kviečiu {0}

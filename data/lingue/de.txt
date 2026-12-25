@@ -1120,7 +1120,7 @@ Log e rete	Log und Netz
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter und KST-Chat: in den nächsten Etappen des Plans (2 und 5).
 Log: manca il nominativo del corrispondente	Log: Rufzeichen der Gegenstation fehlt
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} in {3} geschrieben
-MSHV · in onda	MSHV · auf Sendung
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: dekodiert auch die Kurzmeldungen (MSK40) fremder QSOs, wie MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: Kurzmeldungen MSK40 (Sh), wie MSHV
 Macro	Makros
@@ -1297,7 +1297,7 @@ le due stazioni non vedono una zona comune	die beiden Stationen sehen keine geme
 locatore	Locator
 locatore non valido	ungültiger Locator
 messaggio non codificabile	Meldung nicht kodierbar
-nessuna porta trovata	keine Schnittstelle gefunden
+nessuna porta trovata	kein Port gefunden
 non disponibile	nicht verfügbar
 per me da {0}, ma il QSO è con {1}	für mich von {0}, aber das QSO läuft mit {1}
 pesa di più	größte Wirkung

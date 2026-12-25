@@ -1118,7 +1118,7 @@ Log e rete	Log at network
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter at KST chat: sa mga susunod na yugto ng plano (2 at 5).
 Log: manca il nominativo del corrispondente	Log: kulang ang call sign ng DX station
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} naisulat sa {3}
-MSHV · in onda	MSHV · nasa ere
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: dine-decode din ang maiikling mensahe (MSK40) ng QSO ng iba, gaya ng MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: maiikling mensaheng MSK40 (Sh), gaya ng MSHV
 Macro	Mga macro
@@ -1277,7 +1277,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP ng carrier: ang mga palagiang carrier (birdie, spurious) sa pagitan ng 200 at 2800 Hz ay kinikilala mula sa average na spectrum at inaalis gamit ang makikitid na notch filter, hanggang 4 (gaya ng NBMODES). Sa MSK144, gumagana rin ang notch ng decoder ng MSHV.
 ZAP portanti	ZAP carrier
 a scelta	malaya
-audio spento	patay ang audio
+audio spento	walang audio
 audio {0} dB	audio {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	may ulat pero hindi mabasa: hinihintay ang susunod na ping
 chiamo {0}	tinatawagan si {0}

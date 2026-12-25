@@ -1039,7 +1039,7 @@ Decodifica del ping a {0} s (finestra stretta)...	Decodificación del ping en {0
 Decodifica di nuovo il periodo precedente	Decodifica de nuevo el período anterior
 Decodifica di {0} in {1}...	Decodificación de {0} en {1}...
 Decodifica in corso: riprova fra un attimo	Decodificación en curso: vuelve a intentarlo en un momento
-Decodifica tutto	Decodificar todo
+Decodifica tutto	Decod. todo
 Denis Vida e collaboratori	Denis Vida y colaboradores
 Diretta	Directa
 Durata del periodo (T/R)	Duración del período (T/R)
@@ -1077,7 +1077,7 @@ HOT A e B	HOT A / B
 HOT A e B già nel lobo: basta la direzione diretta	HOT A y B ya en el lóbulo: basta la dirección directa
 HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: a la izquierda mirando hacia el corresponsal (para él es la B)
 HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: a la derecha mirando hacia el corresponsal (para él es la A)
-HOT dal medio, km	Separación HOT, km
+HOT dal medio, km	Dist. HOT, km
 HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
 IPRMO, file RMOJ	IPRMO (RMOJ)
 ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (vacío: A hasta 70 MHz, B por encima)
@@ -1118,7 +1118,7 @@ Log e rete	Log y red
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter y chat KST: en las próximas etapas del plan (2 y 5).
 Log: manca il nominativo del corrispondente	Log: falta el indicativo del corresponsal
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} escrito en {3}
-MSHV · in onda	MSHV · en el aire
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: decodifica también los mensajes cortos (MSK40) de los QSO ajenos, como MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: mensajes cortos MSK40 (Sh), como MSHV
 Macro	Macros
@@ -1213,8 +1213,8 @@ Rotore: il corrispondente è cambiato, niente inviato	Rotor: el corresponsal ha 
 Rotore: niente inviato	Rotor: no se ha enviado nada
 Rotore: {0}	Rotor: {0}
 Rotore: {0} inviato a {1}	Rotor: {0} enviado a {1}
-Salva 1	Guardar 1
-Salva 2	Guardar 2
+Salva 1	Guard. 1
+Salva 2	Guard. 2
 Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Guarda el período actual en un WAV (12000 Hz, mono, 16 bit)
 Salva il periodo in un WAV	Guardar el período en un WAV
 Salva il periodo precedente in un WAV	Guarda el período anterior en un WAV
@@ -1277,7 +1277,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP de portadoras: las portadoras fijas (birdies, espurias) entre 200 y 2800 Hz se reconocen en el espectro medio y se quitan con filtros notch estrechos, 4 como máximo (como NBMODES). En MSK144 actúa también el notch del decodificador MSHV.
 ZAP portanti	ZAP portadoras
 a scelta	a elegir
-audio spento	audio apagado
+audio spento	sin audio
 audio {0} dB	audio {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	hay un reporte pero no se lee: espero el próximo ping
 chiamo {0}	llamo a {0}

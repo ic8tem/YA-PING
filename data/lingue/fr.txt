@@ -1118,7 +1118,7 @@ Log e rete	Log et réseau
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter et chat KST : dans les prochaines étapes du plan (2 et 5).
 Log: manca il nominativo del corrispondente	Log : il manque l'indicatif du correspondant
 Log: {0} {1} {2} scritto in {3}	Log : {0} {1} {2} inscrit dans {3}
-MSHV · in onda	MSHV · émission
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144 : décode aussi les messages courts (MSK40) des QSO des autres, comme MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144 : messages courts MSK40 (Sh), comme MSHV
 Macro	Macros
@@ -1176,7 +1176,7 @@ PulseAudio non disponibile: {0}	PulseAudio non disponible : {0}
 PulseAudio: lettura {0}	PulseAudio : lecture {0}
 PulseAudio: scrittura {0}	PulseAudio : écriture {0}
 Punt.	Point.
-Quota scie, km	Altitude traînées, km
+Quota scie, km	Haut. traînées, km
 R+rapporto capito	R+report compris
 R+rapporto ricevuto	R+report reçu
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK

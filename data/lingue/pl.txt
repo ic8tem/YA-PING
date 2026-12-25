@@ -1041,7 +1041,7 @@ Decodifica del ping a {0} s (finestra stretta)...	Dekodowanie pingu w {0} s (wą
 Decodifica di nuovo il periodo precedente	Dekoduje ponownie poprzedni okres
 Decodifica di {0} in {1}...	Dekodowanie {0} w {1}...
 Decodifica in corso: riprova fra un attimo	Trwa dekodowanie: spróbuj ponownie za chwilę
-Decodifica tutto	Dekoduj wszystko
+Decodifica tutto	Dekod. całość
 Denis Vida e collaboratori	Denis Vida i współpracownicy
 Diretta	Wprost
 Durata del periodo (T/R)	Długość okresu (T/R)
@@ -1178,7 +1178,7 @@ PulseAudio non disponibile: {0}	PulseAudio niedostępne: {0}
 PulseAudio: lettura {0}	PulseAudio: odczyt {0}
 PulseAudio: scrittura {0}	PulseAudio: zapis {0}
 Punt.	Kier.
-Quota scie, km	Wysokość śladów, km
+Quota scie, km	Wys. śladów, km
 R+rapporto capito	R+raport zrozumiany
 R+rapporto ricevuto	R+raport odebrany
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
@@ -1215,8 +1215,8 @@ Rotore: il corrispondente è cambiato, niente inviato	Rotor: zmienił się kores
 Rotore: niente inviato	Rotor: nic nie wysłano
 Rotore: {0}	Rotor: {0}
 Rotore: {0} inviato a {1}	Rotor: {0} wysłano do {1}
-Salva 1	Zapisz 1
-Salva 2	Zapisz 2
+Salva 1	Zapis 1
+Salva 2	Zapis 2
 Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Zapisuje bieżący okres do pliku WAV (12000 Hz, mono, 16 bitów)
 Salva il periodo in un WAV	Zapisz okres do pliku WAV
 Salva il periodo precedente in un WAV	Zapisuje poprzedni okres do pliku WAV
@@ -1279,7 +1279,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP nośnych: stałe nośne (birdies, zakłócenia) między 200 a 2800 Hz są rozpoznawane w widmie średnim i usuwane wąskimi filtrami notch, najwyżej 4 (jak NBMODES). W MSK144 działa też notch dekodera MSHV.
 ZAP portanti	ZAP nośne
 a scelta	dowolna
-audio spento	audio wyłączone
+audio spento	bez audio
 audio {0} dB	audio {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	jest raport, ale nie da się go odczytać: czekam na następny ping
 chiamo {0}	wołam {0}

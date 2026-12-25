@@ -1118,7 +1118,7 @@ Log e rete	Log dan jaringan
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter dan obrolan KST: pada tahap rencana berikutnya (2 dan 5).
 Log: manca il nominativo del corrispondente	Log: callsign stasiun lawan belum ada
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} ditulis di {3}
-MSHV · in onda	MSHV · mengudara
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: juga mendekode pesan pendek (MSK40) QSO orang lain, seperti MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: pesan pendek MSK40 (Sh), seperti MSHV
 Macro	Makro
@@ -1127,7 +1127,7 @@ Macro per regione	Makro menurut wilayah
 Mappa	Peta
 Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Menyimpan callsign dan locator di arsip CALL3 (dari tampilan YA-MS, “Simpan”)
 Messaggio non trasmissibile in {0}: {1}	Pesan tidak dapat dipancarkan dalam {0}: {1}
-Mia quota, m	Ketinggian saya, m
+Mia quota, m	Tinggi saya, m
 Mio locatore	Locator saya
 Modi e frequenze	Mode dan frekuensi
 Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Tampilkan kolom kontrol di Prakiraan > Perhitungan (sama dengan tombol “Kontrol”)
@@ -1258,7 +1258,7 @@ Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Pemancara
 Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Pemancaran mati di {0} (Opsi > Mode dan frekuensi)
 Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Pemancaran mati di {0}: hidupkan di ☰ > Opsi > Mode dan frekuensi
 Trasmissione: {0}	Pemancaran: {0}
-Tratta e sciami	Lintasan dan hujan meteor
+Tratta e sciami	Lintasan dan meteor
 Tx 1°	Tx ke-1
 Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} kosong: tulis stasiun lawan (atau callsign Anda di Opsi > Stasiun)
 Unione Internazionale delle Telecomunicazioni	Perhimpunan Telekomunikasi Internasional

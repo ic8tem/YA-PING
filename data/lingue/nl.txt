@@ -1120,7 +1120,7 @@ Log e rete	Log en netwerk
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter en KST-chat: in de volgende stappen van het plan (2 en 5).
 Log: manca il nominativo del corrispondente	Log: de roepnaam van het tegenstation ontbreekt
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} geschreven in {3}
-MSHV · in onda	MSHV · zendt uit
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: decodeert ook de korte berichten (MSK40) van andermans QSO's, zoals MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: korte berichten MSK40 (Sh), zoals MSHV
 Macro	Macro's

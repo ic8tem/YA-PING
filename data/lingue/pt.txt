@@ -1039,7 +1039,7 @@ Decodifica del ping a {0} s (finestra stretta)...	Descodificação do ping aos {
 Decodifica di nuovo il periodo precedente	Descodifica de novo o período anterior
 Decodifica di {0} in {1}...	Descodificação de {0} em {1}...
 Decodifica in corso: riprova fra un attimo	Descodificação em curso: tente de novo daqui a pouco
-Decodifica tutto	Descodificar tudo
+Decodifica tutto	Descod. tudo
 Denis Vida e collaboratori	Denis Vida e colaboradores
 Diretta	Direta
 Durata del periodo (T/R)	Duração do período (T/R)
@@ -1213,8 +1213,8 @@ Rotore: il corrispondente è cambiato, niente inviato	Rotor: o correspondente mu
 Rotore: niente inviato	Rotor: nada enviado
 Rotore: {0}	Rotor: {0}
 Rotore: {0} inviato a {1}	Rotor: {0} enviado para {1}
-Salva 1	Guardar 1
-Salva 2	Guardar 2
+Salva 1	Guard. 1
+Salva 2	Guard. 2
 Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Guarda o período atual num WAV (12000 Hz, mono, 16 bits)
 Salva il periodo in un WAV	Guardar o período num WAV
 Salva il periodo precedente in un WAV	Guarda o período anterior num WAV
@@ -1277,7 +1277,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP das portadoras: as portadoras fixas (birdies, espúrias) entre 200 e 2800 Hz reconhecem-se no espectro médio e retiram-se com filtros notch estreitos, no máximo 4 (como o NBMODES). Em MSK144 atua também o notch do descodificador MSHV.
 ZAP portanti	ZAP portadoras
 a scelta	à escolha
-audio spento	áudio desligado
+audio spento	sem áudio
 audio {0} dB	áudio {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	há um reporte mas não se lê: espero o próximo ping
 chiamo {0}	chamo {0}

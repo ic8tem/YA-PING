@@ -1079,7 +1079,7 @@ HOT A e B	HOT A / B
 HOT A e B già nel lobo: basta la direzione diretta	HOT A и B уже в лепестке: достаточно прямого направления
 HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: слева, если смотреть на корреспондента (для него это B)
 HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: справа, если смотреть на корреспондента (для него это A)
-HOT dal medio, km	Смещение HOT, km
+HOT dal medio, km	Сдвиг HOT, km
 HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
 IPRMO, file RMOJ	IPRMO (RMOJ)
 ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (пусто: A до 70 MHz, B выше)
@@ -1095,7 +1095,7 @@ Indice	Индекс
 Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Индекс трассы за 24 часа UTC: оранжевый — сторона A, фиолетовый — сторона B
 Indirizzo	Адрес
 Indirizzo di rigctld	Адрес rigctld
-Inizio	Начало
+Inizio	Нач.
 International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations и японские наблюдатели HRO
 JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: слишком длинное сообщение (не более 57 символов)
 Jens DF5HC; formula di DH9GCD	Jens DF5HC; формула DH9GCD
@@ -1178,7 +1178,7 @@ PulseAudio non disponibile: {0}	PulseAudio недоступен: {0}
 PulseAudio: lettura {0}	PulseAudio: чтение {0}
 PulseAudio: scrittura {0}	PulseAudio: запись {0}
 Punt.	Напр.
-Quota scie, km	Высота следов, km
+Quota scie, km	Выс. следов, km
 R+rapporto capito	R+рапорт распознан
 R+rapporto ricevuto	R+рапорт принят
 RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
@@ -1206,7 +1206,7 @@ Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
 Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Напоминать о выключении AGC и noise blanker в видах meteor scatter
 Rientro CQ	Снова CQ
 Rifrazione GFS	Рефракция GFS
-Riga bianca	Белая линия
+Riga bianca	Белая лин.
 Rimetti quelle di serie	Вернуть исходные
 Ritardo PTT → audio (ms)	Задержка PTT → звук (ms)
 Rotore	Поворот
@@ -1215,8 +1215,8 @@ Rotore: il corrispondente è cambiato, niente inviato	Поворот: корре
 Rotore: niente inviato	Поворот: ничего не отправлено
 Rotore: {0}	Поворот: {0}
 Rotore: {0} inviato a {1}	Поворот: {0} отправлено в {1}
-Salva 1	Сохр. 1
-Salva 2	Сохр. 2
+Salva 1	Сохр 1
+Salva 2	Сохр 2
 Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Сохраняет текущий период в WAV (12000 Hz, моно, 16 бит)
 Salva il periodo in un WAV	Сохранить период в WAV
 Salva il periodo precedente in un WAV	Сохраняет предыдущий период в WAV

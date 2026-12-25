@@ -1120,7 +1120,7 @@ Log e rete	Log และเครือข่าย
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter และแชต KST: อยู่ในขั้นถัดไปของแผน (2 และ 5)
 Log: manca il nominativo del corrispondente	Log: ไม่มีนามเรียกขานของคู่ติดต่อ
 Log: {0} {1} {2} scritto in {3}	Log: เขียน {0} {1} {2} ลงใน {3} แล้ว
-MSHV · in onda	MSHV · กำลังส่ง
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: ถอดรหัสข้อความสั้น (MSK40) ใน QSO ของผู้อื่นด้วย เหมือน MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: ข้อความสั้น MSK40 (Sh) เหมือน MSHV
 Macro	มาโคร

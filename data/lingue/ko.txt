@@ -1233,7 +1233,7 @@ Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	오가키 HRO국; 
 Stazione italiana (MSK144 a 70,210 MHz)	이탈리아국 (MSK144는 70.210 MHz)
 Stile	스타일
 Sua quota, m	상대국 고도, m
-Suo locatore	상대국 로케이터
+Suo locatore	상대 로케이터
 Svuota Attività di banda	“밴드 활동”을(를) 비웁니다
 Svuota Frequenza RX	“RX 주파수”을(를) 비웁니다
 Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	호출부호, 로케이터, 수신 리포트, 방향을 비우고 Tx1로 돌아갑니다. 데이터베이스, 로그, 안테나는 건드리지 않습니다.

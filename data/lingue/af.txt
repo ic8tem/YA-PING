@@ -1100,7 +1100,7 @@ Jens DF5HC; formula di DH9GCD	Jens DF5HC; formule van DH9GCD
 Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
 L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	Die antenna draai nooit vanself wanneer die DX-stasie verander nie, en met “Aktiveer TX” of “Stem in” aan word niks gestuur nie. Die rotor antwoord nie: YA-PING weet net dat die opdrag weg is.
 La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	McKinley se volledige formule geld met 'n lae radiant: dit word gebruik as die radiant se elevasie by die pad se middelpunt hoogstens hierdie waarde is (aanvanklik 20°). Daarbo tel elke spoor asof dit in die pad se vlak lê (β = 0). Met 90° geld dit altyd, soos in YA-MS.
-La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Uitsending begin nooit vanself nie: jy moet “Aktiveer TX” druk, in die gekose TX-periode. “Stop TX” onderbreek dit dadelik. Die watchdog skakel “Aktiveer TX” af as jy vir daardie minute niks aanraak nie. Op 40, 70 en 222 MHz is uitsending by verstek af (Modusse en frekwensies).
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Uitsending begin nooit vanself nie: jy moet “Aktiveer TX” druk, in die gekose TX-periode. “Stop TX” onderbreek dit dadelik. Die watchdog skakel “Aktiveer TX” af as jy vir daardie minute niks aanraak nie. Op 40, 70 en 222 MHz is uitsending by verstek af (Modusse en frekw.).
 Larghezza della cascata (Hz)	Breedte van die waterval (Hz)
 Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	Die voorspellings (HOT, aanbevole kant, 24-uur-strook) gebruik die berekeninge van YA-MS 1.8.35 deur IC8TEM. Al die berekening se keuses, ook McKinley se hoek β met die radiant tot 20° (verstelbaar), is in die YA-MS-grafika (knoppie “YA-MS” bo, of F2), oortjie Voorspellingsberekening.
 Livello	Vlak
@@ -1118,7 +1118,7 @@ Log e rete	Log en netwerk
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter en KST-klets: in die plan se volgende stappe (2 en 5).
 Log: manca il nominativo del corrispondente	Log: die DX-stasie se roepsein ontbreek
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} geskryf in {3}
-MSHV · in onda	MSHV · saai uit
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: dekodeer ook die kort boodskappe (MSK40) van ander se QSO's, soos MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: kort boodskappe MSK40 (Sh), soos MSHV
 Macro	Makro's
@@ -1129,7 +1129,7 @@ Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «M
 Messaggio non trasmissibile in {0}: {1}	Boodskap kan nie in {0} uitgesaai word nie: {1}
 Mia quota, m	My hoogte, m
 Mio locatore	My lokator
-Modi e frequenze	Modusse en frekwensies
+Modi e frequenze	Modusse en frekw.
 Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Wys die kolom met kontroles in Voorspellings > Berekening (dieselfde as die knoppie “Kontroles”)
 Mostra la grafica di YA-MS	Wys die YA-MS-grafika
 Mostra la grafica di YA-MS (F2)	Wys die YA-MS-grafika (F2)
@@ -1255,8 +1255,8 @@ Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo 
 Trasmissione fermata	Uitsending gestop
 Trasmissione nel primo periodo (spento: nel secondo)	Uitsending in die eerste periode (af: in die tweede)
 Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Uitsending toegelaat op {0} MHz (by verstek af op 40, 70 en 222 MHz)
-Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Uitsending af op {0} (Opsies > Modusse en frekwensies)
-Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Uitsending af op {0}: skakel aan in ☰ > Opsies > Modusse en frekwensies
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Uitsending af op {0} (Opsies > Modusse en frekw.)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Uitsending af op {0}: skakel aan in ☰ > Opsies > Modusse en frekw.
 Trasmissione: {0}	Uitsending: {0}
 Tratta e sciami	Pad en swerms
 Tx 1°	Tx 1ste

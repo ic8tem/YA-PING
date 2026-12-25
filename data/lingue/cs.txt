@@ -1278,7 +1278,7 @@ YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator ac
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP nosných: stálé nosné (birdies, rušení) mezi 200 a 2800 Hz se rozpoznají v průměrném spektru a odstraní úzkými filtry notch, nejvýše 4 (jako NBMODES). V MSK144 působí i notch dekodéru MSHV.
 ZAP portanti	ZAP nosných
 a scelta	dle volby
-audio spento	zvuk vypnut
+audio spento	bez zvuku
 audio {0} dB	zvuk {0} dB
 c'è un rapporto ma non si legge: aspetto il prossimo ping	report tu je, ale nedá se přečíst: čekám na další ping
 chiamo {0}	volám {0}

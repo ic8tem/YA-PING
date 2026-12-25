@@ -1015,7 +1015,7 @@ CAT: frequenza rifiutata ({0})	CAT: η συχνότητα απορρίφθηκε
 CAT: rigctld non risponde su {0} (è avviato?)	CAT: το rigctld δεν απαντά στο {0} (εκτελείται;)
 Calcolo	Υπολογισμός
 Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Η αλλαγή περιοχής ή ανταλλαγής επαναφέρει τις προεπιλεγμένες μακροεντολές, όπως στο MSHV. Το παράθυρο έχει έξι γραμμές Tx: για κλήση CQ με τη συχνότητα αντίγραψε την Tx7 στην Tx6. Σε MSK144 ένα κείμενο εκτός των τυπικών μηνυμάτων μπορεί να μην εκπέμπεται.
-Cancella	Καθαρισμός
+Cancella	Καθαρ.
 Cancella 1	Καθαρ. 1
 Cancella 2	Καθαρ. 2
 Carattere Inter	Γραμματοσειρά Inter
@@ -1033,14 +1033,14 @@ Corrispondente cancellato	Ο ανταποκριτής διαγράφηκε
 Corrispondente cancellato: «Abilita TX» spento	Ο ανταποκριτής διαγράφηκε: «Ενεργ. TX» ανενεργό
 Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM και Gianluigi "Gigi" Sartori IV3GTH, στη μνήμη του Angelo Farina IZ8IBB
 DTR sulla porta seriale	DTR στη σειριακή θύρα
-Data	Ημερομηνία
+Data	Ημ/νία
 Decodifica	Αποκωδικ.
 Decodifica del ping a {0} s (finestra doppia)...	Αποκωδικοποίηση του ping στα {0} s (διπλό παράθυρο)...
 Decodifica del ping a {0} s (finestra stretta)...	Αποκωδικοποίηση του ping στα {0} s (στενό παράθυρο)...
 Decodifica di nuovo il periodo precedente	Αποκωδικοποιεί ξανά την προηγούμενη περίοδο
 Decodifica di {0} in {1}...	Αποκωδικοποίηση του {0} σε {1}...
 Decodifica in corso: riprova fra un attimo	Αποκωδικοποίηση σε εξέλιξη: δοκίμασε ξανά σε λίγο
-Decodifica tutto	Αποκωδ. όλων
+Decodifica tutto	Αποκ. όλων
 Denis Vida e collaboratori	Denis Vida και συνεργάτες
 Diretta	Απευθείας
 Durata del periodo (T/R)	Διάρκεια της περιόδου (T/R)
@@ -1119,7 +1119,7 @@ Log e rete	Log και δίκτυο
 Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter και συνομιλία KST: στα επόμενα στάδια του σχεδίου (2 και 5).
 Log: manca il nominativo del corrispondente	Log: λείπει το διακριτικό του ανταποκριτή
 Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} γράφτηκε στο {3}
-MSHV · in onda	MSHV · στον αέρα
+MSHV · in onda	MSHV · TX
 MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: αποκωδικοποιεί και τα σύντομα μηνύματα (MSK40) των QSO άλλων, όπως το MSHV
 MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: σύντομα μηνύματα MSK40 (Sh), όπως το MSHV
 Macro	Μακροεντολές
@@ -1205,7 +1205,7 @@ Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
 Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Υπενθύμιση να σβήνουν AGC και noise blanker στους τρόπους meteor scatter
 Rientro CQ	Ξανά CQ
 Rifrazione GFS	Διάθλαση GFS
-Riga bianca	Λευκή γραμμή
+Riga bianca	Λευκή γρ.
 Rimetti quelle di serie	Επαναφορά προεπιλογών
 Ritardo PTT → audio (ms)	Καθυστέρηση PTT → ήχος (ms)
 Rotore	Ρότορας
@@ -1276,7 +1276,7 @@ YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 
 YA-PING.app non trovato nel pacchetto	Το YA-PING.app δεν βρέθηκε στο πακέτο
 YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	Το YA-ROT και το PstRotator χρησιμοποιούν το ίδιο μήνυμα, θύρα UDP 12000. Στο PstRotator ενεργοποίησε τον έλεγχο UDP· στο YA-ROT είναι ενεργός εξ ορισμού. Αν τρέχουν και τα δύο στον ίδιο υπολογιστή, δώσε τους διαφορετικές θύρες.
 ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP φερόντων: τα σταθερά φέροντα (birdies, παρεμβολές) μεταξύ 200 και 2800 Hz αναγνωρίζονται από το μέσο φάσμα και αφαιρούνται με στενά φίλτρα notch, το πολύ 4 (όπως το NBMODES). Σε MSK144 δρα και το notch του αποκωδικοποιητή MSHV.
-ZAP portanti	ZAP φερόντων
+ZAP portanti	ZAP φέρ.
 a scelta	κατ' επιλογή
 audio spento	χωρίς ήχο
 audio {0} dB	ήχος {0} dB
