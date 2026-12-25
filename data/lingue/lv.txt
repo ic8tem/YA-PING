@@ -21,7 +21,6 @@ ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d
 ATTENZIONE: {0}	UZMANĪBU: {0}
 ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	UZMANĪBU: {0} un {1} ietilpst antenas ziedlapiņā ({2}° pie -3 dB ap {3}°): ar šo virzienu tie jau ir nosegti. Kartē atzīmēti pelēkā krāsā.
 ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	UZMANĪBU: {0} ietilpst antenas ziedlapiņā ({1}° pie -3 dB ap {2}°): ar šo virzienu tas jau ir nosegts. Kartē atzīmēts pelēkā krāsā.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Ieslēgts (piesardzīgi, sākotnējais iestatījums): katras sliedes jauda seko pilnajai McKinley un ITU-R P.843 formulai 1 / (1 − cos²β sin²φ): sliedes, kas šķērso trases plakni, dod par 10-15 dB mazāk nekā tās, kas atrodas tajā, un neviena sliede netiek pārvērtēta.\nEfekts: dominē gar trasi vērsti radianti, nevis perpendikulārie; aprēķins labāk seko DJ5HG līkņu gaitai pa stundām, ar dziļiem minimumiem, kad radiants ir zemu.\nIzslēgts: katra sliede tiek vērtēta tā, it kā tā atrastos trases plaknē (β = 0), kā līdz versijai 1.6 ieskaitot: atbilst noteikumam par trasei perpendikulāriem radiantiem (SM6FHZ, DH9GCD), bet pārvērtē sliedes, kas šķērso plakni.
 Adesso	Tagad
 Aggiornamento automatico di tutte le fonti ogni 5 minuti	Visu avotu automātiska atjaunināšana ik pēc 5 minūtēm
 Aggiungi	Pievienot
@@ -73,7 +72,6 @@ Catalogo sciami	Plūsmu katalogs
 Che cosa fare	Ko darīt
 Chiaro	Gaiša
 Chiuso	Aizvērts
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Noklikšķini uz trases kartē vai uz tabulas rindas, lai redzētu sakara un tā mākoņa informāciju.
 Cluster con PSKReporter	Klasteris ar PSKReporter
 Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	DM4X klasteris ar PSKReporter spotiem (dm4x.ddns.net, ports 8500): šeit pienāk WSJT-X un MSHV MSK144 dekodējumi. Alternatīvi HamAlert (hamalert.org 7300, vajadzīgs konts ar trigeriem).
 Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Lietotāja izvēlēts klasteris. ON0DXK VHF joslas ir filtrētas: tās ieslēdz ar set/filter dxbm/pass 6 (pēc tam 4, 2...). Cits piemērs: hamqth.com 7300.
@@ -81,7 +79,6 @@ Collm stessa ora	Collm tajā pašā stundā
 Collm {0} MHz (validi)	Collm {0} MHz (derīgie)
 Comae Berenicidi	Comae Berenicīdas
 Comandi	Vadība
-Come DJ5HG	Kā DJ5HG
 Commento	Komentārs
 Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Ar OH5IY vidējo vājinājumu (200 dB pie 144 MHz, mērogots ar λ³: {0:F1} dB pie {1:F0} MHz) rezerve būtu {2:+0.0;-0.0} dB
 Connessione a {0}...	Savienojas ar {0}...
@@ -122,7 +119,6 @@ Draconidi di ottobre	Oktobra Drakonīdas
 E	A
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	TRASES GRAVES → TEVI EFEKTIVITĀTE TAGAD
 Effic. %	Efekt. %
-Efficienza - spiegazione	Efektivitāte - skaidrojums
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Efektivitāte pa stundām: {0}, {1} (UTC, vērtības stundas vidū)
 Efficienza tratta GRAVES → te	Trases GRAVES → tevi efektivitāte
 Elev.	Elev.
@@ -168,7 +164,6 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN u
 GRAVES in linea diretta: az {0:F0}°	GRAVES tiešā virzienā: az {0:F0}°
 Geminidi	Geminīdas
 Geometria e attenuazione	Ģeometrija un vājinājums
-Giorno per la tabella 24 h (UTC)	Diena 24 h tabulai (UTC)
 Giudizio	Vērtējums
 Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Pieņemtie spoti tiek saglabāti mapē data/spot_ms, viens CSV fails dienā. Trūkstošos lokatorus ņem no CALL3 arhīva (data/call3.txt).
 Global Meteor Network (GMN)	Global Meteor Network (GMN)
@@ -195,7 +190,6 @@ Il mio locator	Mans lokators
 Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (plūsmas efektivitātes jēdziens), www.kolumbus.fi/oh5iy (vēsturiska vietne)
 Importa CALL3.TXT...	Importēt CALL3.TXT...
 Impossibile leggere {0}: {1}	Nevar nolasīt {0}: {1}
-Impostazione del calcolo:	Aprēķina iestatījums:
 In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	Forward scatter gadījumā ilgums aug arī ar sec²φ (φ = {0:F0}° trases viduspunktā; Collm mēra backscatter režīmā, φ = 0): x {1:F1}, tātad 1 s atbalss Collm trasē ilgst aptuveni {2:F0} ms.
 Indice della tratta Σ ZHR×η: {0}	Trases indekss Σ ZHR×η: {0}
 Indice sciami tratta	Trases plūsmu indekss
@@ -253,7 +247,6 @@ Monocerotidi di dicembre	Decembra Monocerotīdas
 N	Z
 N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Atstarojumu ilgums x ({1:F1}/{0:F0})^2 = x {5:F4}: 1 s atbalss pie {1:F1} MHz ilgst aptuveni {6:F0} ms pie {0:F0} MHz (IARU maksimālais pings pie {0:F0} MHz: {7:F0} ms).\nSM6FHZ eksperimentālie likumi (VUSHF 2025). Koeficients K ņem vērā uztverošo staciju (jauda, antenas): to iegūst, salīdzinot ar RMOB novērotāju tajā pašā diapazonā.
 Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - krasta līnijas un robežas 1:50 miljoni, publiskais domēns, www.naturalearthdata.com (Eiropas karte)
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Vājinājumā (β = 90°, piesardzīgi): sliedes sākotnējais rādiuss {0:F1} dB (r0 = {1:F2} m ITU vidējā augstumā {2:F1} km pie {3:F0} MHz). Ja sliede atrodas trases plaknē (β = 0°, labākais gadījums), vājinājums samazinās līdz {4:F1} dB ({5:F1} dB) un rezerve pieaug līdz {6:+0.0;-0.0} dB
 Nero	Melna
 Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Nav ieteicamā Hot: aktīvo plūsmu šobrīd gandrīz nav
 Nessun dato GMN: premi "Scarica adesso".	Nav GMN datu: nospied "Lejupielādēt tagad".
@@ -277,17 +270,14 @@ Notte	Nakts
 Nuovo locator del corrispondente dalla mappa: {0}	Jauns korespondenta lokators no kartes: {0}
 Nuovo locator della stazione dalla mappa: {0}	Jauns stacijas lokators no kartes: {0}
 Nuovo tentativo tra 30 s	Jauns mēģinājums pēc 30 s
-Nuvola	Mākonis
 O	R
 ORA MIGLIORE DEL GIORNO	LABĀKAIS DIENAS LAIKS
-Ora	Laiks
 Ora UTC	Laiks UTC
 Ore (da −12 a +36 h)	Stundas (no −12 līdz +36 h)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Kopējās stundas: {0}. RMOB/Collm attiecības mediāna = {1:F4}.\nEmpīriskais kāpinātājs (ar K = 1): k = {2:F2}  (SM6FHZ likums: 3).\n\nPiemērot šo kāpinātāju? (Alternatīvi atstāj k = 3 un pielāgo koeficientu K = {3:F2}.)
 Orionidi	Orionīdas
 Orionidi di novembre	Novembra Orionīdas
 Osservatore RMOB	RMOB novērotājs
-PREVISIONE SPERIMENTALE	EKSPERIMENTĀLA PROGNOZE
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	NĀKAMĀ KŪĻA PĀREJA PĀR ZONU
 PSKReporter MQTT	PSKReporter MQTT
 Passo	Solis
@@ -301,7 +291,6 @@ Pastello rosa	Pasteļa rozā
 Pastello verde	Pasteļa zaļa
 Pegasidi di luglio	Jūlija Pegasīdas
 Perseidi	Perseīdas
-Personalizzata	Pielāgots
 Phoenicidi	Fēnicīdas
 Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Plāns: dzeltena līnija = izvēlētās (vai visizdevīgākās) plūsmas pārvietošanās, elipses PREV = kur tagad krīt varbūtīgākās sliedes. Debess velve pa labi (Lēkts/Riets UTC laikā, {0}): dzeltens = efektivitāte >= 50 % un ZHR >= 2, oranžs >= 20 %, pelēks = gandrīz neaktīva.
 Piscidi di aprile diurne	Dienas aprīļa Piscīdas
@@ -329,8 +318,6 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Viduspunkts {0}, elev. pie {1:F1}
 Puppidi-Velidi	Pupīdas-Velīdas
 Quadrantidi	Kvadrantīdas
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Četri fāzēti antenu režģi nosedz dienvidu debesis no 90° līdz 270° azimutā četros 45° sektoros (D, C, B, A); katrs sektors ir sadalīts 6 soļos pa 7,5°, kas tiek apgaismoti viens pēc otra, vienlaikus visos četros sektoros (soļi numurēti no 1 līdz 6, sākot no mazākā azimuta). Stars elevācijā ir aptuveni 25° plats: sliežu augstumā tas nosedz krāsaino gredzenu starp abiem raustītajiem apļiem. Oranži/rozā punkti = trases GRAVES → tevi PREV zonas, zaļa līnija = tavas stacijas virziens, sarkana līnija = no tavas stacijas uz ieteicamo hot spot (PE1ITR).
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Sliežu augstums un opcijas izvēlētas manuāli. Tiek izvēlēts automātiski, kad maini augstumu, rūtiņu "no radara", garās sliedes vai leņķi β.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Fiksēts augstums 102 km, garākas sliedes pie zema radianta un leņķis β, kā DJ5HG darbā "Die Geometrie von Meteorscatterverbindungen" (2004).\nSalīdzinājums ar viņa līknēm: vidēji par 2 dB zemāk, tipiskā novirze 5 dB; dominē gar trasi vērsti radianti.
 Quota scie      {0:F1} km (strato E){1}	Sliežu augstums {0:F1} km (E slānis){1}
 Quota scie km	Sliežu augstums km
 Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Sliežu augstumi (Collm): biežākais {0:F1} km, vidējais {1:F1}, mediāna {2:F1}, std. nov. {3:F1} km
@@ -395,7 +382,6 @@ Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti d
 Sorge	Lēkts
 Sorgente Antielio	Antihēlija avots
 Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Izslēgts (piesardzīgi): katru sliedi sver ar radianta elevācijas sinusu, jo pie zema radianta uz km² nokrīt mazāk meteoru.\nIeslēgts: kā DJ5HG (2004), pie zema radianta sliedes ir garākas (slāņa lietderīgais biezums, 15 km, dalīts ar elevācijas sinusu, līdz 100 km) un biežāk izpilda atstarošanas likumu. Abi efekti kompensē viens otru virs aptuveni 9° elevācijas: efektivitāte pie zema radianta pieaug, pie augsta nemainās.
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	MS spoti no cilnes "Datu vākšana". Katram sakaram mākonis rāda, kur koncentrējas visvarbūtīgākās sliedes šai trasei un šai stundai (spoguļatstarošana, aktīvo plūsmu summa). Raustīti mākoņi = tikai sporādiski meteori. Spotus, kuru stacija ir ārpus kartes, nezīmē; tikko pienākušie (mazāk nekā 3 minūtes) mirgo vienu minūti.
 Spot MS raccolti	Savāktie MS spoti
 Spot da mostrare	Rādāmie spoti
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	PSKReporter spoti tiešraidē caur MQTT (mqtt.pskreporter.info, M0LTE pakalpojums): bez pieteikšanās, spoti pienāk jau ar raidošās un uztverošās stacijas lokatoriem. Viena tēma rindā vai atdalītas ar ;  formāts pskr/filter/v2/diapazons/režīms/tx izsaukums/rx izsaukums/... (+ = jebkurš, # = pārējais).
@@ -432,13 +418,11 @@ Univ. Lipsia / IAP Kühlungsborn	Leipcigas Univ. / IAP Kühlungsborn
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Spots šajos logos tiek pieņemts arī bez modas nosaukuma, izņemot gadījumus, kad komentārā norādīta cita izplatīšanās ar kādu no šīm atzīmēm:
 Ursidi	Ursīdas
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Attiecas uz spotiem ārpus logiem un uz tiem, kuriem ir citas izplatīšanās atzīme: tie tiek paturēti, ja satur kādu no ieslēgtajiem vārdiem, rakstītu ar lielajiem, mazajiem vai jauktiem burtiem. MSK144, FSK441, PSK2K, JTMS un JT6M ir digitālās modas, ko izmanto tikai meteor scatter: spots noteikti ir MS. <MS> vispārīgi norāda, ka sakars notika caur meteor scatter.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Piesardzīgākās vērtības, sākotnējais iestatījums: sliežu augstums, ko mēra Collm radars (rūtiņa "no radara"), parastas sliedes, leņķis β ieslēgts.\nSalīdzinājums ar DJ5HG līknēm (Kvadrantīdas, trases no Hamburgas): vidēji par 7 dB zemāk, ar tādu pašu gaitu pa stundām (formas novirze aptuveni 3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Piesardzīgas vērtības: sliede, kas šķērso trases plakni (β = 90°, sliktākais gadījums), ieskaitot sliedes sākotnējo rādiusu (ITU-R P.843) atbalsu vidējā augstumā katrai frekvencei
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Uz trases GRAVES → tevi ieteicamo hot spot (panelis Trase), ar zemu elevāciju
 Vista dall'alto (E a destra)	Skats no augšas (A pa labi)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – raidītājs Broye-lès-Pesmes (47,348° N 5,515° E)
-YA-MS - nessuna connessione	YA-MS - nav savienojuma
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	IC8TEM YAEC – cilne GRAVES radars (skice, no kuras tā atvasināta)
 ZHR ora	ZHR tagad
 ZONA UTILE NEL FASCIO DI GRAVES	LIETDERĪGĀ ZONA GRAVES KŪLĪ
@@ -498,7 +482,6 @@ gamma-Draconidi di luglio	Jūlija gamma-Drakonīdas
 gamma-Ursae Minoridi	gamma-Ursae Minorīdas
 gradi	grādi
 hot spot (solo sporadiche) {0}	hot spot (tikai sporādiskie) {0}
-il giorno scelto non è oggi	izvēlētā diena nav šodiena
 indice	indekss
 indice sciami tratta (scala a destra)	trases plūsmu indekss (skala pa labi)
 indice tratta	trases indekss
@@ -530,7 +513,6 @@ misura il flusso e lo ZHR di ogni sciame attivo	mēra katras aktīvās plūsmas 
 mobile	kustīgs
 modo digitale MS	MS digitālā moda
 nessun ADIF caricato	nav ielādēts ADIF
-nessun dato radar: vedi Live e dati real-time › Flusso radar	nav radara datu: sk. Tiešsaiste un reāllaika dati › Radara meteoru skaits
 nessun file RMOB caricato	nav ielādēts RMOB fails
 nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	neviens stara solis neapgaismo lietderīgo zonu\nkatra noķertā sliede ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
 nessuna rete attiva	nav aktīva tīkla
@@ -541,8 +523,6 @@ nominativo	izsaukuma signāls
 nuova parola	jauns vārds
 nuovo dato	jauni dati
 nuovo dato alle {0} UTC	jauni dati {0} UTC
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	mākoni šai trasei nevar aprēķināt (pārāk īsa vai pārāk gara)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	mākonis {0}: {1:F0} % no atstarojumiem, {2:F0} × {3:F0} km, ass {4:F0}°
 omega-Cetidi Nord diurne	Dienas ziemeļu omega-Cetīdas
 omega-Cetidi Sud diurne	Dienas dienvidu omega-Cetīdas
 orizzonte del fascio	stara horizonts
@@ -600,9 +580,7 @@ zeta-Perseidi diurne	Dienas zeta-Perseīdas
 zona PREV	PREV zona
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\ntrases indekss {1:F1}\ndominējošā puse {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indekss {2:F1}\ndominējošā puse {3}\n{4}
 {0:F0} % delle riflessioni arriva da questo lato	{0:F0} % atstarojumu nāk no šīs puses
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, gaidāmie atstarojumi/stundā\ntagad {1:F0} - pēc 1 h {2} - pēc 2 h {3}\neksperimentāli (Collm, SM6FHZ likumi)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (no radianta, az. {1}°)
 {0} (in rosso sulla mappa)	{0} (kartē sarkanā krāsā)
@@ -654,7 +632,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Aprēķina k = 3,75·log10 r katrai pašlaik aktīvajai plūsmai (r no GMN tabulas, citādi no IMO kataloga) un ņem ar ZHR svērto vidējo.\nTeorija: ar masas indeksu s = 1 + 2,5·log10 r sliežu skaits virs fiksēta sliekšņa mainās kā λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nNoklusējums paliek k = 3 (SM6FHZ pieredzes likums), piesardzīgāks: mazāks k paredz vairāk atstarojumu augstās frekvencēs.\nUzmanību: Collm skaitījumi galvenokārt ir sporādiski meteori, kuriem GMN r nepublicē.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Kameru skaitījums, nevis plūsma: atkarīgs no tā, cik stacijām ir skaidras un tumšas debesis.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Attālums starp programmas radiantu un MDC radiantiem: mediāna {0:F1}°, maksimums {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Divi viedokļi par ģeometriju, ar dažādiem avotiem.\nIeslēgts (piesardzīgs, noklusējums): pilnā McKinley (1961) un ITU-R P.843 formula 1 / (1 − cos²β sin²φ), kur β ir leņķis starp sliedi un trases plakni. Sliedes, kas šķērso plakni, ir 10-15 dB mazāk vērtas nekā tajā guļošās, un neviena sliede netiek pārvērtēta: dominē ar trasi izlīdzināti radianti. Ar šo izvēli YA-MS labāk seko DJ5HG stundu līkņu formai (2004).\nIzslēgts: katra sliede skaitās tā, it kā tā gulētu trases plaknē (β = 0), kā līdz versijai 1.6. Spēkā ir radioamatieru klasiskais likums: labākais radiants ir 15-70° augstumā un šķērsām trasei, izlīdzināts ir robežgadījums (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nAbi viedokļi vēl nav salīdzināti ar neatkarīgiem mērījumiem: rūtiņa "Klasiskais spriedums" stundu pa stundai rāda klasiskā likuma spriedumu zem efektivitātes.
 GMN oggi	GMN šodien
 Giudizio classico	Klasiskais spriedums
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} apstiprinātas trajektorijas no {1} līdz {2} UTC, no tām {3} sporādiskas. Kameru skaitījums, nevis plūsma. Dati CC BY 4.0.
@@ -668,7 +645,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = frekvences pārrēķina kāpinātājs no populācijas indeksa r (GMN, ja pieejams, citādi IMO): k = 3,75·log10 r. IAU MDC: IAU Meteor Data Center katalogā publicētie risinājumi; Δ = programmas IMO katalogs mīnus MDC risinājumu mediāna (radiants salīdzināts pie tās pašas Saules garuma). GMN šodien: Global Meteor Network pēdējā dienas failā apstiprinātās trajektorijas (skaitījums, nevis plūsma).
 k dagli indici di popolazione	k no populācijas indeksiem
 Δ radiante	Δ radiants
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Divi viedokļi par ģeometriju, ar dažādiem avotiem.\nIeslēgts (piesardzīgs, noklusējums): pilnā McKinley (1961) un ITU-R P.843 formula 1 / (1 − cos²β sin²φ), kur β ir leņķis starp sliedi un trases plakni. Sliedes, kas šķērso plakni, ir 10-15 dB mazāk vērtas nekā tajā guļošās, un neviena sliede netiek pārvērtēta: dominē ar trasi izlīdzināti radianti. Ar šo izvēli YA-MS labāk seko DJ5HG stundu līkņu formai (2004).\nIzslēgts: katra sliede skaitās tā, it kā tā gulētu trases plaknē (β = 0), kā līdz versijai 1.6. Spēkā ir radioamatieru klasiskais likums: labākais radiants ir 15-70° augstumā un šķērsām trasei, izlīdzināts ir robežgadījums (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nPirmais salīdzinājums ar BRAMS skaitījumiem Zonebergā (Perseīdas 2026, 471 km) tos neatšķir: rūtiņa "Klasiskais spriedums" stundu pa stundai rāda klasiskā likuma spriedumu zem efektivitātes.
 ... e altri {0}	... un vēl {0}
 Aggiorna adesso	Atjaunināt tagad
 Aggiornamenti	Atjauninājumi
@@ -679,7 +655,6 @@ Apri la pagina delle release	Atvērt laidienu lapu
 Chiudi	Aizvērt
 Continua senza	Turpināt bez tiem
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Pārbaudiet interneta savienojumu vai vēlreiz lejupielādējiet pilno pakotni no laidienu lapas.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Pārbauda GitHub, vai ir jaunāka YA-MS versija, un, ja ir, to instalē; pārbauda arī, vai netrūkst programmas failu.
 Controllo degli aggiornamenti su GitHub...	Meklē atjauninājumus GitHub...
 File mancanti	Trūkstošie faili
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Programma lejupielādē pakotni {0}, aizstāj savus failus, saglabā mapi data (mainītie programmas faili vispirms tiek nokopēti uz data/backup) un restartējas.
@@ -700,12 +675,10 @@ Scaricati {0} file mancanti.	Lejupielādēti {0} trūkstošie faili.
 Scaricati {0} file su {1}.	Lejupielādēti {0} faili no {1}.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} ir instalēta. Programma tagad restartēsies.
 YA-MS è aggiornato (versione {0}).	YA-MS ir atjaunināta (versija {0}).
-YA-MS.app non trovato nel pacchetto	Pakotnē nav atrasts YA-MS.app
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	Mapē data aizstāti {0} faili: iepriekšējās kopijas ir mapē data/backup/v{1}.
 {0} non trovato nel pacchetto	Pakotnē nav atrasts {0}
 È disponibile YA-MS {0} (questa è la {1}).	Pieejama YA-MS {0} (šī ir {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Pat ar daivu 0° nepietiek: vajadzīgas pēdas vismaz {0:F0} km augstumā.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Trases indekss pašreizējā stundā, dominējošā puse un ieteiktais Hot spot. Redzams tikai, ja izvēlētā diena ir šodiena.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Izvēlētās dienas stunda ar augstāko trases indeksu (visu aktīvo plūsmu ZHR × efektivitātes summa) un trases puse, no kuras nāk lielākā daļa atstarojumu.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	DH9GCD formula (zilās rindas) neņem vērā ne horizontu, ne daivu, tāpēc tā dod vērtības arī šeit.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Plūsma, kas izvēlētajā dienā dod lielāko ieguldījumu (ZHR × efektivitāte), ar stundu, pusi un diviem labākajiem antenas virzieniem.
@@ -713,18 +686,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Hot spot netiek ieteikts: abas stacijas neredz kopīgu slāņa zonu (skatīt brīdinājumu)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Lai iegūtu aprēķinu: daivas elevācija {0:F1}° vai mazāk, vai pēdas vismaz {1:F0} km augstumā.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Lai iegūtu aprēķinu: daivas elevācija {0:F1}° vai mazāk.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Sagaidāmie atstarojumi stundā izvēlētajā joslā, iegūti, pārrēķinot Collm radara skaitījumus ar SM6FHZ noteikumiem. Vajadzīgi radara dati (Tiešraides un reāllaika dati › Radara plūsma). Nav atkarīgs no trases ģeometrijas.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	nav vērtības: visu dienu {0} aktīvo plūsmu radiants ir zem horizonta vai šai trasei nelabvēlīgā stāvoklī (efektivitāte zem 1 %)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	nav vērtības: šajā dienā nav nevienas aktīvas plūsmas ar ZHR vismaz 1 (IMO katalogs)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	nav vērtības: abas stacijas neredz kopīgu E slāņa zonu (skatīt brīdinājumu zemāk)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Kā tiek ņemta vērā daivas elevācija.\nIeslēgts (noklusējums): atstarošanas punkti tiek svērti ar katras stacijas antenas vertikālo diagrammu. Daivas maksimums ir blakus ierakstītajā elevācijā, un vertikālais platums aprēķināts no buma (VE7BQH līkne, Kraus); zem maksimuma zeme liek pastiprinājumam samazināties līdz nullei pie horizonta. Zems punkts nozīmē mazāk, taču nozīmē: garā trasē efektivitāte nepazūd.\nIzslēgts: daivas elevācija ir stingra robeža (kā līdz versijai 1.8.0). Punkti, ko kāda no stacijām redz zem šīs elevācijas, netiek ņemti vērā; garā trasē ar daivu dažus grādus augstāk visas efektivitātes var būt 0.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Antenas vertikālās daivas maksimuma elevācija. Uz 0° nostiprinātai virziena antenai zemes atstarošanās dēļ galvenā daiva tik un tā ir dažus grādus virs horizonta (parasti 3-8°, atkarībā no antenas augstuma viļņu garumos).\nJa "antenas diagramma" ir ieslēgta, šī vērtība ir daivas maksimums: punkti zem tā sver arvien mazāk līdz nullei pie horizonta, punkti virs tā seko no buma aprēķinātajai vertikālajai daivai. Ja izvēles rūtiņa ir izslēgta, tā ir stingra robeža: punkti zem tās netiek ņemti vērā.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	NAV KOPĪGAS ZONAS: ar pēdām {0:F1} km augstumā katra stacija redz slāni tikai līdz horizontam, {1:F0} km attālumā, bet trases viduspunkts ({2:F0} km) ir {3:F0} km attālumā. Neviens atstarošanas punkts nav redzams no abām stacijām, tāpēc visas efektivitātes ir 0.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Sniedzamība pēdu augstumā līdz horizontam: {0:F0} km. Antenas daiva ar maksimumu {1:F1}° un vertikālo platumu {2:F0}° pie -3 dB: punkti ārpus daivas sver mazāk, tie zem maksimuma krītas līdz nullei pie horizonta
 Servono scie ad almeno {0:F0} km.	Vajadzīgas pēdas vismaz {0:F0} km augstumā.
 Spiegazione del calcolo dell'efficienza	Efektivitātes aprēķina skaidrojums
 diagramma d'antenna	antenas diagramma
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Divi viedokļi par ģeometriju, ar dažādiem avotiem.\nIeslēgts (piesardzīgs, noklusējums): pilnā McKinley (1961) un ITU-R P.843 formula 1 / (1 − cos²β sin²φ), kur β ir leņķis starp sliedi un trases plakni. Sliedes, kas šķērso plakni, ir 10-15 dB mazāk vērtas nekā tajā guļošās, un neviena sliede netiek pārvērtēta: dominē ar trasi izlīdzināti radianti. Ar šo izvēli YA-MS labāk seko DJ5HG stundu līkņu formai (2004). Garās trasēs tas stipri samazina vērtības: JN70CN – JO76QP (1791 km), Geminīdas 14.12.2026., 98 % ar izslēgtu rūtiņu un 13 % ar ieslēgtu.\nIzslēgts: katra sliede skaitās tā, it kā tā gulētu trases plaknē (β = 0), kā līdz versijai 1.6. Spēkā ir radioamatieru klasiskais likums: labākais radiants ir 15-70° augstumā un šķērsām trasei, izlīdzināts ir robežgadījums (SM6FHZ, DH9GCD, qso-graph meteor-mcp).\nPirmais salīdzinājums ar BRAMS skaitījumiem Zonebergā (Perseīdas 2026, 471 km) tos neatšķir: rūtiņa "Klasiskais spriedums" stundu pa stundai rāda klasiskā likuma spriedumu zem efektivitātes.
 Manuale d'uso	Lietošanas rokasgrāmata
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Nodaļas: instalēšana, logs, stacija un trase, prognozes aprēķins, ģeometrija, efektivitāte, prognozes, tiešraides dati, plūsmas, kvadrātu karte, dokumenti, datu mape, procedūras, problēmas
 PROCEDURA	PROCEDŪRA
@@ -753,7 +723,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Lejupielādētais fails nederīgs ({0} derīgas rindas): CALL3 nemainīts.
 Mercatore	Merkatora
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Ar roku ierakstīti izsaukuma signāli un lokatori (data/CALL3-MANUALE.TXT): tie ir pāri visam, arī pāri lokatoram, ko sūta pati stacija.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Mākonis: šīs trases noderīgo atstarojumu daļa šajā stundā, kas krīt kartē zīmētajā visticamākajā mākonī (spoguļatstarojums no sliedēm, aktīvo plūsmu summa). Jo augstāka, jo vairāk labās sliedes ir koncentrētas vienā zonā, uz kuru vērst antenu. "sporādiskās" = neviena aktīva plūsma nedod noderīgus atstarojumus: paliek tikai sporādiskie meteori, izkliedēti abās trases pusēs (raustīti mākoņi).
 Proiezione della mappa	Kartes projekcija
 Salva	Saglabāt
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Lejupielādē jaunāko CALL3.TXT no MMMonVHF (www.mmmonvhf.de), pārbauda to (vismaz 100 000 derīgu rindu, citādi nekas nemainās), saglabā iepriekšējo data/call3.bak un aizstāj to. Rokas ieraksti, pievienotie faili, klastera labojumi un apgūtie lokatori paliek virsū un netiek aiztikti.
@@ -781,7 +750,6 @@ fermo	apturēts
 in ascolto su {0}:{1}	klausās {0}:{1}
 non in ascolto: {0}	neklausās: {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	paketes {0}, dekodējumi {1}, QSO {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Šie filtri no YA-MS (CW, minimālais attālums, frekvenču logi, MS režīmi, joslas) attiecas tikai uz cilni METEOR SCATTER: tie nosaka, kuri spoti nonāk tās krājumā. Pārējās cilnes saņem visus spotus un izmanto savus filtrus.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Arī PSKReporter kartes aktīvie monitori, pat bez saņemtiem spotiem (tukši trīsstūri, atjaunoti ik pēc 5 minūtēm)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	aktīvs monitors PSKReporter kartē {0} UTC, nav saņemtu spotu
 {0} solo monitor attivi	{0} tikai aktīvi monitori
@@ -791,7 +759,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: korespondents man atbild (ziņa manai stacijai)
 Impostazioni	Iestatījumi
 Aspetto	Izskats
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	Tēma un valoda ir arī augšā pa labi, blakus cilnēm.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Meklēt jaunu versiju GitHub (startējot un ik pēc 30 minūtēm)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Automātiski klusi atjauninājumi: lejupielādē, instalē un restartē bez jautāšanas
 Controlla adesso	Pārbaudīt tagad
@@ -945,7 +912,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Pakotņu paraks
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Lejupielādētā pakotne neatbilst parakstam: atjaunināšana netiek veikta.
 Aggressiva	Drosmīga
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Trases vājinājumā (β = 90°, piesardzīgi): sliedes sākuma rādiuss {0:F1} dB (r0 = {1:F2} m atbalsu augstumā {2:F1} km pie {3:F0} MHz). Ja sliede ir trases plaknē (β = 0°, labākais gadījums), vājinājums samazinās līdz {4:F1} dB ({5:F1} dB) un rezerve pieaug līdz {6:+0.0;-0.0} dB
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Ar roku izvēlētas iespējas. Tiek atzīmēta pati, kad maini kādu no abu stilu rūtiņām.
 Ping più lunghi nei punti radenti (sec²φ)	Garāki pingi slīdošajos punktos (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Drosmīga prognoze: katra izvēle virzās uz labvēlīgo gadījumu, vienmēr ar publicētiem avotiem.\nSliežu augstums no Collm radara, garas sliedes pie zema radianta (DJ5HG 2004), leņķis β ieslēgts, refrakcija no GFS modeļa, radiants līdz −20° zem viduspunkta horizonta, novērotais ilgums (HamSCI MSQP) un garāki pingi slīdošajos punktos (McKinley), kāpinātājs k no aktīvo plūsmu populācijas indeksiem, sākuma rādiuss pēc ITU-R P.843.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Piesardzīga prognoze, noklusējuma: katra izvēle tur gaidas zemu.\nSliežu augstums no Collm radara, parastas sliedes, leņķis β ieslēgts, refrakcija izslēgta, radiants nogriezts pie viduspunkta horizonta, teorētiskais ilgums λ² bez prēmijas slīdošajiem punktiem, kāpinātājs k = 3 (SM6FHZ), sākuma rādiuss divreiz lielāks nekā ITU (Stober 2021).
@@ -998,3 +964,375 @@ Osservato (tratte per stazione attiva)	Novērots (trases uz aktīvo staciju)
 Previsto (indice degli sciami)	Prognozēts (plūsmu indekss)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Pēdējās 24 stundās {0} MHz joslā nav spotu: palaidiet datu vākšanu (PSKReporter MQTT) un mēģiniet vēlāk.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spoti, aprēķinātas trases: {2}. Novērotais maksimums {3} UTC, prognozētais maksimums {4} UTC. Līkņu korelācija: {5} (1 = tā pati forma, 0 = nav saistības).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M mans izsaukuma signāls · %T viņa izsaukuma signāls · %R raports (RST vai RSQ) · %G4 un %G6 mans lokators · %QRG klausīšanās kHz · %N kārtas numurs · %O un %H mana un viņa piedēklis · %SO un %SH piedēklis ar ciparu
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, raida ar trim cipariem (001): ar tipu “RSQ un numurs” pieaug par vienu pēc katra “Rakstīt QSO”
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: trīs kHz cipari, kur klausies, piemēram, 370 frekvencei 144,370. Tukšs: darba frekvences cipari
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R ar tipu “RSQ un numurs”: pirmais cipars no 1 līdz 5, pārējie no 1 līdz 9 (noklusējums 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: vajag «<CALL1 CALL2> raports» ar -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (vairāk nekā 50 zīmes)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (tiktu raidīts kā «{0}»)
+73 capito	73 saprasts
+73 ricevuto	73 saņemts
+73 ricevuto: QSO finito, scrivilo nel log	73 saņemts: QSO pabeigts, ieraksti to žurnālā
+73 ricevuto: QSO finito, «Abilita TX» spento	73 saņemts: QSO pabeigts, “Atļaut TX” izslēgts
+ALSA: formato non accettato ({0})	ALSA: formāts netiek pieņemts ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: nevar atvērt {0} ({1})
+Abilita TX	Atļaut TX
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Ieslēgts (zaļš): klausās radio audio ieeju. Klikšķini, lai ieslēgtu vai izslēgtu.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Ieslēgts: perioda beigās dekodē visu periodu. Izslēgts: tikai pingus, uz kuriem noklikšķini displejā.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Ieslēgts: MSK144 režīmā pingu dekodē uzreiz, negaidot perioda beigas (kā MSHV). Attiecas uz tiešo audio, nevis WAV failiem.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Ieslēgts: “Atļaut TX” pats izslēdzas, ja Opcijas > Radio un audio izvēlētās minūtes neko neaiztiec
+Accorda	Skaņot
+Angolo β	Leņķis β
+Antenne Yagi	Yagi antenas
+Apri un WAV	Atvērt WAV
+Apri un WAV…	Atvērt WAV…
+Ascolto fermo	Klausīšanās apturēta
+Attenuazione	Vājinājums
+Attenuazione di tratta	Trases vājinājums
+Attività di banda	Joslas aktivitāte
+Audio in ricezione	Audio uztveršanā
+Audio in trasmissione	Audio raidīšanā
+Audio in trasmissione: {0}	Audio raidīšanā: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Audio: {0}. Izvēlies ieeju: ☰ > Opcijas > Radio un audio.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: palaišana {0} (mikrofona atļauja?)
+Auto Seq: ora Tx{0}	Auto Seq: tagad Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	Az.
+Azimut diretto verso il corrispondente	Tiešais azimuts uz korespondentu
+Banda	Josla
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	Josla (raidīšana 40, 70 un 222 MHz pēc noklusējuma izslēgta)
+Blocca	Bloķēt
+Boom Yagi, m	Yagi traverse, m
+Broker MQTT pubblici	Publiskie MQTT brokeri
+CAT con Hamlib rigctld	CAT ar Hamlib rigctld
+CAT non collegato	CAT nav savienots
+CAT: PTT rifiutato ({0})	CAT: PTT noraidīts ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING sazinās ar Hamlib rigctld (bezmaksas), ko palaiž atsevišķi ar tava radio modeli, piemēram, “rigctld -m 3073 -r COM5 -s 19200” priekš IC-7300 (modeļu saraksts: rigctl -l). Ar CAT YA-PING iestata radio izvēlētajā frekvencē un var izmantot CAT PTT.
+CAT: frequenza rifiutata ({0})	CAT: frekvence noraidīta ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld neatbild uz {0} (vai tas ir palaists?)
+Calcolo	Aprēķins
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Mainot reģionu vai apmaiņu, atjaunojas noklusējuma makro, kā MSHV. Logā ir sešas Tx rindas: lai izsauktu CQ ar frekvenci, kopē Tx7 uz Tx6. MSK144 režīmā tekstu ārpus standarta ziņojumiem var nebūt iespējams noraidīt.
+Cancella	Notīrīt
+Cancella 1	Notīrīt 1
+Cancella 2	Notīrīt 2
+Carattere Inter	Fonts Inter
+Cascata a due dimensioni (sempre, in questa versione)	Divdimensiju ūdenskritums (šajā versijā vienmēr)
+Cerca	Meklēt
+Cerca il locatore del nominativo nell'archivio CALL3	Meklē izsaukuma signāla lokatoru CALL3 arhīvā
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; GeographicLib.NET līdzstrādnieki
+Chiedi conferma prima di girare l'antenna	Pirms antenas griešanas lūgt apstiprinājumu
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	Kreisais klikšķis uz pinga: dekodē ar šauro logu; labais klikšķis: dubultais logs
+Connesso a {0}	Savienots ar {0}
+Conteggi	Skaitījumi
+Contrasto: dB fra il fondo e il colore pieno	Kontrasts: dB starp fonu un pilnu krāsu
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	Pārbauda GitHub, vai ir jaunāka YA-PING versija, un, ja ir, to instalē; pārbauda arī, vai netrūkst programmas failu.
+Corrispondente cancellato	Korespondents notīrīts
+Corrispondente cancellato: «Abilita TX» spento	Korespondents notīrīts: “Atļaut TX” izslēgts
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM un Gianluigi "Gigi" Sartori IV3GTH, Angelo Farina IZ8IBB piemiņai
+DTR sulla porta seriale	DTR seriālajā portā
+Data	Datums
+Decodifica	Dekodēt
+Decodifica del ping a {0} s (finestra doppia)...	Pinga dekodēšana pie {0} s (dubultais logs)...
+Decodifica del ping a {0} s (finestra stretta)...	Pinga dekodēšana pie {0} s (šaurais logs)...
+Decodifica di nuovo il periodo precedente	Vēlreiz dekodē iepriekšējo periodu
+Decodifica di {0} in {1}...	{0} dekodēšana režīmā {1}...
+Decodifica in corso: riprova fra un attimo	Notiek dekodēšana: pēc brīža mēģini vēlreiz
+Decodifica tutto	Dekodēt visu
+Denis Vida e collaboratori	Denis Vida un līdzstrādnieki
+Diretta	Tieši
+Durata del periodo (T/R)	Perioda ilgums (T/R)
+Durata tra le bande	Ilgums starp joslām
+Durata, su 144 MHz	Ilgums, pret 144 MHz
+Eff.	Ef.
+Efficienza	Efektivitāte
+Elevazione verso il punto medio {0:F1}°	Elevācija uz viduspunktu {0:F1}°
+Errore di invio: {0}	Sūtīšanas kļūda: {0}
+Esci	Iziet
+Esponente da RMOB	Eksponents no RMOB
+Fattore K	Koeficients K
+Ferma TX	Apturēt TX
+Ferma la trasmissione subito	Nekavējoties aptur raidīšanu
+Ferma subito la trasmissione e spegne «Abilita TX»	Nekavējoties aptur raidīšanu un izslēdz “Atļaut TX”
+File {0} · {1}	Fails {0} · {1}
+Foto della schermata di avvio	Sākuma ekrāna fotogrāfija
+Frequenza (MHz) per {0} in {1}	Frekvence (MHz): {0}, {1}
+Frequenza RX	RX frekvence
+Frequenza alla radio con CAT (Hamlib rigctld)	Frekvence uz radio ar CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	Darba frekvence (klikšķini, lai mainītu); pēc noklusējuma no Eiropas lapas V3
+Frequenza di ricezione (Hz)	Uztveršanas frekvence (Hz)
+Frequenza di ricezione MSK144 (Hz)	Uztveršanas frekvence MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	Ūdenskrituma zemākā frekvence (Hz)
+Frequenza, MHz	Frekvence, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	Noklusējuma frekvences no Eiropas lapas V3 (20.3.2025.). Tukšie lauki izmanto pelēko vērtību; kur rakstīts “pēc izvēles”, frekvenci ieraksti pats.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	Ģeometrija
+Giappone HRO…	Japāna HRO…
+Girare l'antenna?	Vai griezt antenu?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	YA-MS grafika tajā pašā logā: prognozes, plūsmas, radars, kartes (F2, lai pārslēgtu). Uztveršana turpinās.
+Grafica di YA-MS: {0}	YA-MS grafika: {0}
+Guadagno antenna dBi	Antenas pastiprinājums dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A un B jau ir starā: pietiek ar tiešo virzienu
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: pa kreisi, skatoties uz korespondentu (viņam tas ir B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: pa labi, skatoties uz korespondentu (viņam tas ir A)
+HOT dal medio, km	HOT nobīde, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (tukšs: A līdz 70 MHz, B virs tiem)
+Il QSO riparte da Tx1	QSO sākas no jauna ar Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	Lokators vajadzīgs trases prognozēm (YA-MS aprēķini). Ja tas ir tukšs, izmanto YA-MS grafikā ierakstīto.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	Pašreizējo periodu dekodē, kad tas beidzas: klikšķini uz iepriekšējā perioda
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	Uztveršanas skaļumu regulē radio vai sistēmas mikserī.
+In ascolto: {0}	Klausās: {0}
+In onda: {0}	Ēterā: {0}
+Indice	Indekss
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Trases indekss 24 UTC stundās: oranža puse A, violeta puse B
+Indirizzo	Adrese
+Indirizzo di rigctld	rigctld adrese
+Inizio	Sākums
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations un Japānas HRO novērotāji
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: ziņojums ir par garu (ne vairāk kā 57 zīmes)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; DH9GCD formula
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	Antena nekad negriežas pati, kad mainās korespondents, un, ja ieslēgts “Atļaut TX” vai “Skaņot”, nekas netiek sūtīts. Rotators neatbild: YA-PING zina tikai to, ka komanda ir nosūtīta.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	Pilnā McKinley formula ir spēkā pie zema radianta: to lieto, ja radianta elevācija trases viduspunktā nepārsniedz šo vērtību (sākumā 20°). Virs tās katru sliedi skaita tā, it kā tā atrastos trases plaknē (β = 0). Ar 90° tā ir spēkā vienmēr, kā YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Raidīšana nekad nesākas pati: jānospiež “Atļaut TX”, izvēlētajā TX periodā. “Apturēt TX” to uzreiz pārtrauc. Watchdog izslēdz “Atļaut TX”, ja šīs minūtes neko neaiztiec. 40, 70 un 222 MHz raidīšana pēc noklusējuma ir izslēgta (Režīmi un frekvences).
+Larghezza della cascata (Hz)	Ūdenskrituma platums (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	Prognozes (HOT, ieteicamā puse, 24 stundu josla) izmanto IC8TEM programmas YA-MS 1.8.35 aprēķinus. Visas aprēķina izvēles, arī McKinley leņķis β ar radiantu līdz 20° (maināms), ir YA-MS grafikā (poga “YA-MS” augšā vai F2), cilne Prognozes aprēķins.
+Livello	Līmenis
+Livello dell'audio in ingresso	Ieejas audio līmenis
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	Ieejas audio līmenis (turi ap vidu, radio AGC izslēgts)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	Audio līmenis raidīšanā: palielini, līdz radio sasniedz pareizo jaudu bez ALC (pārbaudi ar “Skaņot”)
+Livello della riga bianca (curva di potenza)	Baltās līnijas līmenis (jaudas līkne)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	Baltās līnijas līmenis (jaudas līkne); klikšķis: atpakaļ uz 0 dB
+Locator per nominativo	Lokators pēc izsaukuma signāla
+Locatore	Lokators
+Locatore (4 o 6 caratteri)	Lokators (4 vai 6 zīmes)
+Locatore del corrispondente	Korespondenta lokators
+Log QSO	Rakstīt QSO
+Log e rete	Žurnāls un tīkls
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Žurnāls, PSK Reporter un KST tērzētava: nākamajos plāna posmos (2 un 5).
+Log: manca il nominativo del corrispondente	Žurnāls: trūkst korespondenta izsaukuma signāla
+Log: {0} {1} {2} scritto in {3}	Žurnāls: {0} {1} {2} ierakstīts {3}
+MSHV · in onda	MSHV · ēterā
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: dekodē arī citu QSO īsos ziņojumus (MSK40), kā MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: īsie ziņojumi MSK40 (Sh), kā MSHV
+Macro	Makro
+Macro dei messaggi Tx…	Tx ziņojumu makro…
+Macro per regione	Makro pa reģioniem
+Mappa	Karte
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Saglabā izsaukuma signālu un lokatoru CALL3 arhīvā (no YA-MS grafikas, “Saglabāt”)
+Messaggio non trasmissibile in {0}: {1}	Ziņojumu nevar noraidīt režīmā {0}: {1}
+Mia quota, m	Mans augstums, m
+Mio locatore	Mans lokators
+Modi e frequenze	Režīmi un frekvences
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Rādīt vadības kolonnu: Prognozes > Aprēķins (tas pats, kas poga “Vadība”)
+Mostra la grafica di YA-MS	Rādīt YA-MS grafiku
+Mostra la grafica di YA-MS (F2)	Rādīt YA-MS grafiku (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2, kas saudzē pingus: nullē tikai īsus impulsus (līdz apmēram 8 ms) krietni virs trokšņa; desmitiem milisekunžu garu pingu neaiztiek (kā NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	MSHV skatā izvēlies “Tieši”, “HOT A” vai “HOT B”: YA-PING nosūta šo azimutu rotatora programmai. A ir pa kreisi un B pa labi, skatoties uz korespondentu: tavs A ir viņa B.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	Nav audio (trūkst PulseAudio un ALSA): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	Šajā panelī nav audio, ko saglabāt (pašreizējo periodu var saglabāt, kad tas beidzas)
+Nessun audio in questo pannello	Šajā panelī nav audio
+Nessun periodo da decodificare	Nav perioda, ko dekodēt
+Nessuno	Nav
+Nominativo	Izsaukuma signāls
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	Korespondenta izsaukuma signāls (dubultklikšķis uz dekodētas rindas paņem to no turienes)
+Non ancora disponibile in questa versione.	Šajā versijā vēl nav pieejams.
+Numero	Numurs
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Skaitlis: efektivitāte procentos. Burts: trases puse, A pa kreisi un B pa labi. Zilās rindas: DH9GCD formula.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	Opcijas
+Opzioni, file WAV, audio dal vivo	Opcijas, WAV faili, tiešais audio
+Opzioni…	Opcijas…
+Ore da −12 a +36	Stundas no −12 līdz +36
+PTT non acceso: {0}	PTT nav ieslēgts: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: izvēlies seriālo portu: Opcijas > Radio un audio
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Pats pāriet uz nākamo ziņojumu, kad korespondents tev atbild (raports, R+raports, RR73/RRR, 73). FSK441, JTMS, ISCAT un JT6M režīmā, ja vārdi ir bojāti, ziņojumu atpazīst neironu tīkls.
+Periodo TX quasi finito: si trasmette dal prossimo	TX periods gandrīz beidzies: raidīs no nākamā
+Periodo corrente	Pašreizējais periods
+Periodo corrente · {0}	Pašreizējais periods · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	Pašreizējais periods: uztveršana vai raidīšana, pirmais vai otrais, atlikušās sekundes
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	Periods, kurā raidīs: pirmais vai otrais (klikšķini, lai mainītu)
+Periodo precedente	Iepriekšējais periods
+Periodo precedente · {0}	Iepriekšējais periods · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; Tom M0LTE MQTT plūsma
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier un Radio Meteor Observatories On Line novērotāji
+Ping più lunghi radenti (sec²φ)	Garāki slīdošie pingi (sec²φ)
+Porta UDP	UDP ports
+Porta di rigctld	rigctld ports
+Porta seriale (RTS/DTR)	Seriālais ports (RTS/DTR)
+Prev./ora	Progn./h
+Previsioni	Prognozes
+Prima ferma la trasmissione (Ferma TX)	Vispirms apturi raidīšanu (“Apturēt TX”)
+Profondità 2: non ancora	Dziļums 2: vēl nav
+Profondità di decodifica 1 (quella di MSHV di serie)	Dekodēšanas dziļums 1 (MSHV noklusējums)
+Programma del rotore	Rotatora programma
+PulseAudio non disponibile: {0}	PulseAudio nav pieejams: {0}
+PulseAudio: lettura {0}	PulseAudio: lasīšana {0}
+PulseAudio: scrittura {0}	PulseAudio: rakstīšana {0}
+Punt.	Virz.
+Quota scie, km	Sliežu augstums, km
+R+rapporto capito	R+raports saprasts
+R+rapporto ricevuto	R+raports saņemts
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB no diska…
+RRR capito	RRR saprasts
+RRR ricevuto	RRR saņemts
+RSQ e numero	RSQ un numurs
+RTS sulla porta seriale	RTS seriālajā portā
+Radar meteorico di Collm	Kollmas meteoru radars
+Radar meteorico di Sodankylä	Sodankiles meteoru radars
+Radiante fino a −20°	Radiants līdz −20°
+Radio e audio	Radio un audio
+Radio: PTT {0}	Radio: PTT {0}
+Radio: PTT {0}, CAT con rigctld	Radio: PTT {0}, CAT ar rigctld
+Raggio della scia	Sliedes rādiuss
+Rapp.	Rap.
+Rapporto	Raports
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	Raidāmais raports (MSK144: dB, piem., -02 vai +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	Reģions 1
+Regione 2	Reģions 2
+Regione 3	Reģions 3
+Reset QSO	Atiestatīt QSO
+Resoconto completo	Pilns pārskats
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Atgādināt izslēgt AGC un noise blanker meteor scatter režīmos
+Rientro CQ	Atpakaļ uz CQ
+Rifrazione GFS	GFS refrakcija
+Riga bianca	Baltā līnija
+Rimetti quelle di serie	Atjaunot noklusējumu
+Ritardo PTT → audio (ms)	Aizture PTT → audio (ms)
+Rotore	Rotators
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	Rotators stāv: pirms antenas griešanas izslēdz “Atļaut TX”
+Rotore: il corrispondente è cambiato, niente inviato	Rotators: korespondents ir mainījies, nekas nav nosūtīts
+Rotore: niente inviato	Rotators: nekas nav nosūtīts
+Rotore: {0}	Rotators: {0}
+Rotore: {0} inviato a {1}	Rotators: {0} nosūtīts uz {1}
+Salva 1	Saglabāt 1
+Salva 2	Saglabāt 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Saglabā pašreizējo periodu WAV failā (12000 Hz, mono, 16 biti)
+Salva il periodo in un WAV	Saglabāt periodu WAV failā
+Salva il periodo precedente in un WAV	Saglabā iepriekšējo periodu WAV failā
+Salvato {0}	Saglabāts {0}
+Scambio (non in MSK144)	Apmaiņa (ne MSK144)
+Sceglie questo messaggio per la trasmissione.	Izvēlas šo ziņojumu raidīšanai.
+Scie più lunghe (DJ5HG)	Garākas sliedes (DJ5HG)
+Scie, su 144 MHz	Sliedes, pret 144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Ieraksta QSO žurnālā (data/ya-ping_log.adi, ADIF formāts)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Ieraksti izsaukuma signālu un lokatoru: ☰ > Opcijas > Stacija
+Soglia con indice di massa	Slieksnis ar masas indeksu
+Sperimentale	Eksperimentāli
+Spettro a una dimensione: non ancora	Viendimensijas spektrs: vēl nav
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	Tu skaties WAV failu: lai raidītu, atgriezies pie tiešā audio (Monitor)
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	Ogaki HRO stacija; bākas JA2SDA (Toyokawa) un JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	Itālijas stacija (MSK144 uz 70,210 MHz)
+Stile	Stils
+Sua quota, m	DX augstums, m
+Suo locatore	DX lokators
+Svuota Attività di banda	Iztukšo: Joslas aktivitāte
+Svuota Frequenza RX	Iztukšo: RX frekvence
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	Iztukšo izsaukuma signālu, lokatoru, saņemto raportu un virzienu un atgriežas pie Tx1. Arhīvs, žurnāls un antena paliek neskarti.
+TX abilitata: si trasmette nel {0}° periodo	TX atļauts: raida {0}. periodā
+TX {0}° periodo	TX {0}. periods
+Tema chiaro	Gaišā tēma
+Tempo reale {0}: {1}	Reāllaiks {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	Reāllaiks: dators netiek līdzi, bloks izlaists
+Tolleranza in frequenza (Hz)	Frekvences pielaide (Hz)
+Tolleranza in frequenza del decoder (Hz)	Dekodera frekvences pielaide (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	Pastāvīgs tonis Rx frekvencē jaudas regulēšanai (ne ilgāk par 30 s; vēl viens klikšķis to aptur)
+Tono · Contrasto	Tonis · Kontrasts
+Tono: sposta il fondo della cascata	Tonis: pārbīda ūdenskrituma fonu
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	Atgriežas pie CQ izsaukšanas (Tx6) un iztukšo korespondentu
+Torna all'audio dal vivo	Atpakaļ uz tiešo audio
+Tram.	Riets
+Trasmesso: {0}	Noraidīts: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	Raida izvēlēto ziņojumu (Tx1–Tx6) izvēlētajā TX periodā, līdz to izslēdz. Nekad nesākas pats.
+Trasmissione fermata	Raidīšana apturēta
+Trasmissione nel primo periodo (spento: nel secondo)	Raidīšana pirmajā periodā (izslēgts: otrajā)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Raidīšana atļauta {0} MHz (pēc noklusējuma izslēgta 40, 70 un 222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Raidīšana izslēgta: {0} (Opcijas > Režīmi un frekvences)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Raidīšana izslēgta: {0}; ieslēdz: ☰ > Opcijas > Režīmi un frekvences
+Trasmissione: {0}	Raidīšana: {0}
+Tratta e sciami	Trase un plūsmas
+Tx 1°	Tx 1.
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} ir tukšs: ieraksti korespondentu (vai savu izsaukuma signālu: Opcijas > Stacija)
+Unione Internazionale delle Telecomunicazioni	Starptautiskā Telesakaru savienība
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	Leipcigas Universitāte (LIM) un IAP Kühlungsborn
+VOX (nessun comando)	VOX (bez komandas)
+Valori	Vērtības
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	MSHV skats: meteor scatter displejs, dekodējumi un ziņojumi (F2, lai pārslēgtu)
+Vista dall'alto	Skats no augšas
+Watchdog TX (minuti)	TX watchdog (minūtes)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	TX watchdog: {0} minūtes bez darbības, “Atļaut TX” izslēgts
+YA-PING - nessuna connessione	YA-PING - nav savienojuma
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING ieraksta ar 48000 Hz un strādā ar 12000 Hz; raidot dod audio ar 48000 Hz. Linux: PulseAudio/PipeWire, citādi ALSA; Windows: waveIn/waveOut (arī Windows 7); Mac: sistēmas audio.
+YA-PING.app non trovato nel pacchetto	YA-PING.app pakotnē nav atrasts
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT un PstRotator izmanto vienu un to pašu ziņojumu, UDP ports 12000. PstRotator ieslēdz UDP vadību; YA-ROT tā ir ieslēgta pēc noklusējuma. Ja abi darbojas vienā datorā, piešķir tiem dažādus portus.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	Nesēju ZAP: pastāvīgos nesējus (birdies, traucējumus) no 200 līdz 2800 Hz atpazīst vidējā spektrā un noņem ar šauriem notch filtriem, ne vairāk kā 4 (kā NBMODES). MSK144 režīmā darbojas arī MSHV dekodera notch.
+ZAP portanti	ZAP nesēji
+a scelta	pēc izvēles
+audio spento	audio izslēgts
+audio {0} dB	audio {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	raports ir, bet nav salasāms: gaidu nākamo pingu
+chiamo {0}	saucu {0}
+decoder {0} non presente in questa compilazione	dekodera {0} šajā versijā nav
+decodifica precedente ancora in corso: periodo saltato	iepriekšējā dekodēšana vēl notiek: periods izlaists
+eff. {0}%, {1}:30, lato {2}	ef. {0}%, {1}:30, puse {2}
+errore	kļūda
+errore del decoder {0}: {1}	dekodera {0} kļūda: {1}
+errore del tempo reale: {0}	reāllaika kļūda: {0}
+file WAV	WAV fails
+fino a	līdz
+k dagli indici	k no indeksiem
+la riga non sembra del QSO con {0}	rinda, šķiet, nav no QSO ar {0}
+le due stazioni non vedono una zona comune	abas stacijas neredz kopīgu zonu
+locatore	lokators
+locatore non valido	nederīgs lokators
+messaggio non codificabile	ziņojumu nevar kodēt
+nessuna porta trovata	ports nav atrasts
+non disponibile	nav pieejams
+per me da {0}, ma il QSO è con {1}	man no {0}, bet QSO ir ar {1}
+pesa di più	sver visvairāk
+predefinito	noklusējums
+quota delle scie	sliežu augstums
+radiante basso lungo la tratta: ascolta	zems radiants gar trasi: klausies
+radiante troppo alto (oltre {0}°)	radiants par augstu (virs {0}°)
+radio	radio
+rapporto capito	raports saprasts
+rapporto ricevuto	raports saņemts
+risponde con i nominativi	atbild ar izsaukuma signāliem
+risposta al CQ	atbilde uz CQ
+risposta capita	atbilde saprasta
+risposta con R+rapporto	atbilde ar R+raportu
+risposta con rapporto	atbilde ar raportu
+scegli	izvēlies
+scrivi il tuo locatore in Opzioni > Stazione	ieraksti savu lokatoru: Opcijas > Stacija
+scrivi nominativo e locatore	ieraksti izsaukuma signālu un lokatoru
+tempo scaduto	laiks beidzies
+terreno	zeme
+tono di accordo	skaņošanas tonis
+tratta oltre l'orizzonte della scia	trase aiz sliedes horizonta
+un HOT è già nel lobo dell'antenna	viens HOT jau ir antenas starā
+zona comune da {0:F0}° a {1:F0}°	kopīgā zona no {0:F0}° līdz {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nindekss {1:F1}, puse {2}
+{0}  con {1}	{0}  ar {1}
+{0} (rete neurale)	{0} (neironu tīkls)
+{0} nuova	{0} jauna
+{0} nuove	jaunas: {0}
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} izvēlēts. Lai grieztu antenu, izvēlies YA-ROT vai PstRotator: ☰ > Opcijas > Rotators
+{0}, ora Tx{1}	{0}, tagad Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klikšķis: nosūta šo virzienu rotatoram, kas izvēlēts Opcijas > Rotators.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klikšķis: nosūta šo virzienu rotatoram, kas izvēlēts ☰ > Opcijas > Rotators.
+{0}. QSO completo: scrivilo nel log	{0}. QSO pabeigts: ieraksti to žurnālā
+{0}: locatore non trovato nell'archivio CALL3	{0}: lokators CALL3 arhīvā nav atrasts
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1} rinda (vēl {2} jau reāllaikā), {3} ms
+{0}: {1} riga in {2} ms	{0}: {1} rinda, {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: rindas: {1} (vēl {2} jau reāllaikā), {3} ms
+{0}: {1} righe in {2} ms	{0}: rindas: {1}, {2} ms
+«Abilita TX» spento	“Atļaut TX” izslēgts
