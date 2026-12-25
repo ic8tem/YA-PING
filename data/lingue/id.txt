@@ -21,7 +21,6 @@ ATTENUAZIONE DI TRATTA (scia sottodensa, McKinley 1961 e ITU-R P.843; guadagni d
 ATTENZIONE: {0}	PERHATIAN: {0}
 ATTENZIONE: {0} e {1} entrano nel lobo dell'antenna ({2}° a -3 dB attorno a {3}°): con questo puntamento sono gia' coperti. Segnati in grigio sulla mappa.	PERHATIAN: {0} dan {1} masuk ke lobus antena ({2}° pada -3 dB di sekitar {3}°): dengan arah ini keduanya sudah tercakup. Ditandai abu-abu pada peta.
 ATTENZIONE: {0} entra nel lobo dell'antenna ({1}° a -3 dB attorno a {2}°): con questo puntamento e' gia' coperto. Segnati in grigio sulla mappa.	PERHATIAN: {0} masuk ke lobus antena ({1}° pada -3 dB di sekitar {2}°): dengan arah ini sudah tercakup. Ditandai abu-abu pada peta.
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Hidup (hati-hati, pengaturan awal): daya setiap jejak mengikuti rumus lengkap McKinley dan ITU-R P.843, 1 / (1 − cos²β sin²φ): jejak yang memotong bidang lintasan bernilai 10-15 dB lebih kecil daripada yang terletak di dalamnya, dan tidak ada jejak yang dinilai berlebihan.\nEfek: radian yang searah lintasan lebih dominan, bukan yang tegak lurus; kurva DJ5HG lebih baik diikuti jam demi jam, dengan minimum dalam saat radian rendah.\nMati: setiap jejak diberi bobot seolah-olah berada di bidang lintasan (β = 0), seperti hingga versi 1.6: mengikuti aturan radian yang tegak lurus lintasan (SM6FHZ, DH9GCD), tetapi menilai berlebihan jejak yang memotong bidang.
 Adesso	Sekarang
 Aggiornamento automatico di tutte le fonti ogni 5 minuti	Pembaruan otomatis semua sumber setiap 5 menit
 Aggiungi	Tambah
@@ -73,7 +72,6 @@ Catalogo sciami	Katalog hujan meteor
 Che cosa fare	Yang harus dilakukan
 Chiaro	Terang
 Chiuso	Ditutup
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Klik lintasan di peta atau baris tabel untuk melihat detail kontak dan awannya.
 Cluster con PSKReporter	Cluster dengan PSKReporter
 Cluster di DM4X con gli spot di PSKReporter (dm4x.ddns.net, porta 8500): qui arrivano le decodifiche MSK144 di WSJT-X e MSHV. In alternativa HamAlert (hamalert.org 7300, serve un account con i trigger).	Cluster DM4X dengan spot PSKReporter (dm4x.ddns.net, port 8500): di sini masuk dekode MSK144 dari WSJT-X dan MSHV. Sebagai alternatif HamAlert (hamalert.org 7300, perlu akun dengan trigger).
 Cluster scelto dall'utente. Su ON0DXK le bande VHF sono filtrate: si abilitano con set/filter dxbm/pass 6 (poi 4, 2...). Altro esempio: hamqth.com 7300.	Cluster pilihan pengguna. Di ON0DXK pita VHF difilter: aktifkan dengan set/filter dxbm/pass 6 (lalu 4, 2...). Contoh lain: hamqth.com 7300.
@@ -81,7 +79,6 @@ Collm stessa ora	Collm jam yang sama
 Collm {0} MHz (validi)	Collm {0} MHz (valid)
 Comae Berenicidi	Comae Berenicid
 Comandi	Kontrol
-Come DJ5HG	Seperti DJ5HG
 Commento	Komentar
 Con l'attenuazione media di OH5IY (200 dB a 144 MHz, scalata con λ³: {0:F1} dB a {1:F0} MHz) il margine sarebbe {2:+0.0;-0.0} dB	Dengan redaman rata-rata OH5IY (200 dB pada 144 MHz, diskalakan dengan λ³: {0:F1} dB pada {1:F0} MHz) margin menjadi {2:+0.0;-0.0} dB
 Connessione a {0}...	Menyambung ke {0}...
@@ -122,7 +119,6 @@ Draconidi di ottobre	Draconid Oktober
 E	E
 EFFICIENZA DELLA TRATTA GRAVES → TE ADESSO	EFISIENSI LINTASAN GRAVES → ANDA SEKARANG
 Effic. %	Efis. %
-Efficienza - spiegazione	Efisiensi - penjelasan
 Efficienza oraria per {0} del {1} (UTC, valori a metà ora)	Efisiensi per jam untuk {0} pada {1} (UTC, nilai pada setengah jam)
 Efficienza tratta GRAVES → te	Efisiensi lintasan GRAVES → Anda
 Elev.	Elev.
@@ -168,7 +164,6 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.	GMN d
 GRAVES in linea diretta: az {0:F0}°	GRAVES jalur langsung: az {0:F0}°
 Geminidi	Geminid
 Geometria e attenuazione	Geometri dan redaman
-Giorno per la tabella 24 h (UTC)	Hari untuk tabel 24 jam (UTC)
 Giudizio	Penilaian
 Gli spot accettati si salvano in data/spot_ms, un file CSV al giorno. I locator mancanti si prendono dall'archivio CALL3 (data/call3.txt).	Spot yang diterima disimpan di data/spot_ms, satu file CSV per hari. Locator yang hilang diambil dari arsip CALL3 (data/call3.txt).
 Global Meteor Network (GMN)	Global Meteor Network (GMN)
@@ -195,7 +190,6 @@ Il mio locator	Locator saya
 Ilkka Yrjola OH5IY - MS-Soft (concetto di efficienza dello sciame), www.kolumbus.fi/oh5iy (sito storico)	Ilkka Yrjola OH5IY - MS-Soft (konsep efisiensi hujan meteor), www.kolumbus.fi/oh5iy (situs historis)
 Importa CALL3.TXT...	Impor CALL3.TXT...
 Impossibile leggere {0}: {1}	Tidak dapat membaca {0}: {1}
-Impostazione del calcolo:	Pengaturan perhitungan:
 In forward scatter la durata cresce anche con sec²φ (φ = {0:F0}° al punto medio della tratta; Collm misura in backscatter, φ = 0): x {1:F1}, quindi un eco di 1 s a Collm dura circa {2:F0} ms sulla tratta.	Pada forward scatter, durasi juga bertambah dengan sec²φ (φ = {0:F0}° di titik tengah lintasan; Collm mengukur dalam backscatter, φ = 0): x {1:F1}, jadi gema 1 s di Collm berlangsung sekitar {2:F0} ms pada lintasan.
 Indice della tratta Σ ZHR×η: {0}	Indeks lintasan Σ ZHR×η: {0}
 Indice sciami tratta	Indeks hujan meteor lintasan
@@ -253,7 +247,6 @@ Monocerotidi di dicembre	Monocerotid Desember
 N	N
 N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durata delle riflessioni x ({1:F1}/{0:F0})^2 = x {5:F4}: un eco di 1 s a {1:F1} MHz dura circa {6:F0} ms a {0:F0} MHz (ping massimo IARU a {0:F0} MHz: {7:F0} ms).\nRegole sperimentali di SM6FHZ (VUSHF 2025). Il fattore K tiene conto della stazione ricevente (potenza, antenne): si ricava confrontando con un osservatore RMOB sulla stessa banda.	N({0:F0} MHz) = N(Collm {1:F1} MHz) x ({1:F1}/{0:F0})^{2:F2} x K = N x {3:F5} x {4:F2}.  Durasi pantulan x ({1:F1}/{0:F0})^2 = x {5:F4}: gema 1 s pada {1:F1} MHz berlangsung sekitar {6:F0} ms pada {0:F0} MHz (ping maksimum IARU pada {0:F0} MHz: {7:F0} ms).\nAturan eksperimental SM6FHZ (VUSHF 2025). Faktor K memperhitungkan stasiun penerima (daya, antena): diperoleh dengan membandingkan dengan pengamat RMOB pada pita yang sama.
 Natural Earth - coste e confini 1:50 milioni, dominio pubblico, www.naturalearthdata.com (mappa d'Europa)	Natural Earth - garis pantai dan batas negara 1:50 juta, domain publik, www.naturalearthdata.com (peta Eropa)
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Dalam redaman (β = 90°, hati-hati): jari-jari awal jejak {0:F1} dB (r0 = {1:F2} m pada ketinggian rata-rata ITU {2:F1} km untuk {3:F0} MHz). Jika jejak berada di bidang lintasan (β = 0°, kasus terbaik), redaman turun menjadi {4:F1} dB ({5:F1} dB) dan margin naik menjadi {6:+0.0;-0.0} dB
 Nero	Hitam
 Nessun Hot consigliato: sciami attivi quasi assenti in questo momento	Tidak ada Hot yang disarankan: hampir tidak ada hujan meteor aktif saat ini
 Nessun dato GMN: premi "Scarica adesso".	Tidak ada data GMN: tekan "Unduh sekarang".
@@ -277,17 +270,14 @@ Notte	Malam
 Nuovo locator del corrispondente dalla mappa: {0}	Locator stasiun DX baru dari peta: {0}
 Nuovo locator della stazione dalla mappa: {0}	Locator stasiun baru dari peta: {0}
 Nuovo tentativo tra 30 s	Mencoba lagi dalam 30 s
-Nuvola	Awan
 O	W
 ORA MIGLIORE DEL GIORNO	JAM TERBAIK HARI INI
-Ora	Jam
 Ora UTC	Waktu UTC
 Ore (da −12 a +36 h)	Jam (−12 hingga +36 h)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Jam bersama: {0}. Rasio median RMOB/Collm = {1:F4}.\nEksponen empiris (dengan K = 1): k = {2:F2}  (aturan SM6FHZ: 3).\n\nTerapkan eksponen ini? (Sebagai alternatif, biarkan k = 3 dan atur faktor K = {3:F2}.)
 Orionidi	Orionid
 Orionidi di novembre	Orionid November
 Osservatore RMOB	Pengamat RMOB
-PREVISIONE SPERIMENTALE	PRAKIRAAN EKSPERIMENTAL
 PROSSIMO PASSAGGIO DEL FASCIO SULLA ZONA	LINTASAN BERKAS BERIKUTNYA DI ATAS ZONA
 PSKReporter MQTT	PSKReporter MQTT
 Passo	Langkah
@@ -301,7 +291,6 @@ Pastello rosa	Pastel merah muda
 Pastello verde	Pastel hijau
 Pegasidi di luglio	Pegasid Juli
 Perseidi	Perseid
-Personalizzata	Kustom
 Phoenicidi	Phoenicid
 Pianta: linea gialla = scorrimento dello sciame selezionato (o del più favorevole), ellissi PREV = dove cadono ora le scie più probabili. Volta celeste a destra (Sorge/Tramonta in UTC del {0}): giallo = efficienza >= 50 % e ZHR >= 2, arancio >= 20 %, grigio = quasi inattivo.	Denah: garis kuning = pergeseran hujan meteor yang dipilih (atau yang paling menguntungkan), elips PREV = tempat jejak paling mungkin jatuh saat ini. Kubah langit di kanan (Terbit/Terbenam dalam UTC pada {0}): kuning = efisiensi >= 50 % dan ZHR >= 2, oranye >= 20 %, abu-abu = hampir tidak aktif.
 Piscidi di aprile diurne	Piscid April siang hari
@@ -329,8 +318,6 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°	Titik tengah {0}, elev. untuk {1:
 Puppidi-Velidi	Puppid-Velid
 Quadrantidi	Quadrantid
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).	Empat susunan antena fase menutupi langit selatan, dari azimut 90° hingga 270°, dalam empat sektor 45° (D, C, B, A); tiap sektor dibagi menjadi 6 langkah 7,5°, disinari satu demi satu, pada saat yang sama di keempat sektor (langkah bernomor 1 hingga 6 mulai dari azimut terendah). Lebar berkas sekitar 25° dalam elevasi: pada ketinggian jejak berkas menutupi cincin berwarna di antara dua lingkaran putus-putus. Titik oranye/merah muda = zona PREV lintasan GRAVES → Anda, garis hijau = arah stasiun Anda, garis merah = dari stasiun Anda ke hot spot yang disarankan (PE1ITR).
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Ketinggian jejak dan opsi dipilih secara manual. Terpilih otomatis saat Anda mengubah ketinggian, kotak "dari radar", jejak panjang, atau sudut β.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Ketinggian tetap 102 km, jejak lebih panjang saat radian rendah dan sudut β, seperti dalam "Die Geometrie von Meteorscatterverbindungen" karya DJ5HG (2004).\nPerbandingan dengan kurvanya: rata-rata 2 dB lebih rendah, simpangan tipikal 5 dB; radian yang searah lintasan lebih dominan.
 Quota scie      {0:F1} km (strato E){1}	Ketinggian jejak {0:F1} km (lapisan E){1}
 Quota scie km	Ketinggian jejak km
 Quote delle scie (Collm): più frequente {0:F1} km, media {1:F1}, mediana {2:F1}, dev. std {3:F1} km	Ketinggian jejak (Collm): paling sering {0:F1} km, rata-rata {1:F1}, median {2:F1}, simp. baku {3:F1} km
@@ -395,7 +382,6 @@ Sono i bordi piu' lontani del cielo visto da entrambe le stazioni, non i punti d
 Sorge	Terbit
 Sorgente Antielio	Sumber Antihelion
 Spenta (prudente): ogni scia pesa con il seno dell'elevazione del radiante, perché con il radiante basso cadono meno meteore per km².\nAccesa: come DJ5HG (2004), con il radiante basso le scie sono più lunghe (si conta lo spessore utile dello strato, 15 km, diviso il seno dell'elevazione, fino a 100 km) e soddisfano più spesso la legge di riflessione. Le due cose si compensano sopra circa 9° di elevazione: l'efficienza con il radiante basso sale, quella con il radiante alto non cambia.	Mati (hati-hati): setiap jejak diberi bobot sinus elevasi radian, karena saat radian rendah lebih sedikit meteor jatuh per km².\nHidup: seperti DJ5HG (2004), saat radian rendah jejak lebih panjang (tebal lapisan yang berguna, 15 km, dibagi sinus elevasi, hingga 100 km) dan lebih sering memenuhi hukum pantulan. Kedua efek saling mengimbangi di atas sekitar 9° elevasi: efisiensi dengan radian rendah naik, dengan radian tinggi tidak berubah.
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	Spot MS dari tab "Pengumpulan data". Untuk setiap kontak, awan menunjukkan tempat jejak yang paling mungkin terkonsentrasi untuk lintasan dan jam tersebut (pantulan spekular, jumlah hujan meteor yang aktif). Awan putus-putus = hanya meteor sporadis. Spot dengan stasiun di luar peta tidak digambar; yang baru tiba (kurang dari 3 menit) berkedip selama satu menit.
 Spot MS raccolti	Spot MS terkumpul
 Spot da mostrare	Spot yang ditampilkan
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).	Spot PSKReporter langsung melalui MQTT (mqtt.pskreporter.info, layanan dari M0LTE): tanpa login, spot sudah tiba dengan locator pemancar dan penerima. Satu topik per baris atau dipisahkan dengan ;  format pskr/filter/v2/band/mode/call tx/call rx/... (+ = apa saja, # = sisanya).
@@ -432,13 +418,11 @@ Univ. Lipsia / IAP Kühlungsborn	Univ. Leipzig / IAP Kühlungsborn
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:	Spot di jendela ini diterima meski tanpa nama mode, kecuali bila komentar menyatakan propagasi lain dengan salah satu tag berikut:
 Ursidi	Ursid
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.	Berlaku untuk spot di luar jendela dan spot dengan tag propagasi lain: spot disimpan bila berisi salah satu kata aktif, ditulis dengan huruf besar, kecil, atau campuran. MSK144, FSK441, PSK2K, JTMS, dan JT6M adalah mode digital yang hanya dipakai untuk meteor scatter: spot tersebut pasti MS. <MS> secara umum menandakan bahwa kontak dilakukan via meteor scatter.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Nilai paling hati-hati, pengaturan awal: ketinggian jejak yang diukur radar Collm (kotak "dari radar"), jejak normal, sudut β hidup.\nPerbandingan dengan kurva DJ5HG (Quadrantid, lintasan dari Hamburg): rata-rata 7 dB lebih rendah, dengan pola per jam yang sama (simpangan bentuk sekitar 3 dB).
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza	Nilai hati-hati: jejak yang memotong bidang lintasan (β = 90°, kasus terburuk), termasuk jari-jari awal jejak (ITU-R P.843) pada ketinggian rata-rata gema untuk setiap frekuensi
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione	Ke arah hot spot yang disarankan pada lintasan GRAVES → Anda (panel Lintasan), dengan elevasi rendah
 Vista dall'alto (E a destra)	Tampak atas (T di kanan)
 Waterfall	Waterfall
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – pemancar di Broye-lès-Pesmes (47,348° LU 5,515° BT)
-YA-MS - nessuna connessione	YA-MS - tidak ada koneksi
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC karya IC8TEM – tab Radar GRAVES (rancangan asal tab ini)
 ZHR ora	ZHR sekarang
 ZONA UTILE NEL FASCIO DI GRAVES	ZONA BERGUNA DALAM BERKAS GRAVES
@@ -498,7 +482,6 @@ gamma-Draconidi di luglio	gamma Draconid Juli
 gamma-Ursae Minoridi	gamma Ursae Minorid
 gradi	derajat
 hot spot (solo sporadiche) {0}	hot spot (hanya sporadis) {0}
-il giorno scelto non è oggi	hari terpilih bukan hari ini
 indice	indeks
 indice sciami tratta (scala a destra)	indeks hujan meteor lintasan (skala kanan)
 indice tratta	indeks lintasan
@@ -530,7 +513,6 @@ misura il flusso e lo ZHR di ogni sciame attivo	mengukur fluks dan ZHR setiap hu
 mobile	bergerak
 modo digitale MS	mode digital MS
 nessun ADIF caricato	tidak ada ADIF dimuat
-nessun dato radar: vedi Live e dati real-time › Flusso radar	tidak ada data radar: lihat Langsung dan data waktu nyata › Fluks radar
 nessun file RMOB caricato	tidak ada file RMOB dimuat
 nessun passo del fascio illumina la zona utile\nogni scia colta ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}	tidak ada langkah berkas yang menyinari zona berguna\njejak tertangkap ≈ {0:F0} % ({1:F1} + {2:F1}) / {3:F1}
 nessuna rete attiva	tidak ada jaringan aktif
@@ -541,8 +523,6 @@ nominativo	callsign
 nuova parola	kata baru
 nuovo dato	data baru
 nuovo dato alle {0} UTC	data baru pada {0} UTC
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	awan tidak dapat dihitung untuk lintasan ini (terlalu pendek atau terlalu panjang)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	awan {0}: {1:F0} % dari pantulan, {2:F0} × {3:F0} km, sumbu pada {4:F0}°
 omega-Cetidi Nord diurne	omega Cetid Utara siang hari
 omega-Cetidi Sud diurne	omega Cetid Selatan siang hari
 orizzonte del fascio	cakrawala berkas
@@ -600,9 +580,7 @@ zeta-Perseidi diurne	zeta Perseid siang hari
 zona PREV	zona PREV
 {0:00}:00 → {1:00}:00 UTC · {2} h	{0:00}:00 → {1:00}:00 UTC · {2} h
 {0:00}:00-{0:00}:59 UTC\nindice della tratta {1:F1}\nlato prevalente {2} ({3:F0}%)	{0:00}:00-{0:00}:59 UTC\nindeks lintasan {1:F1}\nsisi dominan {2} ({3:F0}%)
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indeks {2:F1}\nsisi dominan {3}\n{4}
 {0:F0} % delle riflessioni arriva da questo lato	{0:F0} % pantulan datang dari sisi ini
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, pantulan/jam yang diperkirakan\nsekarang {1:F0} - dalam 1 h {2} - dalam 2 h {3}\neksperimental (Collm, aturan SM6FHZ)
 {0:F0} km	{0:F0} km
 {0} (dal radiante, az. {1}°)	{0} (dari radian, az. {1}°)
 {0} (in rosso sulla mappa)	{0} (merah pada peta)
@@ -654,7 +632,6 @@ Aggiunge sotto ogni sciame la riga "classico": il verdetto della regola dei radi
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.	Menghitung k = 3,75·log10 r untuk setiap hujan yang aktif sekarang (r dari tabel GMN, jika tidak dari katalog IMO) dan mengambil rata-rata berbobot ZHR.\nTeori: dengan indeks massa s = 1 + 2,5·log10 r, jumlah jejak di atas ambang tetap berskala λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nBawaan tetap k = 3 (aturan empiris SM6FHZ), lebih hati-hati: k yang lebih kecil memperkirakan lebih banyak pantulan pada frekuensi tinggi.\nPerhatian: hitungan Collm sebagian besar meteor sporadis, yang r-nya tidak diterbitkan GMN.
 Conteggio delle telecamere, non flusso: dipende da quante stazioni vedono il cielo sereno e di notte.	Hitungan kamera, bukan fluks: bergantung pada berapa banyak stasiun yang langitnya cerah dan gelap.
 Distanza tra il radiante del programma e quelli MDC: mediana {0:F1}°, massima {1:F1}°.	Jarak antara radian program dan radian MDC: median {0:F1}°, maksimum {1:F1}°.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dua pandangan tentang geometri, dengan sumber berbeda.\nAktif (hati-hati, bawaan): rumus lengkap McKinley (1961) dan ITU-R P.843, 1 / (1 − cos²β sin²φ), dengan β sudut antara jejak dan bidang lintasan. Jejak yang memotong bidang bernilai 10-15 dB lebih rendah daripada yang terletak di dalamnya dan tidak ada jejak yang dinilai berlebihan: radian yang searah lintasan mendominasi. Dengan pilihan ini YA-MS lebih mengikuti bentuk kurva per jam DJ5HG (2004).\nNonaktif: setiap jejak dihitung seolah terletak di bidang lintasan (β = 0), seperti sampai versi 1.6. Berlaku aturan klasik radio amatir: radian terbaik setinggi 15-70° dan melintang terhadap lintasan, yang searah bersifat marginal (SM6FHZ, DH9GCD, meteor-mcp dari qso-graph).\nKedua pandangan belum dibandingkan dengan pengukuran independen: kotak "Vonis klasik" menampilkan vonis aturan klasik di bawah efisiensi, jam demi jam.
 GMN oggi	GMN hari ini
 Giudizio classico	Vonis klasik
 Global Meteor Network: {0} traiettorie confermate dal {1} al {2} UTC, di cui {3} sporadiche. Conteggio delle telecamere, non flusso. Dati CC BY 4.0.	Global Meteor Network: {0} lintasan terkonfirmasi dari {1} hingga {2} UTC, {3} di antaranya sporadis. Hitungan kamera, bukan fluks. Data CC BY 4.0.
@@ -668,7 +645,6 @@ k = 3,75·log10 r = {0}, con r = {1} ({2}). La regola sperimentale di SM6FHZ usa
 k = esponente della traslazione di frequenza dall'indice di popolazione r (GMN se disponibile, altrimenti IMO): k = 3,75·log10 r. IAU MDC: soluzioni pubblicate nel catalogo dell'IAU Meteor Data Center; Δ = catalogo IMO del programma meno mediana delle soluzioni MDC (radiante confrontato alla stessa longitudine solare). GMN oggi: traiettorie confermate nell'ultimo file giornaliero del Global Meteor Network (conteggio, non flusso).	k = eksponen konversi frekuensi dari indeks populasi r (GMN jika tersedia, jika tidak IMO): k = 3,75·log10 r. IAU MDC: solusi yang diterbitkan dalam katalog IAU Meteor Data Center; Δ = katalog IMO program dikurangi median solusi MDC (radian dibandingkan pada bujur matahari yang sama). GMN hari ini: lintasan yang dikonfirmasi dalam berkas harian terbaru Global Meteor Network (hitungan, bukan fluks).
 k dagli indici di popolazione	k dari indeks populasi
 Δ radiante	Δ radian
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dua pandangan tentang geometri, dengan sumber berbeda.\nAktif (hati-hati, bawaan): rumus lengkap McKinley (1961) dan ITU-R P.843, 1 / (1 − cos²β sin²φ), dengan β sudut antara jejak dan bidang lintasan. Jejak yang memotong bidang bernilai 10-15 dB lebih rendah daripada yang terletak di dalamnya dan tidak ada jejak yang dinilai berlebihan: radian yang searah lintasan mendominasi. Dengan pilihan ini YA-MS lebih mengikuti bentuk kurva per jam DJ5HG (2004).\nNonaktif: setiap jejak dihitung seolah terletak di bidang lintasan (β = 0), seperti sampai versi 1.6. Berlaku aturan klasik radio amatir: radian terbaik setinggi 15-70° dan melintang terhadap lintasan, yang searah bersifat marginal (SM6FHZ, DH9GCD, meteor-mcp dari qso-graph).\nPerbandingan pertama dengan hitungan BRAMS di Sonneberg (Perseid 2026, 471 km) tidak membedakan keduanya: kotak "Vonis klasik" menampilkan vonis aturan klasik di bawah efisiensi, jam demi jam.
 ... e altri {0}	... dan {0} lainnya
 Aggiorna adesso	Perbarui sekarang
 Aggiornamenti	Pembaruan
@@ -679,7 +655,6 @@ Apri la pagina delle release	Buka halaman rilis
 Chiudi	Tutup
 Continua senza	Lanjutkan tanpa itu
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Periksa koneksi Internet, atau unduh lagi paket lengkap dari halaman rilis.
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Memeriksa di GitHub apakah ada versi YA-MS yang lebih baru dan, jika ada, memasangnya; juga memeriksa bahwa tidak ada berkas program yang hilang.
 Controllo degli aggiornamenti su GitHub...	Memeriksa pembaruan di GitHub...
 File mancanti	Berkas hilang
 Il programma scarica il pacchetto {0}, sostituisce i suoi file, tiene la cartella data (i file del programma cambiati vengono prima copiati in data/backup) e si riavvia.	Program mengunduh paket {0}, mengganti berkasnya, mempertahankan folder data (berkas program yang berubah disalin dulu ke data/backup) lalu dijalankan ulang.
@@ -700,12 +675,10 @@ Scaricati {0} file mancanti.	{0} berkas yang hilang telah diunduh.
 Scaricati {0} file su {1}.	{0} dari {1} berkas telah diunduh.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} telah terpasang. Program akan dijalankan ulang sekarang.
 YA-MS è aggiornato (versione {0}).	YA-MS sudah terbaru (versi {0}).
-YA-MS.app non trovato nel pacchetto	YA-MS.app tidak ditemukan dalam paket
 {0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.	{0} berkas di folder data telah diganti: salinan sebelumnya ada di data/backup/v{1}.
 {0} non trovato nel pacchetto	{0} tidak ditemukan dalam paket
 È disponibile YA-MS {0} (questa è la {1}).	YA-MS {0} tersedia (ini versi {1}).
 Anche con il lobo a 0° non basta: servono scie ad almeno {0:F0} km.	Bahkan dengan lobus pada 0° tidak cukup: diperlukan jejak setinggi minimal {0:F0} km.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Indeks lintasan pada jam saat ini, sisi yang dominan, dan Hot spot yang disarankan. Hanya ditampilkan jika hari yang dipilih adalah hari ini.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.	Jam pada hari yang dipilih dengan indeks lintasan tertinggi (jumlah ZHR × efisiensi semua hujan meteor aktif) dan sisi lintasan tempat sebagian besar pantulan datang.
 La formula di DH9GCD (righe azzurre) non tiene conto dell'orizzonte né del lobo, per questo dà valori anche qui.	Rumus DH9GCD (baris biru) tidak memperhitungkan cakrawala maupun lobus, karena itu tetap memberi nilai di sini.
 Lo sciame che dà il contributo più alto (ZHR × efficienza) nel giorno scelto, con l'ora, il lato e le due direzioni d'antenna migliori.	Hujan meteor yang memberi kontribusi tertinggi (ZHR × efisiensi) pada hari yang dipilih, dengan jam, sisi, dan dua arah antena terbaik.
@@ -713,18 +686,15 @@ NESSUNA ZONA COMUNE: con le scie a {0:F1} km e il lobo d'antenna a {1:F1}° ogni
 Nessun Hot consigliato: le due stazioni non vedono una zona comune dello strato (vedi l'avviso)	Tidak ada Hot spot yang disarankan: kedua stasiun tidak melihat zona bersama dari lapisan (lihat peringatan)
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno, oppure scie ad almeno {1:F0} km.	Agar ada perhitungan: elevasi lobus {0:F1}° atau kurang, atau jejak setinggi minimal {1:F0} km.
 Per avere un calcolo: elevazione del lobo di {0:F1}° o meno.	Agar ada perhitungan: elevasi lobus {0:F1}° atau kurang.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Pantulan per jam yang diharapkan pada band yang dipilih, diperoleh dengan mengonversi hitungan radar Collm dengan aturan SM6FHZ. Memerlukan data radar (Data langsung dan waktu nyata › Fluks radar). Tidak bergantung pada geometri lintasan.
 nessun valore: i {0} sciami attivi hanno per tutto il giorno il radiante sotto l'orizzonte o in posizione sfavorevole per questa tratta (efficienza sotto l'1 %)	tidak ada nilai: sepanjang hari radian {0} hujan meteor aktif berada di bawah cakrawala atau pada posisi yang tidak menguntungkan untuk lintasan ini (efisiensi di bawah 1 %)
 nessun valore: in questo giorno non c'è nessuno sciame attivo con ZHR di almeno 1 (catalogo IMO)	tidak ada nilai: pada hari ini tidak ada hujan meteor aktif dengan ZHR minimal 1 (katalog IMO)
 nessun valore: le due stazioni non vedono una zona comune dello strato E (vedi l'avviso qui sotto)	tidak ada nilai: kedua stasiun tidak melihat zona bersama dari lapisan E (lihat peringatan di bawah)
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Bagaimana elevasi lobus diperhitungkan.\nAktif (bawaan): titik pantulan diberi bobot menurut pola vertikal antena tiap stasiun. Lobus memuncak pada elevasi yang tertulis di sebelahnya dan lebar vertikalnya dihitung dari panjang boom (kurva VE7BQH, Kraus); di bawah puncak, tanah membuat penguatan turun hingga nol di cakrawala. Titik rendah dihitung lebih sedikit, tetapi tetap dihitung: pada lintasan panjang efisiensi tidak hilang.\nNonaktif: elevasi lobus menjadi batas tegas (seperti sampai versi 1.8.0). Titik yang dilihat salah satu stasiun di bawah elevasi itu tidak dihitung; pada lintasan panjang dengan lobus beberapa derajat ke atas semua efisiensi bisa bernilai 0.
 Elevazione del massimo del lobo verticale dell'antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno (di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda).\nCon "diagramma d'antenna" acceso questo valore è il massimo del lobo: i punti sotto pesano sempre meno fino a zero all'orizzonte, quelli sopra seguono il lobo verticale calcolato dal boom. Con la casella spenta è un limite netto: i punti sotto non contano.	Elevasi puncak lobus vertikal antena. Antena terarah yang dipasang tetap pada 0° tetap memiliki lobus utama beberapa derajat di atas cakrawala karena pantulan tanah (biasanya 3-8°, tergantung tinggi antena dalam panjang gelombang).\nDengan "pola antena" aktif, nilai ini adalah puncak lobus: titik di bawahnya makin ringan hingga nol di cakrawala, titik di atasnya mengikuti lobus vertikal yang dihitung dari boom. Dengan kotak nonaktif, ini adalah batas tegas: titik di bawahnya tidak dihitung.
 NESSUNA ZONA COMUNE: con le scie a {0:F1} km ogni stazione vede lo strato solo fino all'orizzonte, a {1:F0} km, ma il punto medio della tratta ({2:F0} km) è a {3:F0} km. Nessun punto di riflessione è visibile da entrambe le stazioni, quindi tutte le efficienze valgono 0.	TIDAK ADA ZONA BERSAMA: dengan jejak pada {0:F1} km tiap stasiun hanya melihat lapisan sampai cakrawala, pada {1:F0} km, tetapi titik tengah lintasan ({2:F0} km) berjarak {3:F0} km. Tidak ada titik pantulan yang terlihat dari kedua stasiun, jadi semua efisiensi bernilai 0.
 Portata alla quota delle scie fino all'orizzonte: {0:F0} km. Lobo d'antenna con il massimo a {1:F1}° e larghezza verticale {2:F0}° a -3 dB: i punti fuori dal lobo pesano meno, quelli sotto il massimo scendono a zero all'orizzonte	Jangkauan pada ketinggian jejak sampai cakrawala: {0:F0} km. Lobus antena dengan puncak pada {1:F1}° dan lebar vertikal {2:F0}° pada -3 dB: titik di luar lobus lebih ringan, yang di bawah puncak turun ke nol di cakrawala
 Servono scie ad almeno {0:F0} km.	Diperlukan jejak setinggi minimal {0:F0} km.
 Spiegazione del calcolo dell'efficienza	Penjelasan perhitungan efisiensi
 diagramma d'antenna	pola antena
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dua pandangan tentang geometri, dengan sumber berbeda.\nAktif (hati-hati, bawaan): rumus lengkap McKinley (1961) dan ITU-R P.843, 1 / (1 − cos²β sin²φ), dengan β sudut antara jejak dan bidang lintasan. Jejak yang memotong bidang bernilai 10-15 dB lebih rendah daripada yang terletak di dalamnya dan tidak ada jejak yang dinilai berlebihan: radian yang searah lintasan mendominasi. Dengan pilihan ini YA-MS lebih mengikuti bentuk kurva per jam DJ5HG (2004). Pada lintasan panjang nilai turun banyak: JN70CN – JO76QP (1791 km), Geminid 14/12/2026, 98 % dengan kotak nonaktif dan 13 % aktif.\nNonaktif: setiap jejak dihitung seolah terletak di bidang lintasan (β = 0), seperti sampai versi 1.6. Berlaku aturan klasik radio amatir: radian terbaik setinggi 15-70° dan melintang terhadap lintasan, yang searah bersifat marginal (SM6FHZ, DH9GCD, meteor-mcp dari qso-graph).\nPerbandingan pertama dengan hitungan BRAMS di Sonneberg (Perseid 2026, 471 km) tidak membedakan keduanya: kotak "Vonis klasik" menampilkan vonis aturan klasik di bawah efisiensi, jam demi jam.
 Manuale d'uso	Panduan penggunaan
 Capitoli: installazione, finestra, stazione e tratta, calcolo previsionale, geometria, efficienza, previsioni, dati in diretta, sciami, mappa quadrati, documenti, cartella data, procedure, problemi	Bab: instalasi, jendela, stasiun dan lintasan, perhitungan prakiraan, geometri, efisiensi, prakiraan, data langsung, hujan meteor, peta kotak, dokumen, folder data, prosedur, masalah
 PROCEDURA	PROSEDUR
@@ -753,7 +723,6 @@ CALL3.TXT aggiornato da MMMonVHF ({0:dd/MM/yyyy HH:mm}). Il precedente è in dat
 File scaricato non valido ({0} righe utili): CALL3 non cambiato.	Berkas unduhan tidak valid ({0} baris berguna): CALL3 tidak berubah.
 Mercatore	Mercator
 Nominativo e locatore scritti a mano (data/CALL3-MANUALE.TXT): valgono sopra tutto, anche sopra il locatore che la stazione stessa manda.	Callsign dan lokator yang ditulis tangan (data/CALL3-MANUALE.TXT): berlaku di atas semuanya, bahkan di atas lokator yang dikirim stasiun itu sendiri.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Awan: bagian pantulan berguna lintasan itu, pada jam itu, yang jatuh di awan paling mungkin yang digambar di peta (pantulan spekular pada jejak, jumlah hujan aktif). Makin tinggi, makin terkumpul jejak yang baik di satu area untuk mengarahkan antena. "sporadis" = tidak ada hujan aktif yang memberi pantulan berguna: tinggal meteor sporadis, tersebar di kedua sisi lintasan (awan putus-putus).
 Proiezione della mappa	Proyeksi peta
 Salva	Simpan
 Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.	Mengunduh CALL3.TXT terbaru dari MMMonVHF (www.mmmonvhf.de), memeriksanya (minimal 100.000 baris valid, jika tidak tak ada yang berubah), menyimpan yang lama di data/call3.bak lalu menggantinya. Entri manual, berkas tambahan, koreksi dari cluster dan lokator yang dipelajari tetap di atas dan tidak disentuh.
@@ -781,7 +750,6 @@ fermo	berhenti
 in ascolto su {0}:{1}	mendengarkan di {0}:{1}
 non in ascolto: {0}	tidak mendengarkan: {0}
 pacchetti {0}, decodifiche {1}, QSO {2}, MS {3}	paket {0}, dekode {1}, QSO {2}, MS {3}
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Filter-filter dari YA-MS ini (CW, jarak minimum, jendela frekuensi, mode MS, pita) hanya berlaku untuk tab METEOR SCATTER: menentukan spot mana yang masuk ke kumpulannya. Tab lain menerima semua spot dan memakai filternya sendiri.
 Anche i monitor attivi della mappa di PSKReporter, pure senza spot ricevuti (triangoli vuoti, aggiornati ogni 5 minuti)	Juga monitor aktif di peta PSKReporter, meski belum menerima spot (segitiga kosong, diperbarui setiap 5 menit)
 monitor attivo sulla mappa di PSKReporter alle {0} UTC, nessuno spot ricevuto	monitor aktif di peta PSKReporter pukul {0} UTC, belum ada spot diterima
 {0} solo monitor attivi	{0} hanya monitor aktif
@@ -791,7 +759,6 @@ FT8 oltre i 1100 km senza tratte parallele nei 3 minuti: non ha l'aspetto dell'E
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: koresponden membalas saya (pesan untuk stasiun saya)
 Impostazioni	Pengaturan
 Aspetto	Tampilan
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	Tema dan bahasa juga ada di kanan atas, di samping tab.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Cari versi baru di GitHub (saat mulai dan setiap 30 menit)
 Aggiornamenti automatici e silenziosi: scarica, installa e riavvia senza chiedere	Pembaruan otomatis senyap: unduh, pasang, dan mulai ulang tanpa bertanya
 Controlla adesso	Periksa sekarang
@@ -945,7 +912,6 @@ La firma dei pacchetti non è valida: l'aggiornamento non si fa.	Tanda tangan pa
 Il pacchetto scaricato non corrisponde alla firma: l'aggiornamento non si fa.	Paket yang diunduh tidak cocok dengan tanda tangan: pembaruan tidak dilakukan.
 Aggressiva	Agresif
 Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota degli echi di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	Dalam redaman lintasan (β = 90°, hati-hati): jari-jari awal jejak {0:F1} dB (r0 = {1:F2} m pada ketinggian gema {2:F1} km untuk {3:F0} MHz). Dengan jejak di bidang lintasan (β = 0°, kasus terbaik) redaman turun ke {4:F1} dB ({5:F1} dB) dan margin naik ke {6:+0.0;-0.0} dB
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Opsi dipilih manual. Terpilih sendiri saat kamu mengubah salah satu kotak dari kedua gaya.
 Ping più lunghi nei punti radenti (sec²φ)	Ping lebih panjang di titik singgung (sec²φ)
 Previsione aggressiva: ogni scelta va verso il caso favorevole, sempre con fonti pubblicate.\nQuota delle scie dal radar di Collm, scie lunghe con il radiante basso (DJ5HG 2004), angolo β acceso, rifrazione dal modello GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (HamSCI MSQP) e ping più lunghi nei punti radenti (McKinley), esponente k dagli indici di popolazione degli sciami attivi, raggio iniziale dell'ITU-R P.843.	Prakiraan agresif: setiap pilihan mengarah ke kasus yang menguntungkan, selalu dengan sumber terbitan.\nKetinggian jejak dari radar Collm, jejak panjang dengan radian rendah (DJ5HG 2004), sudut β aktif, refraksi dari model GFS, radian hingga −20° di bawah cakrawala titik tengah, durasi teramati (HamSCI MSQP) dan ping lebih panjang di titik singgung (McKinley), eksponen k dari indeks populasi hujan meteor aktif, jari-jari awal ITU-R P.843.
 Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle scie dal radar di Collm, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ² senza premio ai punti radenti, esponente k = 3 (SM6FHZ), raggio iniziale doppio dell'ITU (Stober 2021).	Prakiraan hati-hati, bawaan: setiap pilihan menjaga harapan tetap rendah.\nKetinggian jejak dari radar Collm, jejak normal, sudut β aktif, refraksi mati, radian dipotong di cakrawala titik tengah, durasi teoretis λ² tanpa bonus untuk titik singgung, eksponen k = 3 (SM6FHZ), jari-jari awal dua kali nilai ITU (Stober 2021).
@@ -998,3 +964,375 @@ Osservato (tratte per stazione attiva)	Teramati (lintasan per stasiun aktif)
 Previsto (indice degli sciami)	Prakiraan (indeks hujan meteor)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Tidak ada spot di {0} MHz dalam 24 jam terakhir: mulai pengumpulan data (PSKReporter MQTT) dan coba lagi nanti.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} lintasan dihitung. Maksimum teramati {3} UTC, maksimum prakiraan {4} UTC. Korelasi antarkurva: {5} (1 = bentuk sama, 0 = tidak berhubungan).
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M callsign saya · %T callsign lawan · %R laporan (RST atau RSQ) · %G4 dan %G6 locator saya · %QRG kHz dengar · %N nomor urut · %O dan %H akhiran saya dan lawan · %SO dan %SH akhiran dengan angka
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, dikirim dengan tiga angka (001): naik satu pada setiap “Catat QSO” dengan jenis “RSQ dan nomor”
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: tiga angka kHz tempat Anda mendengarkan, misalnya 370 untuk 144,370. Kosong: angka dari frekuensi kerja
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R dengan jenis “RSQ dan nomor”: angka pertama 1 sampai 5, lainnya 1 sampai 9 (bawaan 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: perlu «<CALL1 CALL2> laporan» dengan -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (lebih dari 50 karakter)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (akan dipancarkan sebagai «{0}»)
+73 capito	73 dikenali
+73 ricevuto	73 diterima
+73 ricevuto: QSO finito, scrivilo nel log	73 diterima: QSO selesai, tulis di log
+73 ricevuto: QSO finito, «Abilita TX» spento	73 diterima: QSO selesai, “Aktifkan TX” mati
+ALSA: formato non accettato ({0})	ALSA: format tidak diterima ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: tidak dapat membuka {0} ({1})
+Abilita TX	Aktifkan TX
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Hidup (hijau): mendengarkan masukan audio radio. Klik untuk menghidupkan atau mematikan.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Hidup: di akhir periode seluruh periode didekode. Mati: hanya ping yang diklik di layar.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Hidup: pada MSK144 ping didekode begitu tiba, tanpa menunggu akhir periode (seperti MSHV). Berlaku untuk audio langsung, bukan berkas WAV.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Hidup: “Aktifkan TX” mati sendiri bila Anda tidak menyentuh apa pun selama menit yang dipilih di Opsi > Radio dan audio
+Accorda	Tala
+Angolo β	Sudut β
+Antenne Yagi	Antena Yagi
+Apri un WAV	Buka WAV
+Apri un WAV…	Buka WAV…
+Ascolto fermo	Penerimaan dihentikan
+Attenuazione	Redaman
+Attenuazione di tratta	Redaman lintasan
+Attività di banda	Aktivitas band
+Audio in ricezione	Audio saat menerima
+Audio in trasmissione	Audio saat memancar
+Audio in trasmissione: {0}	Audio saat memancar: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Audio: {0}. Pilih masukan di ☰ > Opsi > Radio dan audio.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: mulai {0} (izin mikrofon?)
+Auto Seq: ora Tx{0}	Auto Seq: sekarang Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	Az.
+Azimut diretto verso il corrispondente	Azimut langsung ke stasiun lawan
+Banda	Lebar
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	Band (pemancaran bawaannya mati di 40, 70 dan 222 MHz)
+Blocca	Kunci
+Boom Yagi, m	Boom Yagi, m
+Broker MQTT pubblici	Broker MQTT publik
+CAT con Hamlib rigctld	CAT dengan Hamlib rigctld
+CAT non collegato	CAT tidak terhubung
+CAT: PTT rifiutato ({0})	CAT: PTT ditolak ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING berkomunikasi dengan rigctld dari Hamlib (gratis), yang dijalankan terpisah dengan model radio Anda, misalnya “rigctld -m 3073 -r COM5 -s 19200” untuk IC-7300 (daftar model: rigctl -l). Dengan CAT, YA-PING menyetel radio ke frekuensi pilihan dan dapat memakai PTT lewat CAT.
+CAT: frequenza rifiutata ({0})	CAT: frekuensi ditolak ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld tidak menjawab di {0} (sudah dijalankan?)
+Calcolo	Perhitungan
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Mengubah wilayah atau pertukaran mengembalikan makro bawaan, seperti di MSHV. Jendela punya enam baris Tx: untuk memanggil CQ dengan frekuensi, salin Tx7 ke Tx6. Pada MSK144 teks di luar pesan standar mungkin tidak dapat dipancarkan.
+Cancella	Hapus
+Cancella 1	Hapus 1
+Cancella 2	Hapus 2
+Carattere Inter	Fon Inter
+Cascata a due dimensioni (sempre, in questa versione)	Waterfall dua dimensi (selalu, di versi ini)
+Cerca	Cari
+Cerca il locatore del nominativo nell'archivio CALL3	Mencari locator callsign di arsip CALL3
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; para kontributor GeographicLib.NET
+Chiedi conferma prima di girare l'antenna	Minta konfirmasi sebelum memutar antena
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	Klik kiri pada ping: dekode dengan jendela sempit; klik kanan: jendela ganda
+Connesso a {0}	Terhubung ke {0}
+Conteggi	Hitungan
+Contrasto: dB fra il fondo e il colore pieno	Kontras: dB antara latar dan warna penuh
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	Memeriksa di GitHub apakah ada versi YA-PING yang lebih baru dan, bila ada, memasangnya; juga memeriksa apakah ada berkas program yang hilang.
+Corrispondente cancellato	Stasiun lawan dihapus
+Corrispondente cancellato: «Abilita TX» spento	Stasiun lawan dihapus: “Aktifkan TX” mati
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM dan Gianluigi "Gigi" Sartori IV3GTH, mengenang Angelo Farina IZ8IBB
+DTR sulla porta seriale	DTR di port serial
+Data	Tanggal
+Decodifica	Dekode
+Decodifica del ping a {0} s (finestra doppia)...	Mendekode ping pada {0} s (jendela ganda)...
+Decodifica del ping a {0} s (finestra stretta)...	Mendekode ping pada {0} s (jendela sempit)...
+Decodifica di nuovo il periodo precedente	Mendekode ulang periode sebelumnya
+Decodifica di {0} in {1}...	Mendekode {0} dalam {1}...
+Decodifica in corso: riprova fra un attimo	Sedang mendekode: coba lagi sebentar
+Decodifica tutto	Dekode semua
+Denis Vida e collaboratori	Denis Vida dan rekan
+Diretta	Langsung
+Durata del periodo (T/R)	Lama periode (T/R)
+Durata tra le bande	Durasi antarband
+Durata, su 144 MHz	Durasi, thd 144 MHz
+Eff.	Ef.
+Efficienza	Efisiensi
+Elevazione verso il punto medio {0:F1}°	Elevasi ke titik tengah {0:F1}°
+Errore di invio: {0}	Galat pengiriman: {0}
+Esci	Keluar
+Esponente da RMOB	Eksponen dari RMOB
+Fattore K	Faktor K
+Ferma TX	Hentikan TX
+Ferma la trasmissione subito	Menghentikan pemancaran seketika
+Ferma subito la trasmissione e spegne «Abilita TX»	Menghentikan pemancaran seketika dan mematikan “Aktifkan TX”
+File {0} · {1}	Berkas {0} · {1}
+Foto della schermata di avvio	Foto layar pembuka
+Frequenza (MHz) per {0} in {1}	Frekuensi (MHz) untuk {0} dalam {1}
+Frequenza RX	Frekuensi RX
+Frequenza alla radio con CAT (Hamlib rigctld)	Frekuensi ke radio lewat CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	Frekuensi kerja (klik untuk mengubah); bawaannya dari lembar Eropa V3
+Frequenza di ricezione (Hz)	Frekuensi penerimaan (Hz)
+Frequenza di ricezione MSK144 (Hz)	Frekuensi penerimaan MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	Frekuensi terendah waterfall (Hz)
+Frequenza, MHz	Frekuensi, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	Frekuensi bawaan dari lembar Eropa V3 (20/3/2025). Kotak kosong memakai nilai abu-abu; di tempat tertulis “bebas”, frekuensinya Anda tulis sendiri.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	Geometri
+Giappone HRO…	Jepang HRO…
+Girare l'antenna?	Putar antena?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	Tampilan YA-MS di jendela yang sama: prakiraan, hujan meteor, radar, peta (F2 untuk beralih). Penerimaan tetap berjalan.
+Grafica di YA-MS: {0}	Tampilan YA-MS: {0}
+Guadagno antenna dBi	Penguatan antena dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A dan B sudah di dalam lobus: arah langsung sudah cukup
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: di kiri bila menghadap stasiun lawan (baginya ini B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: di kanan bila menghadap stasiun lawan (baginya ini A)
+HOT dal medio, km	Jarak HOT, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (kosong: A sampai 70 MHz, B di atasnya)
+Il QSO riparte da Tx1	QSO mulai lagi dari Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	Locator diperlukan untuk prakiraan lintasan (perhitungan YA-MS). Bila kosong, dipakai yang ditulis di tampilan YA-MS.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	Periode berjalan didekode setelah selesai: klik periode sebelumnya
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	Volume penerimaan diatur di radio atau di mixer sistem.
+In ascolto: {0}	Mendengarkan: {0}
+In onda: {0}	Mengudara: {0}
+Indice	Indeks
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Indeks lintasan selama 24 jam UTC: jingga sisi A, ungu sisi B
+Indirizzo	Alamat
+Indirizzo di rigctld	Alamat rigctld
+Inizio	Awal
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations dan para pengamat HRO Jepang
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: pesan terlalu panjang (paling banyak 57 karakter)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; rumus DH9GCD
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	Antena tidak pernah berputar sendiri saat stasiun lawan berganti, dan bila “Aktifkan TX” atau “Tala” hidup tidak ada yang dikirim. Rotator tidak menjawab: YA-PING hanya tahu perintah sudah dikirim.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	Rumus lengkap McKinley berlaku saat radian rendah: dipakai bila elevasi radian di titik tengah lintasan paling tinggi sebesar nilai ini (awalnya 20°). Di atasnya, setiap jejak dihitung seolah-olah berada di bidang lintasan (β = 0). Dengan 90° rumus ini selalu berlaku, seperti di YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Pemancaran tidak pernah mulai sendiri: Anda harus menekan “Aktifkan TX”, pada periode TX yang dipilih. “Hentikan TX” langsung menghentikannya. Watchdog mematikan “Aktifkan TX” bila selama menit itu Anda tidak menyentuh apa pun. Di 40, 70 dan 222 MHz pemancaran bawaannya mati (Mode dan frekuensi).
+Larghezza della cascata (Hz)	Lebar waterfall (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	Prakiraan (HOT, sisi yang disarankan, jalur 24 jam) memakai perhitungan YA-MS 1.8.35 karya IC8TEM. Semua pilihan perhitungan, termasuk sudut β McKinley dengan radian sampai 20° (dapat diubah), ada di tampilan YA-MS (tombol “YA-MS” di atas, atau F2), tab Perhitungan prakiraan.
+Livello	Level
+Livello dell'audio in ingresso	Level audio masukan
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	Level audio masukan (jaga di sekitar tengah, AGC radio mati)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	Level audio saat memancar: naikkan sampai radio mencapai daya yang tepat tanpa ALC (coba dengan “Tala”)
+Livello della riga bianca (curva di potenza)	Level garis putih (kurva daya)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	Level garis putih (kurva daya); klik: kembali ke 0 dB
+Locator per nominativo	Locator menurut callsign
+Locatore	Locator
+Locatore (4 o 6 caratteri)	Locator (4 atau 6 karakter)
+Locatore del corrispondente	Locator stasiun lawan
+Log QSO	Catat QSO
+Log e rete	Log dan jaringan
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Log, PSK Reporter dan obrolan KST: pada tahap rencana berikutnya (2 dan 5).
+Log: manca il nominativo del corrispondente	Log: callsign stasiun lawan belum ada
+Log: {0} {1} {2} scritto in {3}	Log: {0} {1} {2} ditulis di {3}
+MSHV · in onda	MSHV · mengudara
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: juga mendekode pesan pendek (MSK40) QSO orang lain, seperti MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: pesan pendek MSK40 (Sh), seperti MSHV
+Macro	Makro
+Macro dei messaggi Tx…	Makro pesan Tx…
+Macro per regione	Makro menurut wilayah
+Mappa	Peta
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Menyimpan callsign dan locator di arsip CALL3 (dari tampilan YA-MS, “Simpan”)
+Messaggio non trasmissibile in {0}: {1}	Pesan tidak dapat dipancarkan dalam {0}: {1}
+Mia quota, m	Ketinggian saya, m
+Mio locatore	Locator saya
+Modi e frequenze	Mode dan frekuensi
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Tampilkan kolom kontrol di Prakiraan > Perhitungan (sama dengan tombol “Kontrol”)
+Mostra la grafica di YA-MS	Tampilkan YA-MS
+Mostra la grafica di YA-MS (F2)	Tampilkan YA-MS (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2 yang menjaga ping: hanya impuls pendek (sampai sekitar 8 ms) yang jauh di atas derau yang dihapus; ping sepanjang puluhan milidetik tidak disentuh (seperti NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	Di Tampilan MSHV pilih “Langsung”, “HOT A” atau “HOT B”: YA-PING mengirim azimut itu ke program rotator. A di kiri dan B di kanan bila menghadap stasiun lawan: A Anda adalah B baginya.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	Tidak ada audio (PulseAudio dan ALSA tidak ada): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	Tidak ada audio untuk disimpan di panel ini (periode berjalan dapat disimpan setelah selesai)
+Nessun audio in questo pannello	Tidak ada audio di panel ini
+Nessun periodo da decodificare	Tidak ada periode untuk didekode
+Nessuno	Tidak ada
+Nominativo	Callsign
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	Callsign stasiun lawan (klik ganda pada hasil dekode untuk mengambilnya)
+Non ancora disponibile in questa versione.	Belum tersedia di versi ini.
+Numero	Nomor
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Angka: efisiensi dalam persen. Huruf: sisi lintasan, A di kiri dan B di kanan. Baris biru: rumus DH9GCD.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	Opsi
+Opzioni, file WAV, audio dal vivo	Opsi, berkas WAV, audio langsung
+Opzioni…	Opsi…
+Ore da −12 a +36	Jam −12 sampai +36
+PTT non acceso: {0}	PTT tidak aktif: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: pilih port serial di Opsi > Radio dan audio
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Pindah sendiri ke pesan berikutnya saat stasiun lawan menjawab Anda (laporan, R+laporan, RR73/RRR, 73). Pada FSK441, JTMS, ISCAT dan JT6M, bila kata-katanya rusak, pesan dikenali oleh jaringan saraf.
+Periodo TX quasi finito: si trasmette dal prossimo	Periode TX hampir selesai: memancar mulai periode berikutnya
+Periodo corrente	Periode berjalan
+Periodo corrente · {0}	Periode berjalan · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	Periode berjalan: menerima atau memancar, pertama atau kedua, sisa detik
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	Periode untuk memancar: pertama atau kedua (klik untuk mengubah)
+Periodo precedente	Periode sebelumnya
+Periodo precedente · {0}	Periode sebelumnya · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; aliran MQTT dari Tom M0LTE
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier dan para pengamat Radio Meteor Observatories On Line
+Ping più lunghi radenti (sec²φ)	Ping singgung lebih panjang (sec²φ)
+Porta UDP	Port UDP
+Porta di rigctld	Port rigctld
+Porta seriale (RTS/DTR)	Port serial (RTS/DTR)
+Prev./ora	Prak./jam
+Previsioni	Prakiraan
+Prima ferma la trasmissione (Ferma TX)	Hentikan dulu pemancaran (“Hentikan TX”)
+Profondità 2: non ancora	Kedalaman 2: belum
+Profondità di decodifica 1 (quella di MSHV di serie)	Kedalaman dekode 1 (bawaan MSHV)
+Programma del rotore	Program rotator
+PulseAudio non disponibile: {0}	PulseAudio tidak tersedia: {0}
+PulseAudio: lettura {0}	PulseAudio: baca {0}
+PulseAudio: scrittura {0}	PulseAudio: tulis {0}
+Punt.	Arah
+Quota scie, km	Tinggi jejak, km
+R+rapporto capito	R+laporan dikenali
+R+rapporto ricevuto	R+laporan diterima
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB dari disk…
+RRR capito	RRR dikenali
+RRR ricevuto	RRR diterima
+RSQ e numero	RSQ dan nomor
+RTS sulla porta seriale	RTS di port serial
+Radar meteorico di Collm	Radar meteor Collm
+Radar meteorico di Sodankylä	Radar meteor Sodankylä
+Radiante fino a −20°	Radian sampai −20°
+Radio e audio	Radio dan audio
+Radio: PTT {0}	Radio: PTT {0}
+Radio: PTT {0}, CAT con rigctld	Radio: PTT {0}, CAT dengan rigctld
+Raggio della scia	Jari-jari jejak
+Rapp.	Lap.
+Rapporto	Laporan
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	Laporan yang dikirim (MSK144: dB, mis. -02 atau +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	Wilayah 1
+Regione 2	Wilayah 2
+Regione 3	Wilayah 3
+Reset QSO	Reset QSO
+Resoconto completo	Laporan lengkap
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Ingatkan untuk mematikan AGC dan noise blanker pada mode meteor scatter
+Rientro CQ	Kembali ke CQ
+Rifrazione GFS	Refraksi GFS
+Riga bianca	Garis putih
+Rimetti quelle di serie	Kembalikan bawaan
+Ritardo PTT → audio (ms)	Jeda PTT → audio (ms)
+Rotore	Rotator
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	Rotator berhenti: matikan “Aktifkan TX” sebelum memutar antena
+Rotore: il corrispondente è cambiato, niente inviato	Rotator: stasiun lawan berganti, tidak ada yang dikirim
+Rotore: niente inviato	Rotator: tidak ada yang dikirim
+Rotore: {0}	Rotator: {0}
+Rotore: {0} inviato a {1}	Rotator: {0} dikirim ke {1}
+Salva 1	Simpan 1
+Salva 2	Simpan 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Menyimpan periode berjalan ke WAV (12000 Hz, mono, 16 bit)
+Salva il periodo in un WAV	Simpan periode ke WAV
+Salva il periodo precedente in un WAV	Menyimpan periode sebelumnya ke WAV
+Salvato {0}	{0} disimpan
+Scambio (non in MSK144)	Pertukaran (bukan MSK144)
+Sceglie questo messaggio per la trasmissione.	Memilih pesan ini untuk dipancarkan.
+Scie più lunghe (DJ5HG)	Jejak lebih panjang (DJ5HG)
+Scie, su 144 MHz	Jejak, thd 144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Menulis QSO ke log (data/ya-ping_log.adi, format ADIF)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Tulis callsign dan locator di ☰ > Opsi > Stasiun
+Soglia con indice di massa	Ambang dengan indeks massa
+Sperimentale	Eksperimental
+Spettro a una dimensione: non ancora	Spektrum satu dimensi: belum
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	Anda sedang melihat berkas WAV: kembali ke audio langsung (Monitor) untuk memancar
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	Stasiun HRO Ogaki; suar JA2SDA (Toyokawa) dan JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	Stasiun Italia (MSK144 di 70,210 MHz)
+Stile	Gaya
+Sua quota, m	Ketinggian DX, m
+Suo locatore	Locator DX
+Svuota Attività di banda	Mengosongkan Aktivitas band
+Svuota Frequenza RX	Mengosongkan Frekuensi RX
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	Mengosongkan callsign, locator, laporan yang diterima dan arah, lalu kembali ke Tx1. Arsip, log dan antena tidak disentuh.
+TX abilitata: si trasmette nel {0}° periodo	TX aktif: memancar pada periode {0}
+TX {0}° periodo	TX periode {0}
+Tema chiaro	Tema terang
+Tempo reale {0}: {1}	Waktu nyata {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	Waktu nyata: PC tidak sanggup mengikuti, blok dilewati
+Tolleranza in frequenza (Hz)	Toleransi frekuensi (Hz)
+Tolleranza in frequenza del decoder (Hz)	Toleransi frekuensi dekoder (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	Nada tetap di frekuensi Rx untuk menyetel daya (paling lama 30 s; klik lagi untuk menghentikan)
+Tono · Contrasto	Nada · Kontras
+Tono: sposta il fondo della cascata	Nada: menggeser latar waterfall
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	Kembali memanggil CQ (Tx6) dan mengosongkan stasiun lawan
+Torna all'audio dal vivo	Kembali ke audio langsung
+Tram.	Terb.
+Trasmesso: {0}	Dipancarkan: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	Memancarkan pesan pilihan (Tx1–Tx6) pada periode TX pilihan sampai Anda mematikannya. Tidak pernah mulai sendiri.
+Trasmissione fermata	Pemancaran dihentikan
+Trasmissione nel primo periodo (spento: nel secondo)	Memancar pada periode pertama (mati: periode kedua)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Pemancaran diizinkan di {0} MHz (bawaannya mati di 40, 70 dan 222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Pemancaran mati di {0} (Opsi > Mode dan frekuensi)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Pemancaran mati di {0}: hidupkan di ☰ > Opsi > Mode dan frekuensi
+Trasmissione: {0}	Pemancaran: {0}
+Tratta e sciami	Lintasan dan hujan meteor
+Tx 1°	Tx ke-1
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} kosong: tulis stasiun lawan (atau callsign Anda di Opsi > Stasiun)
+Unione Internazionale delle Telecomunicazioni	Perhimpunan Telekomunikasi Internasional
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	Universitas Leipzig (LIM) dan IAP Kühlungsborn
+VOX (nessun comando)	VOX (tanpa perintah)
+Valori	Nilai
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	Tampilan MSHV: layar meteor scatter, hasil dekode dan pesan (F2 untuk beralih)
+Vista dall'alto	Tampak atas
+Watchdog TX (minuti)	Watchdog TX (menit)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	Watchdog TX: tidak ada tindakan selama {0} menit, “Aktifkan TX” mati
+YA-PING - nessuna connessione	YA-PING - tidak ada koneksi
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING merekam pada 48000 Hz dan bekerja pada 12000 Hz; saat memancar mengirim audio 48000 Hz. Linux: PulseAudio/PipeWire, kalau tidak ALSA; Windows: waveIn/waveOut (juga Windows 7); Mac: audio sistem.
+YA-PING.app non trovato nel pacchetto	YA-PING.app tidak ditemukan dalam paket
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT dan PstRotator memakai pesan yang sama, port UDP 12000. Di PstRotator hidupkan kontrol UDP; di YA-ROT bawaannya sudah hidup. Bila keduanya berjalan di PC yang sama, beri port yang berbeda.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP pembawa: pembawa tetap (birdie, sinyal liar) antara 200 dan 2800 Hz dikenali dari spektrum rata-rata dan dibuang dengan filter notch sempit, paling banyak 4 (seperti NBMODES). Pada MSK144 notch dekoder MSHV juga bekerja.
+ZAP portanti	ZAP pembawa
+a scelta	bebas
+audio spento	audio mati
+audio {0} dB	audio {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	ada laporan tetapi tidak terbaca: menunggu ping berikutnya
+chiamo {0}	memanggil {0}
+decoder {0} non presente in questa compilazione	dekoder {0} tidak ada di build ini
+decodifica precedente ancora in corso: periodo saltato	dekode sebelumnya masih berjalan: periode dilewati
+eff. {0}%, {1}:30, lato {2}	ef. {0}%, {1}:30, sisi {2}
+errore	galat
+errore del decoder {0}: {1}	galat dekoder {0}: {1}
+errore del tempo reale: {0}	galat waktu nyata: {0}
+file WAV	berkas WAV
+fino a	sampai
+k dagli indici	k dari indeks
+la riga non sembra del QSO con {0}	baris ini tampaknya bukan dari QSO dengan {0}
+le due stazioni non vedono una zona comune	kedua stasiun tidak melihat zona bersama
+locatore	locator
+locatore non valido	locator tidak sah
+messaggio non codificabile	pesan tidak dapat dikodekan
+nessuna porta trovata	port tidak ditemukan
+non disponibile	tidak tersedia
+per me da {0}, ma il QSO è con {1}	untuk saya dari {0}, tetapi QSO dengan {1}
+pesa di più	paling berpengaruh
+predefinito	bawaan
+quota delle scie	ketinggian jejak
+radiante basso lungo la tratta: ascolta	radian rendah sepanjang lintasan: dengarkan
+radiante troppo alto (oltre {0}°)	radian terlalu tinggi (di atas {0}°)
+radio	radio
+rapporto capito	laporan dikenali
+rapporto ricevuto	laporan diterima
+risponde con i nominativi	menjawab dengan kedua callsign
+risposta al CQ	jawaban atas CQ
+risposta capita	jawaban dikenali
+risposta con R+rapporto	jawaban dengan R+laporan
+risposta con rapporto	jawaban dengan laporan
+scegli	pilih
+scrivi il tuo locatore in Opzioni > Stazione	tulis locator Anda di Opsi > Stasiun
+scrivi nominativo e locatore	tulis callsign dan locator
+tempo scaduto	waktu habis
+terreno	tanah
+tono di accordo	nada penalaan
+tratta oltre l'orizzonte della scia	lintasan melewati cakrawala jejak
+un HOT è già nel lobo dell'antenna	satu HOT sudah di dalam lobus antena
+zona comune da {0:F0}° a {1:F0}°	zona bersama dari {0:F0}° sampai {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nindeks {1:F1}, sisi {2}
+{0}  con {1}	{0}  dengan {1}
+{0} (rete neurale)	{0} (jaringan saraf)
+{0} nuova	{0} baru
+{0} nuove	{0} baru
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} dipilih. Untuk memutar antena pilih YA-ROT atau PstRotator di ☰ > Opsi > Rotator
+{0}, ora Tx{1}	{0}, sekarang Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klik: mengirim arah ini ke rotator yang dipilih di Opsi > Rotator.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klik: mengirim arah ini ke rotator yang dipilih di ☰ > Opsi > Rotator.
+{0}. QSO completo: scrivilo nel log	{0}. QSO lengkap: tulis di log
+{0}: locatore non trovato nell'archivio CALL3	{0}: locator tidak ditemukan di arsip CALL3
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1} baris ({2} lainnya sudah dalam waktu nyata) dalam {3} ms
+{0}: {1} riga in {2} ms	{0}: {1} baris dalam {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: {1} baris ({2} lainnya sudah dalam waktu nyata) dalam {3} ms
+{0}: {1} righe in {2} ms	{0}: {1} baris dalam {2} ms
+«Abilita TX» spento	“Aktifkan TX” mati
