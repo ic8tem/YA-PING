@@ -149,7 +149,6 @@ Continua senza	Nadaljuj brez
 Controlla adesso	Preveri zdaj
 Controlla la connessione a Internet, oppure scarica di nuovo il pacchetto completo dalla pagina delle release.	Preveri internetno povezavo ali znova prenesi celoten paket s strani z izdajami.
 Controlla su GitHub se c'è una versione nuova (all'avvio e ogni 30 minuti)	Na GitHubu preveri, ali obstaja nova različica (ob zagonu in vsakih 30 minut)
-Controlla su GitHub se c'è una versione più nuova di YA-MS e, se c'è, la installa; controlla anche che non manchino file del programma.	Na GitHubu preveri, ali obstaja novejša različica YA-MS, in jo namesti, če obstaja; preveri tudi, ali manjkajo datoteke programa.
 Controllo degli aggiornamenti su GitHub...	Preverjanje posodobitev na GitHubu...
 Controllo le fonti di dati esterne...	Preverjanje zunanjih virov podatkov...
 Copia indirizzo	Kopiraj naslov
@@ -455,7 +454,6 @@ O	O
 ORA MIGLIORE DEL GIORNO	NAJBOLJŠA URA DNEVA
 Ogni scelta tiene bassa l'attesa	Vsaka izbira ohranja nizka pričakovanja
 Ogni scelta va verso il caso favorevole	Vsaka izbira se nagiba k ugodnemu primeru
-Ora	Zdaj
 Ora UTC	Ura UTC
 Ore (da −12 a +36 h)	Ure (od −12 do +36 h)
 Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (con K = 1): k = {2:F2}  (regola SM6FHZ: 3).\n\nApplico questo esponente? (In alternativa si lascia k = 3 e si regola il fattore K = {3:F2}.)	Skupne ure: {0}. Mediana razmerja RMOB/Collm = {1:F4}.\nEmpirični eksponent (pri K = 1): k = {2:F2}  (pravilo SM6FHZ: 3).\n\nUporabim ta eksponent? (Druga možnost: pusti k = 3 in nastavi faktor K = {3:F2}.)
@@ -697,12 +695,10 @@ WSJT-X / JTDX / MSHV via UDP	WSJT-X / JTDX / MSHV prek UDP
 WSJT-X UDP: un corrispondente mi risponde (messaggio rivolto alla mia stazione)	WSJT-X UDP: korespondent mi odgovarja (sporočilo je namenjeno moji postaji)
 Waterfall	Slap
 Wikipedia, "GRAVES (system)" – trasmettitore a Broye-lès-Pesmes (47,348° N 5,515° E)	Wikipedia, "GRAVES (system)" – oddajnik v Broye-lès-Pesmes (47,348° N 5,515° E)
-YA-MS - nessuna connessione	YA-MS - ni povezave
 YA-MS esiste grazie al lavoro di colleghi radioamatori, ricercatori ed enti che rendono pubblici i loro dati e il loro codice. Un ringraziamento sentito a ciascuno di loro.	YA-MS obstaja po zaslugi dela kolegov radioamaterjev, raziskovalcev in ustanov, ki javno objavljajo svoje podatke in kodo. Iskrena hvala vsakemu od njih.
 YA-MS {0} è installato. Il programma ora si riavvia.	YA-MS {0} je nameščen. Program se bo zdaj znova zagnal.
 YA-MS è aggiornato (versione {0}).	YA-MS je posodobljen (različica {0}).
 YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0 (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non è consentito senza il permesso dell'autore. È distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0.	YA-MS je brezplačen za vsako nekomercialno rabo (osebno, radioamatersko, študijsko in raziskovalno, tudi za šole, društva in javne ustanove) po licenci PolyForm Noncommercial License 1.0.0 (datoteka LICENSE.md; velja angleško besedilo). Komercialna raba brez dovoljenja avtorja ni dovoljena. Razširja se brez kakršnega koli jamstva. Različice do 1.8.27 ostanejo pod GNU GPL-3.0.
-YA-MS.app non trovato nel pacchetto	YA-MS.app ni v paketu
 YAEC di IC8TEM – linguetta Radar GRAVES (bozzetto da cui è derivata)	YAEC avtorja IC8TEM – zavihek Radar GRAVES (osnutek, iz katerega je izpeljan)
 ZHR ora	ZHR zdaj
 ZONA UTILE NEL FASCIO DI GRAVES	UPORABNO OBMOČJE V SNOPU GRAVES
@@ -965,37 +961,379 @@ zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {
 Σ ZHR x effic.	Σ ZHR x izkor.
 Σ {0:F1}	Σ {0:F1}
 ← A  (sinistra)	← A  (levo)
-Come DJ5HG	Kot DJ5HG
-Impostazione del calcolo:	Nastavitev izračuna:
-Nell'attenuazione (β = 90°, prudente): raggio iniziale della scia {0:F1} dB (r0 = {1:F2} m alla quota media ITU di {2:F1} km per {3:F0} MHz). Con la scia nel piano della tratta (β = 0°, caso migliore) l'attenuazione scende a {4:F1} dB ({5:F1} dB) e il margine sale a {6:+0.0;-0.0} dB	V slabljenju (β = 90°, previdno): začetni polmer sledi {0:F1} dB (r0 = {1:F2} m na povprečni višini ITU {2:F1} km za {3:F0} MHz). S sledjo v ravnini poti (β = 0°, najboljši primer) se slabljenje zniža na {4:F1} dB ({5:F1} dB), rezerva pa se zviša na {6:+0.0;-0.0} dB
-Personalizzata	Po meri
-Quota delle scie e opzioni scelte a mano. Si seleziona da sola quando cambi la quota, la casella "dal radar", le scie lunghe o l'angolo β.	Višina sledi in možnosti, izbrane ročno. Izbere se samo, ko spremeniš višino, polje »z radarja«, dolge sledi ali kot β.
-Quota fissa di 102 km, scie più lunghe con il radiante basso e angolo β, come in "Die Geometrie von Meteorscatterverbindungen" di DJ5HG (2004).\nConfronto con le sue curve: in media 2 dB sotto, scarto tipico 5 dB; prevalgono i radianti allineati alla tratta.	Stalna višina 102 km, daljše sledi pri nizkem radiantu in kot β, kot v "Die Geometrie von Meteorscatterverbindungen" avtorja DJ5HG (2004).\nPrimerjava z njegovimi krivuljami: v povprečju 2 dB nižje, tipični odklon 5 dB; prevladajo radianti, poravnani s potjo.
-Valori più prudenti, di partenza: quota delle scie misurata dal radar di Collm (casella "dal radar"), scie normali, angolo β acceso.\nConfronto con le curve di DJ5HG (Quadrantidi, tratte da Amburgo): in media 7 dB sotto, con lo stesso andamento orario (scarto di forma circa 3 dB).	Previdnejše vrednosti, privzete: višina sledi, izmerjena z radarjem Collm (polje »z radarja«), običajne sledi, vklopljen kot β.\nPrimerjava s krivuljami DJ5HG (Kvadrantidi, poti iz Hamburga): v povprečju 7 dB nižje, z enakim urnim potekom (odklon oblike približno 3 dB).
 per il confronto continuo sulla materia del meteor scatter	za stalno izmenjavo mnenj o meteor scatterju
 per l'idea del software previsionale e per le richieste in itinere	za zamisel o programu za napovedovanje in za predloge med razvojem
-Opzioni scelte a mano. Si seleziona da sola quando cambi una delle caselle dei due stili.	Možnosti, izbrane ročno. Izbere se samo, ko spremeniš eno od polj obeh slogov.
-Efficienza - spiegazione	Izkoristek - razlaga
-Giorno per la tabella 24 h (UTC)	Dan za tabelo 24 h (UTC)
-PREVISIONE SPERIMENTALE	POSKUSNA NAPOVED
-il giorno scelto non è oggi	izbrani dan ni današnji
-{0:00}:{1:00} UTC - indice {2:F1}\nlato prevalente {3}\n{4}	{0:00}:{1:00} UTC - indeks {2:F1}\nprevladujoča stran {3}\n{4}
-{0:F0} MHz, riflessioni/ora previste\nora {1:F0} - tra 1 h {2} - tra 2 h {3}\nsperimentale (Collm, regole SM6FHZ)	{0:F0} MHz, pričakovani odboji/uro\nzdaj {1:F0} - čez 1 h {2} - čez 2 h {3}\nposkusno (Collm, pravila SM6FHZ)
-Clic su una tratta della mappa o su una riga della tabella per i dettagli del contatto e della sua nuvola.	Klikni pot na zemljevidu ali vrstico v tabeli za podrobnosti o zvezi in njenem oblaku.
-Nuvola	Oblak
-Spot MS della linguetta "Raccolta dati". Per ogni contatto la nuvola indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi). Nuvole tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano; quelli appena arrivati (meno di 3 minuti) lampeggiano per un minuto.	Spoti MS iz zavihka »Zbiranje podatkov«. Za vsako zvezo oblak kaže, kje se zgoščajo najverjetnejše sledi za to pot in to uro (zrcalni odboj, vsota dejavnih rojev). Črtkani oblaki = samo sporadični meteorji. Spoti s postajo zunaj zemljevida se ne narišejo; pravkar prispeli (manj kot 3 minute) utripajo eno minuto.
-nuvola non calcolabile per questa tratta (troppo corta o troppo lunga)	oblaka za to pot ni mogoče izračunati (prekratka ali predolga)
-nuvola {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {4:F0}°	oblak {0}: {1:F0} % odbojev, {2:F0} × {3:F0} km, os pri {4:F0}°
-nessun dato radar: vedi Live e dati real-time › Flusso radar	ni podatkov radarja: glej V živo in podatki v realnem času › Radarski pretok
-Accesa (prudente, di partenza): la potenza di ogni scia segue la formula completa di McKinley e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ): le scie che attraversano il piano della tratta valgono 10-15 dB meno di quelle che vi giacciono, e nessuna scia è sopravvalutata.\nEffetto: prevalgono i radianti allineati alla tratta, non quelli perpendicolari; le curve di DJ5HG seguono meglio l'andamento orario, con i minimi profondi quando il radiante è basso.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6: segue la regola dei radianti perpendicolari alla tratta (SM6FHZ, DH9GCD), ma sopravvaluta le scie che attraversano il piano.	Vklopljeno (previdno, privzeto): moč vsake sledi se ravna po popolni formuli McKinleyja in ITU-R P.843, 1 / (1 − cos²β sin²φ): sledi, ki prečkajo ravnino poti, so vredne 10-15 dB manj od tistih, ki ležijo v njej, in nobena sled ni precenjena.\nUčinek: prevladajo radianti, poravnani s potjo, ne pravokotni; krivulje DJ5HG bolje sledijo urnemu poteku, z globokimi minimumi, ko je radiant nizek.\nIzklopljeno: vsaka sled šteje, kot da bi ležala v ravnini poti (β = 0), kot do različice 1.6: sledi pravilu radiantov, pravokotnih na pot (SM6FHZ, DH9GCD), vendar preceni sledi, ki prečkajo ravnino.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nLe due tesi non sono ancora state confrontate con misure indipendenti: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dva pogleda na geometrijo z različnimi viri.\nVklopljeno (previdno, privzeto): popolna formula McKinleyja (1961) in ITU-R P.843, 1 / (1 − cos²β sin²φ), kjer je β kot med sledjo in ravnino poti. Sledi, ki ravnino prečkajo, so vredne 10-15 dB manj od tistih, ki ležijo v njej, in nobena sled ni precenjena: prevladajo radianti, poravnani s potjo. S to izbiro YA-MS bolje sledi obliki urnih krivulj DJ5HG (2004).\nIzklopljeno: vsaka sled šteje, kot da bi ležala v ravnini poti (β = 0), kot do različice 1.6. Velja klasično pravilo radioamaterjev: najboljši radiant je na višini 15-70° in prečno na pot, poravnani je mejen (SM6FHZ, DH9GCD, meteor-mcp od qso-graph).\nPogleda še nista bila primerjana z neodvisnimi meritvami: polje »Klasična presoja« pokaže presojo klasičnega pravila pod izkoristkom, uro za uro.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dva pogleda na geometrijo z različnimi viri.\nVklopljeno (previdno, privzeto): popolna formula McKinleyja (1961) in ITU-R P.843, 1 / (1 − cos²β sin²φ), kjer je β kot med sledjo in ravnino poti. Sledi, ki ravnino prečkajo, so vredne 10-15 dB manj od tistih, ki ležijo v njej, in nobena sled ni precenjena: prevladajo radianti, poravnani s potjo. S to izbiro YA-MS bolje sledi obliki urnih krivulj DJ5HG (2004).\nIzklopljeno: vsaka sled šteje, kot da bi ležala v ravnini poti (β = 0), kot do različice 1.6. Velja klasično pravilo radioamaterjev: najboljši radiant je na višini 15-70° in prečno na pot, poravnani je mejen (SM6FHZ, DH9GCD, meteor-mcp od qso-graph).\nPrva primerjava s štetji BRAMS v Sonnebergu (Perzeidi 2026, 471 km) ju ne loči: polje »Klasična presoja« pokaže presojo klasičnega pravila pod izkoristkom, uro za uro.
-L'indice della tratta nell'ora attuale, il lato prevalente e l'Hot consigliato. Compare solo se il giorno scelto è oggi.	Indeks poti v trenutni uri, prevladujoča stran in priporočeni Hot. Pokaže se samo, če je izbrani dan današnji.
-Riflessioni all'ora previste sulla banda scelta, ottenute traslando i conteggi del radar di Collm con le regole di SM6FHZ. Serve il dato del radar (Live e dati real-time › Flusso radar). È indipendente dalla geometria della tratta.	Pričakovani odboji na uro na izbranem pasu, dobljeni s preračunom štetij radarja Collm po pravilih SM6FHZ. Potrebni so podatki radarja (V živo in podatki v realnem času › Radarski pretok). Neodvisno od geometrije poti.
-Come conta l'elevazione del lobo.\nAccesa (di partenza): i punti di riflessione pesano con il diagramma verticale dell'antenna di ciascuna stazione. Il lobo ha il massimo all'elevazione scritta accanto e la larghezza verticale calcolata dal boom (curva VE7BQH, Kraus); sotto il massimo il terreno fa scendere il guadagno fino a zero all'orizzonte. Un punto basso conta meno, ma conta: su una tratta lunga l'efficienza non sparisce.\nSpenta: l'elevazione del lobo è un limite netto (come fino alla versione 1.8.0). I punti visti sotto quell'elevazione da una delle due stazioni non contano; su una tratta lunga con il lobo a qualche grado tutte le efficienze possono valere 0.	Kako se upošteva elevacija snopa.\nVklopljeno (privzeto): točke odboja so utežene z navpičnim diagramom antene vsake postaje. Snop ima maksimum pri elevaciji, vpisani ob strani, in navpično širino, izračunano iz nosilca (krivulja VE7BQH, Kraus); pod maksimumom tla znižujejo ojačenje do nič na obzorju. Nizka točka šteje manj, vendar šteje: na dolgi poti izkoristek ne izgine.\nIzklopljeno: elevacija snopa je ostra meja (kot do različice 1.8.0). Točke, ki jih ena od postaj vidi pod to elevacijo, ne štejejo; na dolgi poti s snopom pri nekaj stopinjah so lahko vsi izkoristki 0.
-Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004). Sulle tratte lunghe abbassa molto i valori: JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, 98 % con la casella spenta e 13 % accesa.\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.	Dva pogleda na geometrijo z različnimi viri.\nVklopljeno (previdno, privzeto): popolna formula McKinleyja (1961) in ITU-R P.843, 1 / (1 − cos²β sin²φ), kjer je β kot med sledjo in ravnino poti. Sledi, ki ravnino prečkajo, so vredne 10-15 dB manj od tistih, ki ležijo v njej, in nobena sled ni precenjena: prevladajo radianti, poravnani s potjo. S to izbiro YA-MS bolje sledi obliki urnih krivulj DJ5HG (2004). Na dolgih poteh vrednosti močno zniža: JN70CN – JO76QP (1791 km), Geminidi 14/12/2026, 98 % z izklopljenim poljem in 13 % z vklopljenim.\nIzklopljeno: vsaka sled šteje, kot da bi ležala v ravnini poti (β = 0), kot do različice 1.6. Velja klasično pravilo radioamaterjev: najboljši radiant je na višini 15-70° in prečno na pot, poravnani je mejen (SM6FHZ, DH9GCD, meteor-mcp od qso-graph).\nPrva primerjava s štetji BRAMS v Sonnebergu (Perzeidi 2026, 471 km) ju ne loči: polje »Klasična presoja« pokaže presojo klasičnega pravila pod izkoristkom, uro za uro.
-Nuvola: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella nuvola più probabile disegnata sulla mappa (riflessione speculare sulle scie, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, sparse ai due lati della tratta (nuvole tratteggiate).	Oblak: delež uporabnih odbojev te poti ob tej uri, ki pade v najverjetnejši oblak, narisan na zemljevidu (zrcalni odboj na sledeh, vsota dejavnih rojev). Višji ko je, bolj so dobre sledi zgoščene na enem samem območju, kamor je treba usmeriti anteno. »sporadični« = noben dejaven roj ne daje uporabnih odbojev: ostanejo samo sporadični meteorji, razpršeni na obeh straneh poti (črtkani oblaki).
-Questi filtri, che vengono da YA-MS (CW, distanza minima, finestre di frequenza, modi MS, bande), valgono solo per la linguetta METEOR SCATTER: decidono quali spot entrano nella sua raccolta. Le altre linguette ricevono tutti gli spot e usano i propri filtri.	Ti filtri, ki izhajajo iz YA-MS (CW, najmanjša razdalja, frekvenčna okna, načini MS, pasovi), veljajo samo za zavihek METEOR SCATTER: določajo, kateri spoti pridejo v njegovo zbirko. Drugi zavihki prejmejo vse spote in uporabljajo svoje filtre.
-Tema e lingua sono anche in alto a destra, accanto alle linguette.	Tema in jezik sta tudi zgoraj desno, ob zavihkih.
 L'ellissoide della Terra (semiasse e schiacciamento).	Zemljin elipsoid (velika polos in sploščenost).
 Distanze, azimut e punti della tratta sulla geodetica dell'ellissoide WGS84.	Razdalje, azimuti in točke poti na geodetki elipsoida WGS84.
+%M mio nominativo · %T suo nominativo · %R rapporto (RST o RSQ) · %G4 e %G6 mio locatore · %QRG kHz di ascolto · %N numero progressivo · %O e %H suffisso mio e suo · %SO e %SH suffisso con la cifra	%M moj klicni znak · %T njegov klicni znak · %R raport (RST ali RSQ) · %G4 in %G6 moj lokator · %QRG kHz poslušanja · %N zaporedna številka · %O in %H moja in njegova pripona · %SO in %SH pripona s številko
+%N, mandato con tre cifre (001): sale di uno a ogni «Log QSO» col tipo «RSQ e numero»	%N, oddano s tremi števkami (001): poveča se za ena ob vsakem »Zapiši QSO« pri vrsti »RSQ in številka«
+%QRG: le tre cifre dei kHz dove ascolti, per esempio 370 per 144,370. Vuoto: quelle della frequenza di lavoro	%QRG: tri števke kHz, kjer poslušaš, na primer 370 za 144,370. Prazno: števke delovne frekvence
+%R col tipo «RSQ e numero»: prima cifra da 1 a 5, le altre da 1 a 9 (di serie 599)	%R pri vrsti »RSQ in številka«: prva števka od 1 do 5, drugi dve od 1 do 9 (privzeto 599)
+*** bad message *** (MSK40: serve «<CALL1 CALL2> rapporto» con -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)	*** bad message *** (MSK40: potrebno je «<CALL1 CALL2> raport» z -03 +00 +03 +06 +10 +13 +16, R..., RRR, 73)
+*** bad message *** (piu' di 50 caratteri)	*** bad message *** (več kot 50 znakov)
+*** bad message *** (sarebbe trasmesso come «{0}»)	*** bad message *** (oddano bi bilo kot «{0}»)
+73 capito	73 razumljen
+73 ricevuto	73 sprejet
+73 ricevuto: QSO finito, scrivilo nel log	73 sprejet: QSO končan, zapiši ga v dnevnik
+73 ricevuto: QSO finito, «Abilita TX» spento	73 sprejet: QSO končan, »Omogoči TX« izklopljeno
+ALSA: formato non accettato ({0})	ALSA: format ni sprejet ({0})
+ALSA: impossibile aprire {0} ({1})	ALSA: ni mogoče odpreti {0} ({1})
+Abilita TX	Omogoči TX
+Acceso (verde): ascolta l'ingresso audio della radio. Clic per accendere o spegnere.	Vklopljeno (zeleno): posluša zvočni vhod radijske postaje. Klikni za vklop ali izklop.
+Acceso: a fine periodo si decodifica tutto il periodo. Spento: solo i ping cliccati sul display.	Vklopljeno: ob koncu periode se dekodira celotna perioda. Izklopljeno: samo pingi, kliknjeni na prikazu.
+Acceso: in MSK144 il ping si decodifica appena arriva, senza aspettare la fine del periodo (come MSHV). Vale con l'audio dal vivo, non con i file WAV.	Vklopljeno: v MSK144 se ping dekodira takoj, ko prispe, brez čakanja na konec periode (kot MSHV). Velja za zvok v živo, ne za datoteke WAV.
+Acceso: «Abilita TX» si spegne da solo se per i minuti scelti in Opzioni > Radio e audio non tocchi niente	Vklopljeno: »Omogoči TX« se samo izklopi, če se v minutah, izbranih v Možnosti > Radio in zvok, ničesar ne dotakneš
+Accorda	Uglasi
+Angolo β	Kot β
+Antenne Yagi	Antene Yagi
+Apri un WAV	Odpri WAV
+Apri un WAV…	Odpri WAV…
+Ascolto fermo	Poslušanje ustavljeno
+Attenuazione	Slabljenje
+Attenuazione di tratta	Slabljenje na poti
+Attività di banda	Dejavnost na pasu
+Audio in ricezione	Zvok pri sprejemu
+Audio in trasmissione	Zvok pri oddaji
+Audio in trasmissione: {0}	Zvok pri oddaji: {0}
+Audio: {0}. Scegli l'ingresso in ☰ > Opzioni > Radio e audio.	Zvok: {0}. Izberi vhod v ☰ > Možnosti > Radio in zvok.
+AudioQueue: avvio {0} (permesso del microfono?)	AudioQueue: zagon {0} (dovoljenje za mikrofon?)
+Auto Seq: ora Tx{0}	Auto Seq: zdaj Tx{0}
+Auto Seq: {0}	Auto Seq: {0}
+Avalonia UI 11.2.3, .NET 8 e .NET 6	Avalonia UI 11.2.3, .NET 8, .NET 6
+Az.	Az.
+Azimut diretto verso il corrispondente	Neposredni azimut proti korespondentu
+Banda	Pas
+Banda (trasmissione spenta di serie su 40, 70 e 222 MHz)	Pas (oddaja je privzeto izklopljena na 40, 70 in 222 MHz)
+Blocca	Zakleni
+Boom Yagi, m	Nosilec Yagi, m
+Broker MQTT pubblici	Javni posredniki MQTT
+CAT con Hamlib rigctld	CAT s Hamlib rigctld
+CAT non collegato	CAT ni povezan
+CAT: PTT rifiutato ({0})	CAT: PTT zavrnjen ({0})
+CAT: YA-PING parla con rigctld di Hamlib (gratuito), da avviare a parte con il modello della radio, per esempio «rigctld -m 3073 -r COM5 -s 19200» per un IC-7300 (elenco dei modelli: rigctl -l). Con CAT YA-PING porta la radio sulla frequenza scelta e può usare il PTT del CAT.	CAT: YA-PING se pogovarja s programom rigctld iz Hamliba (brezplačen), ki ga zaženeš posebej z modelom svoje postaje, na primer »rigctld -m 3073 -r COM5 -s 19200« za IC-7300 (seznam modelov: rigctl -l). S CAT YA-PING nastavi postajo na izbrano frekvenco in lahko uporabi PTT prek CAT.
+CAT: frequenza rifiutata ({0})	CAT: frekvenca zavrnjena ({0})
+CAT: rigctld non risponde su {0} (è avviato?)	CAT: rigctld se ne odziva na {0} (ali teče?)
+Calcolo	Izračun
+Cambiare regione o scambio rimette le macro di serie, come in MSHV. La finestra ha sei righe Tx: per chiamare CQ con la frequenza copia la Tx7 nella Tx6. In MSK144 un testo fuori dai messaggi standard può non essere trasmissibile.	Sprememba regije ali izmenjave povrne privzete makre, kot v MSHV. Okno ima šest vrstic Tx: za klicanje CQ s frekvenco kopiraj Tx7 v Tx6. V MSK144 besedila zunaj standardnih sporočil morda ni mogoče oddati.
+Cancella	Počisti
+Cancella 1	Počisti 1
+Cancella 2	Počisti 2
+Carattere Inter	Pisava Inter
+Cascata a due dimensioni (sempre, in questa versione)	Dvodimenzionalni slapovni prikaz (v tej različici vedno)
+Cerca	Išči
+Cerca il locatore del nominativo nell'archivio CALL3	Poišče lokator klicnega znaka v zbirki CALL3
+Charles F. F. Karney; i collaboratori di GeographicLib.NET	Charles F. F. Karney; sodelavci GeographicLib.NET
+Chiedi conferma prima di girare l'antenna	Pred obračanjem antene zahtevaj potrditev
+Clic sinistro su un ping: lo decodifica con la finestra stretta; clic destro: finestra doppia	Levi klik na ping: dekodira ga z ozkim oknom; desni klik: dvojno okno
+Connesso a {0}	Povezano z {0}
+Conteggi	Štetja
+Contrasto: dB fra il fondo e il colore pieno	Kontrast: dB med ozadjem in polno barvo
+Controlla su GitHub se c'è una versione più nuova di YA-PING e, se c'è, la installa; controlla anche che non manchino file del programma.	Na GitHubu preveri, ali obstaja novejša različica YA-PING, in jo po potrebi namesti; preveri tudi, ali manjkajo datoteke programa.
+Corrispondente cancellato	Korespondent počiščen
+Corrispondente cancellato: «Abilita TX» spento	Korespondent počiščen: »Omogoči TX« izklopljeno
+Costantino Cerrotta IC8TEM e Gianluigi "Gigi" Sartori IV3GTH, in memoria di Angelo Farina IZ8IBB	Costantino Cerrotta IC8TEM in Gianluigi "Gigi" Sartori IV3GTH, v spomin na Angela Farino IZ8IBB
+DTR sulla porta seriale	DTR na serijskih vratih
+Data	Datum
+Decodifica	Dekodiraj
+Decodifica del ping a {0} s (finestra doppia)...	Dekodiranje pinga pri {0} s (dvojno okno)...
+Decodifica del ping a {0} s (finestra stretta)...	Dekodiranje pinga pri {0} s (ozko okno)...
+Decodifica di nuovo il periodo precedente	Znova dekodira prejšnjo periodo
+Decodifica di {0} in {1}...	Dekodiranje {0} v {1}...
+Decodifica in corso: riprova fra un attimo	Dekodiranje poteka: poskusi znova čez trenutek
+Decodifica tutto	Dekodiraj vse
+Denis Vida e collaboratori	Denis Vida in sodelavci
+Diretta	Direktno
+Durata del periodo (T/R)	Trajanje periode (T/R)
+Durata tra le bande	Trajanje med pasovi
+Durata, su 144 MHz	Trajanje, glede na 144 MHz
+Eff.	Izk.
+Efficienza	Izkoristek
+Elevazione verso il punto medio {0:F1}°	Elevacija proti srednji točki {0:F1}°
+Errore di invio: {0}	Napaka pri pošiljanju: {0}
+Esci	Izhod
+Esponente da RMOB	Eksponent iz RMOB
+Fattore K	Faktor K
+Ferma TX	Ustavi TX
+Ferma la trasmissione subito	Takoj ustavi oddajo
+Ferma subito la trasmissione e spegne «Abilita TX»	Takoj ustavi oddajo in izklopi »Omogoči TX«
+File {0} · {1}	Datoteka {0} · {1}
+Foto della schermata di avvio	Fotografija zagonskega okna
+Frequenza (MHz) per {0} in {1}	Frekvenca (MHz) za {0} v {1}
+Frequenza RX	Frekvenca RX
+Frequenza alla radio con CAT (Hamlib rigctld)	Frekvenca na postajo prek CAT (Hamlib rigctld)
+Frequenza di lavoro (clic per cambiarla); di serie quella del foglio europeo V3	Delovna frekvenca (klikni za spremembo); privzeto je tista iz evropske preglednice V3
+Frequenza di ricezione (Hz)	Sprejemna frekvenca (Hz)
+Frequenza di ricezione MSK144 (Hz)	Sprejemna frekvenca MSK144 (Hz)
+Frequenza più bassa della cascata (Hz)	Najnižja frekvenca slapa (Hz)
+Frequenza, MHz	Frekvenca, MHz
+Frequenze di serie dal foglio europeo V3 (20/3/2025). Le caselle vuote usano il valore in grigio; dove è scritto «a scelta» la frequenza la scrivi tu.	Privzete frekvence iz evropske preglednice V3 (20. 3. 2025). Prazna polja uporabijo sivo vrednost; kjer piše »po izbiri«, frekvenco vpišeš sam.
+GeographicLib e GeographicLib.NET	GeographicLib, GeographicLib.NET
+Geometria	Geometrija
+Giappone HRO…	Japonska HRO…
+Girare l'antenna?	Obrnem anteno?
+Grafica di YA-MS nella stessa finestra: previsioni, sciami, radar, mappe (F2 per passare). La ricezione continua.	Grafika YA-MS v istem oknu: napovedi, roji, radar, zemljevidi (F2 za preklop). Sprejem se nadaljuje.
+Grafica di YA-MS: {0}	Grafika YA-MS: {0}
+Guadagno antenna dBi	Ojačenje antene dBi
+HOT A e B	HOT A / B
+HOT A e B già nel lobo: basta la direzione diretta	HOT A in B sta že v snopu: zadošča direktna smer
+HOT A: a sinistra guardando verso il corrispondente (per lui è la B)	HOT A: levo, gledano proti korespondentu (zanj je to B)
+HOT B: a destra guardando verso il corrispondente (per lui è la A)	HOT B: desno, gledano proti korespondentu (zanj je to A)
+HOT dal medio, km	Odmik HOT, km
+HRO di Ogaki (HROFFT)	HRO Ogaki (HROFFT)
+IPRMO, file RMOJ	IPRMO (RMOJ)
+ISCAT (vuoto: A fino a 70 MHz, B sopra)	ISCAT (prazno: A do 70 MHz, B nad tem)
+Il QSO riparte da Tx1	QSO se začne znova od Tx1
+Il gruppo di Avalonia UI; Microsoft e .NET Foundation	Avalonia UI; Microsoft; .NET Foundation
+Il gruppo di sviluppo di JTDX	JTDX Team
+Il locatore serve alle previsioni della tratta (calcoli di YA-MS). Se è vuoto si usa quello scritto nella grafica di YA-MS.	Lokator je potreben za napovedi poti (izračuni YA-MS). Če je prazen, se uporabi tisti, vpisan v grafiki YA-MS.
+Il periodo corrente si decodifica quando è finito: clicca sul periodo precedente	Trenutna perioda se dekodira, ko se konča: klikni na prejšnjo periodo
+Il volume di ricezione si regola sulla radio o sul mixer del sistema.	Glasnost sprejema se nastavi na postaji ali v sistemskem mešalniku.
+In ascolto: {0}	Poslušam: {0}
+In onda: {0}	V eter: {0}
+Indice	Indeks
+Indice della tratta nelle 24 ore UTC: arancione lato A, viola lato B	Indeks poti v 24 urah UTC: oranžna stran A, vijolična stran B
+Indirizzo	Naslov
+Indirizzo di rigctld	Naslov rigctld
+Inizio	Začetek
+International Project for Radio Meteor Observations e gli osservatori HRO giapponesi	International Project for Radio Meteor Observations in japonski opazovalci HRO
+JT6M: messaggio troppo lungo (massimo 57 caratteri)	JT6M: sporočilo je predolgo (največ 57 znakov)
+Jens DF5HC; formula di DH9GCD	Jens DF5HC; formula DH9GCD
+Joe Taylor K1JT e il gruppo WSJT	Joe Taylor K1JT, WSJT Development Group
+L'antenna non gira mai da sola quando cambia il corrispondente, e con «Abilita TX» o «Accorda» accesi non si manda niente. Il rotore non risponde: YA-PING sa solo che il comando è partito.	Antena se ob menjavi korespondenta nikoli ne obrne sama, in ko je vklopljeno »Omogoči TX« ali »Uglasi«, se ne pošlje nič. Rotator ne odgovarja: YA-PING ve le, da je bil ukaz poslan.
+La formula completa di McKinley vale con il radiante basso: si usa quando l'elevazione del radiante al punto medio della tratta è al massimo questo valore (20° di partenza). Sopra, ogni scia pesa come se stesse nel piano della tratta (β = 0). Con 90° vale sempre, come in YA-MS.	Popolna McKinleyjeva formula velja pri nizkem radiantu: uporabi se, kadar je elevacija radianta na srednji točki poti največ tolikšna (privzeto 20°). Nad tem vsaka sled šteje, kot da leži v ravnini poti (β = 0). Z 90° velja vedno, kot v YA-MS.
+La trasmissione non parte mai da sola: serve «Abilita TX» premuto da te, nel periodo TX scelto. «Ferma TX» la interrompe subito. Il watchdog spegne «Abilita TX» se per quei minuti non tocchi niente. Su 40, 70 e 222 MHz la trasmissione è spenta di serie (Modi e frequenze).	Oddaja se nikoli ne začne sama: pritisniti moraš »Omogoči TX«, v izbrani periodi TX. »Ustavi TX« jo takoj prekine. Watchdog izklopi »Omogoči TX«, če se v teh minutah ničesar ne dotakneš. Na 40, 70 in 222 MHz je oddaja privzeto izklopljena (Načini in frekvence).
+Larghezza della cascata (Hz)	Širina slapa (Hz)
+Le previsioni (HOT, lato consigliato, fascia delle 24 ore) usano i calcoli di YA-MS 1.8.35 di IC8TEM. Tutte le scelte del calcolo, compreso l'angolo β di McKinley con il radiante fino a 20° (modificabile), sono nella grafica di YA-MS (pillola «YA-MS» in alto, o F2), linguetta Calcolo previsionale.	Napovedi (HOT, priporočena stran, pas 24 ur) uporabljajo izračune YA-MS 1.8.35 avtorja IC8TEM. Vse izbire izračuna, tudi McKinleyjev kot β z radiantom do 20° (nastavljivo), so v grafiki YA-MS (gumb »YA-MS« zgoraj ali F2), zavihek Napovedni izračun.
+Livello	Raven
+Livello dell'audio in ingresso	Raven vhodnega zvoka
+Livello dell'audio in ingresso (da tenere a metà, AGC della radio spento)	Raven vhodnega zvoka (drži jo okoli sredine, AGC postaje izklopljen)
+Livello dell'audio in trasmissione: alzalo finché la radio arriva alla potenza giusta senza ALC (prova con «Accorda»)	Raven zvoka pri oddaji: povečuj jo, dokler postaja ne doseže prave moči brez ALC (preizkusi z »Uglasi«)
+Livello della riga bianca (curva di potenza)	Raven bele črte (krivulja moči)
+Livello della riga bianca (curva di potenza); clic: torna a 0 dB	Raven bele črte (krivulja moči); klik: nazaj na 0 dB
+Locator per nominativo	Lokator po klicnem znaku
+Locatore	Lokator
+Locatore (4 o 6 caratteri)	Lokator (4 ali 6 znakov)
+Locatore del corrispondente	Lokator korespondenta
+Log QSO	Zapiši QSO
+Log e rete	Dnevnik in omrežje
+Log, PSK Reporter e chat KST: nelle prossime tappe del piano (2 e 5).	Dnevnik, PSK Reporter in klepet KST: v naslednjih fazah načrta (2 in 5).
+Log: manca il nominativo del corrispondente	Dnevnik: manjka klicni znak korespondenta
+Log: {0} {1} {2} scritto in {3}	Dnevnik: {0} {1} {2} zapisan v {3}
+MSHV · in onda	MSHV · v etru
+MSK144: decodifica anche i messaggi brevi (MSK40) dei QSO altrui, come MSHV	MSK144: dekodira tudi kratka sporočila (MSK40) tujih QSO-jev, kot MSHV
+MSK144: messaggi brevi MSK40 (Sh), come MSHV	MSK144: kratka sporočila MSK40 (Sh), kot MSHV
+Macro	Makri
+Macro dei messaggi Tx…	Makri sporočil Tx…
+Macro per regione	Makri po regijah
+Mappa	Zemljevid
+Memorizza nominativo e locatore nell'archivio CALL3 (dalla grafica di YA-MS, «Memorizza»)	Shrani klicni znak in lokator v zbirko CALL3 (iz grafike YA-MS, »Shrani«)
+Messaggio non trasmissibile in {0}: {1}	Sporočila ni mogoče oddati v {0}: {1}
+Mia quota, m	Moja višina, m
+Mio locatore	Moj lokator
+Modi e frequenze	Načini in frekvence
+Mostra la colonna dei comandi in Previsioni > Calcolo (lo stesso del pulsante «Comandi»)	Pokaži stolpec z ukazi v Napovedi > Izračun (enako kot gumb »Ukazi«)
+Mostra la grafica di YA-MS	Pokaži grafiko YA-MS
+Mostra la grafica di YA-MS (F2)	Pokaži grafiko YA-MS (F2)
+NB2 che risparmia i ping: si azzerano solo gli impulsi brevi (fino a circa 8 ms) molto sopra il rumore; un ping, lungo decine di millisecondi, non si tocca (come NBMODES).	NB2, ki varuje pinge: utišajo se samo kratki impulzi (do približno 8 ms) precej nad šumom; ping, dolg več deset milisekund, ostane nedotaknjen (kot NBMODES).
+Nella Vista MSHV scegli «Diretta», «HOT A» o «HOT B»: YA-PING manda quell'azimut al programma del rotore. A è a sinistra e B a destra guardando verso il corrispondente: la tua A è la sua B.	V pogledu MSHV izberi »Direktno«, »HOT A« ali »HOT B«: YA-PING pošlje ta azimut programu rotatorja. A je levo in B desno, gledano proti korespondentu: tvoj A je njegov B.
+Nessun audio (PulseAudio e ALSA mancanti): {0}	Ni zvoka (manjkata PulseAudio in ALSA): {0}
+Nessun audio da salvare in questo pannello (il periodo corrente si salva quando è finito)	V tej plošči ni zvoka za shranjevanje (trenutno periodo lahko shraniš, ko se konča)
+Nessun audio in questo pannello	V tej plošči ni zvoka
+Nessun periodo da decodificare	Ni periode za dekodiranje
+Nessuno	Brez
+Nominativo	Klicni znak
+Nominativo del corrispondente (doppio clic su una decodifica per prenderlo da lì)	Klicni znak korespondenta (dvoklik na dekodirano vrstico ga vzame od tam)
+Non ancora disponibile in questa versione.	V tej različici še ni na voljo.
+Numero	Številka
+Numero: efficienza in percento. Lettera: lato della tratta, A a sinistra e B a destra. Righe azzurre: formula di DH9GCD.	Število: izkoristek v odstotkih. Črka: stran poti, A levo in B desno. Modre vrstice: formula DH9GCD.
+Open-Meteo e modello GFS	Open-Meteo, GFS
+Opzioni	Možnosti
+Opzioni, file WAV, audio dal vivo	Možnosti, datoteke WAV, zvok v živo
+Opzioni…	Možnosti…
+Ore da −12 a +36	Ure od −12 do +36
+PTT non acceso: {0}	PTT ni vklopljen: {0}
+PTT: scegli la porta seriale in Opzioni > Radio e audio	PTT: izberi serijska vrata v Možnosti > Radio in zvok
+Passa da solo al messaggio successivo quando il corrispondente ti risponde (rapporto, R+rapporto, RR73/RRR, 73). In FSK441, JTMS, ISCAT e JT6M, se le parole sono rovinate, il messaggio lo riconosce la rete neurale.	Sam preide na naslednje sporočilo, ko ti korespondent odgovori (raport, R+raport, RR73/RRR, 73). V FSK441, JTMS, ISCAT in JT6M pri poškodovanih besedah sporočilo prepozna nevronska mreža.
+Periodo TX quasi finito: si trasmette dal prossimo	Perioda TX je skoraj končana: oddaja se začne z naslednjo
+Periodo corrente	Trenutna perioda
+Periodo corrente · {0}	Trenutna perioda · {0}
+Periodo in corso: ricezione o trasmissione, primo o secondo, secondi che mancano	Trenutna perioda: sprejem ali oddaja, prva ali druga, preostale sekunde
+Periodo in cui si trasmetterà: primo o secondo (clic per cambiarlo)	Perioda, v kateri boš oddajal: prva ali druga (klikni za spremembo)
+Periodo precedente	Prejšnja perioda
+Periodo precedente · {0}	Prejšnja perioda · {0}
+Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE	Philip Gladstone N1DQ; tok MQTT avtorja Tom M0LTE
+Pierre Terrier e gli osservatori di Radio Meteor Observatories On Line	Pierre Terrier in opazovalci Radio Meteor Observatories On Line
+Ping più lunghi radenti (sec²φ)	Daljši drsni pingi (sec²φ)
+Porta UDP	Vrata UDP
+Porta di rigctld	Vrata rigctld
+Porta seriale (RTS/DTR)	Serijska vrata (RTS/DTR)
+Prev./ora	Nap./uro
+Previsioni	Napovedi
+Prima ferma la trasmissione (Ferma TX)	Najprej ustavi oddajo (»Ustavi TX«)
+Profondità 2: non ancora	Globina 2: še ne
+Profondità di decodifica 1 (quella di MSHV di serie)	Globina dekodiranja 1 (privzeta v MSHV)
+Programma del rotore	Program rotatorja
+PulseAudio non disponibile: {0}	PulseAudio ni na voljo: {0}
+PulseAudio: lettura {0}	PulseAudio: branje {0}
+PulseAudio: scrittura {0}	PulseAudio: pisanje {0}
+Punt.	Smer
+Quota scie, km	Višina sledi, km
+R+rapporto capito	R+raport razumljen
+R+rapporto ricevuto	R+raport sprejet
+RBN; cluster DM4X e ON0DXK	RBN; DX cluster DM4X, ON0DXK
+RMOB dal disco…	RMOB z diska…
+RRR capito	RRR razumljen
+RRR ricevuto	RRR sprejet
+RSQ e numero	RSQ in številka
+RTS sulla porta seriale	RTS na serijskih vratih
+Radar meteorico di Collm	Meteorski radar Collm
+Radar meteorico di Sodankylä	Meteorski radar Sodankylä
+Radiante fino a −20°	Radiant do −20°
+Radio e audio	Radio in zvok
+Radio: PTT {0}	Radio: PTT {0}
+Radio: PTT {0}, CAT con rigctld	Radio: PTT {0}, CAT z rigctld
+Raggio della scia	Polmer sledi
+Rapp.	Rap.
+Rapporto	Raport
+Rapporto da mandare (MSK144: dB, es. -02 o +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)	Raport za oddajo (MSK144: dB, npr. -02 ali +02; FSK441, JTMS, ISCAT, JT6M: 26, 27...)
+Regione 1	Regija 1
+Regione 2	Regija 2
+Regione 3	Regija 3
+Reset QSO	Ponastavi QSO
+Resoconto completo	Celotno poročilo
+Reverse Beacon Network e DX cluster	Reverse Beacon Network, DX cluster
+Ricorda di spegnere AGC e noise blanker nei modi meteor scatter	Opomni me, naj v načinih meteor scatter izklopim AGC in noise blanker
+Rientro CQ	Nazaj na CQ
+Rifrazione GFS	Refrakcija GFS
+Riga bianca	Bela črta
+Rimetti quelle di serie	Povrni privzete
+Ritardo PTT → audio (ms)	Zakasnitev PTT → zvok (ms)
+Rotore	Rotator
+Rotore fermo: spegni «Abilita TX» prima di girare l'antenna	Rotator miruje: pred obračanjem antene izklopi »Omogoči TX«
+Rotore: il corrispondente è cambiato, niente inviato	Rotator: korespondent se je spremenil, nič poslano
+Rotore: niente inviato	Rotator: nič poslano
+Rotore: {0}	Rotator: {0}
+Rotore: {0} inviato a {1}	Rotator: {0} poslano v {1}
+Salva 1	Shrani 1
+Salva 2	Shrani 2
+Salva il periodo corrente in un WAV (12000 Hz, mono, 16 bit)	Shrani trenutno periodo v WAV (12000 Hz, mono, 16 bit)
+Salva il periodo in un WAV	Shrani periodo v WAV
+Salva il periodo precedente in un WAV	Shrani prejšnjo periodo v WAV
+Salvato {0}	Shranjeno {0}
+Scambio (non in MSK144)	Izmenjava (ne v MSK144)
+Sceglie questo messaggio per la trasmissione.	Izbere to sporočilo za oddajo.
+Scie più lunghe (DJ5HG)	Daljše sledi (DJ5HG)
+Scie, su 144 MHz	Sledi, glede na 144 MHz
+Scrive il QSO nel log (data/ya-ping_log.adi, formato ADIF)	Zapiše QSO v dnevnik (data/ya-ping_log.adi, format ADIF)
+Scrivi nominativo e locatore in ☰ > Opzioni > Stazione	Vpiši klicni znak in lokator v ☰ > Možnosti > Postaja
+Soglia con indice di massa	Prag z masnim indeksom
+Sperimentale	Poskusno
+Spettro a una dimensione: non ancora	Enodimenzionalni spekter: še ne
+Stai guardando un file WAV: torna all'audio dal vivo (Monitor) per trasmettere	Gledaš datoteko WAV: za oddajo se vrni na zvok v živo (Monitor)
+Stazione HRO di Ogaki; fari JA2SDA (Toyokawa) e JE3AKE (Otsu)	Postaja HRO Ogaki; radijska svetilnika JA2SDA (Toyokawa) in JE3AKE (Otsu)
+Stazione italiana (MSK144 a 70,210 MHz)	Italijanska postaja (MSK144 na 70,210 MHz)
+Stile	Slog
+Sua quota, m	Njegova višina, m
+Suo locatore	Njegov lokator
+Svuota Attività di banda	Izprazni Dejavnost na pasu
+Svuota Frequenza RX	Izprazni Frekvenca RX
+Svuota nominativo, locatore, rapporto ricevuto e direzione, e torna a Tx1. L'archivio, il log e l'antenna non si toccano.	Izprazni klicni znak, lokator, sprejeti raport in smer ter se vrne na Tx1. Zbirka, dnevnik in antena ostanejo nedotaknjeni.
+TX abilitata: si trasmette nel {0}° periodo	TX omogočen: oddaja v {0}. periodi
+TX {0}° periodo	TX {0}. perioda
+Tema chiaro	Svetla tema
+Tempo reale {0}: {1}	V živo {0}: {1}
+Tempo reale: il PC non tiene il passo, blocco saltato	V živo: računalnik ne dohaja, blok preskočen
+Tolleranza in frequenza (Hz)	Toleranca frekvence (Hz)
+Tolleranza in frequenza del decoder (Hz)	Toleranca frekvence dekoderja (Hz)
+Tono fisso alla frequenza Rx per regolare la potenza (al massimo 30 s; clic di nuovo per fermarlo)	Stalni ton na frekvenci Rx za nastavitev moči (največ 30 s; nov klik ga ustavi)
+Tono · Contrasto	Ton · Kontrast
+Tono: sposta il fondo della cascata	Ton: premakne ozadje slapa
+Torna a chiamare CQ (Tx6) e svuota il corrispondente	Vrne se na klicanje CQ (Tx6) in izprazni korespondenta
+Torna all'audio dal vivo	Nazaj na zvok v živo
+Tram.	Zaide
+Trasmesso: {0}	Oddano: {0}
+Trasmette il messaggio scelto (Tx1–Tx6) nel periodo TX scelto, finché non lo spegni. Non parte mai da solo.	Oddaja izbrano sporočilo (Tx1–Tx6) v izbrani periodi TX, dokler ga ne izklopiš. Nikoli se ne začne samo.
+Trasmissione fermata	Oddaja ustavljena
+Trasmissione nel primo periodo (spento: nel secondo)	Oddaja v prvi periodi (izklopljeno: v drugi)
+Trasmissione permessa su {0} MHz (spenta di serie su 40, 70 e 222 MHz)	Oddaja dovoljena na {0} MHz (privzeto izklopljena na 40, 70 in 222 MHz)
+Trasmissione spenta su {0} (Opzioni > Modi e frequenze)	Oddaja izklopljena na {0} (Možnosti > Načini in frekvence)
+Trasmissione spenta su {0}: si accende in ☰ > Opzioni > Modi e frequenze	Oddaja izklopljena na {0}: vklopi jo v ☰ > Možnosti > Načini in frekvence
+Trasmissione: {0}	Oddaja: {0}
+Tratta e sciami	Pot in roji
+Tx 1°	Tx 1.
+Tx{0} è vuoto: scrivi il corrispondente (o il tuo nominativo in Opzioni > Stazione)	Tx{0} je prazen: vpiši korespondenta (ali svoj klicni znak v Možnosti > Postaja)
+Unione Internazionale delle Telecomunicazioni	Mednarodna telekomunikacijska zveza
+University of Western Ontario e NASA Meteoroid Environment Office	University of Western Ontario, NASA Meteoroid Environment Office
+Università di Lipsia (LIM) e IAP Kühlungsborn	Univerza v Leipzigu (LIM) in IAP Kühlungsborn
+VOX (nessun comando)	VOX (brez ukaza)
+Valori	Vrednosti
+Vista MSHV: display meteor scatter, decodifiche e messaggi (F2 per passare)	Pogled MSHV: prikaz meteor scatter, dekodirane vrstice in sporočila (F2 za preklop)
+Vista dall'alto	Od zgoraj
+Watchdog TX (minuti)	Watchdog TX (minute)
+Watchdog TX: nessuna azione da {0} minuti, «Abilita TX» spento	Watchdog TX: že {0} minut brez dejanja, »Omogoči TX« izklopljeno
+YA-PING - nessuna connessione	YA-PING - ni povezave
+YA-PING cattura a 48000 Hz e lavora a 12000 Hz; in trasmissione manda l'audio a 48000 Hz. Linux: PulseAudio/PipeWire, altrimenti ALSA; Windows: waveIn/waveOut (anche Windows 7); Mac: audio di sistema.	YA-PING zajema pri 48000 Hz in dela pri 12000 Hz; pri oddaji pošilja zvok pri 48000 Hz. Linux: PulseAudio/PipeWire, sicer ALSA; Windows: waveIn/waveOut (tudi Windows 7); Mac: sistemski zvok.
+YA-PING.app non trovato nel pacchetto	YA-PING.app ni v paketu
+YA-ROT e PstRotator usano lo stesso messaggio, porta UDP 12000. In PstRotator accendi il controllo UDP; in YA-ROT è acceso di serie. Se girano tutti e due sullo stesso PC, dai loro porte diverse.	YA-ROT in PstRotator uporabljata isto sporočilo, vrata UDP 12000. V PstRotatorju vklopi nadzor UDP; v YA-ROT je privzeto vklopljen. Če tečeta oba na istem računalniku, jima daj različna vrata.
+ZAP delle portanti: le portanti fisse (birdie, spurie) fra 200 e 2800 Hz si riconoscono dallo spettro medio e si tolgono con filtri notch stretti, al massimo 4 (come NBMODES). In MSK144 agisce anche il notch del decoder MSHV.	ZAP nosilcev: stalni nosilci (birdie, neželeni signali) med 200 in 2800 Hz se prepoznajo iz povprečnega spektra in odstranijo z ozkimi filtri notch, največ 4 (kot NBMODES). V MSK144 deluje tudi notch dekoderja MSHV.
+ZAP portanti	ZAP nosilcev
+a scelta	po izbiri
+audio spento	zvok izklopljen
+audio {0} dB	zvok {0} dB
+c'è un rapporto ma non si legge: aspetto il prossimo ping	raport je, vendar ni čitljiv: čakam naslednji ping
+chiamo {0}	kličem {0}
+decoder {0} non presente in questa compilazione	dekoder {0} ni vključen v to izdajo
+decodifica precedente ancora in corso: periodo saltato	prejšnje dekodiranje še poteka: perioda preskočena
+eff. {0}%, {1}:30, lato {2}	izk. {0}%, {1}:30, stran {2}
+errore	napaka
+errore del decoder {0}: {1}	napaka dekoderja {0}: {1}
+errore del tempo reale: {0}	napaka dekodiranja v živo: {0}
+file WAV	datoteka WAV
+fino a	do
+k dagli indici	k iz indeksov
+la riga non sembra del QSO con {0}	vrstica ne kaže, da bi bila iz QSO z {0}
+le due stazioni non vedono una zona comune	postaji ne vidita skupnega območja
+locatore	lokator
+locatore non valido	neveljaven lokator
+messaggio non codificabile	sporočila ni mogoče kodirati
+nessuna porta trovata	ni najdenih vrat
+non disponibile	ni na voljo
+per me da {0}, ma il QSO è con {1}	zame od {0}, toda QSO je z {1}
+pesa di più	največji vpliv
+predefinito	privzeto
+quota delle scie	višina sledi
+radiante basso lungo la tratta: ascolta	nizek radiant vzdolž poti: poslušaj
+radiante troppo alto (oltre {0}°)	radiant previsoko (nad {0}°)
+radio	postaja
+rapporto capito	raport razumljen
+rapporto ricevuto	raport sprejet
+risponde con i nominativi	odgovarja s klicnima znakoma
+risposta al CQ	odgovor na CQ
+risposta capita	odgovor razumljen
+risposta con R+rapporto	odgovor z R+raportom
+risposta con rapporto	odgovor z raportom
+scegli	izberi
+scrivi il tuo locatore in Opzioni > Stazione	vpiši svoj lokator v Možnosti > Postaja
+scrivi nominativo e locatore	vpiši klicni znak in lokator
+tempo scaduto	čas je potekel
+terreno	tla
+tono di accordo	ton za uglaševanje
+tratta oltre l'orizzonte della scia	pot je za obzorjem sledi
+un HOT è già nel lobo dell'antenna	en HOT je že v snopu antene
+zona comune da {0:F0}° a {1:F0}°	skupno območje od {0:F0}° do {1:F0}°
+{0:00}:00-{0:00}:59 UTC\nindice {1:F1}, lato {2}	{0:00}:00-{0:00}:59 UTC\nindeks {1:F1}, stran {2}
+{0}  con {1}	{0}  s programom {1}
+{0} (rete neurale)	{0} (nevronska mreža)
+{0} nuova	{0} nova
+{0} nuove	novih: {0}
+{0} scelta. Per girare l'antenna scegli YA-ROT o PstRotator in ☰ > Opzioni > Rotore	{0} izbrano. Za obračanje antene izberi YA-ROT ali PstRotator v ☰ > Možnosti > Rotator
+{0}, ora Tx{1}	{0}, zdaj Tx{1}
+{0}. Clic: manda questa direzione al rotore scelto in Opzioni > Rotore.	{0}. Klik: pošlje to smer rotatorju, izbranemu v Možnosti > Rotator.
+{0}. Clic: manda questa direzione al rotore scelto in ☰ > Opzioni > Rotore.	{0}. Klik: pošlje to smer rotatorju, izbranemu v ☰ > Možnosti > Rotator.
+{0}. QSO completo: scrivilo nel log	{0}. QSO je popoln: zapiši ga v dnevnik
+{0}: locatore non trovato nell'archivio CALL3	{0}: lokatorja ni v zbirki CALL3
+{0}: {1} riga (altre {2} già in tempo reale) in {3} ms	{0}: {1} vrstica (še {2} že v živo) v {3} ms
+{0}: {1} riga in {2} ms	{0}: {1} vrstica v {2} ms
+{0}: {1} righe (altre {2} già in tempo reale) in {3} ms	{0}: vrstic: {1} (še {2} že v živo) v {3} ms
+{0}: {1} righe in {2} ms	{0}: vrstic: {1} v {2} ms
+«Abilita TX» spento	»Omogoči TX« izklopljeno
